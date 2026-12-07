@@ -1,0 +1,18 @@
+# OS / editor noise
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+*~
+*.swp
+
+# Python byte-code produced when running verify_release.py
+__pycache__/
+*.py[cod]
+
+# Local session exports and push helpers are not part of the release package
+session-export-*/
+.push-chunks.ps1
+
+# Stray PowerShell module-analysis cache
+Microsoft/
