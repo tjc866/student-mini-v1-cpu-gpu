@@ -1,0 +1,20 @@
+# 本文件是本地补的，不属于原始交付包。
+#
+# 交付包漏了 Python 工程描述文件，而安装脚本要在 sources/ 里执行
+# `pip install -e .`，所以 pip 会报 "neither 'setup.py' nor 'pyproject.toml' found"。
+#
+# 这里刻意不安装任何包：sources/scripts/ 下的每个脚本都会自己执行
+# sys.path.insert(0, SOURCES_ROOT)，不依赖 pip 安装。这个文件只是让
+# `pip install -e .` 成功返回。
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "student-mini-sources"
+version = "0.1.0"
+description = "Local shim so the course installer's editable install succeeds"
+requires-python = ">=3.11"
+
+[tool.setuptools]
+packages = []
