@@ -1,3 +1,0 @@
-vectors: 4741 rows, 4741 checked, 0 mismatches
-fallback: 2 checked, 0 bad (mock refused 4705 requests in total)
-PASS - firmware binding matches the golden vectors and falls back correctly

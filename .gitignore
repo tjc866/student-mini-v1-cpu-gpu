@@ -16,3 +16,10 @@ session-export-*/
 
 # Stray PowerShell module-analysis cache
 Microsoft/
+
+# CPU 链构建产物
+cpu/obj_dir*/
+cpu/model/build/*
+!cpu/model/build/*.log
+sources/build/setup-logs/
+sources/build/setup-state/
