@@ -23,3 +23,7 @@ cpu/model/build/*
 !cpu/model/build/*.log
 sources/build/setup-logs/
 sources/build/setup-state/
+
+# 本地分析产物与环境脚本
+gap-closure/
+sources/build/course-env.sh

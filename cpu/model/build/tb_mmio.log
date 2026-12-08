@@ -1,0 +1,6 @@
+4741 rows, 4727 checked, 14 skipped, 0 mismatches
+PASS - MMIO wrapper matches the golden vectors
+- rtl/tb_w8a8_mmio.sv:114: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.032 2025-01-01
+- Verilator: $finish at 662us; walltime 0.049 s; speed 19.224 ms/s
+- Verilator: cpu 0.034 s on 1 threads; alloced 185 MB
