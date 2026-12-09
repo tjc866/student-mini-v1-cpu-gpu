@@ -101,3 +101,22 @@ gpu/
 4. `sw/runtime/simx/Makefile` 与 `sim/simx/Makefile` 加 `-Wno-error=dangling-reference`（GCC 15 新警告）
 
 **注意**：重新 `../configure` 会覆盖 build 目录下的 Makefile，上述第 2–4 条要重新施加。
+### 8. RTL 接入（已完成，编译通过）
+
+| 文件 | 改动 |
+|---|---|
+| `hw/rtl/VX_gpu_pkg.sv` | 新增 `INST_M_W8A8 = 4'h8`，占用 `op_type`（4 位）里 8–15 的空位 |
+| `hw/rtl/core/VX_decode.sv` | EXT3(0x5B) 且 `funct3==0` → `EX_ALU` + `ALU_TYPE_MULDIV` + `INST_M_W8A8` |
+| `hw/rtl/core/VX_alu_muldiv.sv` | 新增第三条执行路径；结果仲裁 `NUM_INPUTS` 由 2 扩到 3 |
+| `hw/rtl/core/w8a8_lane.sv` | 从 `gpu/rtl/` 复制，另拷贝三个算术模块供 verilator 解析 |
+
+**指令语义**：`rs1` = 输入值（32 位），`rs2` = FP32 缩放。
+RQ8 需要 64 位值 + 32 位缩放，两个源寄存器放不下，因此仍走软件——与 CPU 侧的交付版本一致。
+
+**验证**：`make -C hw/unittest/core` 通过（122 模块，接入前 118），`./core` 退出码 0。
+
+构建必须带：
+
+```bash
+CONFIGS="-DVX_CFG_EXT_W8A8_ENABLE -DLATENCY_W8A8=3"
+```

@@ -44,13 +44,15 @@ def patch_pkg(text):
         "    localparam INST_M_W8A8 =     4'h8;\n"
     )
     if "INST_M_W8A8" in text:
-        return text, False
-    return sub_once(text, anchor, add, "INST_M_REMU")
+        return text, []
+    new, _ = sub_once(text, anchor, add, "INST_M_REMU")
+    return new, ["INST_M_W8A8"]
 
 
 def patch_decode(text):
-    anchor = "            default: illegal = 1;\n        endcase\n\n        use_rd        = use_regs[RV_RD];"
-    add = """        `ifdef VX_CFG_EXT_W8A8_ENABLE
+    anchor = "        case (opcode)\n            INST_I: begin\n"
+    add = """        case (opcode)
+        `ifdef VX_CFG_EXT_W8A8_ENABLE
             INST_EXT3: begin
                 if ((funct7 == 7'h00) && (funct3 == 3'h0)) begin
                     ex_type = EX_ALU;
@@ -62,18 +64,15 @@ def patch_decode(text):
                     `USED_IREG (rd);
                     `USED_IREG (rs1);
                     `USED_IREG (rs2);
-                end else begin
-                    illegal = 1;
                 end
             end
         `endif
-            default: illegal = 1;
-        endcase
-
-        use_rd        = use_regs[RV_RD];"""
+            INST_I: begin
+"""
     if "VX_CFG_EXT_W8A8_ENABLE" in text:
-        return text, False
-    return sub_once(text, anchor, add, "decode default")
+        return text, []
+    new, _ = sub_once(text, anchor, add, "case (opcode) / INST_I")
+    return new, ["EXT3 分支"]
 
 
 def patch_muldiv(text):
@@ -218,7 +217,14 @@ def main():
 
     if not args.check:
         shutil.copy2(LANE_SRC, LANE_DST)
-        print("%-20s 已复制" % "w8a8_lane.sv")
+        print("%-24s 已复制" % "w8a8_lane.sv")
+        # 算术模块一并拷进核心目录：lane 依赖它们，verilator 按模块名在 -I 路径里找
+        arith = ROOT / "sources" / "shared" / "rtl"
+        for name in ("int32_scale_to_q5_11.sv", "fp32_scale_check.sv", "q22_requantize_int8.sv"):
+            src = arith / name
+            if src.exists():
+                shutil.copy2(src, VX / "hw" / "rtl" / "core" / name)
+                print("%-24s 已复制" % name)
     return 0
 
 
