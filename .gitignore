@@ -30,3 +30,9 @@ sources/build/course-env.sh
 
 # 构建产物（可重建，体积大）
 sources/build/student-mini/
+
+# 证据目录下可重建的中间产物
+cpu/evidence/**/obj_dir/
+cpu/evidence/**/*.o
+cpu/evidence/**/*.a
+cpu/evidence/**/*.d
