@@ -1,0 +1,13 @@
+[options]
+multilib = false
+picocrt = false
+atomic-ungetc = false
+thread-local-storage = false
+io-long-long = true
+format-default = integer
+includedir = picolibc/riscv64-unknown-elf/include
+libdir = picolibc/riscv64-unknown-elf/lib
+
+[properties]
+cross_file = ['/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/build/student-mini/cpu/ee48803a11bf9249c12aed27549e7dd67bad3af4e30cd66e13cf6bbbb313dc96/soc/software/libc/cross.txt']
+

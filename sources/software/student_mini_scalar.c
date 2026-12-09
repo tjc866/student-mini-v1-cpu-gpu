@@ -4,6 +4,14 @@
 #include "include/operator_scalar.h"
 #include <string.h>
 
+/* 本地补丁：定义 COURSE_W8A8_MMIO 时，本文件里的两个换算调用改走内存映射单元。
+   两个函数的语义、返回码（0 / -2 / -3）与软件实现一致，因此调用方无需改动。 */
+#ifdef COURSE_W8A8_MMIO
+#include "include/w8a8_mmio_promotion.h"
+#define course_int32_scale_to_q5_11 course_promotion_int32_scale_to_q5_11
+/* RQ8 暂走软件：硬件在 P3 上与软件不一致，待定位 */
+#endif
+
 static uint32_t word(const uint8_t *p, unsigned i) {
     p+=4*i;
     return (uint32_t)p[0]|((uint32_t)p[1]<<8)|((uint32_t)p[2]<<16)|((uint32_t)p[3]<<24);

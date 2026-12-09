@@ -1,0 +1,29 @@
+PACKAGES=libc libcompiler_rt libbase libfatfs liblitespi liblitedram libliteeth liblitesdcard liblitesata bios bios
+PACKAGE_DIRS=/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/litex/soc/software/libc /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/litex/soc/software/libcompiler_rt /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/litex/soc/software/libbase /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/litex/soc/software/libfatfs /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/litex/soc/software/liblitespi /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/litex/soc/software/liblitedram /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/litex/soc/software/libliteeth /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/litex/soc/software/liblitesdcard /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/litex/soc/software/liblitesata /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/integration/litex/bios /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/litex/soc/software/bios
+LIBS=libc libcompiler_rt libbase libfatfs liblitespi liblitedram libliteeth liblitesdcard liblitesata
+TRIPLE=riscv64-unknown-elf
+CPU=vexriscv
+CPUFAMILY=riscv
+CPUFLAGS=-march=rv32i2p0_m     -mabi=ilp32 -D__vexriscv__
+CPUENDIANNESS=little
+CLANG=0
+CPU_DIRECTORY=/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/litex/soc/cores/cpu/vexriscv
+SOC_DIRECTORY=/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/litex/soc
+PICOLIBC_DIRECTORY=/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/pythondata_software_picolibc/data
+PICOLIBC_FORMAT=integer
+COMPILER_RT_DIRECTORY=/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/pythondata_software_compiler_rt/data
+export BUILDINC_DIRECTORY
+BUILDINC_DIRECTORY=/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/build/student-mini/cpu/ee48803a11bf9249c12aed27549e7dd67bad3af4e30cd66e13cf6bbbb313dc96/soc/software/include
+LIBC_DIRECTORY=/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/litex/soc/software/libc
+LIBCOMPILER_RT_DIRECTORY=/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/litex/soc/software/libcompiler_rt
+LIBBASE_DIRECTORY=/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/litex/soc/software/libbase
+LIBFATFS_DIRECTORY=/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/litex/soc/software/libfatfs
+LIBLITESPI_DIRECTORY=/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/litex/soc/software/liblitespi
+LIBLITEDRAM_DIRECTORY=/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/litex/soc/software/liblitedram
+LIBLITEETH_DIRECTORY=/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/litex/soc/software/libliteeth
+LIBLITESDCARD_DIRECTORY=/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/litex/soc/software/liblitesdcard
+LIBLITESATA_DIRECTORY=/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/litex/soc/software/liblitesata
+BIOS_DIRECTORY=/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/integration/litex/bios
+BIOS_DIRECTORY=/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/litex/soc/software/bios
+LTO=0
+BIOS_CONSOLE_FULL=1

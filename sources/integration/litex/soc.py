@@ -878,6 +878,29 @@ def build_soc(
             native_rdata_ready = Signal()
             native_rdata = Signal(128)
 
+            # 本地补丁：w8a8 内存映射单元（Q5.11 / RQ8），窗口 0xE100_0000
+            self.w8a8_wb = wishbone.Interface(
+                data_width=32, address_width=30, addressing="word"
+            )
+            self.bus.add_slave(
+                name="w8a8",
+                slave=self.w8a8_wb,
+                region=SoCRegion(origin=0xE100_0000, size=0x1000, cached=False),
+            )
+            self.comb += self.w8a8_wb.err.eq(0)
+            self.specials += Instance(
+                "w8a8_mmio",
+                i_clk_i=self.crg.cd_sys.clk,
+                i_rst_ni=~self.crg.cd_sys.rst,
+                i_sel_i=1,
+                i_cyc_i=self.w8a8_wb.cyc,
+                i_stb_i=self.w8a8_wb.stb,
+                i_we_i=self.w8a8_wb.we,
+                i_adr_i=self.w8a8_wb.adr,
+                i_dat_i=self.w8a8_wb.dat_w,
+                o_ack_o=self.w8a8_wb.ack,
+                o_dat_o=self.w8a8_wb.dat_r,
+            )
             self.specials += Instance(
                 "litex_wishbone_csr_bridge",
                 i_clk_i=self.crg.cd_sys.clk,
@@ -1608,6 +1631,10 @@ def build_soc(
                     ]
             if student_mini_image is not None:
                 sources.append(ROOT / "shared/rtl/student_mini_native_dma_bridge.sv")
+                sources.append(ROOT / "shared/rtl/w8a8_mmio.sv")
+                for _dep in ("int32_scale_to_q5_11.sv", "fp32_scale_check.sv",
+                             "q22_requantize_int8.sv"):
+                    sources.append(ROOT / "shared/rtl" / _dep)
             for source in sources:
                 self.platform.add_source(str(source))
 

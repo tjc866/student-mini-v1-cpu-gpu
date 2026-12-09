@@ -4,6 +4,12 @@ include $(SOC_DIRECTORY)/software/common.mak
 UPSTREAM_BIOS_DIRECTORY := $(SOC_DIRECTORY)/software/bios
 CFLAGS += -I$(UPSTREAM_BIOS_DIRECTORY)
 
+
+# 本地补丁：由环境变量打开 w8a8 内存映射单元（默认关闭，基线可原样重建）
+ifeq ($(COURSE_W8A8_MMIO),1)
+CFLAGS += -DCOURSE_W8A8_MMIO=1
+endif
+
 COURSE_PROMOTION_CANDIDATE ?=
 CPU_RUNTIME_CANDIDATES := CPU-P1-R1-fixed-runtime CPU-P2-R1-fixed-merge-runtime CPU-P3-R1-rv32-packed-int8
 CPU_ALGORITHM_CANDIDATES := CPU-P1-A1-stream-topk-mla CPU-P2-A1-radix16-canonical CPU-P3-A1-expert-group-empty-skip

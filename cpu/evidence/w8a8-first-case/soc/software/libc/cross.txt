@@ -1,0 +1,16 @@
+[binaries]
+c     = 'riscv64-unknown-elf-gcc'
+ar    = 'riscv64-unknown-elf-gcc-ar'
+as    = 'riscv64-unknown-elf-as'
+nm    = 'riscv64-unknown-elf-gcc-nm'
+strip = 'riscv64-unknown-elf-strip'
+
+[host_machine]
+system     = 'unknown'
+cpu_family = 'riscv'
+cpu        = 'vexriscv'
+endian     = 'little'
+
+[built-in options]
+c_args      = [ '-Os', '-march=rv32i2p0_m', '-mabi=ilp32', '-D__vexriscv__', '-g3', '-no-pie', '-fomit-frame-pointer', '-Wall', '-fno-builtin', '-fno-stack-protector', '-I/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/pythondata_software_picolibc/data/newlib/libc/tinystdio', '-I/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/pythondata_software_picolibc/data/newlib/libc/include', '-I/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/litex/soc/software/libbase', '-I/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/litex/soc/software/include', '-I/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/litex/soc/software', '-I/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/build/student-mini/cpu/ee48803a11bf9249c12aed27549e7dd67bad3af4e30cd66e13cf6bbbb313dc96/soc/software/include', '-I/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/build/student-mini/cpu/ee48803a11bf9249c12aed27549e7dd67bad3af4e30cd66e13cf6bbbb313dc96/soc/software/include/../libc', '-I/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/litex/soc/cores/cpu/vexriscv', '-fexceptions', '-Wpragmas', ]
+c_link_args = [ '-nostdlib', '-nodefaultlibs', '-Wl,--no-dynamic-linker', '-Wl,--build-id=none', '-MD', '-MP', '-Os', '-march=rv32i2p0_m', '-mabi=ilp32', '-D__vexriscv__', '-g3', '-no-pie', '-fomit-frame-pointer', '-Wall', '-fno-builtin', '-fno-stack-protector', '-I/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/pythondata_software_picolibc/data/newlib/libc/tinystdio', '-I/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/pythondata_software_picolibc/data/newlib/libc/include', '-I/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/litex/soc/software/libbase', '-I/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/litex/soc/software/include', '-I/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/litex/soc/software', '-I/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/build/student-mini/cpu/ee48803a11bf9249c12aed27549e7dd67bad3af4e30cd66e13cf6bbbb313dc96/soc/software/include', '-I/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/build/student-mini/cpu/ee48803a11bf9249c12aed27549e7dd67bad3af4e30cd66e13cf6bbbb313dc96/soc/software/include/../libc', '-I/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/lib/python3.14/site-packages/litex/soc/cores/cpu/vexriscv', '-fexceptions', '-Wpragmas', '-L/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/build/student-mini/cpu/ee48803a11bf9249c12aed27549e7dd67bad3af4e30cd66e13cf6bbbb313dc96/soc/software/include', ]

@@ -20,7 +20,7 @@
 #include "include/operator_scalar.h"
 
 #ifndef COURSE_W8A8_BASE
-#define COURSE_W8A8_BASE 0x40000000u
+#define COURSE_W8A8_BASE 0xE1000000u
 #endif
 
 #ifdef COURSE_W8A8_MOCK
@@ -85,7 +85,11 @@ static inline int course_w8a8_q22_requantize_int8(int64_t value_q22, float scale
 
 /* Drop-in replacements: try the hardware, fall back to the scalar reference.
  * The fallback must exist -- the contract says an illegal scale has to behave
- * exactly like the software function, not like "whatever the unit did". */
+ * exactly like the software function, not like "whatever the unit did".
+ *
+ * 注：曾在软件里加过一次“先判缩放合法性再决定走不走硬件”的预检，
+ * 实测反而更慢（P1 从 +2.6% 掉到 −0.6%，106 题回退超过 5%）：每题要调用上百次，
+ * 6 条指令的判定成本超过了省下的那趟总线。这里保留不带预检的版本。 */
 static inline int course_promotion_int32_scale_to_q5_11(int32_t value, float scale, int16_t *result) {
     if (course_w8a8_int32_scale_to_q5_11(value, scale, result) == 0) return 0;
     return course_int32_scale_to_q5_11(value, scale, result);
