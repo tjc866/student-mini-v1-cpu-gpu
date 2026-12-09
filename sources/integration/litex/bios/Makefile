@@ -122,7 +122,14 @@ endif
 
 -include $(OBJECTS:.o=.d)
 
-VPATH = $(BIOS_DIRECTORY):$(BIOS_DIRECTORY)/../../../software:$(UPSTREAM_BIOS_DIRECTORY):$(UPSTREAM_BIOS_DIRECTORY)/cmds:$(CPU_DIRECTORY)
+# 本地修改（不属于原始交付包）：
+# 新版 LiteX 的 add_software_package 会在 variables.mak 里把 BIOS_DIRECTORY
+# 再赋值一次（指向 litex/soc/software/bios），后赋值生效，导致本目录下的
+# student_mini_session.c / 占位 .c 不在 VPATH 里，make 报
+# "No rule to make target 'xxx.o'"。这里把本 Makefile 所在目录显式加到
+# VPATH 最前面，使自定义源文件可被找到。其余搜索路径保持不变。
+THIS_DIR := $(patsubst %/,%,$(dir $(firstword $(MAKEFILE_LIST))))
+VPATH = $(THIS_DIR):$(THIS_DIR)/../../../software:$(BIOS_DIRECTORY):$(BIOS_DIRECTORY)/../../../software:$(UPSTREAM_BIOS_DIRECTORY):$(UPSTREAM_BIOS_DIRECTORY)/cmds:$(CPU_DIRECTORY)
 
 %.o: %.c
 	$(compile)

@@ -67,7 +67,7 @@ def main():
             for line in child.stdout:messages.put(line)
             messages.put(None)
         threading.Thread(target=drain,daemon=True).start()
-        end=time.monotonic()+1800;complete=False
+        end=time.monotonic()+21600;complete=False
         with (work/'console.log').open('w',buffering=1) as log:
             while time.monotonic()<end:
                 try:line=messages.get(timeout=.5)

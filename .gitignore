@@ -27,3 +27,6 @@ sources/build/setup-state/
 # 本地分析产物与环境脚本
 gap-closure/
 sources/build/course-env.sh
+
+# 构建产物（可重建，体积大）
+sources/build/student-mini/
