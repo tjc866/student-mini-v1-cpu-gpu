@@ -80,3 +80,24 @@ gpu/
 参考实现里 GPU 的收益是 +35%（几何平均），比 CPU 的 +13.8% 高。但 GPU 的物理重做要重新划分四个象限，是整条链最贵的部分。
 
 **如果时间不够，GPU 交付“指令设计 + 单元验证 + 接入方案”也是有效成果**——只是拿不到“门级”那一格。
+
+## 7. 环境状态（已打通）
+
+| 组件 | 状态 |
+|---|---|
+| Vortex 源码 | b8c5a24（锁定提交），332 MB |
+| Verilator | 5.040（自编译），`~/tools/verilator-5.040` |
+| 预编译工具链 | riscv32/riscv64-gnu + llvm-vortex + pocl + chipstar（2.9 GB） |
+| softfloat | `SPECIALIZE_TYPE=RISCV THREAD_LOCAL=_Thread_local` |
+| ramulator | 已构建，`libramulator.so` |
+| 整核 RTL 构建 | 通过（118 模块） |
+| **SimX 端到端** | **PASSED**（demo，instrs=2444 cycles=6621） |
+
+### 构建时的四个必要补丁
+
+1. `configure` 的 OS 检测加兜底：未知 Ubuntu 版本按 `focal` 处理
+2. `VL_FLAGS` 加 `-fno-dfg`（Verilator 5.040 的 DFG 优化遍会在 `VX_onehot_encoder` 上崩）
+3. `VL_FLAGS` 加 `-Wno-fatal -Wno-UNOPTFLAT`（Vortex 自带的组合环警告）
+4. `sw/runtime/simx/Makefile` 与 `sim/simx/Makefile` 加 `-Wno-error=dangling-reference`（GCC 15 新警告）
+
+**注意**：重新 `../configure` 会覆盖 build 目录下的 Makefile，上述第 2–4 条要重新施加。
