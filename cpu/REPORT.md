@@ -245,7 +245,7 @@ python cpu/tools/compare_run.py --console <work>/console.log --records data/reco
 
 | 单元 | 通用单元数 | 说明 |
 |---|---|---|
-| `w8a8_mmio`（CPU 接入层） | 待补 | 见下方命令，1 分钟可得 |
+| `w8a8_mmio`（CPU 接入层） | **43,356** | 与 GPU 单元几乎相同：大头都是 `q22_requantize_int8` 的组合除法 |
 | `w8a8_lane`（GPU 单线程单元） | **42,891** | 绝大多数来自 `q22_requantize_int8` 的组合除法（`/`、`%`） |
 
 **这条数据本身就是结论**：把 64/24 位除法写成组合逻辑，面积会膨胀到四万多个单元。
