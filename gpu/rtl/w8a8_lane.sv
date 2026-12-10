@@ -2,13 +2,14 @@
 //
 // 接口按 Vortex 的用法设计：每周期可以送入一个新操作，LATENCY 拍之后出结果。
 // 算术复用包里已验证过的两个模块（与软件逐位一致，4741 条向量验过），
-// 这一层只负责“流式化”——寄存器切分、valid 对齐、状态编码。
+// 这一层只负责"流式化"——寄存器切分、valid 对齐、状态编码。
 //
-// 与 CPU 版 MMIO 的差别：CPU 走总线一次算一个，GPU 每线程每周期都可能有新操作，
-// 所以这里用 valid 流水线，而不是 start/busy/done 握手。
-//
-// 后续接 VX_alu_muldiv 时，把 in_* 接到该线程的操作数、out_* 接进结果仲裁即可；
-// 若要真的做到 11 级全流水，在这里继续插寄存器并把算术拆段即可（LATENCY 可调）。
+// W8A8_BYPASS=1 时把输入值直接送到输出，用来单独验证"操作数 → 写回"这条通路
+// 是否通畅（旁路算术）。调试数据通路时用，正常构建不要打开。
+`ifndef W8A8_BYPASS
+`define W8A8_BYPASS 0
+`endif
+
 module w8a8_lane #(
   parameter int LATENCY = 4
 ) (
@@ -65,12 +66,15 @@ module w8a8_lane #(
   end
 
   // ---- 流水线：valid / 结果 / 状态 对齐 ----------------------------------
-  // LATENCY = 1 时不插寄存器（纯组合 + 单拍 valid）。
+  logic [31:0] result_pipe;
+  logic [1:0]  status_pipe;
+  logic        valid_pipe;
+
   generate
     if (LATENCY <= 1) begin : g_no_reg
-      assign out_valid_o  = in_valid_i;
-      assign out_result_o = result_d;
-      assign out_status_o = status_d;
+      assign valid_pipe  = in_valid_i;
+      assign result_pipe = result_d;
+      assign status_pipe = status_d;
     end else begin : g_reg
       logic [LATENCY-1:0] valid_q;
       logic [31:0]        result_q [0:LATENCY-2];
@@ -94,11 +98,13 @@ module w8a8_lane #(
       end
 
       // valid 与数据必须同索引：result_q[k] 与 valid_q[k] 描述同一笔操作。
-      // 早期版本用了 valid_q[LATENCY-1]、result_q[LATENCY-2]，导致输出整体
-      // 错开一拍（每个结果都是下一笔的），由 4741 条向量测试发现。
-      assign out_valid_o  = valid_q[LATENCY-2];
-      assign out_result_o = result_q[LATENCY-2];
-      assign out_status_o = status_q[LATENCY-2];
+      assign valid_pipe  = valid_q[LATENCY-2];
+      assign result_pipe = result_q[LATENCY-2];
+      assign status_pipe = status_q[LATENCY-2];
     end
   endgenerate
+
+  assign out_valid_o  = valid_pipe;
+  assign out_result_o = (`W8A8_BYPASS != 0) ? 32'(in_value_i) : result_pipe;
+  assign out_status_o = status_pipe;
 endmodule
