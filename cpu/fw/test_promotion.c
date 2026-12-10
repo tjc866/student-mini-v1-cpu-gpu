@@ -33,30 +33,37 @@ static float bits_to_float(uint32_t bits) {
     return value;
 }
 
+/* 与硬件同语义：读 RESULT 时才算，状态以哨兵编码在返回值里。
+ * 早期版本是在写 GO 时算，固件改成一读即算之后 mock 也要跟着改。 */
 uint32_t course_w8a8_mock_read(uint32_t offset) {
+    if (offset == COURSE_W8A8_RESULT) {
+        mock_requests++;
+        int status;
+        if (regs[COURSE_W8A8_OP >> 2] & 1u) {
+            int64_t operand = (int64_t)(((uint64_t)regs[COURSE_W8A8_VALUE_HI >> 2] << 32)
+                                        | regs[COURSE_W8A8_VALUE_LO >> 2]);
+            int8_t result = 0;
+            status = course_q22_requantize_int8(operand,
+                         bits_to_float(regs[COURSE_W8A8_SCALE >> 2]), &result);
+            if (status == 0 && mock_refuse) status = -2;
+            if (status == -2) return 0x80000000u;
+            if (status != 0)  return 0x80000001u;
+            return (uint32_t)(int32_t)result;
+        } else {
+            int16_t result = 0;
+            status = course_int32_scale_to_q5_11((int32_t)regs[COURSE_W8A8_VALUE_LO >> 2],
+                         bits_to_float(regs[COURSE_W8A8_SCALE >> 2]), &result);
+            if (status == 0 && mock_refuse) status = -2;
+            if (status == -2) return 0x80000000u;
+            if (status != 0)  return 0x80000001u;
+            return (uint32_t)(int32_t)result;
+        }
+    }
     return regs[(offset >> 2) & 7u];
 }
 
 void course_w8a8_mock_write(uint32_t offset, uint32_t value) {
     regs[(offset >> 2) & 7u] = value;
-    if (offset != COURSE_W8A8_GO) return;
-    mock_requests++;
-
-    int status;
-    if (regs[COURSE_W8A8_OP >> 2] & 1u) {
-        int64_t operand = (int64_t)(((uint64_t)regs[COURSE_W8A8_VALUE_HI >> 2] << 32)
-                                    | regs[COURSE_W8A8_VALUE_LO >> 2]);
-        int8_t result = 0;
-        status = course_q22_requantize_int8(operand, bits_to_float(regs[COURSE_W8A8_SCALE >> 2]), &result);
-        regs[COURSE_W8A8_RESULT >> 2] = (uint32_t)(int32_t)result;
-    } else {
-        int16_t result = 0;
-        status = course_int32_scale_to_q5_11((int32_t)regs[COURSE_W8A8_VALUE_LO >> 2],
-                                             bits_to_float(regs[COURSE_W8A8_SCALE >> 2]), &result);
-        regs[COURSE_W8A8_RESULT >> 2] = (uint32_t)(int32_t)result;
-    }
-    regs[COURSE_W8A8_STATUS >> 2] = (status == 0) ? 0u : (status == -2 ? 1u : 2u);
-    if (mock_refuse) regs[COURSE_W8A8_STATUS >> 2] = 1u;
 }
 
 /* -------------------------------------------------------------- the test */

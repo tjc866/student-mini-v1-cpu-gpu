@@ -4,14 +4,6 @@
       |                          ^
                       ... For warning description see https://verilator.org/warn/WIDTHEXPAND?v=5.032
                       ... Use "/* verilator lint_off WIDTHEXPAND */" and lint_on around source to disable this message.
-%Warning-WIDTHEXPAND: rtl/tb_w8a8_mmio.sv:38:56: Operator ASSIGN expects 30 bits on the Assign RHS, but Assign RHS's VARREF 'a' generates 4 bits.
-                                               : ... note: In instance 'tb_w8a8_mmio'
-   38 |     sel = 1'b1; cyc = 1'b1; stb = 1'b1; we = 1'b1; adr = a; wdat = d;
-      |                                                        ^
-%Warning-WIDTHEXPAND: rtl/tb_w8a8_mmio.sv:46:56: Operator ASSIGN expects 30 bits on the Assign RHS, but Assign RHS's VARREF 'a' generates 4 bits.
-                                               : ... note: In instance 'tb_w8a8_mmio'
-   46 |     sel = 1'b1; cyc = 1'b1; stb = 1'b1; we = 1'b0; adr = a;
-      |                                                        ^
 make: Entering directory '/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/cpu/obj_dir_mmio'
 g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -c -o verilated.o /usr/share/verilator/include/verilated.cpp
 g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -c -o verilated_timing.o /usr/share/verilator/include/verilated_timing.cpp
@@ -23,5 +15,5 @@ g++    verilated.o verilated_timing.o verilated_threads.o Vtb_w8a8_mmio__ALL.a  
 rm Vtb_w8a8_mmio__ALL.verilator_deplist.tmp
 make: Leaving directory '/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/cpu/obj_dir_mmio'
 - V e r i l a t i o n   R e p o r t: Verilator 5.032 2025-01-01 rev (Debian 5.032-1)
-- Verilator: Built from 0.096 MB sources in 6 modules, into 0.106 MB in 8 C++ files needing 0.002 MB
-- Verilator: Walltime 6.729 s (elab=0.001, cvt=0.034, bld=6.503); cpu 0.021 s on 1 threads; alloced 8.988 MB
+- Verilator: Built from 0.098 MB sources in 6 modules, into 0.107 MB in 8 C++ files needing 0.002 MB
+- Verilator: Walltime 7.627 s (elab=0.001, cvt=0.044, bld=7.312); cpu 0.028 s on 1 threads; alloced 9.023 MB

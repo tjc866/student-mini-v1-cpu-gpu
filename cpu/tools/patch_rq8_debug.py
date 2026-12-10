@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 """把固件切到“软件/硬件同时算并比对”的调试模式，用来定位 RQ8 的分歧。
 
 背景：RQ8 走硬件时 P3 结果与软件不一致，但不是错误码（状态 0），
@@ -36,6 +36,10 @@ DEBUG = """#ifdef COURSE_W8A8_MMIO
 #include <stdio.h>
 
 /* 调试用：两个都算，比较后返回软件结果，并打印第一处不一致 */
+static unsigned long dbg_f2b(float s) {
+    union { float f; unsigned u; } b; b.f = s; return (unsigned long)b.u;
+}
+
 static int dbg_q511(int32_t value, float scale, int16_t *result) {
     int16_t hw = 0, sw = 0;
     int hst = course_w8a8_int32_scale_to_q5_11(value, scale, &hw);
@@ -44,7 +48,7 @@ static int dbg_q511(int32_t value, float scale, int16_t *result) {
         static int shown = 0;
         if (shown++ < 8)
             printf("DBG Q511 value=%ld scale=0x%08lx hw=%d sw=%d\\n",
-                   (long)value, (unsigned long)course_w8a8_f2b(scale), (int)hw, (int)sw);
+                   (long)value, (unsigned long)dbg_f2b(scale), (int)hw, (int)sw);
     }
     return course_int32_scale_to_q5_11(value, scale, result);
 }
@@ -58,7 +62,7 @@ static int dbg_rq8(int64_t value, float scale, int8_t *result) {
         if (shown++ < 8)
             printf("DBG RQ8 value=%ld,%ld scale=0x%08lx hw=%d sw=%d\\n",
                    (long)(value >> 32), (long)(uint32_t)value,
-                   (unsigned long)course_w8a8_f2b(scale), (int)hw, (int)sw);
+                   (unsigned long)dbg_f2b(scale), (int)hw, (int)sw);
     }
     return course_q22_requantize_int8(value, scale, result);
 }

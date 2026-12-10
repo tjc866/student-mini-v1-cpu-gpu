@@ -1,4 +1,4 @@
-// Drives the memory-mapped wrapper exactly the way the firmware will:
+﻿// Drives the memory-mapped wrapper exactly the way the firmware will:
 // write op / value_lo / value_hi / scale, pulse go, read result and status.
 //
 // Same 4741 golden vectors as the unit testbench; the 14 rows whose value does
@@ -33,10 +33,12 @@ module tb_w8a8_mmio;
     .dat_o  (rdat)
   );
 
+  // 从设备的应答是寄存式（一拍后），所以两个任务都必须等 ack 有效再动作。
+  // 早期版本假设组合应答，写完立刻读，改 ack 之后会读到上一拍的残留。
   task automatic wb_write(input [3:0] a, input [31:0] d);
     @(negedge clk);
     sel = 1'b1; cyc = 1'b1; stb = 1'b1; we = 1'b1; adr = {26'd0, a}; wdat = d;
-    @(posedge clk);
+    do @(posedge clk); while (!ack);
     @(negedge clk);
     sel = 1'b0; cyc = 1'b0; stb = 1'b0; we = 1'b0;
   endtask
@@ -44,8 +46,8 @@ module tb_w8a8_mmio;
   task automatic wb_read(input [3:0] a, output [31:0] d);
     @(negedge clk);
     sel = 1'b1; cyc = 1'b1; stb = 1'b1; we = 1'b0; adr = {26'd0, a};
-    #1 d = rdat;
-    @(posedge clk);
+    do @(posedge clk); while (!ack);
+    d = rdat;              // 在应答那一拍采样
     @(negedge clk);
     sel = 1'b0; cyc = 1'b0; stb = 1'b0;
   endtask
