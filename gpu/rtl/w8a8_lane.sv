@@ -4,10 +4,17 @@
 // 算术复用包里已验证过的两个模块（与软件逐位一致，4741 条向量验过），
 // 这一层只负责"流式化"——寄存器切分、valid 对齐、状态编码。
 //
-// W8A8_BYPASS=1 时把输入值直接送到输出，用来单独验证"操作数 → 写回"这条通路
-// 是否通畅（旁路算术）。调试数据通路时用，正常构建不要打开。
+// W8A8_BYPASS=1：把输入值【经过同样的寄存器链】送到输出，用来单独验证
+// "操作数 -> 写回"这条通路。必须和结果走同一条流水，否则采样到的是后来的操作数。
+// W8A8_CONST=1：输出恒为 32'hDEADBEEF，用来单独验证"lane -> 写回"这一段。
+`ifndef W8A8_CONST
+`define W8A8_CONST 0
+`endif
 `ifndef W8A8_BYPASS
 `define W8A8_BYPASS 0
+`endif
+`ifndef W8A8_DIAG
+`define W8A8_DIAG 0
 `endif
 
 module w8a8_lane #(
@@ -65,8 +72,9 @@ module w8a8_lane #(
     end
   end
 
-  // ---- 流水线：valid / 结果 / 状态 对齐 ----------------------------------
+  // ---- 流水线 ------------------------------------------------------------
   logic [31:0] result_pipe;
+  logic [31:0] value_pipe;
   logic [1:0]  status_pipe;
   logic        valid_pipe;
 
@@ -74,10 +82,12 @@ module w8a8_lane #(
     if (LATENCY <= 1) begin : g_no_reg
       assign valid_pipe  = in_valid_i;
       assign result_pipe = result_d;
+      assign value_pipe  = in_value_i[31:0];
       assign status_pipe = status_d;
     end else begin : g_reg
       logic [LATENCY-1:0] valid_q;
       logic [31:0]        result_q [0:LATENCY-2];
+      logic [31:0]        value_q  [0:LATENCY-2];
       logic [1:0]         status_q [0:LATENCY-2];
 
       always_ff @(posedge clk_i or negedge rst_ni) begin
@@ -90,9 +100,11 @@ module w8a8_lane #(
 
       always_ff @(posedge clk_i) begin
         result_q[0] <= result_d;
+        value_q[0]  <= in_value_i[31:0];
         status_q[0] <= status_d;
         for (int s = 1; s < LATENCY - 1; s++) begin
           result_q[s] <= result_q[s-1];
+          value_q[s]  <= value_q[s-1];
           status_q[s] <= status_q[s-1];
         end
       end
@@ -100,11 +112,14 @@ module w8a8_lane #(
       // valid 与数据必须同索引：result_q[k] 与 valid_q[k] 描述同一笔操作。
       assign valid_pipe  = valid_q[LATENCY-2];
       assign result_pipe = result_q[LATENCY-2];
+      assign value_pipe  = value_q[LATENCY-2];
       assign status_pipe = status_q[LATENCY-2];
     end
   endgenerate
 
   assign out_valid_o  = valid_pipe;
-  assign out_result_o = (`W8A8_BYPASS != 0) ? 32'(in_value_i) : result_pipe;
+  assign out_result_o = (`W8A8_DIAG != 0)   ? {in_scale_i[31:16], in_value_i[15:0]} :
+                        (`W8A8_CONST != 0)  ? 32'hDEADBEEF :
+                        (`W8A8_BYPASS != 0) ? value_pipe    : result_pipe;
   assign out_status_o = status_pipe;
 endmodule
