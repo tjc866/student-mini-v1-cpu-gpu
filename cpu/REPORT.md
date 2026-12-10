@@ -353,6 +353,7 @@ export PATH="$PWD/.venv/bin:$PATH"
 | 指令编码 | ✅ | 反汇编 `0x00f7075b`（opcode 0x5B / funct3=0 / funct7=0） |
 | 解码 → 执行 → 写回 | ✅ | 复用 MUL 路径，只替换数据通路 |
 | **端到端（rtlsim，1024 点）** | ✅ | **PASSED**，`instrs=2448 cycles=6544` |
+| **端到端（rtlsim，4096 点）** | ✅ | **PASSED**，`instrs=9360 cycles=68657`，日志见 `gpu/evidence/` |
 | 官方 1000 题 | ❌ | 需要实现 P1/P2/P3 三个算子的 GPU kernel |
 | 门级 | ❌ | 同 CPU |
 

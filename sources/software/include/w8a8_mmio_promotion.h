@@ -1,4 +1,4 @@
-/* Firmware side of the CPU chain: the two requantization helpers, bound to the
+﻿/* Firmware side of the CPU chain: the two requantization helpers, bound to the
  * w8a8 window, with a software fallback when the hardware refuses.
  *
  * The call sites do not change -- only the symbol they link to.  This mirrors
@@ -56,30 +56,53 @@ static inline float course_w8a8_b2f(uint32_t bits) {
     return value.f;
 }
 
-/* Returns 0 on success, -2 on a refused scale, -3 on a value that does not fit. */
+/* OP 寄存器是共用的，两个函数必须共享同一份缓存状态，否则会互相踩。
+ * 早期版本各自持有 static，导致 Q511 误走 RQ8 路径。 */
+static int course_w8a8_current_op = -1;
+
+/* Returns 0 on success, -2 on a refused scale, -3 on a value that does not fit.
+ *
+ * 每次调用只做三次总线访问：写 LO、写 SCALE、读 RESULT。
+ * - OP 只在切换时写一次（P1/P2 固定用 Q5.11，整个算子只写一次）
+ * - 不再写 GO、不再读 STATUS：状态以哨兵值编码在 RESULT 里
+ * 早期版本每次调用要 6 次访问，加上总线的一拍等待，把 P1/P2 拖慢到负收益。 */
 static inline int course_w8a8_int32_scale_to_q5_11(int32_t value, float scale, int16_t *result) {
+    uint32_t bits;
     if (!result) return -1;
-    COURSE_W8A8_WRITE(COURSE_W8A8_OP, 0u);
+    bits = course_w8a8_f2b(scale);
+    if (course_w8a8_current_op != 0) {
+        COURSE_W8A8_WRITE(COURSE_W8A8_OP, 0u);
+        course_w8a8_current_op = 0;
+    }
     COURSE_W8A8_WRITE(COURSE_W8A8_VALUE_LO, (uint32_t)value);
-    COURSE_W8A8_WRITE(COURSE_W8A8_SCALE, course_w8a8_f2b(scale));
-    COURSE_W8A8_WRITE(COURSE_W8A8_GO, 1u);
-    if (COURSE_W8A8_READ(COURSE_W8A8_STATUS) != 0u) return -2;
-    *result = (int16_t)COURSE_W8A8_READ(COURSE_W8A8_RESULT);
+    COURSE_W8A8_WRITE(COURSE_W8A8_SCALE, bits);
+    {
+        uint32_t r = COURSE_W8A8_READ(COURSE_W8A8_RESULT);
+        if (r == 0x80000000u) return -2;
+        if (r == 0x80000001u) return -3;
+        *result = (int16_t)r;
+    }
     return 0;
 }
 
 static inline int course_w8a8_q22_requantize_int8(int64_t value_q22, float scale, int8_t *result) {
+    uint32_t bits;
     if (!result) return -1;
     if (value_q22 < -INT64_C(140737488355328) || value_q22 > INT64_C(140737488355327)) return -3;
-    COURSE_W8A8_WRITE(COURSE_W8A8_OP, 1u);
+    bits = course_w8a8_f2b(scale);
+    if (course_w8a8_current_op != 1) {
+        COURSE_W8A8_WRITE(COURSE_W8A8_OP, 1u);
+        course_w8a8_current_op = 1;
+    }
     COURSE_W8A8_WRITE(COURSE_W8A8_VALUE_LO, (uint32_t)((uint64_t)value_q22 & 0xFFFFFFFFu));
     COURSE_W8A8_WRITE(COURSE_W8A8_VALUE_HI, (uint32_t)((uint64_t)value_q22 >> 32));
-    COURSE_W8A8_WRITE(COURSE_W8A8_SCALE, course_w8a8_f2b(scale));
-    COURSE_W8A8_WRITE(COURSE_W8A8_GO, 1u);
-    uint32_t status = COURSE_W8A8_READ(COURSE_W8A8_STATUS);
-    if (status == 1u) return -2;
-    if (status != 0u) return -3;      /* value did not fit the 48-bit datapath */
-    *result = (int8_t)COURSE_W8A8_READ(COURSE_W8A8_RESULT);
+    COURSE_W8A8_WRITE(COURSE_W8A8_SCALE, bits);
+    {
+        uint32_t r = COURSE_W8A8_READ(COURSE_W8A8_RESULT);
+        if (r == 0x80000000u) return -2;
+        if (r == 0x80000001u) return -3;
+        *result = (int8_t)r;
+    }
     return 0;
 }
 

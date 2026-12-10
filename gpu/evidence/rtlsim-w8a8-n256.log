@@ -1,0 +1,31 @@
+CONFIGS=-DVX_CFG_EXT_W8A8_ENABLE
+Running: CONFIGS="-DVX_CFG_EXT_W8A8_ENABLE" make -C ./ci/../sw/runtime/rtlsim > /dev/null
+Running: OPTS="-n256" CONFIGS="-DVX_CFG_EXT_W8A8_ENABLE" make -C "./ci/../tests/regression/w8a8" run-rtlsim
+make: Entering directory '/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/build/tests/regression/w8a8'
+CONFIGS="-DVX_CFG_EXT_W8A8_ENABLE"     make -C /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/build/sw/runtime/stub DESTDIR=/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/build/sw/runtime
+make[1]: Entering directory '/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/build/sw/runtime/stub'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/build/sw/runtime/stub'
+CONFIGS="-DVX_CFG_EXT_W8A8_ENABLE"     make -C /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/build/sw/runtime/rtlsim DESTDIR=/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/build/sw/runtime
+make[1]: Entering directory '/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/build/sw/runtime/rtlsim'
+DESTDIR=/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/build/sw/runtime make -C /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/build/sim/rtlsim /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/build/sw/runtime/librtlsim.so
+make[2]: Entering directory '/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/build/sim/rtlsim'
+make[2]: Leaving directory '/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/build/sim/rtlsim'
+make[1]: Leaving directory '/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/build/sw/runtime/rtlsim'
+LD_LIBRARY_PATH=/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/build/sw/runtime:/home/TJC/tools/riscv32-gnu-toolchain/lib:/home/TJC/tools/llvm-vortex/lib: VORTEX_DRIVER=rtlsim ./w8a8 -n256
+open device connection
+CONFIGS: num_threads=4, num_warps=4, num_cores=1, num_clusters=1, socket_size=1, local_mem_base=0xffff0000, num_barriers=8
+number of points: 4096
+allocate device memory
+allocate host buffers
+upload source buffers
+load kernel module
+launch kernel
+grid_dim=4x1, block_dim=4x1
+download destination buffer
+wait for completion
+verify result
+cleanup
+PERF: instrs=9360, cycles=68657, IPC=0.136
+PASSED!
+make: Leaving directory '/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/build/tests/regression/w8a8'

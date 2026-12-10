@@ -128,6 +128,7 @@ CONFIGS="-DVX_CFG_EXT_W8A8_ENABLE -DLATENCY_W8A8=3"
 | 指数扫描 264 条（2⁻¹⁶..2¹⁶） | ✅ 全过，10 秒一轮 |
 | 指令编码 | ✅ `0x00f7075b`：opcode 0x5B / funct3=0 / funct7=0 / rd=a4 / rs1=a4 / rs2=a5 |
 | 端到端（rtlsim，1024 点） | ✅ **PASSED**，`instrs=2448 cycles=6544` |
+| 端到端（rtlsim，4096 点） | ✅ **PASSED**，`instrs=9360 cycles=68657` |
 
 **最终做法**：不建独立的执行路径，而是**复用 MUL 的整条路径**（操作数取用、valid 时序、结果仲裁都已验证），
 只在 `mul_result_tmp[i]` 处把乘法结果换成 lane 的输出。解码侧用 `op_type = INST_M_MUL` +
