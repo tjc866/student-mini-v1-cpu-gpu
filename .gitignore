@@ -36,3 +36,10 @@ cpu/evidence/**/obj_dir/
 cpu/evidence/**/*.o
 cpu/evidence/**/*.a
 cpu/evidence/**/*.d
+gpu/evidence/toolchain-install.log
+.agent/
+gate/logs/
+sources/third_party/src/openroad-flow-scripts/
+gpu/obj_dir_lane/
+gpu/obj_dir_sweep/
+# physical 产物较大，按需提交
