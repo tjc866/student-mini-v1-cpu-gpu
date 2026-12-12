@@ -103,3 +103,59 @@ bash gate/run_gate_compile.sh
 **这套交付的真实水平是 78 分**：CPU/GPU 两个平台的优化与正确性都做扎实了（这是 60 分的大头），
 门级与物理因为交付包缺件和工具链问题没能完成，报告里逐条写清了原因。
 把它当作"一份诚实的、能被复核的工程记录"，比硬凑 90 分更站得住。
+
+---
+
+## 六、Nano 的真实状态（**下一阶段最值得做**，2026-12-12 19:05 调查）
+
+之前以为"Nano 源码没交付、做不了"，**这个判断是错的**。实际情况：
+
+| 素材 | 位置 | 状态 |
+|---|---|---|
+| 模型实现（1 层自回归，19 张量） | `sources/software/student_mini_native_nano.c`（10.7 KB） | ✅ 完整 |
+| 会话驱动 | `sources/integration/litex/native_nano_bios/student_mini_native_session.c` | ✅ 完整 |
+| 权重镜像 | `sources/build/student-mini/selected-native-image/<hash>/image.bin`（1.07 MB） | ✅ 在编译树里 |
+| 权重布局头 | 同目录 `student_mini_native_image.h`（模型形状 + 张量偏移） | ✅ 完整 |
+| 12 个会话 + 期望 token | `data/nano/sessions.json`（cpu 12 个、gpu 12 个） | ✅ 完整 |
+| 运行脚本 | `sources/scripts/run_student_mini_native_cpu.py` | ⚠️ **写死参考机器路径** |
+
+### 6.1 为什么直接跑不了
+
+`run_student_mini_native_cpu.py` 里有三处本机不存在的东西：
+
+```python
+env = dict(..., COURSE_VERILATOR_BIN='/home/soclab/tools/verilator-5.040/bin/verilator')
+with Path('/mnt/e/open-soc-ai-labs-temp/persistent-ppa/matrix.lock').open('a') as lock:
+paths += [ROOT/'exercises/05-integration/05.01-ibex-accelerator/solution/rtl/accelerator_shell.sv']
+```
+
+跑起来报 `FileNotFoundError: .../native-quality/<hash>/audit.json`（另一个参考产物）。
+
+### 6.2 怎么修（约半天）
+
+1. 把 `COURSE_VERILATOR_BIN` 改成 `$HOME/tools/verilator-5.040/bin/verilator`
+2. 去掉 `/mnt/e` 的 flock（改为本地 `/tmp/native.lock`）
+3. 补上或跳过 `exercises/.../accelerator_shell.sv` 的绑定校验
+4. 用 `integration/litex/native_nano_bios` 作为 BIOS 目录构建 SoC（`soc.py` 支持指定 BIOS 目录）
+5. 跑出来的 UART 输出与 `sessions.json` 的 `expected_tokens` 比对
+
+### 6.3 GPU 侧怎么办
+
+GPU 的 12 个会话后端是 `simx`。`student_mini_native_nano.c` 是**平台无关的纯 C**，
+可以直接编成 Vortex kernel（和 `gpu/tests/regression/w8a8ops` 的做法完全一样）：
+
+- kernel 里调 `mini_native_generate`
+- host 把 `image.bin` 传到设备内存
+- 每线程一个会话，输出 token 比对 `sessions.json`
+
+**预计 2–4 小时**。
+
+### 6.4 分值
+
+| 项 | 分值 |
+|---|---|
+| CPU Nano 正确性 | +5 |
+| GPU Nano 正确性 | +5 |
+| Nano 交互收益（基线 vs 优化） | +2 + 2 |
+
+**79 → 89 分的路径在这里，不在门级。**
