@@ -1,0 +1,164 @@
+{
+  "top": "cpu_student_mini_physical_top_asic",
+  "nets": 146943,
+  "elements": 128612,
+  "flops": 17804,
+  "macros": 12,
+  "macro_instances": [
+    {
+      "name": "VexRiscv.IBusCachedPlugin_cache.banks_0.0.0.storage",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "VexRiscv.IBusCachedPlugin_cache.ways_0_tags.0.0.storage",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "VexRiscv.RegFilePlugin_regFile.0.0.storage",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "VexRiscv.RegFilePlugin_regFile.1.0.storage",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "VexRiscv.dataCache_1.ways_0_data_merged.0.0.storage",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "VexRiscv.dataCache_1.ways_0_tags.0.0.storage",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "data_mem_quad0.0.0.storage",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "data_mem_quad1.0.0.storage",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "data_mem_quad2.0.0.storage",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "data_mem_quad3.0.0.storage",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "sram.0.0.storage",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "sram.0.1.storage",
+      "model": "vortex_sp_32x1024_w4"
+    }
+  ],
+  "instances_simulated": 108842,
+  "physical_only_cells": {},
+  "max_level": 26,
+  "undriven_nets": 0,
+  "undriven_examples": [],
+  "ports": {
+    "asic_reset_i": {
+      "direction": "input",
+      "width": 1
+    },
+    "build_soc_coursesimsoc_dfi_p0_act_n": {
+      "direction": "output",
+      "width": 1
+    },
+    "build_soc_coursesimsoc_dfi_p0_cas_n": {
+      "direction": "output",
+      "width": 1
+    },
+    "build_soc_coursesimsoc_dfi_p0_cke": {
+      "direction": "output",
+      "width": 1
+    },
+    "build_soc_coursesimsoc_dfi_p0_cs_n": {
+      "direction": "output",
+      "width": 1
+    },
+    "build_soc_coursesimsoc_dfi_p0_odt": {
+      "direction": "output",
+      "width": 1
+    },
+    "build_soc_coursesimsoc_dfi_p0_ras_n": {
+      "direction": "output",
+      "width": 1
+    },
+    "build_soc_coursesimsoc_dfi_p0_rddata_en": {
+      "direction": "output",
+      "width": 1
+    },
+    "build_soc_coursesimsoc_dfi_p0_rddata_valid": {
+      "direction": "input",
+      "width": 1
+    },
+    "build_soc_coursesimsoc_dfi_p0_reset_n": {
+      "direction": "output",
+      "width": 1
+    },
+    "build_soc_coursesimsoc_dfi_p0_we_n": {
+      "direction": "output",
+      "width": 1
+    },
+    "build_soc_coursesimsoc_dfi_p0_wrdata_en": {
+      "direction": "output",
+      "width": 1
+    },
+    "serial_sink_ready": {
+      "direction": "output",
+      "width": 1
+    },
+    "serial_sink_valid": {
+      "direction": "input",
+      "width": 1
+    },
+    "serial_source_ready": {
+      "direction": "input",
+      "width": 1
+    },
+    "serial_source_valid": {
+      "direction": "output",
+      "width": 1
+    },
+    "sim_trace": {
+      "direction": "output",
+      "width": 1
+    },
+    "sys_clk": {
+      "direction": "input",
+      "width": 1
+    },
+    "build_soc_coursesimsoc_dfi_p0_address": {
+      "direction": "output",
+      "width": 13
+    },
+    "build_soc_coursesimsoc_dfi_p0_bank": {
+      "direction": "output",
+      "width": 2
+    },
+    "build_soc_coursesimsoc_dfi_p0_rddata": {
+      "direction": "input",
+      "width": 128
+    },
+    "build_soc_coursesimsoc_dfi_p0_wrdata": {
+      "direction": "output",
+      "width": 128
+    },
+    "build_soc_coursesimsoc_dfi_p0_wrdata_mask": {
+      "direction": "output",
+      "width": 16
+    },
+    "serial_sink_data": {
+      "direction": "input",
+      "width": 8
+    },
+    "serial_source_data": {
+      "direction": "output",
+      "width": 8
+    }
+  }
+}

@@ -1,4 +1,4 @@
-﻿// vortex_sp_32x1024_w4 —— OpenRAM 双端口 SRAM 的行为模型
+// vortex_sp_32x1024_w4 —— OpenRAM 双端口 SRAM 的行为模型
 //
 // 用途：门级仿真时替代硬宏（包里只有 .lib/.lef，没有 Verilog 模型）。
 //
@@ -14,7 +14,11 @@
 //   优先怀疑这里，把 WMASK_ACTIVE_HIGH 改成 0 再试。
 `timescale 1ns/1ps
 
-module vortex_sp_32x1024_w4 (
+module vortex_sp_32x1024_w4 #(
+    parameter DATA_WIDTH = 32,
+    parameter ADDR_WIDTH = 10,
+    parameter NUM_WMASKS = 4
+) (
     input  wire        csb0,
     input  wire        clk0,
     input  wire [9:0]  addr0,

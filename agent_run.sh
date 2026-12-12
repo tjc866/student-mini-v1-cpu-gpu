@@ -27,7 +27,8 @@ while true; do
             echo "=== start $base $(date '+%F %T') ==="
             echo "=== pwd: $ROOT ==="
         } > "$out"
-        bash "$f" >> "$out" 2>&1
+        # 每个任务都套硬超时：卡死最多占 40 分钟，队列必然往下走
+        timeout -k 10 2400 bash "$f" >> "$out" 2>&1
         rc=$?
         echo "=== end $base rc=$rc $(date '+%F %T') ===" >> "$out"
         mv "$f" "$D/$base.sh"
