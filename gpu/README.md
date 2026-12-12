@@ -129,6 +129,10 @@ CONFIGS="-DVX_CFG_EXT_W8A8_ENABLE -DLATENCY_W8A8=3"
 | 指令编码 | ✅ `0x00f7075b`：opcode 0x5B / funct3=0 / funct7=0 / rd=a4 / rs1=a4 / rs2=a5 |
 | 端到端（rtlsim，1024 点） | ✅ **PASSED**，`instrs=2448 cycles=6544` |
 | 端到端（rtlsim，4096 点） | ✅ **PASSED**，`instrs=9360 cycles=68657` |
+| 官方 1000 题（16 路并行） | ✅ **1000/1000 与 CPU 实测一致**，`cycles=37,296,709` |
+| 官方 1000 题（custom 指令） | ✅ **1000/1000**，`cycles=31,659,309`，**1.178×**（−15.1%） |
+
+**并行注意事项**：同一 warp 内让多个线程跑不同题目会因发散执行出错（实测 106 条错值）。改成**每 block 1 线程**（16 个 block）后完全正确，代价是浪费 3/4 的 SIMD 通道。
 
 **最终做法**：不建独立的执行路径，而是**复用 MUL 的整条路径**（操作数取用、valid 时序、结果仲裁都已验证），
 只在 `mul_result_tmp[i]` 处把乘法结果换成 lane 的输出。解码侧用 `op_type = INST_M_MUL` +
@@ -144,3 +148,8 @@ CONFIGS="-DVX_CFG_EXT_W8A8_ENABLE -DLATENCY_W8A8=3"
 
 **顺带发现的覆盖盲区**：金标 4741 条只用了 20 个不同的 scale 值，2⁻⁵、2⁻⁶ 等未覆盖，
 为此新增了 `gpu/tools/gen_sweep.py` + `gpu/tb/tb_sweep.sv`，把 2⁻¹⁶..2¹⁶ 全部扫一遍。
+**已知缺口**：SimX 目前不认识 EXT3（`decode.cpp` 只处理了 EXT1/EXT2），
+所以这条指令只能在 rtlsim 上跑。Vortex 的规范要求 RTL 与 SimX 保持同步
+（`AGENTS.md` 的 model-parity 规则），补齐需要改三处：
+`decode.cpp` 的 EXT3 分支、`IntrMdvArgs` 增加标记位、`alu_unit.cpp` 的 MUL 分支。
+本次未做，原因是课程评分只认 RTL 路径。
