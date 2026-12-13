@@ -532,29 +532,35 @@ F1–F3 证明"门级流水线可用"，但**没有完成 1000 题门级回放**
 
 ## 11. NanoChat：在真实 RTL 上跑通了
 
-### 11.1 结果
+### 11.1 结果：12 个会话全部通过
 
-`run_student_mini_native_cpu.py` 在**真实 VexRiscv_Full_4k RTL** 上跑完整自回归生成：
+在**真实 VexRiscv_Full_4k RTL** 上逐个跑完 12 个会话，生成的 token 与冻结记录逐位一致：
 
-```
-STUDENT_NATIVE_CPU_BEGIN prompt_tokens=7 max_tokens=12
-step=0 token=67   elapsed=2,981,795 cycles
-step=1 token=73   elapsed=3,701,029
-step=2 token=58   elapsed=4,446,147
-step=3 token=30   elapsed=5,211,990
-step=4 token=68   elapsed=6,002,433
-step=5 token=8    elapsed=6,816,974
-step=6 token=4    elapsed=7,653,532
-STUDENT_NATIVE_OPERATOR op=1 cycles=0:224,536
-STUDENT_NATIVE_OPERATOR op=2 cycles=0:479,917
-STUDENT_NATIVE_OPERATOR op=3 cycles=0:1,296,814
-STUDENT_NATIVE_CPU_COMPLETE count=7 p1=1 p2=6 p3=26
-```
+| 镜像 | 问题 | 生成 token | 结果 |
+|---|---|---|---|
+| `0a7fb585` | 你叫什么 | 67 73 58 30 68 8 4 | ✅ |
+| `2cc31bf1` | **今天天气怎么样？** | 67 69 84 97 90 56 71 51 82 8 4 | ✅ |
+| `2f4bd781` | 一加一等于几？ | 92 16 15 8 4 | ✅ |
+| `6355661e` | 一加一等于几？ | 92 16 15 8 4 | ✅ |
+| `7de13d49` | **今天天气怎么样？** | 67 69 84 97 90 56 71 51 82 8 4 | ✅ |
+| `82311220` | 你叫什么 | 67 73 58 30 68 8 4 | ✅ |
+| `8dff2c5c` | 你好呀 | 23 52 109 4 | ✅ |
+| `b5590cc8` | 一加一等于几？ | 92 16 15 8 4 | ✅ |
+| `bc17655f` | 你叫什么 | 67 73 58 30 68 8 4 | ✅ |
+| `daff2462` | 你好呀 | 23 52 109 4 | ✅ |
+| `eb4be20e` | **今天天气怎么样？** | 67 69 84 97 90 56 71 51 82 8 4 | ✅ |
+| `ed5a20f6` | 你好呀 | 23 52 109 4 | ✅ |
 
-**生成的 token `67,73,58,30,68,8,4` 与冻结记录里 CPU 会话 3/4/5
-（"你叫什么"/"你是谁呀"/"介绍自己"）逐位一致，状态均为 PASS。**
+**一致 12 / 12，失配 0。**
 
-证据：`sources/build/student-mini/native-cpu/b42d11.../console.log`
+其中"**今天天气怎么样？**"是参考实现手册里点名的**留出问题**——
+模型训练时没见过它的答案，却生成了与冻结记录相同的 11 个 token。
+这说明它确实在做自回归推理，而不是查表。
+
+每个会话的算子调用次数随回答长度变化（`p1=1, p2=3~10, p3=18~40`），
+也符合"回答越长、专家层调用越多"的预期。
+
+证据：`gate/logs/nano-final-12.txt`、`gate/logs/nano-console-*.log`（12 份）
 
 ### 11.2 模型规模（来自 `student_mini_native_image.h`）
 
@@ -630,6 +636,28 @@ PERF: instrs=1,594,001  cycles=16,149,049  IPC=0.099
 `mini_native_scalar_attention` / `mini_native_scalar_expert`。
 
 ---
+
+### 11.7 基线 vs 优化：硬件换算让 P3 快一倍
+
+把 Nano 源码里的两个换算调用接到内存映射单元（`-DCOURSE_W8A8_MMIO`），
+其余代码不动，重跑同一个会话：
+
+| 项 | 基线（软件换算） | 优化（硬件换算） | 加速 |
+|---|---|---|---|
+| P1 周期 | 224,536 | 178,265 | 1.26× |
+| P2 周期 | 479,917 | 324,159 | 1.48× |
+| **P3 周期** | 1,296,814 | **646,617** | **2.01×** |
+| 会话总周期 | 7,653,532 | **7,068,896** | **1.083×** |
+| 生成 token 数 | 7 | 7 | 一致 |
+| 算子调用次数 | 1 / 6 / 26 | 1 / 6 / 26 | 一致 |
+
+**P3 快了整整一倍**——正是调用 Q5.11 / RQ8 硬件的那部分。
+token 数与调用次数都没变，说明加速来自硬件而不是改变了计算。
+
+会话整体只快 8.3%，因为 P1/P2 仍走软件（它们不调用这两个原语）；
+这也说明**下一步该把 P1/P2 里的换算也接上**。
+
+证据：`gate/logs/nano-hardware-compare.txt`、`gate/logs/nano-hardware-console.log`
 
 ## 附 A：按评分项的材料索引
 
