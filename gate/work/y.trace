@@ -1,0 +1,31 @@
+L C sys_clk 1
+L I asic_reset_i 1
+L I build_soc_coursesimsoc_dfi_p0_rddata 128
+L I build_soc_coursesimsoc_dfi_p0_rddata_valid 1
+L I serial_sink_data 8
+L I serial_sink_valid 1
+L I serial_source_ready 1
+L O build_soc_coursesimsoc_dfi_p0_act_n 1
+L O build_soc_coursesimsoc_dfi_p0_cas_n 1
+L O build_soc_coursesimsoc_dfi_p0_cke 1
+L O build_soc_coursesimsoc_dfi_p0_cs_n 1
+L O build_soc_coursesimsoc_dfi_p0_odt 1
+L O build_soc_coursesimsoc_dfi_p0_ras_n 1
+L O build_soc_coursesimsoc_dfi_p0_rddata_en 1
+L O build_soc_coursesimsoc_dfi_p0_reset_n 1
+L O build_soc_coursesimsoc_dfi_p0_we_n 1
+L O build_soc_coursesimsoc_dfi_p0_wrdata_en 1
+L O build_soc_coursesimsoc_dfi_p0_address 13
+L O build_soc_coursesimsoc_dfi_p0_bank 2
+L O build_soc_coursesimsoc_dfi_p0_wrdata 128
+L O build_soc_coursesimsoc_dfi_p0_wrdata_mask 16
+L O serial_sink_ready 1
+L O serial_source_data 8
+L O serial_source_valid 1
+L O sim_trace 1
+I 0 80000000000000000000000000000000000
+O 0 800000000000000000000000000000000000000000401
+I 1 80000000000000000000000000000000001
+O 4 900000000000000000000000000000000000000000401
+I 64 00000000000000000000000000000000001
+E 201
