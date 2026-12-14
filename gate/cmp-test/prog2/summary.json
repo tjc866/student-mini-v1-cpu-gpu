@@ -1,0 +1,27 @@
+{
+  "top": "cmp_wrap",
+  "nets": 79,
+  "elements": 44,
+  "flops": 0,
+  "macros": 0,
+  "macro_instances": [],
+  "instances_simulated": 42,
+  "physical_only_cells": {},
+  "max_level": 6,
+  "undriven_nets": 0,
+  "undriven_examples": [],
+  "ports": {
+    "clk_i": {
+      "direction": "input",
+      "width": 1
+    },
+    "scale_i": {
+      "direction": "input",
+      "width": 32
+    },
+    "valid_o": {
+      "direction": "output",
+      "width": 1
+    }
+  }
+}

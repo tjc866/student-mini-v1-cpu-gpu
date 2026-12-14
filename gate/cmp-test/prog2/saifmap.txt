@@ -1,0 +1,227 @@
+cmp_wrap
+T clk_i 2
+T scale_i\[0\] 3
+T scale_i\[1\] 4
+T scale_i\[2\] 5
+T scale_i\[3\] 6
+T scale_i\[4\] 7
+T scale_i\[5\] 8
+T scale_i\[6\] 9
+T scale_i\[7\] 10
+T scale_i\[8\] 11
+T scale_i\[9\] 12
+T scale_i\[10\] 13
+T scale_i\[11\] 14
+T scale_i\[12\] 15
+T scale_i\[13\] 16
+T scale_i\[14\] 17
+T scale_i\[15\] 18
+T scale_i\[16\] 19
+T scale_i\[17\] 20
+T scale_i\[18\] 21
+T scale_i\[19\] 22
+T scale_i\[20\] 23
+T scale_i\[21\] 24
+T scale_i\[22\] 25
+T scale_i\[23\] 26
+T scale_i\[24\] 27
+T scale_i\[25\] 28
+T scale_i\[26\] 29
+T scale_i\[27\] 30
+T scale_i\[28\] 31
+T scale_i\[29\] 32
+T scale_i\[30\] 33
+T scale_i\[31\] 34
+T valid_o 36
+I u._41_
+P A 34
+P Y 38
+I u._42_
+P A 27
+P B 28
+P C 29
+P D 26
+P Y 39
+I u._43_
+P A 31
+P B 30
+P C 33
+P D 32
+P Y 40
+I u._44_
+P A1 39
+P A2 40
+P B1 38
+P Y 41
+I u._45_
+P A 3
+P B 4
+P Y 42
+I u._46_
+P A 5
+P B 6
+P Y 43
+I u._47_
+P A 7
+P B 8
+P Y 44
+I u._48_
+P A 9
+P B 10
+P Y 45
+I u._49_
+P A 42
+P B 43
+P C 44
+P D 45
+P Y 46
+I u._50_
+P A 11
+P B 12
+P Y 47
+I u._51_
+P A 13
+P B 14
+P Y 48
+I u._52_
+P A 15
+P B 16
+P Y 49
+I u._53_
+P A 17
+P B 18
+P Y 50
+I u._54_
+P A 47
+P B 48
+P C 49
+P D 50
+P Y 51
+I u._55_
+P A 46
+P B 51
+P Y 52
+I u._56_
+P A 19
+P B 20
+P Y 53
+I u._57_
+P A 21
+P B 22
+P Y 54
+I u._58_
+P A 23
+P B 24
+P Y 55
+I u._59_
+P A_N 25
+P B 26
+P X 56
+I u._60_
+P A 56
+P B 53
+P C 54
+P D 55
+P Y 57
+I u._61_
+P A 27
+P B 28
+P X 58
+I u._62_
+P A 29
+P SLEEP 30
+P X 59
+I u._63_
+P A 31
+P B 32
+P X 60
+I u._64_
+P A 33
+P B 34
+P Y 61
+I u._65_
+P A 59
+P B 58
+P C 60
+P D 61
+P Y 62
+I u._66_
+P A 57
+P B 62
+P Y 63
+I u._67_
+P A1 31
+P A2 30
+P A3 32
+P B1 33
+P Y 64
+I u._68_
+P A 30
+P Y 65
+I u._69_
+P A 33
+P Y 66
+I u._70_
+P A 65
+P B 66
+P C 31
+P D 32
+P Y 67
+I u._71_
+P A1 39
+P A2 67
+P B1 38
+P C1 64
+P Y 68
+I u._72_
+P A1 63
+P A2 52
+P B1 68
+P Y 69
+I u._73_
+P A 31
+P Y 70
+I u._74_
+P A 32
+P Y 71
+I u._75_
+P A1 70
+P A2 39
+P A3 65
+P A4 71
+P B1 66
+P X 72
+I u._76_
+P A 72
+P B 38
+P Y 73
+I u._77_
+P A 57
+P Y 74
+I u._78_
+P A 65
+P B 27
+P C 28
+P D 29
+P Y 75
+I u._79_
+P A 70
+P B 38
+P C 71
+P D 33
+P Y 76
+I u._80_
+P A 75
+P B 76
+P Y 77
+I u._81_
+P A 52
+P B 74
+P C 77
+P Y 78
+I u._82_
+P A1 73
+P A2 78
+P B1 41
+P C1 69
+P Y 37

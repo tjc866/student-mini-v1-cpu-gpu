@@ -1,0 +1,366 @@
+(SAIFILE
+(SAIFVERSION "2.0")
+(DIRECTION "backward")
+(PROGRAM_NAME "student-mini-gatesim")
+(DIVIDER / )
+(TIMESCALE 1ps)
+(DURATION 100000)
+ (INSTANCE TOP
+  (INSTANCE cmp_wrap
+   (NET
+     (clk_i (T0 50000) (T1 50000) (TZ 0) (TX 0) (TB 0) (TC 19))
+     (scale_i\[0\] (T0 70000) (T1 30000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (scale_i\[1\] (T0 90000) (T1 10000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (scale_i\[2\] (T0 80000) (T1 20000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (scale_i\[3\] (T0 90000) (T1 10000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (scale_i\[4\] (T0 80000) (T1 20000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (scale_i\[5\] (T0 80000) (T1 20000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (scale_i\[6\] (T0 90000) (T1 10000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (scale_i\[7\] (T0 80000) (T1 20000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (scale_i\[8\] (T0 90000) (T1 10000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (scale_i\[9\] (T0 90000) (T1 10000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (scale_i\[10\] (T0 90000) (T1 10000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (scale_i\[11\] (T0 80000) (T1 20000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (scale_i\[12\] (T0 90000) (T1 10000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (scale_i\[13\] (T0 80000) (T1 20000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (scale_i\[14\] (T0 90000) (T1 10000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (scale_i\[15\] (T0 80000) (T1 20000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (scale_i\[16\] (T0 80000) (T1 20000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (scale_i\[17\] (T0 80000) (T1 20000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (scale_i\[18\] (T0 90000) (T1 10000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (scale_i\[19\] (T0 90000) (T1 10000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (scale_i\[20\] (T0 90000) (T1 10000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (scale_i\[21\] (T0 90000) (T1 10000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (scale_i\[22\] (T0 90000) (T1 10000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (scale_i\[23\] (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 5))
+     (scale_i\[24\] (T0 10000) (T1 90000) (TZ 0) (TX 0) (TB 0) (TC 3))
+     (scale_i\[25\] (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 3))
+     (scale_i\[26\] (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 3))
+     (scale_i\[27\] (T0 70000) (T1 30000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (scale_i\[28\] (T0 40000) (T1 60000) (TZ 0) (TX 0) (TB 0) (TC 5))
+     (scale_i\[29\] (T0 40000) (T1 60000) (TZ 0) (TX 0) (TB 0) (TC 5))
+     (scale_i\[30\] (T0 60000) (T1 40000) (TZ 0) (TX 0) (TB 0) (TC 6))
+     (scale_i\[31\] (T0 80000) (T1 20000) (TZ 0) (TX 0) (TB 0) (TC 3))
+     (valid_o (T0 70000) (T1 30000) (TZ 0) (TX 0) (TB 0) (TC 4))
+   )
+   (INSTANCE u._41_
+    (NET
+     (A (T0 80000) (T1 20000) (TZ 0) (TX 0) (TB 0) (TC 3))
+     (Y (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 3))
+    )
+   )
+   (INSTANCE u._42_
+    (NET
+     (A (T0 10000) (T1 90000) (TZ 0) (TX 0) (TB 0) (TC 3))
+     (B (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 3))
+     (C (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 3))
+     (D (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 5))
+     (Y (T0 70000) (T1 30000) (TZ 0) (TX 0) (TB 0) (TC 5))
+    )
+   )
+   (INSTANCE u._43_
+    (NET
+     (A (T0 40000) (T1 60000) (TZ 0) (TX 0) (TB 0) (TC 5))
+     (B (T0 70000) (T1 30000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (C (T0 60000) (T1 40000) (TZ 0) (TX 0) (TB 0) (TC 6))
+     (D (T0 40000) (T1 60000) (TZ 0) (TX 0) (TB 0) (TC 5))
+     (Y (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 2))
+    )
+   )
+   (INSTANCE u._44_
+    (NET
+     (A1 (T0 70000) (T1 30000) (TZ 0) (TX 0) (TB 0) (TC 5))
+     (A2 (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (B1 (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 3))
+     (Y (T0 70000) (T1 30000) (TZ 0) (TX 0) (TB 0) (TC 1))
+    )
+   )
+   (INSTANCE u._45_
+    (NET
+     (A (T0 70000) (T1 30000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (B (T0 90000) (T1 10000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (Y (T0 30000) (T1 70000) (TZ 0) (TX 0) (TB 0) (TC 4))
+    )
+   )
+   (INSTANCE u._46_
+    (NET
+     (A (T0 80000) (T1 20000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (B (T0 90000) (T1 10000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (Y (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 4))
+    )
+   )
+   (INSTANCE u._47_
+    (NET
+     (A (T0 80000) (T1 20000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (B (T0 80000) (T1 20000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (Y (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 4))
+    )
+   )
+   (INSTANCE u._48_
+    (NET
+     (A (T0 90000) (T1 10000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (B (T0 80000) (T1 20000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (Y (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 4))
+    )
+   )
+   (INSTANCE u._49_
+    (NET
+     (A (T0 30000) (T1 70000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (B (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (C (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (D (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (Y (T0 70000) (T1 30000) (TZ 0) (TX 0) (TB 0) (TC 4))
+    )
+   )
+   (INSTANCE u._50_
+    (NET
+     (A (T0 90000) (T1 10000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (B (T0 90000) (T1 10000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (Y (T0 10000) (T1 90000) (TZ 0) (TX 0) (TB 0) (TC 2))
+    )
+   )
+   (INSTANCE u._51_
+    (NET
+     (A (T0 90000) (T1 10000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (B (T0 80000) (T1 20000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (Y (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 4))
+    )
+   )
+   (INSTANCE u._52_
+    (NET
+     (A (T0 90000) (T1 10000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (B (T0 80000) (T1 20000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (Y (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 4))
+    )
+   )
+   (INSTANCE u._53_
+    (NET
+     (A (T0 90000) (T1 10000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (B (T0 80000) (T1 20000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (Y (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 4))
+    )
+   )
+   (INSTANCE u._54_
+    (NET
+     (A (T0 10000) (T1 90000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (B (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (C (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (D (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (Y (T0 80000) (T1 20000) (TZ 0) (TX 0) (TB 0) (TC 4))
+    )
+   )
+   (INSTANCE u._55_
+    (NET
+     (A (T0 70000) (T1 30000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (B (T0 80000) (T1 20000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (Y (T0 30000) (T1 70000) (TZ 0) (TX 0) (TB 0) (TC 4))
+    )
+   )
+   (INSTANCE u._56_
+    (NET
+     (A (T0 80000) (T1 20000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (B (T0 80000) (T1 20000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (Y (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 4))
+    )
+   )
+   (INSTANCE u._57_
+    (NET
+     (A (T0 90000) (T1 10000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (B (T0 90000) (T1 10000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (Y (T0 10000) (T1 90000) (TZ 0) (TX 0) (TB 0) (TC 2))
+    )
+   )
+   (INSTANCE u._58_
+    (NET
+     (A (T0 90000) (T1 10000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (B (T0 90000) (T1 10000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (Y (T0 10000) (T1 90000) (TZ 0) (TX 0) (TB 0) (TC 2))
+    )
+   )
+   (INSTANCE u._59_
+    (NET
+     (A_N (T0 90000) (T1 10000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (B (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 5))
+     (X (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 5))
+    )
+   )
+   (INSTANCE u._60_
+    (NET
+     (A (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 5))
+     (B (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (C (T0 10000) (T1 90000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (D (T0 10000) (T1 90000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (Y (T0 70000) (T1 30000) (TZ 0) (TX 0) (TB 0) (TC 5))
+    )
+   )
+   (INSTANCE u._61_
+    (NET
+     (A (T0 10000) (T1 90000) (TZ 0) (TX 0) (TB 0) (TC 3))
+     (B (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 3))
+     (X (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 3))
+    )
+   )
+   (INSTANCE u._62_
+    (NET
+     (A (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 3))
+     (SLEEP (T0 70000) (T1 30000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (X (T0 50000) (T1 50000) (TZ 0) (TX 0) (TB 0) (TC 3))
+    )
+   )
+   (INSTANCE u._63_
+    (NET
+     (A (T0 40000) (T1 60000) (TZ 0) (TX 0) (TB 0) (TC 5))
+     (B (T0 40000) (T1 60000) (TZ 0) (TX 0) (TB 0) (TC 5))
+     (X (T0 40000) (T1 60000) (TZ 0) (TX 0) (TB 0) (TC 5))
+    )
+   )
+   (INSTANCE u._64_
+    (NET
+     (A (T0 60000) (T1 40000) (TZ 0) (TX 0) (TB 0) (TC 6))
+     (B (T0 80000) (T1 20000) (TZ 0) (TX 0) (TB 0) (TC 3))
+     (Y (T0 50000) (T1 50000) (TZ 0) (TX 0) (TB 0) (TC 5))
+    )
+   )
+   (INSTANCE u._65_
+    (NET
+     (A (T0 50000) (T1 50000) (TZ 0) (TX 0) (TB 0) (TC 3))
+     (B (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 3))
+     (C (T0 40000) (T1 60000) (TZ 0) (TX 0) (TB 0) (TC 5))
+     (D (T0 50000) (T1 50000) (TZ 0) (TX 0) (TB 0) (TC 5))
+     (Y (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 4))
+    )
+   )
+   (INSTANCE u._66_
+    (NET
+     (A (T0 70000) (T1 30000) (TZ 0) (TX 0) (TB 0) (TC 5))
+     (B (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (Y (T0 90000) (T1 10000) (TZ 0) (TX 0) (TB 0) (TC 2))
+    )
+   )
+   (INSTANCE u._67_
+    (NET
+     (A1 (T0 40000) (T1 60000) (TZ 0) (TX 0) (TB 0) (TC 5))
+     (A2 (T0 70000) (T1 30000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (A3 (T0 40000) (T1 60000) (TZ 0) (TX 0) (TB 0) (TC 5))
+     (B1 (T0 60000) (T1 40000) (TZ 0) (TX 0) (TB 0) (TC 6))
+     (Y (T0 50000) (T1 50000) (TZ 0) (TX 0) (TB 0) (TC 6))
+    )
+   )
+   (INSTANCE u._68_
+    (NET
+     (A (T0 70000) (T1 30000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (Y (T0 30000) (T1 70000) (TZ 0) (TX 0) (TB 0) (TC 2))
+    )
+   )
+   (INSTANCE u._69_
+    (NET
+     (A (T0 60000) (T1 40000) (TZ 0) (TX 0) (TB 0) (TC 6))
+     (Y (T0 40000) (T1 60000) (TZ 0) (TX 0) (TB 0) (TC 6))
+    )
+   )
+   (INSTANCE u._70_
+    (NET
+     (A (T0 30000) (T1 70000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (B (T0 40000) (T1 60000) (TZ 0) (TX 0) (TB 0) (TC 6))
+     (C (T0 40000) (T1 60000) (TZ 0) (TX 0) (TB 0) (TC 5))
+     (D (T0 40000) (T1 60000) (TZ 0) (TX 0) (TB 0) (TC 5))
+     (Y (T0 30000) (T1 70000) (TZ 0) (TX 0) (TB 0) (TC 5))
+    )
+   )
+   (INSTANCE u._71_
+    (NET
+     (A1 (T0 70000) (T1 30000) (TZ 0) (TX 0) (TB 0) (TC 5))
+     (A2 (T0 30000) (T1 70000) (TZ 0) (TX 0) (TB 0) (TC 5))
+     (B1 (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 3))
+     (C1 (T0 50000) (T1 50000) (TZ 0) (TX 0) (TB 0) (TC 6))
+     (Y (T0 30000) (T1 70000) (TZ 0) (TX 0) (TB 0) (TC 5))
+    )
+   )
+   (INSTANCE u._72_
+    (NET
+     (A1 (T0 90000) (T1 10000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (A2 (T0 30000) (T1 70000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (B1 (T0 30000) (T1 70000) (TZ 0) (TX 0) (TB 0) (TC 5))
+     (Y (T0 70000) (T1 30000) (TZ 0) (TX 0) (TB 0) (TC 5))
+    )
+   )
+   (INSTANCE u._73_
+    (NET
+     (A (T0 40000) (T1 60000) (TZ 0) (TX 0) (TB 0) (TC 5))
+     (Y (T0 60000) (T1 40000) (TZ 0) (TX 0) (TB 0) (TC 5))
+    )
+   )
+   (INSTANCE u._74_
+    (NET
+     (A (T0 40000) (T1 60000) (TZ 0) (TX 0) (TB 0) (TC 5))
+     (Y (T0 60000) (T1 40000) (TZ 0) (TX 0) (TB 0) (TC 5))
+    )
+   )
+   (INSTANCE u._75_
+    (NET
+     (A1 (T0 60000) (T1 40000) (TZ 0) (TX 0) (TB 0) (TC 5))
+     (A2 (T0 70000) (T1 30000) (TZ 0) (TX 0) (TB 0) (TC 5))
+     (A3 (T0 30000) (T1 70000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (A4 (T0 60000) (T1 40000) (TZ 0) (TX 0) (TB 0) (TC 5))
+     (B1 (T0 40000) (T1 60000) (TZ 0) (TX 0) (TB 0) (TC 6))
+     (X (T0 40000) (T1 60000) (TZ 0) (TX 0) (TB 0) (TC 6))
+    )
+   )
+   (INSTANCE u._76_
+    (NET
+     (A (T0 40000) (T1 60000) (TZ 0) (TX 0) (TB 0) (TC 6))
+     (B (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 3))
+     (Y (T0 50000) (T1 50000) (TZ 0) (TX 0) (TB 0) (TC 5))
+    )
+   )
+   (INSTANCE u._77_
+    (NET
+     (A (T0 70000) (T1 30000) (TZ 0) (TX 0) (TB 0) (TC 5))
+     (Y (T0 30000) (T1 70000) (TZ 0) (TX 0) (TB 0) (TC 5))
+    )
+   )
+   (INSTANCE u._78_
+    (NET
+     (A (T0 30000) (T1 70000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (B (T0 10000) (T1 90000) (TZ 0) (TX 0) (TB 0) (TC 3))
+     (C (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 3))
+     (D (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 3))
+     (Y (T0 50000) (T1 50000) (TZ 0) (TX 0) (TB 0) (TC 3))
+    )
+   )
+   (INSTANCE u._79_
+    (NET
+     (A (T0 60000) (T1 40000) (TZ 0) (TX 0) (TB 0) (TC 5))
+     (B (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 3))
+     (C (T0 60000) (T1 40000) (TZ 0) (TX 0) (TB 0) (TC 5))
+     (D (T0 60000) (T1 40000) (TZ 0) (TX 0) (TB 0) (TC 6))
+     (Y (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 4))
+    )
+   )
+   (INSTANCE u._80_
+    (NET
+     (A (T0 50000) (T1 50000) (TZ 0) (TX 0) (TB 0) (TC 3))
+     (B (T0 20000) (T1 80000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (Y (T0 80000) (T1 20000) (TZ 0) (TX 0) (TB 0) (TC 4))
+    )
+   )
+   (INSTANCE u._81_
+    (NET
+     (A (T0 30000) (T1 70000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (B (T0 30000) (T1 70000) (TZ 0) (TX 0) (TB 0) (TC 5))
+     (C (T0 80000) (T1 20000) (TZ 0) (TX 0) (TB 0) (TC 4))
+     (Y (T0 10000) (T1 90000) (TZ 0) (TX 0) (TB 0) (TC 2))
+    )
+   )
+   (INSTANCE u._82_
+    (NET
+     (A1 (T0 50000) (T1 50000) (TZ 0) (TX 0) (TB 0) (TC 5))
+     (A2 (T0 10000) (T1 90000) (TZ 0) (TX 0) (TB 0) (TC 2))
+     (B1 (T0 70000) (T1 30000) (TZ 0) (TX 0) (TB 0) (TC 1))
+     (C1 (T0 70000) (T1 30000) (TZ 0) (TX 0) (TB 0) (TC 5))
+     (Y (T0 70000) (T1 30000) (TZ 0) (TX 0) (TB 0) (TC 4))
+    )
+   )
+  )
+ )
+)

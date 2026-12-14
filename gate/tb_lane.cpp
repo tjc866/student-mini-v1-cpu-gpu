@@ -28,6 +28,14 @@ int main(int argc, char** argv) {
     top.rst_ni = 1;
 
     long done = 0;
+    // warmup：填满流水线，让未复位寄存器被有效数据覆盖
+    for (int wu = 0; wu < 8; wu++) {
+        top.in_valid_i = 1; top.in_op_i = rnd() & 1u;
+        top.in_value_i = ((uint64_t)rnd() << 32) | rnd();
+        top.in_scale_i = rnd();
+        tick(); cycle++;
+    }
+    top.in_valid_i = 0; tick(); cycle++;
     while (done < n_ops) {
         // 发一个请求
         top.in_valid_i = 1;
