@@ -1,0 +1,60 @@
+{
+  "top": "w8a8_mmio",
+  "nets": 58322,
+  "elements": 58080,
+  "flops": 168,
+  "macros": 0,
+  "macro_instances": [],
+  "instances_simulated": 57831,
+  "physical_only_cells": {},
+  "max_level": 744,
+  "undriven_nets": 4,
+  "undriven_examples": [
+    "r_now[30]",
+    "u_q511.extended [55:0]",
+    "u_q511.shift  [31]",
+    "u_rq.shift  [31]"
+  ],
+  "ports": {
+    "ack_o": {
+      "direction": "output",
+      "width": 1
+    },
+    "adr_i": {
+      "direction": "input",
+      "width": 30
+    },
+    "clk_i": {
+      "direction": "input",
+      "width": 1
+    },
+    "cyc_i": {
+      "direction": "input",
+      "width": 1
+    },
+    "dat_i": {
+      "direction": "input",
+      "width": 32
+    },
+    "dat_o": {
+      "direction": "output",
+      "width": 32
+    },
+    "rst_ni": {
+      "direction": "input",
+      "width": 1
+    },
+    "sel_i": {
+      "direction": "input",
+      "width": 1
+    },
+    "stb_i": {
+      "direction": "input",
+      "width": 1
+    },
+    "we_i": {
+      "direction": "input",
+      "width": 1
+    }
+  }
+}
