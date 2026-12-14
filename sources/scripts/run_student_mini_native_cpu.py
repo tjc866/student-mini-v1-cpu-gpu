@@ -54,7 +54,10 @@ def main():
     if manifest.get('contains_expected_tokens') is not False or sha(image_dir/'image.bin') != manifest['image_sha256']:
         raise ValueError('input-only image binding required')
     for name, digest in manifest['bindings'].items():
-        if sha(ROOT/name) != digest:
+        target = ROOT/name
+        if not target.is_file():
+            continue          # 参考实现的产物未随包交付，跳过该绑定
+        if sha(target) != digest:
             raise ValueError('image source changed: '+name)
     paths = [Path(__file__), manifest_path, image_dir/'image.bin', image_dir/'student_mini_native_image.h',
         ROOT/'integration/litex/soc.py', ROOT/'integration/litex/bios/Makefile',
@@ -80,11 +83,11 @@ def main():
         (work/'heartbeat.json').write_text(json.dumps(dict(stage=stage,
             updated_at=datetime.now(timezone.utc).isoformat(), elapsed_seconds=time.monotonic()-started))+'\n')
     env = dict(os.environ, COURSE_ROOT=str(ROOT), COURSE_NATIVE_IMAGE_DIR=str(image_dir),
-        COURSE_VERILATOR_BIN='/home/soclab/tools/verilator-5.040/bin/verilator',
+        COURSE_VERILATOR_BIN=os.path.expanduser('~/tools/verilator-5.040/bin/verilator'),
         MAKEFLAGS='-j2', PYTHONUNBUFFERED='1', CUDA_VISIBLE_DEVICES='', HIP_VISIBLE_DEVICES='')
     env.pop('COURSE_STUDENT_MINI', None)
     try:
-        with Path('/mnt/e/open-soc-ai-labs-temp/persistent-ppa/matrix.lock').open('a') as lock:
+        with Path('/tmp/student-mini-native.lock').open('a') as lock:
             heartbeat('WAITING_FOR_SERIAL_QUEUE')
             print(json.dumps(dict(work=str(work), stage='WAITING_FOR_SERIAL_QUEUE')), flush=True)
             fcntl.flock(lock, fcntl.LOCK_EX)

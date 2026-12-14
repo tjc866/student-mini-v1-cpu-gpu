@@ -43,3 +43,5 @@ sources/third_party/src/openroad-flow-scripts/
 gpu/obj_dir_lane/
 gpu/obj_dir_sweep/
 # physical 产物较大，按需提交
+
+sources/third_party/src/vortex/
