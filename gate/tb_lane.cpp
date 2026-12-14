@@ -1,4 +1,4 @@
-// Verilator testbench for w8a8_lane (GPU unit).
+﻿// Verilator testbench for w8a8_lane (GPU unit).
 #include <cstdio>
 #include <cstdlib>
 #include <cstdint>
@@ -16,23 +16,23 @@ int main(int argc, char** argv) {
     top.in_op_i = 0; top.in_value_i = 0; top.in_scale_i = 0;
     auto tick = [&]() { top.clk_i = 0; top.eval(); top.clk_i = 1; top.eval(); };
     long cycle = 0;
-    for (int i = 0; i < 5; i++) { tick(); cycle++; }
-    top.rst_ni = 1;
 
     auto dump = [&]() {
-        fprintf(fp, "%ld %d %d %u %u %u %u %u %u\n", cycle,
+        fprintf(fp, "%ld %d %d %u %llu %u %u %u %u\n", cycle,
             (int)top.rst_ni, (int)top.in_valid_i, (unsigned)top.in_op_i,
-            (unsigned)top.in_value_i, (unsigned)top.in_scale_i,
+            (unsigned long long)top.in_value_i, (unsigned)top.in_scale_i,
             (unsigned)top.out_valid_o, (unsigned)top.out_result_o,
             (unsigned)top.out_status_o);
     };
+    for (int i = 0; i < 5; i++) { tick(); cycle++; }
+    top.rst_ni = 1;
 
     long done = 0;
     while (done < n_ops) {
         // 发一个请求
         top.in_valid_i = 1;
         top.in_op_i = rnd() & 1u;
-        top.in_value_i = rnd();
+        top.in_value_i = ((uint64_t)rnd() << 32) | rnd();
         top.in_scale_i = rnd();
         dump(); tick(); cycle++;
         top.in_valid_i = 0;
