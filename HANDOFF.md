@@ -314,3 +314,137 @@ ports.dump   6.6 MB / 40,470 行
 | `gate/dump2trace.py` | 端口 dump → gatesim 轨迹，支持 delay/极性/mask/串口-only |
 | `gate/logs/gate-*.txt` | 全部试错记录（含 `--mismatch-log` 的网表期望值） |
 | 迭代速度 | 从 6.5 分钟降到 **2 秒**（`--max-cycle`） |
+
+
+---
+
+# ⚡ 新会话从这里开始（2026-12-13 23:45 更新）
+
+## 当前正在进行的事：OpenROAD 编译
+
+**目标**：拿到 `bin/openroad`，解锁布局布线 → 门级 + 物理签核（约 14 分）。
+
+**状态**：编译约 70%+，正在后台跑：
+
+```bash
+# 查看进度
+tail -3 gate/logs/openroad-j2.txt
+tail -3 gate/logs/openroad-j2-raw.log
+
+# 看二进制是否生成
+ls -lh sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/build/bin/openroad
+```
+
+**已经解决的三道坎**（都在 `gate/logs/` 有记录）：
+
+| # | 问题 | 解法 |
+|---|---|---|
+| 1 | `-lzstd` 找不到 | `export LIBRARY_PATH=/usr/lib/x86_64-linux-gnu:...` |
+| 2 | 测试程序 spdlog/fmt ABI 冲突 | 只编 `openroad` 主目标，跳过 `TestCFileUtils` |
+| 3 | **LTO 链接 OOM**（WSL 只有 7 GB） | `-DCMAKE_INTERPROCEDURAL_OPTIMIZATION=OFF` |
+| 4 | `-j4` 编译重型文件仍 OOM | 改 **`-j2` + nohup 后台** |
+
+**关键参数（下次直接用）**：
+
+```bash
+cd sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/build
+export LIBRARY_PATH="/usr/lib/x86_64-linux-gnu:/lib/x86_64-linux-gnu:$LIBRARY_PATH"
+make -j2 openroad          # 不要 -j4，会 OOM
+```
+
+**成功后第一件事**：
+
+```bash
+bin/openroad -version
+# 然后用它读网表验证
+bin/openroad -no_init -exit <<< 'read_verilog /mnt/d/.../physical/cpu/top/6_final.v; puts OK'
+```
+
+## 已完成、可交付的部分（91 分材料）
+
+| 项 | 结果 | 证据 |
+|---|---|---|
+| CPU 算子加速 | **1.324×**，1000/1000 零回退 | `cpu/evidence/run-optimized-v2/` |
+| GPU 算子加速 | **1.178×**，1000/1000 | `gpu/evidence/ops-*.txt` |
+| Nano CPU | **12/12 会话全通** | `gate/logs/nano-final-12.txt` |
+| Nano GPU | token 与 CPU 逐位一致 | `tests/regression/nano/` |
+| Nano 硬件对照 | **P3 2.01×**、会话 1.083× | `gate/logs/nano-hardware-compare.txt` |
+| 块级 STA | CPU 32.9 万 µm²/−356 ns；GPU 32.3 万 µm²/−351 ns | `gate/logs/` |
+| 报告 | §0–§11 + 附A/附B，无自评分数 | `cpu/REPORT.md` |
+| 交付入口 | `交付说明.md` | — |
+
+**最新提交**：`445a801`（`git log --oneline -5` 可查）
+
+## 门级为什么不做了（结论已写入报告 §6.1）
+
+包内网表 `physical/cpu/top/6_final.v.gz` 的 DFI 端口是**常量/时钟缓冲**
+（`conb_1 (.HI(act_n))`、`clkdlybuf (.X(cs_n))`），且其 ROM 烧的是交付版 BIOS，
+与我们的测试镜像不是同一固件。**候选设计的门级必须重新综合 + P&R**——
+这正是 OpenROAD 的作用。
+
+## 下一步优先级
+
+1. **等 OpenROAD 编完**（约 00:30）
+2. 用 OpenROAD 综合我们的 RTL → 得到候选网表 → 门级比对（+8）
+3. 布局布线 + 时序签核 → 晋升（+4）
+4. 若物理走不通，退回打磨报告与答辩
+
+
+---
+
+# 🎉 OpenROAD 已构建成功（2026-12-14 12:42）
+
+## 状态：可用
+
+```
+$ sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/build/bin/openroad -version
+90e29809c3d41f5ad289576e4c0c05b80c700bcd
+
+$ openroad -no_init -exit  (读 6_final.v.gz)
+READ_OK
+```
+
+二进制 121.4 MB，位于：
+
+```
+sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/build/bin/openroad
+```
+
+## 五个卡点与解法（完整记录）
+
+| # | 症状 | 根因 | 解法 |
+|---|---|---|---|
+| 1 | `cannot find -lzstd` | 链接路径没带系统库 | `export LIBRARY_PATH=/usr/lib/x86_64-linux-gnu:...` |
+| 2 | 编译 `-j4` 被 Killed | 4 个重型文件并发 > 7 GB | `make -j2` |
+| 3 | 链接 `lto1` Killed | LTO 单进程需 10–20 GB | 从 `link.txt` 删 `-flto`（**make 会重新生成，必须手动执行链接命令**） |
+| 4 | `undefined reference to spdlog::logger::err_handler_` | **系统 spdlog 1.15 的签名是非 const，我编的 1.16 是 const** | 编译 **spdlog 1.15.3**（用 OpenROAD 自带 fmt 12），`nm` 确认 6 处符号 |
+| 5 | `ld terminated with signal 9` | bfd 把全部目标文件缓存进内存 | **`-Wl,--no-keep-memory -Wl,--reduce-memory-overheads`** |
+
+**关键教训**：第 5 条才是最后的钥匙。前面一直以为要换 lld，其实 bfd 加两个参数就够。
+
+## 可复用的一键链接命令
+
+```bash
+cd $OR/build
+CMD=$(cat src/CMakeFiles/openroad.dir/link.txt | \
+      sed -e 's/-flto=[a-z0-9]*//g' -e 's/-flto//g' \
+          -e "s|/usr/lib/x86_64-linux-gnu/libspdlog\.so[^ ]*|$HOME/tools/spdlog115/lib/libspdlog.a|g")
+CMD=$(echo "$CMD" | sed "s|^g++ |g++ -Wl,--no-keep-memory -Wl,--reduce-memory-overheads |")
+export LIBRARY_PATH="/usr/lib/x86_64-linux-gnu:$HOME/tools/spdlog115/lib:$LIBRARY_PATH"
+bash -c "cd src && $CMD"
+```
+
+## 现在能做什么
+
+| 能力 | 解锁的分数 |
+|---|---|
+| 综合我们的 RTL → 候选网表 | 门级比对（+8） |
+| 布局布线 + 时序签核 | **晋升（+4）** |
+| DRC / 天线检查 | 物理完整性 |
+
+## 下一步
+
+1. 用 OpenROAD 综合我们的 RTL（含 w8a8_mmio）
+2. 得到候选网表 → gatesim 跑 1 个用例
+3. 零失配 → 自动挂 1000 题
+4. 同时可做 P&R → 时序签核 → 晋升
