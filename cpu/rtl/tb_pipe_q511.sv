@@ -37,7 +37,7 @@ module tb_pipe_q511;
       if (op != 4'd0) continue;
       v = value[31:0];
       sc = scale;
-      repeat (7) @(posedge clk);
+      repeat (9) @(posedge clk);
       #1;
       if (st == 4'sd0) begin
         checked++;

@@ -1,0 +1,9 @@
+build rc=0
+q511 pipe: 2434 checked, 0 mismatches
+PASS - q511 pipe matches golden
+synth rc=0
+   Number of cells:               7713
+           1.00   data arrival time
+          -1.00   data arrival time
+           9.23   slack (MET)
+           7.28   data arrival time

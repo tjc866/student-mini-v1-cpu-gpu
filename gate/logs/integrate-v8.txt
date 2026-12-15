@@ -1,0 +1,14 @@
+=== 4741 向量 23:11:07 ===
+build rc=0
+vectors=4741 checked=4741 mismatches=0 cycles=208609
+=== 综合 23:11:17 ===
+synth rc=0
+   Number of cells:              14408
+   Number of cells:              16929
+=== 快速 STA 23:11:21 ===
+           1.00   data arrival time
+          -1.00   data arrival time
+           9.23   slack (MET)
+           6.72   data arrival time
+          -6.72   data arrival time
+           3.18   slack (MET)
