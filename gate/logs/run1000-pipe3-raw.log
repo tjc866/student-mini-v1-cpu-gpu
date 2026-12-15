@@ -1,0 +1,60 @@
+
+[1m== 1/4 设置绑定：delivery ==[0m
+绑定已设为: delivery
+
+[1m== 2/4 导出输入 ==[0m
+（该绑定已导出过，复用）
+输入: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/build/student-mini/input-v1/28ef8f5cc8087e29fcf934fb76c21faf6670f6c989c4832310739eda0522093a
+
+[1m== 3/4 构建并跑 1000 题（约 20 分钟） ==[0m
+{"work": "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/build/student-mini/cpu/f6e2969b5cc7a7fe2215be80c3ee6641dbad63a83e07df4543af81dbeff9ea84", "status": "BUILDING", "count": 1000}
+{
+  "work": "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/build/student-mini/cpu/f6e2969b5cc7a7fe2215be80c3ee6641dbad63a83e07df4543af81dbeff9ea84",
+  "status": "HOLD",
+  "formal_baseline": false,
+  "input_sha256": "f6e2969b5cc7a7fe2215be80c3ee6641dbad63a83e07df4543af81dbeff9ea84",
+  "records_expected": 1000,
+  "cpu_affinity": [
+    0,
+    1
+  ],
+  "aggregate_8gib_cap_validated": false,
+  "resource_limits": {
+    "memory.max": "max",
+    "memory.swap.max": "max",
+    "cpu.max": "max 100000"
+  },
+  "build_seconds": 924.8851839169947,
+  "target_run_complete": true,
+  "reason": "Target transcript collected; strict output join, adapter fault/protocol and remaining release gates still required",
+  "elapsed_seconds": 1081.7502196869973,
+  "artifacts": {
+    "build.log": "979d1ed625e42f1e90d9ec10067a746589475dee8c0f0ed8cf9de298f84ed211",
+    "console.log": "70aff5e1872040e494c4563f552d3463b37ef2bda2539addc806364ee27e1374",
+    "inputs.bin": "baafeaeb6b75e03a6df72a6841d043140154d74bfcbede6011eaf69948c83bf6",
+    "inputs.json": "a2af2a6e47e5d47a07a4eedd8994608f7e1e88cfb7c4a0594afeda2093246dbb",
+    "soc/software/bios/bios.bin": "42b36e8e2526c5371340d2a62f9cf7782d0b1e116b314af995f85e981ece8c84",
+    "soc/gateware/obj_dir/Vsim": "e52608d02eff8bb8b5ad365d29e334383e5465e44a0227256bd934a90cd511e7",
+    "soc/gateware/sim.v": "fbd389e8a74b9ff4f8f515fde44a4866fa43ec16a151fc0564c9c9707ad8d34f",
+    "soc/csr.csv": "abaa0888dcfd45a0d4cdd54986e28efc7eb009a9c732ab77049a58a2f42f0ec1"
+  }
+}
+
+[1m== 4/4 与基线对比 ==[0m
+基线题数: 1000   优化后题数: 1000
+输出位模式一致: 1000 / 不一致: 0
+
+算子 | 题数 | 基线周期 | 优化后 | 加速比 | 平均降幅
+p1   |  330 |     7844215 |    7902660 | 0.993x |   -0.7%
+p2   |  340 |    12599885 |   12894567 | 0.977x |   -2.3%
+p3   |  330 |    25341660 |   21456229 | 1.181x |   15.3%
+合计   | 1000 |    45785760 |   42253456 | 1.084x |    7.7%
+
+变慢超过 5% 的题: 107
+  ordinal=3 p1 14297 -> 15169
+  ordinal=7 p1 14265 -> 15155
+  ordinal=8 p1 14520 -> 15315
+  ordinal=9 p1 14149 -> 14926
+  ordinal=53 p1 14918 -> 15793
+变快的题: 652 / 1000
+几何平均加速比: 1.0433x
