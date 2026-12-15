@@ -1633,7 +1633,9 @@ def build_soc(
                 sources.append(ROOT / "shared/rtl/student_mini_native_dma_bridge.sv")
                 sources.append(ROOT / "shared/rtl/w8a8_mmio.sv")
                 for _dep in ("int32_scale_to_q5_11.sv", "fp32_scale_check.sv",
-                             "q22_requantize_int8.sv"):
+                             "q22_requantize_int8.sv",
+                             "int32_scale_to_q5_11_pipe.sv",
+                             "q22_requantize_int8_pipe.sv"):
                     sources.append(ROOT / "shared/rtl" / _dep)
             for source in sources:
                 self.platform.add_source(str(source))
