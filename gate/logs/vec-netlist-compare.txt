@@ -1,0 +1,17 @@
+=== 1) Verilator 编译 testbench 20:24:21 ===
+verilate rc=0
+=== 2) 跑 4741 向量（RTL）20:24:30 ===
+vectors=4741 checked=4741 mismatches=0 cycles=118530
+118525 /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/vecmmio_dump.txt
+=== 3) 转 gatesim 轨迹 ===
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/vecmmio.trace: 118525 周期，142242 行
+=== 4) 编译 gatesim 程序（布线后网表 unit_final.v）20:24:32 ===
+compile rc=0
+nets 18401 flops 168 undriven 0
+=== 5) 回放比对 20:24:35 ===
+replay rc=0
+  cycles = 118530
+  checked_cycles = 118525
+  mismatched_cycles = 0
+  first_mismatch_cycle = -1
+  first_mismatch_bits = 
