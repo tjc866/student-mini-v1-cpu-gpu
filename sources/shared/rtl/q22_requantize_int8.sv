@@ -22,7 +22,6 @@ module q22_requantize_int8 (
   logic [7:0]  rounded;
   logic [31:0] rem2;
   integer shift;
-  integer i;
 
   always_comb begin
     exponent = scale_i[30:23];
@@ -36,6 +35,7 @@ module q22_requantize_int8 (
     q = '0;
     rounded = '0;
     rem2 = '0;
+    d = '0;
     shift = 128 - {24'd0, exponent};
     value_i8_o = '0;
     if (!invalid_scale_o) begin
@@ -48,7 +48,7 @@ module q22_requantize_int8 (
 
       // 7 级恢复除法：商只有 7 位（0..127）
       rem = numerator[30:0];
-      for (i = 6; i >= 0; i = i - 1) begin
+      for (int i = 6; i >= 0; i = i - 1) begin
         d = {7'd0, significand} << i;
         if (rem >= d) begin
           rem = rem - d;
