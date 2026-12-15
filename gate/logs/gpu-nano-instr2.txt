@@ -1,0 +1,8 @@
+已改 build 副本 Makefile
+=== 重新编译+运行 20:07:20 ===
+rc=0 20:08:32
+status=0 count=7 p1=1 p2=6 p3=26
+PERF: instrs=1498760, cycles=15183775, IPC=0.099
+DONE
+--- 确认编译含 -D ---
+COURSE_W8A8_INSTR

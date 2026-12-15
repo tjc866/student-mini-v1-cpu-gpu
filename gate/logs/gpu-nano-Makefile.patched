@@ -1,0 +1,21 @@
+ROOT_DIR := $(realpath ../../..)
+include $(ROOT_DIR)/config.mk
+
+PROJECT := nano
+
+SRC_DIR := $(VORTEX_HOME)/tests/regression/$(PROJECT)
+
+SRCS := $(SRC_DIR)/main.cpp
+
+# 复用课程包的原生 Nano 实现（纯 C，与 CPU 完全相同）
+VX_SRCS := $(SRC_DIR)/kernel.cpp \
+           $(SRC_DIR)/student_mini_native_nano.c \
+           $(SRC_DIR)/operator_scalar.c
+
+OPTS ?=
+KERNEL_LIB := vortex2
+
+include ../common.mk
+
+VX_CFLAGS += -I$(SRC_DIR) -Wno-error
+VX_CFLAGS += -DCOURSE_W8A8_INSTR
