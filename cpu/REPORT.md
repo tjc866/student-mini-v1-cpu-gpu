@@ -578,6 +578,16 @@ mismatched_cycles = 0
 
 ## 7. 复现步骤
 
+**一键：**
+
+```bash
+bash verify_all.sh
+```
+
+（依次跑：金标 C↔Python、RTL 单元、MMIO、总线分流、固件回退、MANIFEST 完整性）
+
+
+
 ```bash
 # 1. 金标与硬件单元（不需要 EDA 环境之外的东西）
 bash cpu/run.sh check     # C ↔ Python，4741 条
