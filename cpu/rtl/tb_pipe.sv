@@ -45,7 +45,7 @@ module tb_pipe;
       v = value[47:0];
       sc = scale;
       // 等 9 拍（延迟 LAT），再采样一拍的输出
-      repeat (17) @(posedge clk);
+      repeat (19) @(posedge clk);
       #1;
       if (st == 4'sd0) begin
         if (inv !== 1'b0) begin

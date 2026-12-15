@@ -28,7 +28,7 @@ int main(int argc, char** argv) {
         top.cyc_i = 1; top.stb_i = 1; top.sel_i = 1; top.we_i = we;
         top.adr_i = addr; top.dat_i = dat;
         dump(); tick(); cycle++;
-        for (int w = 0; w < 8; w++) {
+        for (int w = 0; w < 40; w++) {
             dump(); tick(); cycle++;
             if (top.ack_o) { read_val = (uint32_t)top.dat_o; break; }
         }

@@ -77,11 +77,11 @@ module w8a8_mmio (
   assign ack_o = ack_q;
 
   // ---- 流水线启动计数：寄存器（0..3）被写后，等流水线出结果 ----
-  logic [3:0] pl_cnt;
+  logic [4:0] pl_cnt;
   always_ff @(posedge clk_i or negedge rst_ni) begin
     if (!rst_ni) pl_cnt <= 4'd0;
-    else if (wr && adr_q[3:0] <= 4'h3) pl_cnt <= 4'd10;
-    else if (pl_cnt != 4'd0) pl_cnt <= pl_cnt - 4'd1;
+    else if (wr && adr_q[3:0] <= 4'h3) pl_cnt <= 5'd22;
+    else if (pl_cnt != 4'd0) pl_cnt <= pl_cnt - 5'd1;
   end
   wire is_res_read = (adr_i[3:0] == 4'h5) && !we_i;
 
@@ -92,7 +92,7 @@ module w8a8_mmio (
       adr_q <= '0;
       dat_q <= '0;
     end else begin
-      ack_q <= req && (!is_res_read || (pl_cnt == 4'd0));
+      ack_q <= req && (!is_res_read || (pl_cnt == 5'd0));
       if (req) begin
         we_q  <= we_i;
         adr_q <= adr_i[3:0];

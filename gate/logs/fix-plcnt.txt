@@ -1,0 +1,8 @@
+80:  logic [4:0] pl_cnt;
+82:    if (!rst_ni) pl_cnt <= 4'd0;
+83:    else if (wr && adr_q[3:0] <= 4'h3) pl_cnt <= 5'd20;
+84:    else if (pl_cnt != 4'd0) pl_cnt <= pl_cnt - 5'd1;
+95:      ack_q <= req && (!is_res_read || (pl_cnt == 5'd0));
+=== 重新构建 + 跑 4741 向量 22:29:29 ===
+build rc=0
+vectors=4741 checked=4741 mismatches=0 cycles=199127

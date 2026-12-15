@@ -1,0 +1,13 @@
+build rc=0
+pipe: 2293 checked, 0 mismatches
+PASS - pipe matches the golden vectors
+synth rc=0
+   Number of cells:               6090
+           1.00   data arrival time
+          -1.00   data arrival time
+           9.23   slack (MET)
+           6.97   data arrival time
+--- 最慢 3 ---
+1.59 _08149_/Y (sky130_fd_sc_hd__nor2_1)
+1.40 _08150_/Y (sky130_fd_sc_hd__clkinv_1)
+1.26 _08127_/Y (sky130_fd_sc_hd__clkinv_1)

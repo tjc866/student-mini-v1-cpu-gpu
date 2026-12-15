@@ -1,0 +1,11 @@
+=== 重新综合 w8a8_mmio 22:31:04 ===
+synth rc=0
+   Number of cells:              14382
+   Number of cells:              14806
+=== 快速 STA 22:31:10 ===
+           1.00   data arrival time
+          -1.00   data arrival time
+           9.23   slack (MET)
+           9.06   data arrival time
+          -9.06   data arrival time
+           0.81   slack (MET)
