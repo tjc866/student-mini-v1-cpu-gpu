@@ -44,18 +44,26 @@ module w8a8_mmio (
   assign value48 = {hi_q[15:0], lo_q};
   assign hi_misfit = (hi_q[31:16] != {16{hi_q[15]}});
 
-  int32_scale_to_q5_11 u_q511 (
+  logic q5_valid;
+  int32_scale_to_q5_11_pipe u_q511 (
+    .clk_i         (clk_i),
+    .rst_ni        (rst_ni),
     .value_i       (lo_q),
     .scale_i       (scale_q),
     .q5_11_o       (q5_11),
-    .scale_valid_o (scale_valid)
+    .scale_valid_o (scale_valid),
+    .valid_o       (q5_valid)
   );
 
-  q22_requantize_int8 u_rq (
+  logic i8_valid;
+  q22_requantize_int8_pipe u_rq (
+    .clk_i           (clk_i),
+    .rst_ni          (rst_ni),
     .value_q22_i     (value48),
     .scale_i         (scale_q),
     .value_i8_o      (i8),
-    .invalid_scale_o (invalid_scale)
+    .invalid_scale_o (invalid_scale),
+    .valid_o         (i8_valid)
   );
 
   // ---- 请求与应答 --------------------------------------------------------
@@ -68,6 +76,15 @@ module w8a8_mmio (
   assign req   = sel_i && cyc_i && stb_i && !ack_q;
   assign ack_o = ack_q;
 
+  // ---- 流水线启动计数：寄存器（0..3）被写后，等流水线出结果 ----
+  logic [3:0] pl_cnt;
+  always_ff @(posedge clk_i or negedge rst_ni) begin
+    if (!rst_ni) pl_cnt <= 4'd0;
+    else if (wr && adr_q[3:0] <= 4'h3) pl_cnt <= 4'd10;
+    else if (pl_cnt != 4'd0) pl_cnt <= pl_cnt - 4'd1;
+  end
+  wire is_res_read = (adr_i[3:0] == 4'h5) && !we_i;
+
   always_ff @(posedge clk_i or negedge rst_ni) begin
     if (!rst_ni) begin
       ack_q <= 1'b0;
@@ -75,7 +92,7 @@ module w8a8_mmio (
       adr_q <= '0;
       dat_q <= '0;
     end else begin
-      ack_q <= req;
+      ack_q <= req && (!is_res_read || (pl_cnt == 4'd0));
       if (req) begin
         we_q  <= we_i;
         adr_q <= adr_i[3:0];
