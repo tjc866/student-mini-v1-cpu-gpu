@@ -1,0 +1,10 @@
+=== 1) 优化版（w8a8 指令）19:04:38 ===
+opt rc=0
+status=0 count=7 p1=1 p2=6 p3=26
+PERF: instrs=1594001, cycles=16149049, IPC=0.099
+DONE
+=== 2) 基线（不带 w8a8）19:05:49 ===
+base rc=0
+status=0 count=7 p1=1 p2=6 p3=26
+PERF: instrs=1594001, cycles=16149049, IPC=0.099
+DONE
