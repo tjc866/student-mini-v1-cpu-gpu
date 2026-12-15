@@ -1,0 +1,13 @@
+build rc=0
+q511 pipe: 2434 checked, 0 mismatches
+PASS - q511 pipe matches golden
+synth rc=0
+   Number of cells:               7805
+           1.00   data arrival time
+          -1.00   data arrival time
+           9.23   slack (MET)
+           8.25   data arrival time
+--- 最慢 3 ---
+1.81 _08311_/Y (sky130_fd_sc_hd__nor2_1)
+1.62 _08309_/Y (sky130_fd_sc_hd__clkinv_1)
+1.61 _08351_/Y (sky130_fd_sc_hd__clkinv_1)

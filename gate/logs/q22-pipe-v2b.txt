@@ -1,0 +1,10 @@
+synth rc=0
+   Number of cells:               5880
+           1.00   data arrival time
+          -1.00   data arrival time
+           9.23   slack (MET)
+          10.52   data arrival time
+--- 最慢 3 ---
+4.57 _05127_/Y (sky130_fd_sc_hd__o21ai_0)
+2.87 _05128_/Y (sky130_fd_sc_hd__clkinv_1)
+0.65 _07456_/Y (sky130_fd_sc_hd__nor3_1)
