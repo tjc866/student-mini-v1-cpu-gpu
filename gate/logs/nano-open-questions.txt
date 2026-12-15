@@ -1,0 +1,23 @@
+python: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/.venv/bin/python
+vocab: 106 + 6 special
+你好朋友呀        → tokens=[23, 52, 109, 4] text='你好！<4>'
+午安           → tokens=[23, 52, 109, 4] text='你好！<4>'
+请说你的名字       → tokens=[67, 73, 58, 30, 68, 8, 4] text='我是小助手。<4>'
+能介绍你吗        → tokens=[67, 73, 58, 30, 68, 8, 4] text='我是小助手。<4>'
+这会儿天气如何      → tokens=[67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4] text='我无法获知实时天气。<4>'
+此刻天气怎样       → tokens=[67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4] text='我无法获知实时天气。<4>'
+请计算1加1       → tokens=[92, 16, 15, 8, 4] text='等于二。<4>'
+告诉我一加一       → tokens=[92, 16, 15, 8, 4] text='等于二。<4>'
+→ gate/logs/nano-open-questions.json
+rc=0
+vocab: 106 + 6 special
+你好朋友呀        → tokens=[23, 52, 109, 4] text='你好！<4>'
+午安           → tokens=[23, 52, 109, 4] text='你好！<4>'
+请说你的名字       → tokens=[67, 73, 58, 30, 68, 8, 4] text='我是小助手。<4>'
+能介绍你吗        → tokens=[67, 73, 58, 30, 68, 8, 4] text='我是小助手。<4>'
+这会儿天气如何      → tokens=[67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4] text='我无法获知实时天气。<4>'
+此刻天气怎样       → tokens=[67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4] text='我无法获知实时天气。<4>'
+请计算1加1       → tokens=[92, 16, 15, 8, 4] text='等于二。<4>'
+告诉我一加一       → tokens=[92, 16, 15, 8, 4] text='等于二。<4>'
+→ gate/logs/nano-open-questions.json
+rc=0
