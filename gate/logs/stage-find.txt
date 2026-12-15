@@ -1,0 +1,20 @@
+=== q22_requantize_int8_pipe ===
+synth rc=0
+           1.00   data arrival time
+          -1.00   data arrival time
+           9.23   slack (MET)
+          10.52   data arrival time
+--- 最慢 3 ---
+4.57 _5755_/Y (sky130_fd_sc_hd__o21ai_0)
+2.87 _5756_/Y (sky130_fd_sc_hd__clkinv_1)
+0.65 _7316_/Y (sky130_fd_sc_hd__nor3_1)
+=== int32_scale_to_q5_11_pipe ===
+synth rc=0
+           1.00   data arrival time
+          -1.00   data arrival time
+           9.23   slack (MET)
+          32.28   data arrival time
+--- 最慢 3 ---
+9.57 _09903_/X (sky130_fd_sc_hd__xor2_1)
+5.72 _09904_/Y (sky130_fd_sc_hd__clkinv_1)
+3.44 _19630_/Q (sky130_fd_sc_hd__dfrtp_1)

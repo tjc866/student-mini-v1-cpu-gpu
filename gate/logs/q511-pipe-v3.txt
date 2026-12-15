@@ -1,0 +1,15 @@
+build rc=0
+- rtl/tb_pipe_q511.sv:58: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.032 2025-01-01
+- Verilator: $finish at 122us; walltime 0.030 s; speed 9.573 ms/s
+- Verilator: cpu 0.013 s on 1 threads; alloced 185 MB
+synth rc=0
+   Number of cells:               9553
+           1.00   data arrival time
+          -1.00   data arrival time
+           9.23   slack (MET)
+          21.31   data arrival time
+--- 最慢 3 ---
+6.13 _09494_/Y (sky130_fd_sc_hd__a21oi_1)
+3.86 _09462_/Y (sky130_fd_sc_hd__nor2_1)
+3.71 _09836_/Y (sky130_fd_sc_hd__clkinv_1)
