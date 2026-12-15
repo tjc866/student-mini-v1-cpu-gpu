@@ -1,0 +1,9 @@
+{
+  "duration_ps": 12650000,
+  "cycles": 1265.0,
+  "nets": 203413,
+  "nets_toggling": 155376,
+  "total_tc": 2433068,
+  "alpha_avg_all": 0.004727755632736055,
+  "alpha_avg_toggling": 0.006189417648296643
+}
