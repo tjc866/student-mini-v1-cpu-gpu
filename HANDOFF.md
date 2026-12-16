@@ -1060,3 +1060,33 @@ Verilator 向量测试（10 秒）→ yosys 综合（30 秒）→ OpenSTA（5 �
 - 已有脚本：`.agent/gatesim_dbg7.sh`（区间 dump）、`chk_shq.sh`（net 映射）、`chk_dnet.sh`
 - 布线后网表的 saifmap：`gate/unit-program-pipei/saifmap.txt`（`I <inst>` → `P Q <net>`）
 - `sh_q[0]` 9 个 flop：`_29932_`..`_29940_`；Q 网 18494,18497,...,18518；D 网 690,10078,9365,9367,9368,9370,9372,9374,698
+
+
+---
+
+# D.2 完成（2026-12-16 晚，提交 4baa3ea）
+
+**门级回放 0 失配**（4741 向量 × 布线后网表，208,604 周期）。
+原因：gatesim 的 dirty 优化 bug（异步复位事件后没 mark_flop）——修了
+`sources/tools/gatesim/gatesim.cpp`（async_events 循环里加 mark_flop(async_fan[i])）。
+
+## 最终结果
+
+| 项 | 值 |
+|---|---|
+| Setup WNS | +0.8344 ns（MET）|
+| Hold WNS | +0.0033 ns（MET，rst_ni false path）|
+| DRC | 0 |
+| 面积 | 130,592 µm² |
+| 4741 向量 RTL | 0 失配 |
+| 4741 向量 布线后网表 gatesim | **0 失配**（208,604 周期）|
+| 4741 向量 综合网表 gatesim | 0 失配 |
+| 1000 题 | 1000/1000 一致，1.084×（P3 1.181×）|
+
+## 注意
+
+- P&R 网表 `unit_pipe5i.v` 是 16:04 那次（来自 23:11 的综合，pl_cnt 版本）；
+  当前 RTL 是 pl_sr 版本（等价，4741 向量都 0 失配）。
+  若要绝对一致可重综合 + 重 P&R（25 分钟）——目前不必要。
+- 报告已补 C.18（D.2 实现、签核、门级回放）
+- 待办：`verify_all.sh` 复跑；把老 "### 补充：D.2 的现状…" 段落说明为已解决
