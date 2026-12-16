@@ -1744,7 +1744,7 @@ static inline int32_t course_hw_q511(int32_t value, uint32_t scale_bits) {
 
 | 阶段 | 结果 |
 |---|---|
-| RTL（Vivado 式 Verilator）| `vectors=284 checked=284 **mismatches=0**`，12,501 周期 |
+| RTL（Verilator）| `vectors=284 checked=284 **mismatches=0**`，12,501 周期 |
 | 轨迹 | 12,496 周期、8,330 行 |
 | **布线后网表**（`gate/pnr/unit_pipe5i.v`，最新）| `cycles=12501 checked=12496 **mismatched=0**` |
 
