@@ -1621,16 +1621,18 @@ static inline int32_t course_hw_q511(int32_t value, uint32_t scale_bits) {
 
 | 指标 | 结果 |
 |---|---|
-| Setup WNS | **+0.8344 ns（MET）** |
-| Hold WNS | **+0.0033 ns（MET）**（异步复位 `rst_ni` 按惯例 false path）|
+| Setup WNS | **+0.9357 ns（MET）** |
+| Hold WNS | **+0.0066 ns（MET）**（异步复位 `rst_ni` 按惯例 false path）|
 | DRC | **0** |
-| 面积 | 130,592 µm²（26%）|
+| 面积 | 130,687 µm²（26%）|
 
 （`gate/pnr/timing_pipe5i_max.rpt` / `timing_pipe5i_min.rpt` / `drc_pipe5i.rpt`）
 
 ### 门级回放（4741 向量 × 布线后网表）
 
-**208,604 周期，0 失配**（`gate/out-fix/gatesim.json`）。
+**208,604 周期，0 失配**（`gate/out-final2/gatesim.json`；布线后网表 `gate/pnr/unit_pipe5i.v`）。
+
+`verify_all.sh` 6/6 PASS。
 
 （排查中发现并修了 gatesim 的一个 bug：异步复位事件后触发器没被重新标 dirty，
 导致 D 未翻转过的寄存器停在复位值 —— 修后 0 失配。）
