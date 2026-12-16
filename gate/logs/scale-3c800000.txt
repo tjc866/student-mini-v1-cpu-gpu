@@ -1,0 +1,7 @@
+=== build 22:12:58 ===
+build rc=0
+=== RTL 284 vectors 22:13:07 ===
+vectors=284 checked=284 mismatches=0 cycles=12501
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/vec_scale.trace: 12496 周期，8330 行
+=== gatesim 布线后网表 22:13:07 ===
+cycles=12501 checked=12496 mismatched=0 races=0 windows=1
