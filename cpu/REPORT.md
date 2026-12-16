@@ -1837,7 +1837,21 @@ static inline int32_t course_hw_q511(int32_t value, uint32_t scale_bits) {
 | gatesim 编译 | nets 20,907 / elements 18,700 / flops 2,088 |
 | 门级回放（综合网表）| 671 周期 **8 失配**（63 条 `assign` 别名 → 16 undriven；CPU 那轮同现象，布线后网表会解析掉）|
 
-### 卡住的
+### 签核与门级回放（2026-12-16 晚，已完成部分）
+
+| 项 | 值 |
+|---|---|
+| 布线后 Setup WNS | **+0.9015 ns（MET）** |
+| 布线后 Hold WNS | **+0.0066 ns（MET）** |
+| DRC | **0** |
+| 面积 | 128,671 µm²（26%）|
+| 门级回放（布线后网表）| **684 拍 checked，0 失配**（从第 1 拍起：第 0 拍是时钟沿前的复位态）|
+
+过程中修的两个问题（已记入日志）：
+1. OpenROAD 把常量 net `one_` 标成 POWER → TritonRoute 拒绝；在网表里插入 `conb_1` tie cell 解决。
+2. 门级回放一开始 8 失配：tb_lane 的 8 拍 warmup 没 dump，轨迹看不到那段输入历史 → 给 tb 补 dump 后变 0 失配（1 个第 0 拍失配是时钟沿前状态）。
+
+### 还差
 
 Power routing：
 
@@ -1851,7 +1865,7 @@ OpenROAD 的 Verilog 读入器给常量 net 起名 `one_` 并标成 POWER → Tr
 
 1. 解决 `one_` 常量 net（tie cell / sigtype / 综合侧）→ 跑完 P&R 签核（Setup/Hold ≥ 0、DRC 0）
 2. 布线后网表的门级回放（预计 0 失配）
-3. **GPU 集成延迟**：`VX_alu_muldiv` 里 lane 的延迟 1 → 19；`LATENCY_IMUL`（3）与 w8a8 结果路径要对齐 —— 还没改
+3. **GPU 集成延迟**：`VX_alu_muldiv` 里 lane 的延迟 1 → 19；`LATENCY_IMUL`（3）与 w8a8 结果路径要对齐 —— **还没改**（Vortex 的 mul 流水要配合）
 4. GPU 1000 题 RTL 重跑确认 1000/1000
 
 **所以 GPU D.2 这一项目前仍是 0 分**（自评 D = 18，总分约 91–92）。

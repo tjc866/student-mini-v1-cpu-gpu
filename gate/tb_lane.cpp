@@ -24,7 +24,7 @@ int main(int argc, char** argv) {
             (unsigned)top.out_valid_o, (unsigned)top.out_result_o,
             (unsigned)top.out_status_o);
     };
-    for (int i = 0; i < 5; i++) { tick(); cycle++; }
+    for (int i = 0; i < 5; i++) { dump(); tick(); cycle++; }
     top.rst_ni = 1;
 
     long done = 0;
@@ -33,9 +33,9 @@ int main(int argc, char** argv) {
         top.in_valid_i = 1; top.in_op_i = rnd() & 1u;
         top.in_value_i = ((uint64_t)rnd() << 32) | rnd();
         top.in_scale_i = rnd();
-        tick(); cycle++;
+        dump(); tick(); cycle++;
     }
-    top.in_valid_i = 0; tick(); cycle++;
+    top.in_valid_i = 0; dump(); tick(); cycle++;
     while (done < n_ops) {
         // 发一个请求
         top.in_valid_i = 1;
