@@ -1920,3 +1920,12 @@ invalid writeback register: wid=0, PC=0x21149cdc, tmask=1101, rd=3 (#0)
   （`mul_ready_in` 可能一直为 1）→ **根因不是 stall 失步**。
 - 待查方向：`LATENCY_IMUL` 19 会影响别处（`VX_om_mem` 用 `LATENCY_IMUL` 做调度等），
   或 w8a8 结果/header 的对齐另有问题。
+
+### GPU 集成 en_i 尝试失败 + 回退
+
+- 给两个 `_pipe` 加 `en_i`（CPU 接 `1'b1`、GPU lane 接 `mul_ready_in`）后重新综合 + P&R：
+  **时序崩了：Setup −21.4552 ns / Hold −0.1203 ns（VIOLATED）**（en_i 的 mux 把 enable 路径变成关键路径）；DRC=0。
+- GPU 1000 题：**仍然第 11 题起不符**（`librtlsim.so` 已重编译 03:50）→ en_i 没修好功能。
+- **已回退**：RTL（pipes / mmio / lane / tb / vortex）回到 en_i 之前；P&R 输出回到之前签核通过的那版
+  （Setup **+0.9015** / Hold **+0.0066** / DRC 0，`unit_gpupipe.v` @ 23:21）。
+- 记录：GPU 集成（A 方案）仍**未解决**；GPU D.2 = 0。

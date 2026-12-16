@@ -13,7 +13,6 @@
 module int32_scale_to_q5_11_pipe (
   input  logic                clk_i,
   input  logic                rst_ni,
-  input  logic                en_i,
   input  logic signed [31:0]  value_i,
   input  logic        [31:0]  scale_i,
   output logic signed [15:0]  q5_11_o,
@@ -156,7 +155,7 @@ module int32_scale_to_q5_11_pipe (
         q16_q[k] <= '0; sat_q[k] <= 1'b0; hb_q[k] <= 1'b0; st_q[k] <= 1'b0;
         res_q[k] <= '0;
       end
-    end else if (en_i) begin
+    end else begin
       // S0
       v_q[0] <= 1'b1; sign_q[0] <= sign_s0; mag_q[0] <= mag_s0;
       sig_q[0] <= sig_s0; sh_q[0] <= shift_s0; sv_q[0] <= sv_s0; z_q[0] <= zero_s0;

@@ -22,7 +22,6 @@ module w8a8_lane #(
 ) (
   input  logic        clk_i,
   input  logic        rst_ni,
-  input  logic        en_i,            // 流水 enable（与上游 mul 流水同步停）
   // 输入侧
   input  logic        in_valid_i,
   input  logic [1:0]  in_op_i,         // 0 = Q511, 1 = RQ8
@@ -51,7 +50,6 @@ module w8a8_lane #(
   int32_scale_to_q5_11_pipe u_q511 (
     .clk_i       (clk_i),
     .rst_ni      (rst_ni),
-    .en_i        (en_i),
     .value_i     (in_value_i[31:0]),
     .scale_i     (in_scale_i),
     .q5_11_o     (q5_11_w),
@@ -62,7 +60,6 @@ module w8a8_lane #(
   q22_requantize_int8_pipe u_rq (
     .clk_i           (clk_i),
     .rst_ni          (rst_ni),
-    .en_i            (en_i),
     .value_q22_i     (value48),
     .scale_i         (in_scale_i),
     .value_i8_o      (i8_w),
@@ -78,7 +75,6 @@ module w8a8_lane #(
   logic               hid [0:18];
 
   always_ff @(posedge clk_i) begin
-    if (en_i) begin
     q5d[0] <= q5_11_w;
     svd[0] <= scale_valid_w;
     v5d[0] <= v5_w;
@@ -92,7 +88,6 @@ module w8a8_lane #(
     for (int s = 1; s < 19; s++) begin
       opd[s] <= opd[s-1];
       hid[s] <= hid[s-1];
-    end
     end
   end
 
@@ -118,10 +113,8 @@ module w8a8_lane #(
   // valid 用 in_valid_i 延迟 19 拍生成（两个原语的 valid_o 复位后恒为 1，不能用）
   logic vd [0:18];
   always_ff @(posedge clk_i) begin
-    if (en_i) begin
-      vd[0] <= in_valid_i;
-      for (int s = 1; s < 19; s++) vd[s] <= vd[s-1];
-    end
+    vd[0] <= in_valid_i;
+    for (int s = 1; s < 19; s++) vd[s] <= vd[s-1];
   end
   logic v_out;
   assign v_out = vd[18];

@@ -48,7 +48,6 @@ module w8a8_mmio (
   int32_scale_to_q5_11_pipe u_q511 (
     .clk_i         (clk_i),
     .rst_ni        (rst_ni),
-    .en_i          (1'b1),
     .value_i       (lo_q),
     .scale_i       (scale_q),
     .q5_11_o       (q5_11),
@@ -60,7 +59,6 @@ module w8a8_mmio (
   q22_requantize_int8_pipe u_rq (
     .clk_i           (clk_i),
     .rst_ni          (rst_ni),
-    .en_i            (1'b1),
     .value_q22_i     (value48),
     .scale_i         (scale_q),
     .value_i8_o      (i8),
