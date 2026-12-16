@@ -76,13 +76,16 @@ module w8a8_mmio (
   assign req   = sel_i && cyc_i && stb_i && !ack_q;
   assign ack_o = ack_q;
 
-  // ---- 流水线启动计数：寄存器（0..3）被写后，等流水线出结果 ----
-  logic [4:0] pl_cnt;
+  wire wr = ack_q && we_q;
+
+  // ---- 流水线忙标志：寄存器（0..3）被写后，移位寄存器拉高 22 拍 ----
+  logic [21:0] pl_sr;
   always_ff @(posedge clk_i or negedge rst_ni) begin
-    if (!rst_ni) pl_cnt <= 4'd0;
-    else if (wr && adr_q[3:0] <= 4'h3) pl_cnt <= 5'd22;
-    else if (pl_cnt != 4'd0) pl_cnt <= pl_cnt - 5'd1;
+    if (!rst_ni) pl_sr <= '0;
+    else if (wr && adr_q[3:0] <= 4'h3) pl_sr <= {pl_sr[20:0], 1'b1};
+    else pl_sr <= {pl_sr[20:0], 1'b0};
   end
+  wire pl_busy = |pl_sr;
   wire is_res_read = (adr_i[3:0] == 4'h5) && !we_i;
 
   always_ff @(posedge clk_i or negedge rst_ni) begin
@@ -92,7 +95,7 @@ module w8a8_mmio (
       adr_q <= '0;
       dat_q <= '0;
     end else begin
-      ack_q <= req && (!is_res_read || (pl_cnt == 5'd0));
+      ack_q <= req && (!is_res_read || !pl_busy);
       if (req) begin
         we_q  <= we_i;
         adr_q <= adr_i[3:0];
@@ -101,7 +104,6 @@ module w8a8_mmio (
     end
   end
 
-  wire wr = ack_q && we_q;
 
   // ---- 写 ---------------------------------------------------------------
   always_ff @(posedge clk_i or negedge rst_ni) begin
