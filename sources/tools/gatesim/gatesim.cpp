@@ -1,4 +1,4 @@
-// gatesim: zero-delay, two-state, event-driven replay of a routed gate netlist.
+﻿// gatesim: zero-delay, two-state, event-driven replay of a routed gate netlist.
 //
 // The program file is produced by scripts/student_mini_gatesim.py from the
 // routed Verilog netlist and the standard-cell Liberty functions.  The
@@ -388,7 +388,8 @@ int main(int argc, char **argv) {
   std::vector<Window> done;
   Window *active = nullptr;
   Window current;
-  long dump_cycle = -1;
+  long dump_cycle = -1; long dump_from = -1, dump_to = -1;
+  if (const char* df = std::getenv("GS_DUMP_FROM")) { dump_from = std::atol(df); const char* dt = std::getenv("GS_DUMP_TO"); dump_to = dt ? std::atol(dt) : dump_from + 1000; }
   std::vector<int> dump_nets;
   if (const char* dc = std::getenv("GS_DUMP_CYCLE")) {
     dump_cycle = std::atol(dc);
@@ -404,7 +405,7 @@ int main(int argc, char **argv) {
     set_net(clock_net, 0);
     if (!inputs_now.empty()) for (size_t i = 0; i < in_nets.size(); ++i) set_net(in_nets[i], inputs_now[i]);
     settle();
-    if (dump_cycle >= 0 && k == dump_cycle) {
+    if ((dump_cycle >= 0 && k == dump_cycle) || (dump_from >= 0 && k >= dump_from && k <= dump_to)) {
       std::fprintf(stderr, "DUMP %ld", k);
       for (int idx : dump_nets) std::fprintf(stderr, " %d=%d", idx, int(val[idx]));
       std::fprintf(stderr, "\n");
