@@ -388,6 +388,15 @@ int main(int argc, char **argv) {
   std::vector<Window> done;
   Window *active = nullptr;
   Window current;
+  long dump_cycle = -1;
+  std::vector<int> dump_nets;
+  if (const char* dc = std::getenv("GS_DUMP_CYCLE")) {
+    dump_cycle = std::atol(dc);
+    if (const char* dn = std::getenv("GS_DUMP_NETS")) {
+      std::stringstream s2(dn); std::string it;
+      while (std::getline(s2, it, ',')) if (!it.empty()) dump_nets.push_back(std::atoi(it.c_str()));
+    }
+  }
   if (!markers) { now = uint64_t(begin_cycle) * 10000; }
   auto run_cycle = [&](long k) {
     if (!markers && k == begin_cycle) { now = uint64_t(k) * 10000; current = open_window(0, k); active = &current; }
@@ -395,6 +404,11 @@ int main(int argc, char **argv) {
     set_net(clock_net, 0);
     if (!inputs_now.empty()) for (size_t i = 0; i < in_nets.size(); ++i) set_net(in_nets[i], inputs_now[i]);
     settle();
+    if (dump_cycle >= 0 && k == dump_cycle) {
+      std::fprintf(stderr, "DUMP %ld", k);
+      for (int idx : dump_nets) std::fprintf(stderr, " %d=%d", idx, int(val[idx]));
+      std::fprintf(stderr, "\n");
+    }
     if (!cur_out.empty() && k >= check_from) {
       // A bit is compared only when all of its qualifying output bits (e.g.
       // valid, write, byte enable) are 1 in the recorded RTL value.
