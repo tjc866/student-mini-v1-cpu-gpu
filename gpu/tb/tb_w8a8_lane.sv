@@ -9,7 +9,7 @@
 
 module tb_w8a8_lane;
   localparam int N = 4741;   // 与 gpu/vectors/tb_vec.hex 的行数一致
-  localparam int LATENCY = 4;
+  localparam int LATENCY = 19;
 
   logic [127:0] vec [0:N-1];
 

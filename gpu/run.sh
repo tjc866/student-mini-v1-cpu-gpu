@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+﻿#!/usr/bin/env bash
 # GPU 链一键仿真：编译 w8a8_lane 并跑 4741 条向量（复用 CPU 链的向量文件）。
 #
 #   bash gpu/run.sh          # 仿真
@@ -27,9 +27,9 @@ run_sim() {
     verilator --binary --timing -Wno-fatal \
         --Mdir gpu/obj_dir_lane --top-module tb_w8a8_lane -o tb_lane \
         gpu/tb/tb_w8a8_lane.sv gpu/rtl/w8a8_lane.sv \
-        "$RTL/int32_scale_to_q5_11.sv" \
+        "$RTL/int32_scale_to_q5_11_pipe.sv" \
         "$RTL/fp32_scale_check.sv" \
-        "$RTL/q22_requantize_int8.sv" 2>&1 | tee /tmp/verilator_lane.log \
+        "$RTL/q22_requantize_int8_pipe.sv" 2>&1 | tee /tmp/verilator_lane.log \
         || fail "verilator 编译失败，日志 /tmp/verilator_lane.log"
     ./gpu/obj_dir_lane/tb_lane 2>&1 | tee /tmp/tb_lane.log \
         || { echo "FAIL — 见 /tmp/tb_lane.log"; exit 1; }
