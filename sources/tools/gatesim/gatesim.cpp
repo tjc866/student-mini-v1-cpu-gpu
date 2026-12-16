@@ -147,6 +147,9 @@ static void settle() {
         const Flop &f = flops[async_fan[i]];
         bool c = f.clr.n >= 0 && eval(f.clr), p = f.pre.n >= 0 && eval(f.pre);
         if (c) updates.push_back({f.iq, 0}); else if (p) updates.push_back({f.iq, 1});
+        // 异步置位/复位会改写状态：之后必须在时钟沿重新采样 D，
+        // 否则 D 没翻转过的触发器会永远停在清零值（dirty 优化的洞）。
+        mark_flop(async_fan[i]);
         any = true;
       }
     }
