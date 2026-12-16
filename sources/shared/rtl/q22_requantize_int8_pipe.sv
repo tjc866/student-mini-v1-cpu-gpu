@@ -10,6 +10,7 @@
 module q22_requantize_int8_pipe (
   input  logic        clk_i,
   input  logic        rst_ni,
+  input  logic        en_i,
   input  logic signed [47:0] value_q22_i,
   input  logic        [31:0] scale_i,
   output logic signed  [7:0] value_i8_o,
@@ -98,7 +99,7 @@ module q22_requantize_int8_pipe (
         v[k] <= 1'b0; inv[k] <= 1'b0; ovf[k] <= 1'b0; sgn[k] <= 1'b0;
         sig[k] <= '0; rem[k] <= '0; quo[k] <= '0; cmpv[k] <= 1'b0; res[k] <= '0;
       end
-    end else begin
+    end else if (en_i) begin
       // S0
       val_q   <= value_q22_i;
       scale_q <= scale_i;

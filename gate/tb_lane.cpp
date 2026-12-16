@@ -12,7 +12,7 @@ int main(int argc, char** argv) {
     const char* out = argc > 2 ? argv[2] : "rtl_dump_gpu.txt";
     FILE* fp = fopen(out, "w");
     Vw8a8_lane top;
-    top.clk_i = 0; top.rst_ni = 0; top.in_valid_i = 0;
+    top.clk_i = 0; top.rst_ni = 0; top.in_valid_i = 0; top.en_i = 1;
     top.in_op_i = 0; top.in_value_i = 0; top.in_scale_i = 0;
     auto tick = [&]() { top.clk_i = 0; top.eval(); top.clk_i = 1; top.eval(); };
     long cycle = 0;
