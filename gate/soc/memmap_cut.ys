@@ -11,6 +11,7 @@ hierarchy -top sim
 proc
 flatten
 opt
+memory_share -nosat
 memory_dff
 memory_collect
 select -clear
@@ -38,10 +39,14 @@ select -add sim/data_mem_grain13
 select -add sim/data_mem_grain14
 select -add sim/data_mem_grain15
 select -add sim/sram
+select -add sim/sram_1
 select -add sim/tag_mem
 memory_libmap -lib /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/memlib.txt
 write_rtlil /tmp/memmap_after.il
 select -clear
 techmap -map /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/techmap_macro.v
 select -clear
+stat
+memory_map
+opt
 stat
