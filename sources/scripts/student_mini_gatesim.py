@@ -285,6 +285,13 @@ class Netlist:
             return [f"1'b{(value >> i) & 1}" for i in range(width)]
         if expr.startswith('\\'):
             name = strip_name(expr)
+            # yosys writes escaped bus bit-selects as "\name [k]" (space before the bracket)
+            m = re.fullmatch(r'(.+?)\s*\[(\d+)(?::(\d+))?\]\s*', name)
+            if m:
+                base = m.group(1).strip()
+                hi = int(m.group(2))
+                lo = int(m.group(3)) if m.group(3) is not None else hi
+                return lsb_first(base, hi, lo)
             if name in self.buses:
                 return lsb_first(name, *self.buses[name])
             return [name]
