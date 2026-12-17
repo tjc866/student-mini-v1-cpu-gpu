@@ -1,0 +1,178 @@
+verify_all.sh: line 1: ﻿#!/usr/bin/env: No such file or directory
+
+==============================================
+== 1/6 金标：C ↔ Python 4741 条
+==============================================
+
+[1m== 1/4 检查 gcc ==[0m
+已安装：gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+
+[1m== 2/4 编译 C 校验器 ==[0m
+
+[1m== 3/4 用 4741 条向量比对 C 与 Python 模型 ==[0m
+4741 rows, 4741 checked, 0 mismatches
+
+[1m== 4/4 结论 ==[0m
+PASS — C 与 Python 模型逐位一致
+日志：/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/cpu/model/c_harness.log
+PASS: golden C/Python
+
+==============================================
+== 2/6 RTL 算术模块（4741 向量）
+==============================================
+
+[1m== 1/4 检查 verilator ==[0m
+已安装：Verilator 5.032 2025-01-01 rev (Debian 5.032-1)
+
+[1m== 2/4 检查 make 与 g++ ==[0m
+make: GNU Make 4.4.1
+
+[1m== 3/4 生成 testbench 向量 ==[0m
+{"rows": 4741, "hex": "tb_vec.hex"}
+
+[1m== 4/4 编译并运行单元 testbench ==[0m
+%Warning-WIDTHEXPAND: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:47:35: Operator GTE expects 48 bits on the LHS, but LHS's SEL generates 31 bits.
+                                                                                                                     : ... note: In instance 'tb_w8a8.u_rq'
+   47 |                  (numerator[30:0] >= ({24'd0, significand} << 7));
+      |                                   ^~
+                      ... For warning description see https://verilator.org/warn/WIDTHEXPAND?v=5.032
+                      ... Use "/* verilator lint_off WIDTHEXPAND */" and lint_on around source to disable this message.
+%Warning-WIDTHEXPAND: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:61:27: Operator ADD expects 8 bits on the RHS, but RHS's LOGOR generates 1 bits.
+                                                                                                                     : ... note: In instance 'tb_w8a8.u_rq'
+   61 |       rounded = {1'b0, q} +
+      |                           ^
+make: Entering directory '/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/cpu/obj_dir_tb'
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -c -o verilated.o /usr/share/verilator/include/verilated.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -c -o verilated_timing.o /usr/share/verilator/include/verilated_timing.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -c -o verilated_threads.o /usr/share/verilator/include/verilated_threads.cpp
+python3 /usr/share/verilator/bin/verilator_includer -DVL_INCLUDE_OPT=include Vtb_w8a8.cpp Vtb_w8a8___024root__DepSet_h3987d171__0.cpp Vtb_w8a8___024root__DepSet_h525f2a2c__0.cpp Vtb_w8a8__main.cpp Vtb_w8a8___024root__Slow.cpp Vtb_w8a8___024root__DepSet_h3987d171__0__Slow.cpp Vtb_w8a8___024root__DepSet_h525f2a2c__0__Slow.cpp Vtb_w8a8__Syms.cpp > Vtb_w8a8__ALL.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -c -o Vtb_w8a8__ALL.o Vtb_w8a8__ALL.cpp
+echo "" > Vtb_w8a8__ALL.verilator_deplist.tmp
+g++    verilated.o verilated_timing.o verilated_threads.o Vtb_w8a8__ALL.a    -pthread -lpthread -latomic   -o tb_w8a8
+rm Vtb_w8a8__ALL.verilator_deplist.tmp
+make: Leaving directory '/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/cpu/obj_dir_tb'
+- V e r i l a t i o n   R e p o r t: Verilator 5.032 2025-01-01 rev (Debian 5.032-1)
+- Verilator: Built from 0.071 MB sources in 5 modules, into 0.054 MB in 8 C++ files needing 0.001 MB
+- Verilator: Walltime 7.590 s (elab=0.001, cvt=0.043, bld=7.305); cpu 0.022 s on 1 threads; alloced 8.309 MB
+4741 rows, 4727 checked, 0 mismatches
+PASS - RTL matches the golden vectors
+- rtl/tb_w8a8.sv:100: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.032 2025-01-01
+- Verilator: $finish at 5us; walltime 0.022 s; speed 574.041 us/s
+- Verilator: cpu 0.008 s on 1 threads; alloced 185 MB
+日志：model/build/tb.log
+PASS: rtl tb
+
+==============================================
+== 3/6 MMIO 从设备
+==============================================
+
+[1m== 1/4 检查 verilator ==[0m
+已安装：Verilator 5.032 2025-01-01 rev (Debian 5.032-1)
+
+[1m== 2/4 检查 make 与 g++ ==[0m
+make: GNU Make 4.4.1
+
+[1m== 3/4 生成 testbench 向量 ==[0m
+{"rows": 4741, "hex": "tb_vec.hex"}
+
+[1m== 4/4 编译并运行 MMIO testbench ==[0m
+%Warning-WIDTHEXPAND: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:47:35: Operator GTE expects 48 bits on the LHS, but LHS's SEL generates 31 bits.
+                                                                                                                     : ... note: In instance 'tb_w8a8_mmio.dut.u_rq'
+   47 |                  (numerator[30:0] >= ({24'd0, significand} << 7));
+      |                                   ^~
+                      ... For warning description see https://verilator.org/warn/WIDTHEXPAND?v=5.032
+                      ... Use "/* verilator lint_off WIDTHEXPAND */" and lint_on around source to disable this message.
+%Warning-WIDTHEXPAND: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:61:27: Operator ADD expects 8 bits on the RHS, but RHS's LOGOR generates 1 bits.
+                                                                                                                     : ... note: In instance 'tb_w8a8_mmio.dut.u_rq'
+   61 |       rounded = {1'b0, q} +
+      |                           ^
+make: Entering directory '/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/cpu/obj_dir_mmio'
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -c -o verilated.o /usr/share/verilator/include/verilated.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -c -o verilated_timing.o /usr/share/verilator/include/verilated_timing.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -c -o verilated_threads.o /usr/share/verilator/include/verilated_threads.cpp
+python3 /usr/share/verilator/bin/verilator_includer -DVL_INCLUDE_OPT=include Vtb_w8a8_mmio.cpp Vtb_w8a8_mmio___024root__DepSet_h30fea4ab__0.cpp Vtb_w8a8_mmio___024root__DepSet_h6a2a96cb__0.cpp Vtb_w8a8_mmio__main.cpp Vtb_w8a8_mmio___024root__Slow.cpp Vtb_w8a8_mmio___024root__DepSet_h30fea4ab__0__Slow.cpp Vtb_w8a8_mmio___024root__DepSet_h6a2a96cb__0__Slow.cpp Vtb_w8a8_mmio__Syms.cpp > Vtb_w8a8_mmio__ALL.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -c -o Vtb_w8a8_mmio__ALL.o Vtb_w8a8_mmio__ALL.cpp
+echo "" > Vtb_w8a8_mmio__ALL.verilator_deplist.tmp
+g++    verilated.o verilated_timing.o verilated_threads.o Vtb_w8a8_mmio__ALL.a    -pthread -lpthread -latomic   -o tb_mmio
+rm Vtb_w8a8_mmio__ALL.verilator_deplist.tmp
+make: Leaving directory '/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/cpu/obj_dir_mmio'
+- V e r i l a t i o n   R e p o r t: Verilator 5.032 2025-01-01 rev (Debian 5.032-1)
+- Verilator: Built from 0.100 MB sources in 6 modules, into 0.116 MB in 8 C++ files needing 0.001 MB
+- Verilator: Walltime 7.517 s (elab=0.001, cvt=0.035, bld=7.278); cpu 0.024 s on 1 threads; alloced 9.020 MB
+4741 rows, 4727 checked, 14 skipped, 0 mismatches
+PASS - MMIO wrapper matches the golden vectors
+- rtl/tb_w8a8_mmio.sv:116: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.032 2025-01-01
+- Verilator: $finish at 993us; walltime 0.053 s; speed 24.245 ms/s
+- Verilator: cpu 0.041 s on 1 threads; alloced 185 MB
+日志：model/build/tb_mmio.log
+PASS: mmio
+
+==============================================
+== 4/6 总线分流
+==============================================
+
+[1m== 1/4 检查 verilator ==[0m
+已安装：Verilator 5.032 2025-01-01 rev (Debian 5.032-1)
+
+[1m== 2/4 检查 make 与 g++ ==[0m
+make: GNU Make 4.4.1
+
+[1m== 3/4 生成 testbench 向量 ==[0m
+{"rows": 4741, "hex": "tb_vec.hex"}
+
+[1m== 4/4 编译并运行 Wishbone 分流 testbench ==[0m
+%Warning-WIDTHEXPAND: rtl/tb_wb_split2.sv:48:33: Operator OR expects 32 bits on the RHS, but RHS's SEL generates 16 bits.
+                                               : ... note: In instance 'tb_wb_split2'
+   48 |   assign b_rdat = 32'hC0DE_0000 | win[15:0];
+      |                                 ^
+                      ... For warning description see https://verilator.org/warn/WIDTHEXPAND?v=5.032
+                      ... Use "/* verilator lint_off WIDTHEXPAND */" and lint_on around source to disable this message.
+make: Entering directory '/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/cpu/obj_dir_split'
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -c -o verilated.o /usr/share/verilator/include/verilated.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -c -o verilated_timing.o /usr/share/verilator/include/verilated_timing.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -c -o verilated_threads.o /usr/share/verilator/include/verilated_threads.cpp
+python3 /usr/share/verilator/bin/verilator_includer -DVL_INCLUDE_OPT=include Vtb_wb_split2.cpp Vtb_wb_split2___024root__DepSet_h7d1606ef__0.cpp Vtb_wb_split2___024root__DepSet_hceaa9909__0.cpp Vtb_wb_split2__main.cpp Vtb_wb_split2___024root__Slow.cpp Vtb_wb_split2___024root__DepSet_h7d1606ef__0__Slow.cpp Vtb_wb_split2___024root__DepSet_hceaa9909__0__Slow.cpp Vtb_wb_split2__Syms.cpp > Vtb_wb_split2__ALL.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DVL_TIME_CONTEXT   -fcoroutines -c -o Vtb_wb_split2__ALL.o Vtb_wb_split2__ALL.cpp
+echo "" > Vtb_wb_split2__ALL.verilator_deplist.tmp
+g++    verilated.o verilated_timing.o verilated_threads.o Vtb_wb_split2__ALL.a    -pthread -lpthread -latomic   -o tb_split
+rm Vtb_wb_split2__ALL.verilator_deplist.tmp
+make: Leaving directory '/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/cpu/obj_dir_split'
+- V e r i l a t i o n   R e p o r t: Verilator 5.032 2025-01-01 rev (Debian 5.032-1)
+- Verilator: Built from 0.038 MB sources in 3 modules, into 0.056 MB in 8 C++ files needing 0.000 MB
+- Verilator: Walltime 7.213 s (elab=0.001, cvt=0.046, bld=6.969); cpu 0.019 s on 1 threads; alloced 8.375 MB
+ok   memory readback          0x11112222
+ok   window readback          0xc0deabcd
+ok   memory untouched         0x11112222
+ok   window untouched         0xc0deabcd
+PASS - Wishbone splitter routes correctly
+- rtl/tb_wb_split2.sv:108: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.032 2025-01-01
+- Verilator: $finish at 195ns; walltime 0.001 s; speed 123.586 us/s
+- Verilator: cpu 0.002 s on 1 threads; alloced 185 MB
+日志：model/build/tb_split.log
+PASS: split
+
+==============================================
+== 5/6 固件绑定 + 回退
+==============================================
+
+[1m== 1/4 检查 gcc ==[0m
+已安装：gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+
+[1m== 编译并运行固件绑定测试 ==[0m
+vectors: 4741 rows, 4741 checked, 0 mismatches
+fallback: 2 checked, 0 bad (mock refused 4705 requests in total)
+PASS - firmware binding matches the golden vectors and falls back correctly
+日志：model/build/test_promotion.log
+PASS: firmware
+
+==============================================
+== 6/6 交付包完整性（MANIFEST）
+==============================================
+PASS: verify_release（7 处是我们有意改的文件，见 REPORT §6.2g）
+
+==============================================
+合计: PASS=6  FAIL=0
+ALL PASS
