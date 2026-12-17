@@ -1,48 +1,64 @@
-# Yosys memory_libmap library for the student-mini SoC's SRAM macros.
-# The only physical macro is vortex_sp_32x1024_w4 (1024 x 32, byte-write,
-# separate sync read port).  We describe three "views" of it so that the
-# 1024x8 byte lanes, 1024x32 cache banks and 128x22 tag arrays can each be
-# mapped to one macro instance (the techmap pads/embeds them).
+# Yosys memory_libmap library for the student-mini SoC's SRAM macros
+# (matches the author's cpu_sram_library.txt format: shared clock "C", rden).
 
 ram block $__VOR_1024X32 {
     abits 10;
     width 32;
     byte 8;
-    cost 1;
-    init any;
+    cost 128;
+    init none;
+    style "block";
     port sw "W" {
-        clock posedge;
+        clock posedge "C";
     }
     port sr "R" {
-        clock posedge;
-        clken;
+        clock posedge "C";
+        rden;
     }
 }
 
 ram block $__VOR_1024X8 {
     abits 10;
     width 8;
-    cost 1;
-    init any;
+    byte 8;
+    cost 128;
+    init none;
+    style "block";
     port sw "W" {
-        clock posedge;
+        clock posedge "C";
     }
     port sr "R" {
-        clock posedge;
-        clken;
+        clock posedge "C";
+        rden;
+    }
+}
+
+ram block $__VOR_512X22 {
+    abits 9;
+    width 22;
+    cost 128;
+    init none;
+    style "block";
+    port sw "W" {
+        clock posedge "C";
+    }
+    port sr "R" {
+        clock posedge "C";
+        rden;
     }
 }
 
 ram block $__VOR_128X22 {
     abits 7;
     width 22;
-    cost 1;
-    init any;
+    cost 128;
+    init none;
+    style "block";
     port sw "W" {
-        clock posedge;
+        clock posedge "C";
     }
     port sr "R" {
-        clock posedge;
-        clken;
+        clock posedge "C";
+        rden;
     }
 }
