@@ -3,7 +3,7 @@
 import sys
 from pathlib import Path
 
-INPUTS = [("rst_ni", 1), ("in_valid_i", 1), ("in_op_i", 2), ("in_value_i", 64), ("in_scale_i", 32)]
+INPUTS = [("rst_ni", 1), ("en_i", 1), ("in_valid_i", 1), ("in_op_i", 2), ("in_value_i", 64), ("in_scale_i", 32)]
 OUTPUTS = [("out_valid_o", 1), ("out_result_o", 32), ("out_status_o", 2)]
 
 
@@ -21,7 +21,7 @@ def main(src, dst):
         rst, iv, op, val, sc, ov, res, st = (int(p[i]) for i in range(1, 9))
         vin = 0
         for name, w in INPUTS:
-            v = {"rst_ni": rst, "in_valid_i": iv, "in_op_i": op,
+            v = {"rst_ni": rst, "en_i": 1, "in_valid_i": iv, "in_op_i": op,
                  "in_value_i": val, "in_scale_i": sc}[name]
             vin = (vin << w) | (v & ((1 << w) - 1))
         vout = 0

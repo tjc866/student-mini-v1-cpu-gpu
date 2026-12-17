@@ -27,9 +27,9 @@ run_sim() {
     verilator --binary --timing -Wno-fatal \
         --Mdir gpu/obj_dir_lane --top-module tb_w8a8_lane -o tb_lane \
         gpu/tb/tb_w8a8_lane.sv gpu/rtl/w8a8_lane.sv \
-        "$RTL/int32_scale_to_q5_11_pipe.sv" \
+        "$ROOT/sources/third_party/src/vortex/hw/rtl/core/int32_scale_to_q5_11_pipe.sv" \
         "$RTL/fp32_scale_check.sv" \
-        "$RTL/q22_requantize_int8_pipe.sv" 2>&1 | tee /tmp/verilator_lane.log \
+        "$ROOT/sources/third_party/src/vortex/hw/rtl/core/q22_requantize_int8_pipe.sv" 2>&1 | tee /tmp/verilator_lane.log \
         || fail "verilator 编译失败，日志 /tmp/verilator_lane.log"
     ./gpu/obj_dir_lane/tb_lane 2>&1 | tee /tmp/tb_lane.log \
         || { echo "FAIL — 见 /tmp/tb_lane.log"; exit 1; }

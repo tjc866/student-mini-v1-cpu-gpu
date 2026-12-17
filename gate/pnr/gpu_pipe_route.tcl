@@ -1,7 +1,15 @@
 read_lef /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/merged.lef
 read_liberty /home/TJC/.volare/volare/sky130/versions/7519dfb04400f224f140749cda44ee7de6f5e095/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
-read_verilog /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/variants/w8a8_lane_pipe.v
+read_verilog /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/variants/w8a8_lane_en.v
 link_design w8a8_lane
+set __blk [ord::get_db_block]
+foreach nm {one_ zero_} {
+  set __n [$__blk findNet $nm]
+  if {$__n != "NULL"} { $__n setSigType SIGNAL }
+}
+foreach __c {sky130_fd_sc_hd__conb_1/HI sky130_fd_sc_hd__conb_1/LO} {
+  if {[catch {insert_tiecells $__c} __e]} { puts "tie $__c failed: $__e" }
+}
 create_clock -name clk -period 10.0 [get_ports clk_i]
 set_input_delay 1.0 -clock clk [all_inputs]
 set_output_delay 1.0 -clock clk [all_outputs]
@@ -12,11 +20,16 @@ make_tracks
 place_pins -hor_layers met3 -ver_layers met2
 global_placement -density 0.45
 detailed_placement
+repair_design
+detailed_placement
 clock_tree_synthesis -buf_list "sky130_fd_sc_hd__buf_2"
 set_propagated_clock [all_clocks]
 detailed_placement
 global_route
 estimate_parasitics -global_routing
+set_wire_rc -signal -layer met1
+set_wire_rc -clock -layer met3
+repair_timing -setup
 repair_timing -hold
 detailed_placement
 global_route

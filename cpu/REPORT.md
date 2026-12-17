@@ -628,7 +628,7 @@ export PATH="$PWD/.venv/bin:$PATH"
 1. **整芯片（SoC 级）的物理签核未做**：只做了 `w8a8_mmio` / `w8a8_lane` 单元。
    包里有基线整芯片的布线后网表（`physical/cpu/top/6_final.v.gz`），但优化后整芯片网表不存在 →
    A2 的"优化前布线后网表"未跑 1000 题、A3.5 未做。详见 §C.20。
-2. **GPU 侧（`w8a8_lane`）流水线化进行中**：RTL 已改成流水（q5_11 9 拍 / q22 19 拍对齐），4741 条向量 RTL 0 失配；但 **P&R 未完成**（OpenROAD 把常量 net `one_` 标成 POWER → DRT-0305），因此 GPU 的布线后签核仍停在旧版 −350.90 ns → **D.2 目前只有 CPU 那 2 分**。详见 §C.22。
+2. **GPU 侧（`w8a8_lane`）已流水线化并签核**：q5_11 9 拍 / q22 19 拍对齐 19 拍；与 mul 流水同拍停（`en_i`）；布线后 **Setup +0.3678 / Hold +0.0061 / DRC 0**；4741 向量 RTL 0 失配、布线后网表门级回放 0 失配、`-w` 1000 题 **1000/1000**。详见 §C.22。
 3. **SRAM 宏真 LIB 没有**（用自写的近似模型，`gate/models/vortex_sp_32x1024_w4_typ.lib`）→ 整芯片时序不可信。
 4. **内核版本差异**：见 3.2。
 5. **交付包缺 14 个文件**：见第 1 节。
@@ -1950,3 +1950,23 @@ invalid writeback register: wid=0, PC=0x21149cdc, tmask=1101, rd=3 (#0)
 
 **下一步待查**：全量 1000 题时第 981 题的错误 —— 怀疑与 `mul_ready_in` 反压（mul 流水停而 lane 自由跑）有关
 （en_i 方案能对齐但时序 −21 ns）；或用 `-S`（serial 模式）先验证是否与并发有关。
+
+### GPU D.2 完成（2026-12-17）
+
+| 项 | 结果 |
+|---|---|
+| `w8a8_lane` 流水化 | 用流水原语（q511 9 拍 / q22 19 拍），对齐 19 拍 |
+| 集成（A 方案）| w8a8 走 mul 流水（保持按序）；`LATENCY_IMUL=19`；`is_w8a8_d` 19 拍延迟在末端选 lane 结果 |
+| 与 mul 流水同拍停 | 给 pipe 加 `en_i`（GPU lane 接 `mul_ready_in`；CPU mmio 接 1，共享 pipe 仍无 en_i 版） |
+| 时序（P&R）| Setup **+0.3678** / Hold **+0.0061** / DRC **0** / 面积 153,968 µm² |
+| 4741 向量（RTL）| 0 失配 |
+| 布线后网表门级回放 | 684 拍 0 失配 |
+| **GPU 1000 题（`-w`）** | **1000/1000 通过**（`compare_ops.py`：状态/选中/输出位模式全一致）|
+
+**关键坑**（都记进了流程）：
+1. 之前"第 11 题起不符"是 **运行模式**问题：blackbox 默认 `grid=4 block=4` 每 warp 4 线程发散（已知 106 条错值）；
+   正确模式 `./w8a8ops -w -f inputs.bin`（1 线程/warp）。
+2. 反压失步：mul 流水（`mul_ready_in` enable）会停，lane 自由跑 → `-w` 下 case 981 错（`-S` 串行 1000/1000 是对的）。
+   给 lane/pipe 加 `en_i` 后解决。
+3. `-S`（每题一次 launch）也给 1000/1000。
+4. 时序：`en_i` 高扇出导致 −21 ns → P&R 里加 `repair_design` + `repair_timing -setup` → +0.3678。

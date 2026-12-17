@@ -29,6 +29,7 @@ module tb_w8a8_lane;
   w8a8_lane #(.LATENCY(LATENCY)) dut (
     .clk_i       (clk),
     .rst_ni      (rst_n),
+    .en_i        (1'b1),
     .in_valid_i  (in_valid),
     .in_op_i     (in_op),
     .in_value_i  (in_value),
