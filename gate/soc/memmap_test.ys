@@ -1,0 +1,17 @@
+read_verilog -sv /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/build/vexriscv-profiles/VexRiscv_Full_4k.v
+read_verilog -sv /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/course_csr.sv
+read_verilog -sv /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_wishbone_csr_bridge.sv
+read_verilog -sv /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_descriptor_engine.sv
+read_verilog -sv /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_native_dma_bridge.sv
+read_verilog -sv /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/exercises/05-integration/05.01-ibex-accelerator/solution/rtl/accelerator_shell.sv
+read_verilog -sv /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/student_mini_native_dma_bridge.sv
+read_verilog -sv /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/build/student-mini/cpu/first-case-ok/soc/gateware/sim.v
+read_verilog -sv /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/macro_stub.v
+hierarchy -top sim
+proc
+flatten
+opt
+memory_collect
+memory_libmap -lib /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/memlib.txt
+techmap -map /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/techmap_macro.v
+stat
