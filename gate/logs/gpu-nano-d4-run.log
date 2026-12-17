@@ -1,0 +1,13 @@
+=== instruction ===
+make rc=0
+status=0 count=7 p1=1 p2=6 p3=26
+tokens: 67 73 58 30 68 8 4
+PERF: instrs=1498760, cycles=15628826, IPC=0.096
+DONE
+=== software-baseline ===
+make rc=0
+status=0 count=7 p1=1 p2=6 p3=26
+tokens: 67 73 58 30 68 8 4
+PERF: instrs=1498760, cycles=15628826, IPC=0.096
+DONE
+=== done; Makefile restored ===
