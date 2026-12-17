@@ -15,26 +15,26 @@ initialize_floorplan -die_area {0 0 5200 4600} -core_area {20 20 5180 4580} -sit
 make_tracks
 
 # 18 SRAM macros: 3 rows x 6 columns (754.56 x 1080 each)
-place_macro -macro_name {VexRiscv.IBusCachedPlugin_cache.banks_0.0.0.u_macro}      -location {100 420}  -orientation N
-place_macro -macro_name {VexRiscv.IBusCachedPlugin_cache.ways_0_tags.0.0.u_macro} -location {920 420}  -orientation N
-place_macro -macro_name {VexRiscv.dataCache_1.ways_0_data_symbol0.0.0.u_macro}     -location {1740 420} -orientation N
-place_macro -macro_name {VexRiscv.dataCache_1.ways_0_data_symbol1.0.0.u_macro}     -location {2560 420} -orientation N
-place_macro -macro_name {VexRiscv.dataCache_1.ways_0_data_symbol2.0.0.u_macro}     -location {3380 420} -orientation N
-place_macro -macro_name {VexRiscv.dataCache_1.ways_0_data_symbol3.0.0.u_macro}     -location {4200 420} -orientation N
+place_macro -macro_name {VexRiscv.IBusCachedPlugin_cache.banks_0.0.0.u_macro} -location [list 107.17 422.84] -orientation R0
+place_macro -macro_name {VexRiscv.IBusCachedPlugin_cache.ways_0_tags.0.0.u_macro} -location [list 967.37 422.84] -orientation R0
+place_macro -macro_name {VexRiscv.dataCache_1.ways_0_data_symbol0.0.0.u_macro} -location [list 1827.57 422.84] -orientation R0
+place_macro -macro_name {VexRiscv.dataCache_1.ways_0_data_symbol1.0.0.u_macro} -location [list 2687.77 422.84] -orientation R0
+place_macro -macro_name {VexRiscv.dataCache_1.ways_0_data_symbol2.0.0.u_macro} -location [list 3547.97 422.84] -orientation R0
+place_macro -macro_name {VexRiscv.dataCache_1.ways_0_data_symbol3.0.0.u_macro} -location [list 4408.17 422.84] -orientation R0
+place_macro -macro_name {VexRiscv.dataCache_1.ways_0_tags.0.0.u_macro} -location [list 107.17 1814.80] -orientation R0
+place_macro -macro_name {data_mem_quad0.0.0.u_macro} -location [list 967.37 1814.80] -orientation R0
+place_macro -macro_name {data_mem_quad0.0.1.u_macro} -location [list 1827.57 1814.80] -orientation R0
+place_macro -macro_name {data_mem_quad1.0.0.u_macro} -location [list 2687.77 1814.80] -orientation R0
+place_macro -macro_name {data_mem_quad1.0.1.u_macro} -location [list 3547.97 1814.80] -orientation R0
+place_macro -macro_name {data_mem_quad2.0.0.u_macro} -location [list 4408.17 1814.80] -orientation R0
+place_macro -macro_name {data_mem_quad2.0.1.u_macro} -location [list 107.17 3191.12] -orientation R0
+place_macro -macro_name {data_mem_quad3.0.0.u_macro} -location [list 967.37 3191.12] -orientation R0
+place_macro -macro_name {data_mem_quad3.0.1.u_macro} -location [list 1827.57 3191.12] -orientation R0
+place_macro -macro_name {sram.0.0.u_macro} -location [list 2687.77 3191.12] -orientation R0
+place_macro -macro_name {sram_1.0.0.u_macro} -location [list 3547.97 3191.12] -orientation R0
+place_macro -macro_name {tag_mem.0.0.u_macro} -location [list 4408.17 3191.12] -orientation R0
 
-place_macro -macro_name {VexRiscv.dataCache_1.ways_0_tags.0.0.u_macro} -location {100 1800}  -orientation N
-place_macro -macro_name {data_mem_quad0.0.0.u_macro}  -location {920 1800}  -orientation N
-place_macro -macro_name {data_mem_quad0.0.1.u_macro}  -location {1740 1800} -orientation N
-place_macro -macro_name {data_mem_quad1.0.0.u_macro}  -location {2560 1800} -orientation N
-place_macro -macro_name {data_mem_quad1.0.1.u_macro}  -location {3380 1800} -orientation N
-place_macro -macro_name {data_mem_quad2.0.0.u_macro}  -location {4200 1800} -orientation N
 
-place_macro -macro_name {data_mem_quad2.0.1.u_macro}  -location {100 3180}  -orientation N
-place_macro -macro_name {data_mem_quad3.0.0.u_macro}  -location {920 3180}  -orientation N
-place_macro -macro_name {data_mem_quad3.0.1.u_macro}  -location {1740 3180} -orientation N
-place_macro -macro_name {sram.0.0.u_macro}            -location {2560 3180} -orientation N
-place_macro -macro_name {sram_1.0.0.u_macro}          -location {3380 3180} -orientation N
-place_macro -macro_name {tag_mem.0.0.u_macro}         -location {4200 3180} -orientation N
 
 place_pins -hor_layers met3 -ver_layers met2
 
