@@ -1,0 +1,181 @@
+{
+  "top": "sim",
+  "nets": 105508,
+  "elements": 96330,
+  "flops": 6501,
+  "macros": 26,
+  "macro_instances": [
+    {
+      "name": "VexRiscv.IBusCachedPlugin_cache.banks_0.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "VexRiscv.IBusCachedPlugin_cache.ways_0_tags.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "VexRiscv.dataCache_1.ways_0_data_symbol0.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "VexRiscv.dataCache_1.ways_0_data_symbol1.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "VexRiscv.dataCache_1.ways_0_data_symbol2.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "VexRiscv.dataCache_1.ways_0_data_symbol3.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "VexRiscv.dataCache_1.ways_0_tags.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "data_mem_grain0.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "data_mem_grain1.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "data_mem_grain10.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "data_mem_grain11.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "data_mem_grain12.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "data_mem_grain13.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "data_mem_grain14.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "data_mem_grain15.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "data_mem_grain2.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "data_mem_grain3.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "data_mem_grain4.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "data_mem_grain5.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "data_mem_grain6.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "data_mem_grain7.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "data_mem_grain8.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "data_mem_grain9.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "sram.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "sram.0.1.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "tag_mem.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    }
+  ],
+  "instances_simulated": 76417,
+  "physical_only_cells": {},
+  "max_level": 41,
+  "undriven_nets": 1700,
+  "undriven_examples": [
+    "_000016_[31]",
+    "_000017_[31]",
+    "_000018_[31]",
+    "_000020_[9]",
+    "_000021_[9]",
+    "_000022_[24]",
+    "_000023_[24]",
+    "_000024_[24]",
+    "_000025_[24]",
+    "_000026_[129]",
+    "_000032_[9]",
+    "_000033_[9]",
+    "VexRiscv.execute_to_memory_BRANCH_CALC  [31:1]",
+    "VexRiscv._zz_CsrPlugin_csrMapping_writeDataSignal[0]",
+    "VexRiscv._zz_CsrPlugin_csrMapping_writeDataSignal[1]",
+    "VexRiscv._zz_CsrPlugin_csrMapping_writeDataSignal[2]",
+    "VexRiscv._zz_CsrPlugin_csrMapping_writeDataSignal[3]",
+    "VexRiscv._zz_CsrPlugin_csrMapping_writeDataSignal[4]",
+    "VexRiscv._zz_CsrPlugin_csrMapping_writeDataSignal[5]",
+    "VexRiscv._zz_CsrPlugin_csrMapping_writeDataSignal[6]"
+  ],
+  "ports": {
+    "build_soc_coursesimsoc_dfi_p0_rddata": {
+      "direction": "input",
+      "width": 128
+    },
+    "build_soc_coursesimsoc_dfi_p0_rddata_valid": {
+      "direction": "input",
+      "width": 1
+    },
+    "serial_sink_data": {
+      "direction": "input",
+      "width": 8
+    },
+    "serial_sink_ready": {
+      "direction": "output",
+      "width": 1
+    },
+    "serial_sink_valid": {
+      "direction": "input",
+      "width": 1
+    },
+    "serial_source_data": {
+      "direction": "output",
+      "width": 8
+    },
+    "serial_source_ready": {
+      "direction": "input",
+      "width": 1
+    },
+    "serial_source_valid": {
+      "direction": "output",
+      "width": 1
+    },
+    "sim_trace": {
+      "direction": "output",
+      "width": 1
+    },
+    "sys_clk": {
+      "direction": "input",
+      "width": 1
+    }
+  }
+}

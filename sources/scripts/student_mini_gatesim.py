@@ -284,7 +284,10 @@ class Netlist:
             value = int(digits.replace('x', '0').replace('z', '0'), 2 if base == 'b' else 16)
             return [f"1'b{(value >> i) & 1}" for i in range(width)]
         if expr.startswith('\\'):
-            return [strip_name(expr)]
+            name = strip_name(expr)
+            if name in self.buses:
+                return lsb_first(name, *self.buses[name])
+            return [name]
         sel = re.fullmatch(r'([A-Za-z_][\w$]*)\s*\[(\d+)(?::(\d+))?\]', expr)
         if sel:
             name, hi = sel.group(1), int(sel.group(2))
