@@ -9903,35 +9903,23 @@ assign build_soc_coursesimsoc_coursesimsoc_dat_r = rom_dat0;
 // Memory sram: 2048-words x 32-bit
 //------------------------------------------------------------------------------
 // Port 0 | Read: Sync  | Write: Sync | Mode: Write-First | Write-Granularity: 8 
-reg [31:0] sram[0:1023];
-reg [31:0] sram_1[0:1023];
-reg [10:0] sram_adr0;
-reg [31:0] sram_dat_r;
-reg [31:0] sram_1_dat_r;
-reg sram_sel_r;
-always @(posedge sys_clk_1) begin
-	if (build_soc_coursesimsoc_ram_we[0] && !build_soc_coursesimsoc_ram_adr[10])
-		sram[build_soc_coursesimsoc_ram_adr[9:0]][7:0] <= build_soc_coursesimsoc_ram_dat_w[7:0];
-	if (build_soc_coursesimsoc_ram_we[1] && !build_soc_coursesimsoc_ram_adr[10])
-		sram[build_soc_coursesimsoc_ram_adr[9:0]][15:8] <= build_soc_coursesimsoc_ram_dat_w[15:8];
-	if (build_soc_coursesimsoc_ram_we[2] && !build_soc_coursesimsoc_ram_adr[10])
-		sram[build_soc_coursesimsoc_ram_adr[9:0]][23:16] <= build_soc_coursesimsoc_ram_dat_w[23:16];
-	if (build_soc_coursesimsoc_ram_we[3] && !build_soc_coursesimsoc_ram_adr[10])
-		sram[build_soc_coursesimsoc_ram_adr[9:0]][31:24] <= build_soc_coursesimsoc_ram_dat_w[31:24];
-	if (build_soc_coursesimsoc_ram_we[0] && build_soc_coursesimsoc_ram_adr[10])
-		sram_1[build_soc_coursesimsoc_ram_adr[9:0]][7:0] <= build_soc_coursesimsoc_ram_dat_w[7:0];
-	if (build_soc_coursesimsoc_ram_we[1] && build_soc_coursesimsoc_ram_adr[10])
-		sram_1[build_soc_coursesimsoc_ram_adr[9:0]][15:8] <= build_soc_coursesimsoc_ram_dat_w[15:8];
-	if (build_soc_coursesimsoc_ram_we[2] && build_soc_coursesimsoc_ram_adr[10])
-		sram_1[build_soc_coursesimsoc_ram_adr[9:0]][23:16] <= build_soc_coursesimsoc_ram_dat_w[23:16];
-	if (build_soc_coursesimsoc_ram_we[3] && build_soc_coursesimsoc_ram_adr[10])
-		sram_1[build_soc_coursesimsoc_ram_adr[9:0]][31:24] <= build_soc_coursesimsoc_ram_dat_w[31:24];
-	sram_adr0 <= build_soc_coursesimsoc_ram_adr;
-	sram_dat_r <= sram[build_soc_coursesimsoc_ram_adr[9:0]];
-	sram_1_dat_r <= sram_1[build_soc_coursesimsoc_ram_adr[9:0]];
-	sram_sel_r <= build_soc_coursesimsoc_ram_adr[10];
+reg [31:0] sram[0:2047];
+initial begin
+	$readmemh("sim_sram.init", sram);
 end
-assign build_soc_coursesimsoc_ram_dat_r = sram_sel_r ? sram_1_dat_r : sram_dat_r;
+reg [10:0] sram_adr0;
+always @(posedge sys_clk_1) begin
+	if (build_soc_coursesimsoc_ram_we[0])
+		sram[build_soc_coursesimsoc_ram_adr][7:0] <= build_soc_coursesimsoc_ram_dat_w[7:0];
+	if (build_soc_coursesimsoc_ram_we[1])
+		sram[build_soc_coursesimsoc_ram_adr][15:8] <= build_soc_coursesimsoc_ram_dat_w[15:8];
+	if (build_soc_coursesimsoc_ram_we[2])
+		sram[build_soc_coursesimsoc_ram_adr][23:16] <= build_soc_coursesimsoc_ram_dat_w[23:16];
+	if (build_soc_coursesimsoc_ram_we[3])
+		sram[build_soc_coursesimsoc_ram_adr][31:24] <= build_soc_coursesimsoc_ram_dat_w[31:24];
+	sram_adr0 <= build_soc_coursesimsoc_ram_adr;
+end
+assign build_soc_coursesimsoc_ram_dat_r = sram[sram_adr0];
 
 
 //------------------------------------------------------------------------------
@@ -10272,13 +10260,13 @@ assign build_soc_coursesimsoc_sdram_bankmachine3_rdport_dat_r = storage_5[build_
 //------------------------------------------------------------------------------
 // Port 0 | Read: Sync  | Write: Sync | Mode: Write-First | Write-Granularity: 22 
 reg [21:0] tag_mem[0:511];
-reg [21:0] tag_mem_dat_r;
+reg [8:0] tag_mem_adr0;
 always @(posedge sys_clk_1) begin
 	if (build_soc_coursesimsoc_tag_port_we)
 		tag_mem[build_soc_coursesimsoc_tag_port_adr] <= build_soc_coursesimsoc_tag_port_dat_w;
-	tag_mem_dat_r <= tag_mem[build_soc_coursesimsoc_tag_port_adr];
+	tag_mem_adr0 <= build_soc_coursesimsoc_tag_port_adr;
 end
-assign build_soc_coursesimsoc_tag_port_dat_r = tag_mem_dat_r;
+assign build_soc_coursesimsoc_tag_port_dat_r = tag_mem[tag_mem_adr0];
 
 
 //------------------------------------------------------------------------------
@@ -10473,135 +10461,227 @@ VexRiscv VexRiscv(
 );
 
 //------------------------------------------------------------------------------
-// Memory data_mem_quad0: 512-words x 32-bit
+// Memory data_mem_grain0: 512-words x 8-bit
 //------------------------------------------------------------------------------
 // Port 0 | Read: Sync  | Write: Sync | Mode: Write-First | Write-Granularity: 8 
-reg [31:0] data_mem_quad0[0:511];
-reg [31:0] data_mem_quad0_dat_r;
+reg [7:0] data_mem_grain0[0:511];
+reg [8:0] data_mem_grain0_adr0;
 always @(posedge sys_clk_1) begin
 	if (build_soc_coursesimsoc_data_port_we[0])
-		data_mem_quad0[build_soc_coursesimsoc_data_port_adr][14:7] <= build_soc_coursesimsoc_data_port_dat_w[7:0];
-	if (build_soc_coursesimsoc_data_port_we[1])
-		data_mem_quad0[build_soc_coursesimsoc_data_port_adr][22:15] <= build_soc_coursesimsoc_data_port_dat_w[15:8];
-	if (build_soc_coursesimsoc_data_port_we[2])
-		data_mem_quad0[build_soc_coursesimsoc_data_port_adr][30:23] <= build_soc_coursesimsoc_data_port_dat_w[23:16];
-	if (build_soc_coursesimsoc_data_port_we[3])
-		data_mem_quad0[build_soc_coursesimsoc_data_port_adr][38:31] <= build_soc_coursesimsoc_data_port_dat_w[31:24];
-	data_mem_quad0_dat_r <= data_mem_quad0[build_soc_coursesimsoc_data_port_adr];
+		data_mem_grain0[build_soc_coursesimsoc_data_port_adr] <= build_soc_coursesimsoc_data_port_dat_w[7:0];
+	data_mem_grain0_adr0 <= build_soc_coursesimsoc_data_port_adr;
 end
-assign build_soc_coursesimsoc_data_port_dat_r[7:0] = data_mem_quad0_dat_r[14:7];
-assign build_soc_coursesimsoc_data_port_dat_r[15:8] = data_mem_quad0_dat_r[22:15];
-assign build_soc_coursesimsoc_data_port_dat_r[23:16] = data_mem_quad0_dat_r[30:23];
-assign build_soc_coursesimsoc_data_port_dat_r[31:24] = data_mem_quad0_dat_r[38:31];
+assign build_soc_coursesimsoc_data_port_dat_r[7:0] = data_mem_grain0[data_mem_grain0_adr0];
 
-// Memory data_mem_quad1: 512-words x 32-bit
+
+//------------------------------------------------------------------------------
+// Memory data_mem_grain1: 512-words x 8-bit
 //------------------------------------------------------------------------------
 // Port 0 | Read: Sync  | Write: Sync | Mode: Write-First | Write-Granularity: 8 
-reg [31:0] data_mem_quad1[0:511];
-reg [31:0] data_mem_quad1_dat_r;
+reg [7:0] data_mem_grain1[0:511];
+reg [8:0] data_mem_grain1_adr0;
+always @(posedge sys_clk_1) begin
+	if (build_soc_coursesimsoc_data_port_we[1])
+		data_mem_grain1[build_soc_coursesimsoc_data_port_adr] <= build_soc_coursesimsoc_data_port_dat_w[15:8];
+	data_mem_grain1_adr0 <= build_soc_coursesimsoc_data_port_adr;
+end
+assign build_soc_coursesimsoc_data_port_dat_r[15:8] = data_mem_grain1[data_mem_grain1_adr0];
+
+
+//------------------------------------------------------------------------------
+// Memory data_mem_grain2: 512-words x 8-bit
+//------------------------------------------------------------------------------
+// Port 0 | Read: Sync  | Write: Sync | Mode: Write-First | Write-Granularity: 8 
+reg [7:0] data_mem_grain2[0:511];
+reg [8:0] data_mem_grain2_adr0;
+always @(posedge sys_clk_1) begin
+	if (build_soc_coursesimsoc_data_port_we[2])
+		data_mem_grain2[build_soc_coursesimsoc_data_port_adr] <= build_soc_coursesimsoc_data_port_dat_w[23:16];
+	data_mem_grain2_adr0 <= build_soc_coursesimsoc_data_port_adr;
+end
+assign build_soc_coursesimsoc_data_port_dat_r[23:16] = data_mem_grain2[data_mem_grain2_adr0];
+
+
+//------------------------------------------------------------------------------
+// Memory data_mem_grain3: 512-words x 8-bit
+//------------------------------------------------------------------------------
+// Port 0 | Read: Sync  | Write: Sync | Mode: Write-First | Write-Granularity: 8 
+reg [7:0] data_mem_grain3[0:511];
+reg [8:0] data_mem_grain3_adr0;
+always @(posedge sys_clk_1) begin
+	if (build_soc_coursesimsoc_data_port_we[3])
+		data_mem_grain3[build_soc_coursesimsoc_data_port_adr] <= build_soc_coursesimsoc_data_port_dat_w[31:24];
+	data_mem_grain3_adr0 <= build_soc_coursesimsoc_data_port_adr;
+end
+assign build_soc_coursesimsoc_data_port_dat_r[31:24] = data_mem_grain3[data_mem_grain3_adr0];
+
+
+//------------------------------------------------------------------------------
+// Memory data_mem_grain4: 512-words x 8-bit
+//------------------------------------------------------------------------------
+// Port 0 | Read: Sync  | Write: Sync | Mode: Write-First | Write-Granularity: 8 
+reg [7:0] data_mem_grain4[0:511];
+reg [8:0] data_mem_grain4_adr0;
 always @(posedge sys_clk_1) begin
 	if (build_soc_coursesimsoc_data_port_we[4])
-		data_mem_quad1[build_soc_coursesimsoc_data_port_adr][14:7] <= build_soc_coursesimsoc_data_port_dat_w[39:32];
-	if (build_soc_coursesimsoc_data_port_we[5])
-		data_mem_quad1[build_soc_coursesimsoc_data_port_adr][22:15] <= build_soc_coursesimsoc_data_port_dat_w[47:40];
-	if (build_soc_coursesimsoc_data_port_we[6])
-		data_mem_quad1[build_soc_coursesimsoc_data_port_adr][30:23] <= build_soc_coursesimsoc_data_port_dat_w[55:48];
-	if (build_soc_coursesimsoc_data_port_we[7])
-		data_mem_quad1[build_soc_coursesimsoc_data_port_adr][38:31] <= build_soc_coursesimsoc_data_port_dat_w[63:56];
-	data_mem_quad1_dat_r <= data_mem_quad1[build_soc_coursesimsoc_data_port_adr];
+		data_mem_grain4[build_soc_coursesimsoc_data_port_adr] <= build_soc_coursesimsoc_data_port_dat_w[39:32];
+	data_mem_grain4_adr0 <= build_soc_coursesimsoc_data_port_adr;
 end
-assign build_soc_coursesimsoc_data_port_dat_r[39:32] = data_mem_quad1_dat_r[14:7];
-assign build_soc_coursesimsoc_data_port_dat_r[47:40] = data_mem_quad1_dat_r[22:15];
-assign build_soc_coursesimsoc_data_port_dat_r[55:48] = data_mem_quad1_dat_r[30:23];
-assign build_soc_coursesimsoc_data_port_dat_r[63:56] = data_mem_quad1_dat_r[38:31];
+assign build_soc_coursesimsoc_data_port_dat_r[39:32] = data_mem_grain4[data_mem_grain4_adr0];
 
-// Memory data_mem_quad2: 512-words x 32-bit
+
+//------------------------------------------------------------------------------
+// Memory data_mem_grain5: 512-words x 8-bit
 //------------------------------------------------------------------------------
 // Port 0 | Read: Sync  | Write: Sync | Mode: Write-First | Write-Granularity: 8 
-reg [31:0] data_mem_quad2[0:511];
-reg [31:0] data_mem_quad2_dat_r;
+reg [7:0] data_mem_grain5[0:511];
+reg [8:0] data_mem_grain5_adr0;
+always @(posedge sys_clk_1) begin
+	if (build_soc_coursesimsoc_data_port_we[5])
+		data_mem_grain5[build_soc_coursesimsoc_data_port_adr] <= build_soc_coursesimsoc_data_port_dat_w[47:40];
+	data_mem_grain5_adr0 <= build_soc_coursesimsoc_data_port_adr;
+end
+assign build_soc_coursesimsoc_data_port_dat_r[47:40] = data_mem_grain5[data_mem_grain5_adr0];
+
+
+//------------------------------------------------------------------------------
+// Memory data_mem_grain6: 512-words x 8-bit
+//------------------------------------------------------------------------------
+// Port 0 | Read: Sync  | Write: Sync | Mode: Write-First | Write-Granularity: 8 
+reg [7:0] data_mem_grain6[0:511];
+reg [8:0] data_mem_grain6_adr0;
+always @(posedge sys_clk_1) begin
+	if (build_soc_coursesimsoc_data_port_we[6])
+		data_mem_grain6[build_soc_coursesimsoc_data_port_adr] <= build_soc_coursesimsoc_data_port_dat_w[55:48];
+	data_mem_grain6_adr0 <= build_soc_coursesimsoc_data_port_adr;
+end
+assign build_soc_coursesimsoc_data_port_dat_r[55:48] = data_mem_grain6[data_mem_grain6_adr0];
+
+
+//------------------------------------------------------------------------------
+// Memory data_mem_grain7: 512-words x 8-bit
+//------------------------------------------------------------------------------
+// Port 0 | Read: Sync  | Write: Sync | Mode: Write-First | Write-Granularity: 8 
+reg [7:0] data_mem_grain7[0:511];
+reg [8:0] data_mem_grain7_adr0;
+always @(posedge sys_clk_1) begin
+	if (build_soc_coursesimsoc_data_port_we[7])
+		data_mem_grain7[build_soc_coursesimsoc_data_port_adr] <= build_soc_coursesimsoc_data_port_dat_w[63:56];
+	data_mem_grain7_adr0 <= build_soc_coursesimsoc_data_port_adr;
+end
+assign build_soc_coursesimsoc_data_port_dat_r[63:56] = data_mem_grain7[data_mem_grain7_adr0];
+
+
+//------------------------------------------------------------------------------
+// Memory data_mem_grain8: 512-words x 8-bit
+//------------------------------------------------------------------------------
+// Port 0 | Read: Sync  | Write: Sync | Mode: Write-First | Write-Granularity: 8 
+reg [7:0] data_mem_grain8[0:511];
+reg [8:0] data_mem_grain8_adr0;
 always @(posedge sys_clk_1) begin
 	if (build_soc_coursesimsoc_data_port_we[8])
-		data_mem_quad2[build_soc_coursesimsoc_data_port_adr][14:7] <= build_soc_coursesimsoc_data_port_dat_w[71:64];
-	if (build_soc_coursesimsoc_data_port_we[9])
-		data_mem_quad2[build_soc_coursesimsoc_data_port_adr][22:15] <= build_soc_coursesimsoc_data_port_dat_w[79:72];
-	if (build_soc_coursesimsoc_data_port_we[10])
-		data_mem_quad2[build_soc_coursesimsoc_data_port_adr][30:23] <= build_soc_coursesimsoc_data_port_dat_w[87:80];
-	if (build_soc_coursesimsoc_data_port_we[11])
-		data_mem_quad2[build_soc_coursesimsoc_data_port_adr][38:31] <= build_soc_coursesimsoc_data_port_dat_w[95:88];
-	data_mem_quad2_dat_r <= data_mem_quad2[build_soc_coursesimsoc_data_port_adr];
+		data_mem_grain8[build_soc_coursesimsoc_data_port_adr] <= build_soc_coursesimsoc_data_port_dat_w[71:64];
+	data_mem_grain8_adr0 <= build_soc_coursesimsoc_data_port_adr;
 end
-assign build_soc_coursesimsoc_data_port_dat_r[71:64] = data_mem_quad2_dat_r[14:7];
-assign build_soc_coursesimsoc_data_port_dat_r[79:72] = data_mem_quad2_dat_r[22:15];
-assign build_soc_coursesimsoc_data_port_dat_r[87:80] = data_mem_quad2_dat_r[30:23];
-assign build_soc_coursesimsoc_data_port_dat_r[95:88] = data_mem_quad2_dat_r[38:31];
+assign build_soc_coursesimsoc_data_port_dat_r[71:64] = data_mem_grain8[data_mem_grain8_adr0];
 
-// Memory data_mem_quad3: 512-words x 32-bit
+
+//------------------------------------------------------------------------------
+// Memory data_mem_grain9: 512-words x 8-bit
 //------------------------------------------------------------------------------
 // Port 0 | Read: Sync  | Write: Sync | Mode: Write-First | Write-Granularity: 8 
-reg [31:0] data_mem_quad3[0:511];
-reg [31:0] data_mem_quad3_dat_r;
+reg [7:0] data_mem_grain9[0:511];
+reg [8:0] data_mem_grain9_adr0;
+always @(posedge sys_clk_1) begin
+	if (build_soc_coursesimsoc_data_port_we[9])
+		data_mem_grain9[build_soc_coursesimsoc_data_port_adr] <= build_soc_coursesimsoc_data_port_dat_w[79:72];
+	data_mem_grain9_adr0 <= build_soc_coursesimsoc_data_port_adr;
+end
+assign build_soc_coursesimsoc_data_port_dat_r[79:72] = data_mem_grain9[data_mem_grain9_adr0];
+
+
+//------------------------------------------------------------------------------
+// Memory data_mem_grain10: 512-words x 8-bit
+//------------------------------------------------------------------------------
+// Port 0 | Read: Sync  | Write: Sync | Mode: Write-First | Write-Granularity: 8 
+reg [7:0] data_mem_grain10[0:511];
+reg [8:0] data_mem_grain10_adr0;
+always @(posedge sys_clk_1) begin
+	if (build_soc_coursesimsoc_data_port_we[10])
+		data_mem_grain10[build_soc_coursesimsoc_data_port_adr] <= build_soc_coursesimsoc_data_port_dat_w[87:80];
+	data_mem_grain10_adr0 <= build_soc_coursesimsoc_data_port_adr;
+end
+assign build_soc_coursesimsoc_data_port_dat_r[87:80] = data_mem_grain10[data_mem_grain10_adr0];
+
+
+//------------------------------------------------------------------------------
+// Memory data_mem_grain11: 512-words x 8-bit
+//------------------------------------------------------------------------------
+// Port 0 | Read: Sync  | Write: Sync | Mode: Write-First | Write-Granularity: 8 
+reg [7:0] data_mem_grain11[0:511];
+reg [8:0] data_mem_grain11_adr0;
+always @(posedge sys_clk_1) begin
+	if (build_soc_coursesimsoc_data_port_we[11])
+		data_mem_grain11[build_soc_coursesimsoc_data_port_adr] <= build_soc_coursesimsoc_data_port_dat_w[95:88];
+	data_mem_grain11_adr0 <= build_soc_coursesimsoc_data_port_adr;
+end
+assign build_soc_coursesimsoc_data_port_dat_r[95:88] = data_mem_grain11[data_mem_grain11_adr0];
+
+
+//------------------------------------------------------------------------------
+// Memory data_mem_grain12: 512-words x 8-bit
+//------------------------------------------------------------------------------
+// Port 0 | Read: Sync  | Write: Sync | Mode: Write-First | Write-Granularity: 8 
+reg [7:0] data_mem_grain12[0:511];
+reg [8:0] data_mem_grain12_adr0;
 always @(posedge sys_clk_1) begin
 	if (build_soc_coursesimsoc_data_port_we[12])
-		data_mem_quad3[build_soc_coursesimsoc_data_port_adr][14:7] <= build_soc_coursesimsoc_data_port_dat_w[103:96];
-	if (build_soc_coursesimsoc_data_port_we[13])
-		data_mem_quad3[build_soc_coursesimsoc_data_port_adr][22:15] <= build_soc_coursesimsoc_data_port_dat_w[111:104];
-	if (build_soc_coursesimsoc_data_port_we[14])
-		data_mem_quad3[build_soc_coursesimsoc_data_port_adr][30:23] <= build_soc_coursesimsoc_data_port_dat_w[119:112];
-	if (build_soc_coursesimsoc_data_port_we[15])
-		data_mem_quad3[build_soc_coursesimsoc_data_port_adr][38:31] <= build_soc_coursesimsoc_data_port_dat_w[127:120];
-	data_mem_quad3_dat_r <= data_mem_quad3[build_soc_coursesimsoc_data_port_adr];
+		data_mem_grain12[build_soc_coursesimsoc_data_port_adr] <= build_soc_coursesimsoc_data_port_dat_w[103:96];
+	data_mem_grain12_adr0 <= build_soc_coursesimsoc_data_port_adr;
 end
-assign build_soc_coursesimsoc_data_port_dat_r[103:96] = data_mem_quad3_dat_r[14:7];
-assign build_soc_coursesimsoc_data_port_dat_r[111:104] = data_mem_quad3_dat_r[22:15];
-assign build_soc_coursesimsoc_data_port_dat_r[119:112] = data_mem_quad3_dat_r[30:23];
-assign build_soc_coursesimsoc_data_port_dat_r[127:120] = data_mem_quad3_dat_r[38:31];
-
+assign build_soc_coursesimsoc_data_port_dat_r[103:96] = data_mem_grain12[data_mem_grain12_adr0];
 
 
 //------------------------------------------------------------------------------
+// Memory data_mem_grain13: 512-words x 8-bit
+//------------------------------------------------------------------------------
+// Port 0 | Read: Sync  | Write: Sync | Mode: Write-First | Write-Granularity: 8 
+reg [7:0] data_mem_grain13[0:511];
+reg [8:0] data_mem_grain13_adr0;
+always @(posedge sys_clk_1) begin
+	if (build_soc_coursesimsoc_data_port_we[13])
+		data_mem_grain13[build_soc_coursesimsoc_data_port_adr] <= build_soc_coursesimsoc_data_port_dat_w[111:104];
+	data_mem_grain13_adr0 <= build_soc_coursesimsoc_data_port_adr;
+end
+assign build_soc_coursesimsoc_data_port_dat_r[111:104] = data_mem_grain13[data_mem_grain13_adr0];
 
 
 //------------------------------------------------------------------------------
+// Memory data_mem_grain14: 512-words x 8-bit
+//------------------------------------------------------------------------------
+// Port 0 | Read: Sync  | Write: Sync | Mode: Write-First | Write-Granularity: 8 
+reg [7:0] data_mem_grain14[0:511];
+reg [8:0] data_mem_grain14_adr0;
+always @(posedge sys_clk_1) begin
+	if (build_soc_coursesimsoc_data_port_we[14])
+		data_mem_grain14[build_soc_coursesimsoc_data_port_adr] <= build_soc_coursesimsoc_data_port_dat_w[119:112];
+	data_mem_grain14_adr0 <= build_soc_coursesimsoc_data_port_adr;
+end
+assign build_soc_coursesimsoc_data_port_dat_r[119:112] = data_mem_grain14[data_mem_grain14_adr0];
 
 
 //------------------------------------------------------------------------------
-
-
+// Memory data_mem_grain15: 512-words x 8-bit
 //------------------------------------------------------------------------------
-
-
-//------------------------------------------------------------------------------
-
-
-//------------------------------------------------------------------------------
-
-
-//------------------------------------------------------------------------------
-
-
-//------------------------------------------------------------------------------
-
-
-//------------------------------------------------------------------------------
-
-
-//------------------------------------------------------------------------------
-
-
-//------------------------------------------------------------------------------
-
-
-//------------------------------------------------------------------------------
-
-
-//------------------------------------------------------------------------------
-
-
-//------------------------------------------------------------------------------
-
-
-//------------------------------------------------------------------------------
+// Port 0 | Read: Sync  | Write: Sync | Mode: Write-First | Write-Granularity: 8 
+reg [7:0] data_mem_grain15[0:511];
+reg [8:0] data_mem_grain15_adr0;
+always @(posedge sys_clk_1) begin
+	if (build_soc_coursesimsoc_data_port_we[15])
+		data_mem_grain15[build_soc_coursesimsoc_data_port_adr] <= build_soc_coursesimsoc_data_port_dat_w[127:120];
+	data_mem_grain15_adr0 <= build_soc_coursesimsoc_data_port_adr;
+end
+assign build_soc_coursesimsoc_data_port_dat_r[127:120] = data_mem_grain15[data_mem_grain15_adr0];
 
 
 endmodule

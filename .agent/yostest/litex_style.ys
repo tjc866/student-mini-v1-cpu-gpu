@@ -1,0 +1,8 @@
+read_verilog /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/.agent/yostest/litex_style.v
+hierarchy -top t
+proc
+opt
+memory_dff
+opt
+memory_collect
+write_rtlil /tmp/t_litex.il

@@ -1,0 +1,992 @@
+
+
+  attribute \hdlname "VexRiscv CsrPlugin_mcycle"
+  attribute \init 64'0000000000000000000000000000000000000000000000000000000000000000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/build/vexriscv-profiles/VexRiscv_Full_4k.v:991.23-991.39"
+  wire width 64 \VexRiscv.CsrPlugin_mcycle
+
+  attribute \hdlname "VexRiscv CsrPlugin_minstret"
+  attribute \init 64'0000000000000000000000000000000000000000000000000000000000000000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/build/vexriscv-profiles/VexRiscv_Full_4k.v:992.23-992.41"
+  wire width 64 \VexRiscv.CsrPlugin_minstret
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:242.15-242.45"
+  wire \build_soc_coursesimsoc_aborted
+
+  attribute \init 2'00
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:249.15-249.50"
+  wire width 2 \build_soc_coursesimsoc_adr_offset_r
+
+  attribute \init 0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:341.15-341.48"
+  wire width 32 \build_soc_coursesimsoc_bus_errors
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:348.15-348.62"
+  wire \build_soc_coursesimsoc_coursesimsoc_ram_bus_ack
+
+  attribute \init 1'1
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:406.15-406.45"
+  wire \build_soc_coursesimsoc_int_rst
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:444.15-444.57"
+  wire \build_soc_coursesimsoc_ram_bus_ram_bus_ack
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:463.15-463.46"
+  wire \build_soc_coursesimsoc_reset_re
+
+  attribute \init 2'00
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:464.15-464.51"
+  wire width 2 \build_soc_coursesimsoc_reset_storage
+
+  attribute \init 305419896
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:466.15-466.53"
+  wire width 32 \build_soc_coursesimsoc_scratch_storage
+
+  attribute \init 13'0000000000000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:468.15-468.59"
+  wire width 13 \build_soc_coursesimsoc_sdram_address_storage
+
+  attribute \init 2'00
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:470.15-470.60"
+  wire width 2 \build_soc_coursesimsoc_sdram_baddress_storage
+
+  attribute \init 3'000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:482.15-482.64"
+  wire width 3 \build_soc_coursesimsoc_sdram_bankmachine0_consume
+
+  attribute \init 4'0000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:492.15-492.62"
+  wire width 4 \build_soc_coursesimsoc_sdram_bankmachine0_level
+
+  attribute \init 22'0000000000000xxxxxxxxx
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:501.15-501.87"
+  attribute \unused_bits "0 1 2 3 4 5 6 7 8"
+  wire width 22 \build_soc_coursesimsoc_sdram_bankmachine0_pipe_valid_source_payload_addr
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:502.15-502.85"
+  wire \build_soc_coursesimsoc_sdram_bankmachine0_pipe_valid_source_payload_we
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:504.15-504.80"
+  wire \build_soc_coursesimsoc_sdram_bankmachine0_pipe_valid_source_valid
+
+  attribute \init 3'000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:505.15-505.64"
+  wire width 3 \build_soc_coursesimsoc_sdram_bankmachine0_produce
+
+  attribute \init 13'0000000000000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:518.15-518.60"
+  wire width 13 \build_soc_coursesimsoc_sdram_bankmachine0_row
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:523.15-523.67"
+  wire \build_soc_coursesimsoc_sdram_bankmachine0_row_opened
+
+  attribute \init 3'000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:554.15-554.70"
+  wire width 3 \build_soc_coursesimsoc_sdram_bankmachine0_trascon_count
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:555.15-555.70"
+  wire \build_soc_coursesimsoc_sdram_bankmachine0_trascon_ready
+
+  attribute \init 3'000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:557.15-557.69"
+  wire width 3 \build_soc_coursesimsoc_sdram_bankmachine0_trccon_count
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:558.15-558.69"
+  wire \build_soc_coursesimsoc_sdram_bankmachine0_trccon_ready
+
+  attribute \init 3'000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:560.15-560.70"
+  wire width 3 \build_soc_coursesimsoc_sdram_bankmachine0_twtpcon_count
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:561.15-561.70"
+  wire \build_soc_coursesimsoc_sdram_bankmachine0_twtpcon_ready
+
+  attribute \init 3'000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:578.15-578.64"
+  wire width 3 \build_soc_coursesimsoc_sdram_bankmachine1_consume
+
+  attribute \init 4'0000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:588.15-588.62"
+  wire width 4 \build_soc_coursesimsoc_sdram_bankmachine1_level
+
+  attribute \init 22'0000000000000xxxxxxxxx
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:597.15-597.87"
+  attribute \unused_bits "0 1 2 3 4 5 6 7 8"
+  wire width 22 \build_soc_coursesimsoc_sdram_bankmachine1_pipe_valid_source_payload_addr
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:598.15-598.85"
+  wire \build_soc_coursesimsoc_sdram_bankmachine1_pipe_valid_source_payload_we
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:600.15-600.80"
+  wire \build_soc_coursesimsoc_sdram_bankmachine1_pipe_valid_source_valid
+
+  attribute \init 3'000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:601.15-601.64"
+  wire width 3 \build_soc_coursesimsoc_sdram_bankmachine1_produce
+
+  attribute \init 13'0000000000000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:614.15-614.60"
+  wire width 13 \build_soc_coursesimsoc_sdram_bankmachine1_row
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:619.15-619.67"
+  wire \build_soc_coursesimsoc_sdram_bankmachine1_row_opened
+
+  attribute \init 3'000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:650.15-650.70"
+  wire width 3 \build_soc_coursesimsoc_sdram_bankmachine1_trascon_count
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:651.15-651.70"
+  wire \build_soc_coursesimsoc_sdram_bankmachine1_trascon_ready
+
+  attribute \init 3'000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:653.15-653.69"
+  wire width 3 \build_soc_coursesimsoc_sdram_bankmachine1_trccon_count
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:654.15-654.69"
+  wire \build_soc_coursesimsoc_sdram_bankmachine1_trccon_ready
+
+  attribute \init 3'000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:656.15-656.70"
+  wire width 3 \build_soc_coursesimsoc_sdram_bankmachine1_twtpcon_count
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:657.15-657.70"
+  wire \build_soc_coursesimsoc_sdram_bankmachine1_twtpcon_ready
+
+  attribute \init 3'000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:674.15-674.64"
+  wire width 3 \build_soc_coursesimsoc_sdram_bankmachine2_consume
+
+  attribute \init 4'0000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:684.15-684.62"
+  wire width 4 \build_soc_coursesimsoc_sdram_bankmachine2_level
+
+  attribute \init 22'0000000000000xxxxxxxxx
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:693.15-693.87"
+  attribute \unused_bits "0 1 2 3 4 5 6 7 8"
+  wire width 22 \build_soc_coursesimsoc_sdram_bankmachine2_pipe_valid_source_payload_addr
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:694.15-694.85"
+  wire \build_soc_coursesimsoc_sdram_bankmachine2_pipe_valid_source_payload_we
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:696.15-696.80"
+  wire \build_soc_coursesimsoc_sdram_bankmachine2_pipe_valid_source_valid
+
+  attribute \init 3'000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:697.15-697.64"
+  wire width 3 \build_soc_coursesimsoc_sdram_bankmachine2_produce
+
+  attribute \init 13'0000000000000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:710.15-710.60"
+  wire width 13 \build_soc_coursesimsoc_sdram_bankmachine2_row
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:715.15-715.67"
+  wire \build_soc_coursesimsoc_sdram_bankmachine2_row_opened
+
+  attribute \init 3'000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:746.15-746.70"
+  wire width 3 \build_soc_coursesimsoc_sdram_bankmachine2_trascon_count
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:747.15-747.70"
+  wire \build_soc_coursesimsoc_sdram_bankmachine2_trascon_ready
+
+  attribute \init 3'000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:749.15-749.69"
+  wire width 3 \build_soc_coursesimsoc_sdram_bankmachine2_trccon_count
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:750.15-750.69"
+  wire \build_soc_coursesimsoc_sdram_bankmachine2_trccon_ready
+
+  attribute \init 3'000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:752.15-752.70"
+  wire width 3 \build_soc_coursesimsoc_sdram_bankmachine2_twtpcon_count
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:753.15-753.70"
+  wire \build_soc_coursesimsoc_sdram_bankmachine2_twtpcon_ready
+
+  attribute \init 3'000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:770.15-770.64"
+  wire width 3 \build_soc_coursesimsoc_sdram_bankmachine3_consume
+
+  attribute \init 4'0000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:780.15-780.62"
+  wire width 4 \build_soc_coursesimsoc_sdram_bankmachine3_level
+
+  attribute \init 22'0000000000000xxxxxxxxx
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:789.15-789.87"
+  attribute \unused_bits "0 1 2 3 4 5 6 7 8"
+  wire width 22 \build_soc_coursesimsoc_sdram_bankmachine3_pipe_valid_source_payload_addr
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:790.15-790.85"
+  wire \build_soc_coursesimsoc_sdram_bankmachine3_pipe_valid_source_payload_we
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:792.15-792.80"
+  wire \build_soc_coursesimsoc_sdram_bankmachine3_pipe_valid_source_valid
+
+  attribute \init 3'000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:793.15-793.64"
+  wire width 3 \build_soc_coursesimsoc_sdram_bankmachine3_produce
+
+  attribute \init 13'0000000000000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:806.15-806.60"
+  wire width 13 \build_soc_coursesimsoc_sdram_bankmachine3_row
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:811.15-811.67"
+  wire \build_soc_coursesimsoc_sdram_bankmachine3_row_opened
+
+  attribute \init 3'000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:842.15-842.70"
+  wire width 3 \build_soc_coursesimsoc_sdram_bankmachine3_trascon_count
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:843.15-843.70"
+  wire \build_soc_coursesimsoc_sdram_bankmachine3_trascon_ready
+
+  attribute \init 3'000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:845.15-845.69"
+  wire width 3 \build_soc_coursesimsoc_sdram_bankmachine3_trccon_count
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:846.15-846.69"
+  wire \build_soc_coursesimsoc_sdram_bankmachine3_trccon_ready
+
+  attribute \init 3'000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:848.15-848.70"
+  wire width 3 \build_soc_coursesimsoc_sdram_bankmachine3_twtpcon_count
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:849.15-849.70"
+  wire \build_soc_coursesimsoc_sdram_bankmachine3_twtpcon_ready
+
+  attribute \init 2'00
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:885.15-885.60"
+  wire width 2 \build_soc_coursesimsoc_sdram_choose_req_grant
+
+  attribute \init 8'00000000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:908.15-908.59"
+  wire width 8 \build_soc_coursesimsoc_sdram_command_storage
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1021.15-1021.59"
+  wire \build_soc_coursesimsoc_sdram_postponer_count
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1023.15-1023.59"
+  wire \build_soc_coursesimsoc_sdram_postponer_req_o
+
+  attribute \init 128'00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1026.15-1026.57"
+  wire width 128 \build_soc_coursesimsoc_sdram_rddata_status
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1032.15-1032.59"
+  wire \build_soc_coursesimsoc_sdram_sequencer_count
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1034.15-1034.59"
+  wire \build_soc_coursesimsoc_sdram_sequencer_done1
+
+  attribute \init 4'0000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1037.15-1037.61"
+  wire width 4 \build_soc_coursesimsoc_sdram_sequencer_trigger
+
+  attribute \init 4'0001
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1057.15-1057.51"
+  wire width 4 \build_soc_coursesimsoc_sdram_storage
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1058.15-1058.57"
+  wire \build_soc_coursesimsoc_sdram_tccdcon_count
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1059.15-1059.57"
+  wire \build_soc_coursesimsoc_sdram_tccdcon_ready
+
+  attribute \init 5'00000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1063.15-1063.49"
+  wire width 5 \build_soc_coursesimsoc_sdram_time0
+
+  attribute \init 4'0000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1064.15-1064.49"
+  wire width 4 \build_soc_coursesimsoc_sdram_time1
+
+  attribute \init 10'1100001101
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1066.15-1066.56"
+  wire width 10 \build_soc_coursesimsoc_sdram_timer_count1
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1070.15-1070.57"
+  wire \build_soc_coursesimsoc_sdram_trrdcon_count
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1071.15-1071.57"
+  wire \build_soc_coursesimsoc_sdram_trrdcon_ready
+
+  attribute \init 3'000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1073.15-1073.57"
+  wire width 3 \build_soc_coursesimsoc_sdram_twtrcon_count
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1074.15-1074.57"
+  wire \build_soc_coursesimsoc_sdram_twtrcon_ready
+
+  attribute \init 128'00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1078.15-1078.58"
+  wire width 128 \build_soc_coursesimsoc_sdram_wrdata_storage
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1100.15-1100.54"
+  wire \build_soc_coursesimsoc_timer_en_storage
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1102.15-1102.58"
+  wire \build_soc_coursesimsoc_timer_enable_storage
+
+  attribute \init 0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1105.15-1105.56"
+  wire width 32 \build_soc_coursesimsoc_timer_load_storage
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1106.15-1106.53"
+  wire \build_soc_coursesimsoc_timer_pending_r
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1107.15-1107.54"
+  wire \build_soc_coursesimsoc_timer_pending_re
+
+  attribute \init 0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1111.15-1111.58"
+  wire width 32 \build_soc_coursesimsoc_timer_reload_storage
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1115.15-1115.59"
+  wire \build_soc_coursesimsoc_timer_update_value_re
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1116.15-1116.64"
+  wire \build_soc_coursesimsoc_timer_update_value_storage
+
+  attribute \init 0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1117.15-1117.49"
+  wire width 32 \build_soc_coursesimsoc_timer_value
+
+  attribute \init 0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1119.15-1119.56"
+  wire width 32 \build_soc_coursesimsoc_timer_value_status
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1125.15-1125.56"
+  wire \build_soc_coursesimsoc_timer_zero_pending
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1128.15-1128.58"
+  wire \build_soc_coursesimsoc_timer_zero_trigger_d
+
+  attribute \init 2'00
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1130.15-1130.57"
+  wire width 2 \build_soc_coursesimsoc_uart_enable_storage
+
+  attribute \init 2'00
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1132.15-1132.52"
+  wire width 2 \build_soc_coursesimsoc_uart_pending_r
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1133.15-1133.53"
+  wire \build_soc_coursesimsoc_uart_pending_re
+
+  attribute \init 4'0000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1140.15-1140.58"
+  wire width 4 \build_soc_coursesimsoc_uart_rx_fifo_consume
+
+  attribute \init 5'00000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1148.15-1148.57"
+  wire width 5 \build_soc_coursesimsoc_uart_rx_fifo_level0
+
+  attribute \init 4'0000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1150.15-1150.58"
+  wire width 4 \build_soc_coursesimsoc_uart_rx_fifo_produce
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1155.15-1155.59"
+  wire \build_soc_coursesimsoc_uart_rx_fifo_readable
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1177.15-1177.53"
+  wire \build_soc_coursesimsoc_uart_rx_pending
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1180.15-1180.55"
+  wire \build_soc_coursesimsoc_uart_rx_trigger_d
+
+  attribute \init 4'0000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1198.15-1198.58"
+  wire width 4 \build_soc_coursesimsoc_uart_tx_fifo_consume
+
+  attribute \init 5'00000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1206.15-1206.57"
+  wire width 5 \build_soc_coursesimsoc_uart_tx_fifo_level0
+
+  attribute \init 4'0000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1208.15-1208.58"
+  wire width 4 \build_soc_coursesimsoc_uart_tx_fifo_produce
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1213.15-1213.59"
+  wire \build_soc_coursesimsoc_uart_tx_fifo_readable
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1235.15-1235.53"
+  wire \build_soc_coursesimsoc_uart_tx_pending
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1238.15-1238.55"
+  wire \build_soc_coursesimsoc_uart_tx_trigger_d
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1274.15-1274.46"
+  wire \build_soc_cpu_traffic_capture_q
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1276.15-1276.52"
+  wire \build_soc_cpu_traffic_capture_storage
+
+  attribute \init 64'0000000000000000000000000000000000000000000000000000000000000000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1280.15-1280.47"
+  wire width 64 \build_soc_cpu_traffic_dbus_count
+
+  attribute \init 64'0000000000000000000000000000000000000000000000000000000000000000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1282.15-1282.50"
+  wire width 64 \build_soc_cpu_traffic_dbus_snapshot
+
+  attribute \init 64'000000000000000000000000000000000000000000000000000000000000xxxx
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1286.15-1286.46"
+  wire width 64 \build_soc_cpu_traffic_dma_count
+
+  attribute \init 64'000000000000000000000000000000000000000000000000000000000000xxxx
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1288.15-1288.49"
+  wire width 64 \build_soc_cpu_traffic_dma_snapshot
+
+  attribute \init 64'00000000000000000000000000000000000000000000000000000000000000xx
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1292.15-1292.47"
+  wire width 64 \build_soc_cpu_traffic_ibus_count
+
+  attribute \init 64'00000000000000000000000000000000000000000000000000000000000000xx
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1293.15-1293.50"
+  wire width 64 \build_soc_cpu_traffic_ibus_snapshot
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1295.15-1295.50"
+  wire \build_soc_cpu_traffic_reset_storage
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1308.15-1308.39"
+  wire \build_soc_enable_storage
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1345.15-1345.53"
+  wire \build_soc_uncached_dram_bridge_aborted
+
+  attribute \init 26'000000000000000000000000xx
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1350.15-1350.75"
+  attribute \unused_bits "0 1"
+  wire width 26 \build_soc_uncached_port_litedramnativeportconverter_cmd_addr
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1365.15-1365.75"
+  wire \build_soc_uncached_port_litedramnativeportconverter_cmd_last
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1368.15-1368.73"
+  wire \build_soc_uncached_port_litedramnativeportconverter_cmd_we
+
+  attribute \init 4'0001
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1372.15-1372.78"
+  wire width 4 \build_soc_uncached_port_litedramnativeportconverter_rdata_chunk
+
+  attribute \init 2'00
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1376.15-1376.96"
+  wire width 2 \build_soc_uncached_port_litedramnativeportconverter_rdata_converter_converter_mux
+
+  attribute \init 2'00
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1403.15-1403.85"
+  wire width 2 \build_soc_uncached_port_litedramnativeportconverter_rdata_fifo_consume
+
+  attribute \init 2'00
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1411.15-1411.83"
+  wire width 2 \build_soc_uncached_port_litedramnativeportconverter_rdata_fifo_level
+
+  attribute \init 2'00
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1412.15-1412.85"
+  wire width 2 \build_soc_uncached_port_litedramnativeportconverter_rdata_fifo_produce
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1437.15-1437.76"
+  wire \build_soc_uncached_port_litedramnativeportconverter_read_lock
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1438.15-1438.80"
+  wire \build_soc_uncached_port_litedramnativeportconverter_read_unlocked
+
+  attribute \init 4'0000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1440.15-1440.70"
+  wire width 4 \build_soc_uncached_port_litedramnativeportconverter_sel
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1454.15-1454.103"
+  wire \build_soc_uncached_port_litedramnativeportconverter_wdata_buffer_pipe_valid_source_valid
+
+  attribute \init 4'0001
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1467.15-1467.78"
+  wire width 4 \build_soc_uncached_port_litedramnativeportconverter_wdata_chunk
+
+  attribute \init 2'00
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1469.15-1469.98"
+  wire width 2 \build_soc_uncached_port_litedramnativeportconverter_wdata_converter_converter_demux
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1482.15-1482.103"
+  wire \build_soc_uncached_port_litedramnativeportconverter_wdata_converter_converter_strobe_all
+
+  attribute \init 2'00
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1510.15-1510.83"
+  wire width 2 \build_soc_uncached_port_litedramnativeportconverter_wdata_fifo_level
+
+  attribute \init 64'0000000000000000000000000000000000000000000000000000000000000000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1580.15-1580.38"
+  wire width 64 \build_soc_uptime_cycles
+
+  attribute \init 64'0000000000000000000000000000000000000000000000000000000000000000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1582.15-1582.45"
+  wire width 64 \build_soc_uptime_cycles_status
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1584.15-1584.40"
+  wire \build_soc_uptime_latch_re
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1585.15-1585.45"
+  wire \build_soc_uptime_latch_storage
+
+  attribute \init 20'11110100001001000000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1601.15-1601.28"
+  wire width 20 \builder_count
+
+  attribute \init 32'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1787.15-1787.62"
+  wire width 32 \builder_csr_bankarray_interface0_bank_bus_dat_r
+
+  attribute \init 0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1792.15-1792.62"
+  wire width 32 \builder_csr_bankarray_interface1_bank_bus_dat_r
+
+  attribute \init 0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1797.15-1797.62"
+  wire width 32 \builder_csr_bankarray_interface2_bank_bus_dat_r
+
+  attribute \init 0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1802.15-1802.62"
+  wire width 32 \builder_csr_bankarray_interface3_bank_bus_dat_r
+
+  attribute \init 0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1807.15-1807.62"
+  wire width 32 \builder_csr_bankarray_interface4_bank_bus_dat_r
+
+  attribute \init 32'xxxxxxxxxxxxxxxxxxxxxxxx00000000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1812.15-1812.62"
+  wire width 32 \builder_csr_bankarray_interface5_bank_bus_dat_r
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1817.15-1817.42"
+  wire \builder_csr_bankarray_sel_r
+
+  attribute \init 2'00
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1831.15-1831.41"
+  wire width 2 \builder_fullmemorywe_state
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1832.15-1832.28"
+  wire \builder_grant
+
+  attribute \init 14'00000000000000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1844.15-1844.37"
+  wire width 14 \builder_interface1_adr
+
+  attribute \init 0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1848.15-1848.39"
+  wire width 32 \builder_interface1_dat_w
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1854.15-1854.36"
+  wire \builder_interface1_we
+
+  attribute \init 3'000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1858.15-1858.54"
+  wire width 3 \builder_litedramcore_bankmachine0_state
+
+  attribute \init 3'000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1860.15-1860.54"
+  wire width 3 \builder_litedramcore_bankmachine1_state
+
+  attribute \init 3'000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1862.15-1862.54"
+  wire width 3 \builder_litedramcore_bankmachine2_state
+
+  attribute \init 3'000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1864.15-1864.54"
+  wire width 3 \builder_litedramcore_bankmachine3_state
+
+  attribute \init 3'000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1878.15-1878.53"
+  wire width 3 \builder_litedramcore_multiplexer_state
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1879.15-1879.59"
+  wire \builder_litedramcore_new_master_rdata_valid0
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1880.15-1880.59"
+  wire \builder_litedramcore_new_master_rdata_valid1
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1881.15-1881.60"
+  wire \builder_litedramcore_new_master_rdata_valid10
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1882.15-1882.60"
+  wire \builder_litedramcore_new_master_rdata_valid11
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1883.15-1883.60"
+  wire \builder_litedramcore_new_master_rdata_valid12
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1884.15-1884.60"
+  wire \builder_litedramcore_new_master_rdata_valid13
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1885.15-1885.60"
+  wire \builder_litedramcore_new_master_rdata_valid14
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1886.15-1886.59"
+  wire \builder_litedramcore_new_master_rdata_valid2
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1887.15-1887.59"
+  wire \builder_litedramcore_new_master_rdata_valid3
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1888.15-1888.59"
+  wire \builder_litedramcore_new_master_rdata_valid4
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1889.15-1889.59"
+  wire \builder_litedramcore_new_master_rdata_valid5
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1890.15-1890.59"
+  wire \builder_litedramcore_new_master_rdata_valid6
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1891.15-1891.59"
+  wire \builder_litedramcore_new_master_rdata_valid7
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1892.15-1892.59"
+  wire \builder_litedramcore_new_master_rdata_valid8
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1893.15-1893.59"
+  wire \builder_litedramcore_new_master_rdata_valid9
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1894.15-1894.59"
+  wire \builder_litedramcore_new_master_wdata_ready0
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1895.15-1895.59"
+  wire \builder_litedramcore_new_master_wdata_ready1
+
+  attribute \init 1'0
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1896.15-1896.59"
+  wire \builder_litedramcore_new_master_wdata_ready2
+
+  attribute \init 2'00
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1899.15-1899.51"
+  wire width 2 \builder_litedramcore_refresher_state
+
+  attribute \init 2'00
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1901.15-1901.53"
+  wire width 2 \builder_litedramcore_roundrobin0_grant
+
+  attribute \init 2'00
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1904.15-1904.53"
+  wire width 2 \builder_litedramcore_roundrobin1_grant
+
+  attribute \init 2'00
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1907.15-1907.53"
+  wire width 2 \builder_litedramcore_roundrobin2_grant
+
+  attribute \init 2'00
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1910.15-1910.53"
+  wire width 2 \builder_litedramcore_roundrobin3_grant
+
+  attribute \init 2'00
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1912.15-1912.41"
+  wire width 2 \builder_litedramcore_state
+
+  attribute \init 2'00
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1914.15-1914.53"
+  wire width 2 \builder_litedramwishbone2native0_state
+
+  attribute \init 2'00
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1916.15-1916.53"
+  wire width 2 \builder_litedramwishbone2native1_state
+
+  attribute \init 6'000000
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1969.15-1969.34"
+  wire width 6 \builder_slave_sel_r
+
+  attribute \init 2'00
+  attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1986.15-1986.41"
+  wire width 2 \builder_wishbone2csr_state
+
+  connect $techmap$add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:8434$3268.$auto$alumacc.cc:495:replace_alu$153511.X [63:1] \build_soc_uptime_cycles [63:1]
+  connect \build_soc_coursesimsoc_bus_errors_status \build_soc_coursesimsoc_bus_errors
+  connect \build_soc_coursesimsoc_cpu_rst \build_soc_coursesimsoc_reset_storage [1]
+  connect \build_soc_coursesimsoc_port_rdata_valid \builder_litedramcore_new_master_rdata_valid4
+  connect \build_soc_coursesimsoc_port_wdata_ready \builder_litedramcore_new_master_wdata_ready0
+  connect \build_soc_coursesimsoc_sdram_bankmachine0_rdport_adr \build_soc_coursesimsoc_sdram_bankmachine0_consume
+  connect \build_soc_coursesimsoc_sdram_bankmachine0_source_source_payload_addr \build_soc_coursesimsoc_sdram_bankmachine0_pipe_valid_source_payload_addr
+  connect \build_soc_coursesimsoc_sdram_bankmachine0_source_source_payload_we \build_soc_coursesimsoc_sdram_bankmachine0_pipe_valid_source_payload_we
+  connect \build_soc_coursesimsoc_sdram_bankmachine0_source_source_valid \build_soc_coursesimsoc_sdram_bankmachine0_pipe_valid_source_valid
+  connect \build_soc_coursesimsoc_sdram_bankmachine0_wrport_adr \build_soc_coursesimsoc_sdram_bankmachine0_produce
+  connect \build_soc_coursesimsoc_sdram_bankmachine1_rdport_adr \build_soc_coursesimsoc_sdram_bankmachine1_consume
+  connect \build_soc_coursesimsoc_sdram_bankmachine1_source_source_payload_addr \build_soc_coursesimsoc_sdram_bankmachine1_pipe_valid_source_payload_addr
+  connect \build_soc_coursesimsoc_sdram_bankmachine1_source_source_payload_we \build_soc_coursesimsoc_sdram_bankmachine1_pipe_valid_source_payload_we
+  connect \build_soc_coursesimsoc_sdram_bankmachine1_source_source_valid \build_soc_coursesimsoc_sdram_bankmachine1_pipe_valid_source_valid
+  connect \build_soc_coursesimsoc_sdram_bankmachine1_wrport_adr \build_soc_coursesimsoc_sdram_bankmachine1_produce
+  connect \build_soc_coursesimsoc_sdram_bankmachine2_rdport_adr \build_soc_coursesimsoc_sdram_bankmachine2_consume
+  connect \build_soc_coursesimsoc_sdram_bankmachine2_source_source_payload_addr \build_soc_coursesimsoc_sdram_bankmachine2_pipe_valid_source_payload_addr
+  connect \build_soc_coursesimsoc_sdram_bankmachine2_source_source_payload_we \build_soc_coursesimsoc_sdram_bankmachine2_pipe_valid_source_payload_we
+  connect \build_soc_coursesimsoc_sdram_bankmachine2_source_source_valid \build_soc_coursesimsoc_sdram_bankmachine2_pipe_valid_source_valid
+  connect \build_soc_coursesimsoc_sdram_bankmachine2_wrport_adr \build_soc_coursesimsoc_sdram_bankmachine2_produce
+  connect \build_soc_coursesimsoc_sdram_bankmachine3_rdport_adr \build_soc_coursesimsoc_sdram_bankmachine3_consume
+  connect \build_soc_coursesimsoc_sdram_bankmachine3_source_source_payload_addr \build_soc_coursesimsoc_sdram_bankmachine3_pipe_valid_source_payload_addr
+  connect \build_soc_coursesimsoc_sdram_bankmachine3_source_source_payload_we \build_soc_coursesimsoc_sdram_bankmachine3_pipe_valid_source_payload_we
+  connect \build_soc_coursesimsoc_sdram_bankmachine3_source_source_valid \build_soc_coursesimsoc_sdram_bankmachine3_pipe_valid_source_valid
+  connect \build_soc_coursesimsoc_sdram_bankmachine3_wrport_adr \build_soc_coursesimsoc_sdram_bankmachine3_produce
+  connect \build_soc_coursesimsoc_sdram_cas_allowed \build_soc_coursesimsoc_sdram_tccdcon_ready
+  connect \build_soc_coursesimsoc_sdram_choose_req_want_activates \build_soc_coursesimsoc_sdram_trrdcon_ready
+  connect \build_soc_coursesimsoc_sdram_cke \build_soc_coursesimsoc_sdram_storage [1]
+  connect \build_soc_coursesimsoc_sdram_command_issue_r \builder_interface1_dat_w [0]
+  connect \build_soc_coursesimsoc_sdram_csr_dfi_p0_address \build_soc_coursesimsoc_sdram_address_storage
+  connect \build_soc_coursesimsoc_sdram_csr_dfi_p0_bank \build_soc_coursesimsoc_sdram_baddress_storage
+  connect \build_soc_coursesimsoc_sdram_csr_dfi_p0_cke \build_soc_coursesimsoc_sdram_storage [1]
+  connect \build_soc_coursesimsoc_sdram_csr_dfi_p0_odt \build_soc_coursesimsoc_sdram_storage [2]
+  connect \build_soc_coursesimsoc_sdram_csr_dfi_p0_reset_n \build_soc_coursesimsoc_sdram_storage [3]
+  connect \build_soc_coursesimsoc_sdram_csr_dfi_p0_wrdata \build_soc_coursesimsoc_sdram_wrdata_storage
+  connect \build_soc_coursesimsoc_sdram_csrfield_cas \build_soc_coursesimsoc_sdram_command_storage [2]
+  connect \build_soc_coursesimsoc_sdram_csrfield_cs \build_soc_coursesimsoc_sdram_command_storage [0]
+  connect \build_soc_coursesimsoc_sdram_csrfield_cs_bottom \build_soc_coursesimsoc_sdram_command_storage [7]
+  connect \build_soc_coursesimsoc_sdram_csrfield_cs_top \build_soc_coursesimsoc_sdram_command_storage [6]
+  connect \build_soc_coursesimsoc_sdram_csrfield_ras \build_soc_coursesimsoc_sdram_command_storage [3]
+  connect \build_soc_coursesimsoc_sdram_csrfield_rden \build_soc_coursesimsoc_sdram_command_storage [5]
+  connect \build_soc_coursesimsoc_sdram_csrfield_we \build_soc_coursesimsoc_sdram_command_storage [1]
+  connect \build_soc_coursesimsoc_sdram_csrfield_wren \build_soc_coursesimsoc_sdram_command_storage [4]
+  connect \build_soc_coursesimsoc_sdram_odt \build_soc_coursesimsoc_sdram_storage [2]
+  connect \build_soc_coursesimsoc_sdram_ras_allowed \build_soc_coursesimsoc_sdram_trrdcon_ready
+  connect \build_soc_coursesimsoc_sdram_reset_n \build_soc_coursesimsoc_sdram_storage [3]
+  connect \build_soc_coursesimsoc_sdram_sel \build_soc_coursesimsoc_sdram_storage [0]
+  connect \build_soc_coursesimsoc_sdram_timer_count0 \build_soc_coursesimsoc_sdram_timer_count1
+  connect \build_soc_coursesimsoc_sdram_wants_refresh \build_soc_coursesimsoc_sdram_postponer_req_o
+  connect \build_soc_coursesimsoc_sink_valid \build_soc_coursesimsoc_uart_tx_fifo_readable
+  connect \build_soc_coursesimsoc_timer_pending_status \build_soc_coursesimsoc_timer_zero_pending
+  connect \build_soc_coursesimsoc_timer_zero1 \build_soc_coursesimsoc_timer_zero_pending
+  connect \build_soc_coursesimsoc_timer_zero2 \build_soc_coursesimsoc_timer_enable_storage
+  connect \build_soc_coursesimsoc_uart_pending_status { \build_soc_coursesimsoc_uart_rx_pending \build_soc_coursesimsoc_uart_tx_pending }
+  connect \build_soc_coursesimsoc_uart_rx0 \build_soc_coursesimsoc_uart_rx_fifo_readable
+  connect \build_soc_coursesimsoc_uart_rx1 \build_soc_coursesimsoc_uart_rx_pending
+  connect \build_soc_coursesimsoc_uart_rx2 \build_soc_coursesimsoc_uart_enable_storage [1]
+  connect \build_soc_coursesimsoc_uart_rx_fifo_rdport_adr \build_soc_coursesimsoc_uart_rx_fifo_consume
+  connect \build_soc_coursesimsoc_uart_rx_fifo_source_valid \build_soc_coursesimsoc_uart_rx_fifo_readable
+  connect \build_soc_coursesimsoc_uart_rx_fifo_wrport_adr \build_soc_coursesimsoc_uart_rx_fifo_produce
+  connect \build_soc_coursesimsoc_uart_rx_status \build_soc_coursesimsoc_uart_rx_fifo_readable
+  connect \build_soc_coursesimsoc_uart_rx_trigger \build_soc_coursesimsoc_uart_rx_fifo_readable
+  connect \build_soc_coursesimsoc_uart_rxtx_r \builder_interface1_dat_w [7:0]
+  connect \build_soc_coursesimsoc_uart_status_status [1] \build_soc_coursesimsoc_uart_rx_fifo_readable
+  connect \build_soc_coursesimsoc_uart_tx1 \build_soc_coursesimsoc_uart_tx_pending
+  connect \build_soc_coursesimsoc_uart_tx2 \build_soc_coursesimsoc_uart_enable_storage [0]
+  connect \build_soc_coursesimsoc_uart_tx_fifo_fifo_in_payload_data \builder_interface1_dat_w [7:0]
+  connect \build_soc_coursesimsoc_uart_tx_fifo_rdport_adr \build_soc_coursesimsoc_uart_tx_fifo_consume
+  connect \build_soc_coursesimsoc_uart_tx_fifo_sink_payload_data \builder_interface1_dat_w [7:0]
+  connect \build_soc_coursesimsoc_uart_tx_fifo_source_valid \build_soc_coursesimsoc_uart_tx_fifo_readable
+  connect \build_soc_coursesimsoc_uart_tx_fifo_syncfifo_din { 2'00 \builder_interface1_dat_w [7:0] }
+  connect \build_soc_coursesimsoc_uart_tx_fifo_wrport_adr \build_soc_coursesimsoc_uart_tx_fifo_produce
+  connect \build_soc_coursesimsoc_uart_tx_fifo_wrport_dat_w { 2'00 \builder_interface1_dat_w [7:0] }
+  connect \build_soc_coursesimsoc_uart_uart_source_valid \build_soc_coursesimsoc_uart_tx_fifo_readable
+  connect \build_soc_cpu_traffic_dbus_bytes_status \build_soc_cpu_traffic_dbus_snapshot
+  connect \build_soc_cpu_traffic_dma_bytes_status { \build_soc_cpu_traffic_dma_snapshot [63:4] 4'0000 }
+  connect \build_soc_cpu_traffic_dma_count [3:0] 4'0000
+  connect \build_soc_cpu_traffic_dma_snapshot [3:0] 4'0000
+  connect \build_soc_cpu_traffic_ibus_bytes_status { \build_soc_cpu_traffic_ibus_snapshot [63:2] 2'00 }
+  connect \build_soc_cpu_traffic_ibus_count [1:0] 2'00
+  connect \build_soc_cpu_traffic_ibus_snapshot [1:0] 2'00
+  connect \build_soc_done2 \build_soc_enable_storage
+  connect \build_soc_native_rdata_valid \builder_litedramcore_new_master_rdata_valid14
+  connect \build_soc_native_wdata_ready \builder_litedramcore_new_master_wdata_ready2
+  connect \build_soc_rdata_valid \builder_litedramcore_new_master_rdata_valid14
+  connect \build_soc_uncached_port_litedramnativeportconverter_rdata_fifo_rdport_adr \build_soc_uncached_port_litedramnativeportconverter_rdata_fifo_consume
+  connect \build_soc_uncached_port_litedramnativeportconverter_rdata_fifo_sink_valid \builder_litedramcore_new_master_rdata_valid9
+  connect \build_soc_uncached_port_litedramnativeportconverter_rdata_fifo_syncfifo_we \builder_litedramcore_new_master_rdata_valid9
+  connect \build_soc_uncached_port_litedramnativeportconverter_rdata_fifo_wrport_adr \build_soc_uncached_port_litedramnativeportconverter_rdata_fifo_produce
+  connect \build_soc_uncached_port_litedramnativeportconverter_wdata_buffer_pipe_valid_sink_valid \build_soc_uncached_port_litedramnativeportconverter_wdata_converter_converter_strobe_all
+  connect \build_soc_uncached_port_litedramnativeportconverter_wdata_buffer_pipe_valid_source_ready \builder_litedramcore_new_master_wdata_ready1
+  connect \build_soc_uncached_port_litedramnativeportconverter_wdata_buffer_sink_sink_valid \build_soc_uncached_port_litedramnativeportconverter_wdata_converter_converter_strobe_all
+  connect \build_soc_uncached_port_litedramnativeportconverter_wdata_buffer_source_source_ready \builder_litedramcore_new_master_wdata_ready1
+  connect \build_soc_uncached_port_litedramnativeportconverter_wdata_buffer_source_source_valid \build_soc_uncached_port_litedramnativeportconverter_wdata_buffer_pipe_valid_source_valid
+  connect \build_soc_uncached_port_litedramnativeportconverter_wdata_converter_converter_source_valid \build_soc_uncached_port_litedramnativeportconverter_wdata_converter_converter_strobe_all
+  connect \build_soc_uncached_port_litedramnativeportconverter_wdata_converter_source_source_valid \build_soc_uncached_port_litedramnativeportconverter_wdata_converter_converter_strobe_all
+  connect \build_soc_uncached_port_litedramnativeportconverter_wdata_converter_source_valid \build_soc_uncached_port_litedramnativeportconverter_wdata_converter_converter_strobe_all
+  connect \build_soc_uncached_port_port_rdata_valid \builder_litedramcore_new_master_rdata_valid9
+  connect \build_soc_uncached_port_port_wdata_ready \builder_litedramcore_new_master_wdata_ready1
+  connect \build_soc_uncached_port_port_wdata_valid \build_soc_uncached_port_litedramnativeportconverter_wdata_buffer_pipe_valid_source_valid
+  connect \build_soc_wdata_ready \builder_litedramcore_new_master_wdata_ready2
+  connect \builder_csr_bankarray_adr \builder_interface1_adr [4:0]
+  connect \builder_csr_bankarray_csrbank0_ev_enable0_r \builder_interface1_dat_w [0]
+  connect \builder_csr_bankarray_csrbank0_ev_enable0_w \build_soc_enable_storage
+  connect \builder_csr_bankarray_csrbank0_ev_pending_r \builder_interface1_dat_w [0]
+  connect \builder_csr_bankarray_csrbank0_ev_status_r \builder_interface1_dat_w [0]
+  connect \builder_csr_bankarray_csrbank1_capture0_r \builder_interface1_dat_w [0]
+  connect \builder_csr_bankarray_csrbank1_capture0_w \build_soc_cpu_traffic_capture_storage
+  connect \builder_csr_bankarray_csrbank1_dbus_bytes0_r \builder_interface1_dat_w
+  connect \builder_csr_bankarray_csrbank1_dbus_bytes0_w \build_soc_cpu_traffic_dbus_snapshot [31:0]
+  connect \builder_csr_bankarray_csrbank1_dbus_bytes1_r \builder_interface1_dat_w
+  connect \builder_csr_bankarray_csrbank1_dbus_bytes1_w \build_soc_cpu_traffic_dbus_snapshot [63:32]
+  connect \builder_csr_bankarray_csrbank1_dma_bytes0_r \builder_interface1_dat_w
+  connect \builder_csr_bankarray_csrbank1_dma_bytes0_w { \build_soc_cpu_traffic_dma_snapshot [31:4] 4'0000 }
+  connect \builder_csr_bankarray_csrbank1_dma_bytes1_r \builder_interface1_dat_w
+  connect \builder_csr_bankarray_csrbank1_dma_bytes1_w \build_soc_cpu_traffic_dma_snapshot [63:32]
+  connect \builder_csr_bankarray_csrbank1_ibus_bytes0_r \builder_interface1_dat_w
+  connect \builder_csr_bankarray_csrbank1_ibus_bytes0_w { \build_soc_cpu_traffic_ibus_snapshot [31:2] 2'00 }
+  connect \builder_csr_bankarray_csrbank1_ibus_bytes1_r \builder_interface1_dat_w
+  connect \builder_csr_bankarray_csrbank1_ibus_bytes1_w \build_soc_cpu_traffic_ibus_snapshot [63:32]
+  connect \builder_csr_bankarray_csrbank1_reset0_r \builder_interface1_dat_w [0]
+  connect \builder_csr_bankarray_csrbank1_reset0_w \build_soc_cpu_traffic_reset_storage
+  connect \builder_csr_bankarray_csrbank2_bus_errors_r \builder_interface1_dat_w
+  connect \builder_csr_bankarray_csrbank2_bus_errors_w \build_soc_coursesimsoc_bus_errors
+  connect \builder_csr_bankarray_csrbank2_reset0_r \builder_interface1_dat_w [1:0]
+  connect \builder_csr_bankarray_csrbank2_reset0_w \build_soc_coursesimsoc_reset_storage
+  connect \builder_csr_bankarray_csrbank2_scratch0_r \builder_interface1_dat_w
+  connect \builder_csr_bankarray_csrbank2_scratch0_w \build_soc_coursesimsoc_scratch_storage
+  connect \builder_csr_bankarray_csrbank3_dfii_control0_r \builder_interface1_dat_w [3:0]
+  connect \builder_csr_bankarray_csrbank3_dfii_control0_w \build_soc_coursesimsoc_sdram_storage
+  connect \builder_csr_bankarray_csrbank3_dfii_pi0_address0_r \builder_interface1_dat_w [12:0]
+  connect \builder_csr_bankarray_csrbank3_dfii_pi0_address0_w \build_soc_coursesimsoc_sdram_address_storage
+  connect \builder_csr_bankarray_csrbank3_dfii_pi0_baddress0_r \builder_interface1_dat_w [1:0]
+  connect \builder_csr_bankarray_csrbank3_dfii_pi0_baddress0_w \build_soc_coursesimsoc_sdram_baddress_storage
+  connect \builder_csr_bankarray_csrbank3_dfii_pi0_command0_r \builder_interface1_dat_w [7:0]
+  connect \builder_csr_bankarray_csrbank3_dfii_pi0_command0_w \build_soc_coursesimsoc_sdram_command_storage
+  connect \builder_csr_bankarray_csrbank3_dfii_pi0_rddata0_r \builder_interface1_dat_w
+  connect \builder_csr_bankarray_csrbank3_dfii_pi0_rddata0_w \build_soc_coursesimsoc_sdram_rddata_status [31:0]
+  connect \builder_csr_bankarray_csrbank3_dfii_pi0_rddata1_r \builder_interface1_dat_w
+  connect \builder_csr_bankarray_csrbank3_dfii_pi0_rddata1_w \build_soc_coursesimsoc_sdram_rddata_status [63:32]
+  connect \builder_csr_bankarray_csrbank3_dfii_pi0_rddata2_r \builder_interface1_dat_w
+  connect \builder_csr_bankarray_csrbank3_dfii_pi0_rddata2_w \build_soc_coursesimsoc_sdram_rddata_status [95:64]
+  connect \builder_csr_bankarray_csrbank3_dfii_pi0_rddata3_r \builder_interface1_dat_w
+  connect \builder_csr_bankarray_csrbank3_dfii_pi0_rddata3_w \build_soc_coursesimsoc_sdram_rddata_status [127:96]
+  connect \builder_csr_bankarray_csrbank3_dfii_pi0_wrdata0_r \builder_interface1_dat_w
+  connect \builder_csr_bankarray_csrbank3_dfii_pi0_wrdata0_w \build_soc_coursesimsoc_sdram_wrdata_storage [31:0]
+  connect \builder_csr_bankarray_csrbank3_dfii_pi0_wrdata1_r \builder_interface1_dat_w
+  connect \builder_csr_bankarray_csrbank3_dfii_pi0_wrdata1_w \build_soc_coursesimsoc_sdram_wrdata_storage [63:32]
+  connect \builder_csr_bankarray_csrbank3_dfii_pi0_wrdata2_r \builder_interface1_dat_w
+  connect \builder_csr_bankarray_csrbank3_dfii_pi0_wrdata2_w \build_soc_coursesimsoc_sdram_wrdata_storage [95:64]
+  connect \builder_csr_bankarray_csrbank3_dfii_pi0_wrdata3_r \builder_interface1_dat_w
+  connect \builder_csr_bankarray_csrbank3_dfii_pi0_wrdata3_w \build_soc_coursesimsoc_sdram_wrdata_storage [127:96]
+  connect \builder_csr_bankarray_csrbank4_en0_r \builder_interface1_dat_w [0]
+  connect \builder_csr_bankarray_csrbank4_en0_w \build_soc_coursesimsoc_timer_en_storage
+  connect \builder_csr_bankarray_csrbank4_ev_enable0_r \builder_interface1_dat_w [0]
+  connect \builder_csr_bankarray_csrbank4_ev_enable0_w \build_soc_coursesimsoc_timer_enable_storage
+  connect \builder_csr_bankarray_csrbank4_ev_pending_r \builder_interface1_dat_w [0]
+  connect \builder_csr_bankarray_csrbank4_ev_pending_w \build_soc_coursesimsoc_timer_zero_pending
+  connect \builder_csr_bankarray_csrbank4_ev_status_r \builder_interface1_dat_w [0]
+  connect \builder_csr_bankarray_csrbank4_load0_r \builder_interface1_dat_w
+  connect \builder_csr_bankarray_csrbank4_load0_w \build_soc_coursesimsoc_timer_load_storage
+  connect \builder_csr_bankarray_csrbank4_reload0_r \builder_interface1_dat_w
+  connect \builder_csr_bankarray_csrbank4_reload0_w \build_soc_coursesimsoc_timer_reload_storage
+  connect \builder_csr_bankarray_csrbank4_update_value0_r \builder_interface1_dat_w [0]
+  connect \builder_csr_bankarray_csrbank4_update_value0_w \build_soc_coursesimsoc_timer_update_value_storage
+  connect \builder_csr_bankarray_csrbank4_uptime_cycles0_r \builder_interface1_dat_w
+  connect \builder_csr_bankarray_csrbank4_uptime_cycles0_w \build_soc_uptime_cycles_status [31:0]
+  connect \builder_csr_bankarray_csrbank4_uptime_cycles1_r \builder_interface1_dat_w
+  connect \builder_csr_bankarray_csrbank4_uptime_cycles1_w \build_soc_uptime_cycles_status [63:32]
+  connect \builder_csr_bankarray_csrbank4_uptime_latch0_r \builder_interface1_dat_w [0]
+  connect \builder_csr_bankarray_csrbank4_uptime_latch0_w \build_soc_uptime_latch_storage
+  connect \builder_csr_bankarray_csrbank4_value_r \builder_interface1_dat_w
+  connect \builder_csr_bankarray_csrbank4_value_w \build_soc_coursesimsoc_timer_value_status
+  connect \builder_csr_bankarray_csrbank5_ev_enable0_r \builder_interface1_dat_w [1:0]
+  connect \builder_csr_bankarray_csrbank5_ev_enable0_w \build_soc_coursesimsoc_uart_enable_storage
+  connect \builder_csr_bankarray_csrbank5_ev_pending_r \builder_interface1_dat_w [1:0]
+  connect \builder_csr_bankarray_csrbank5_ev_pending_w { \build_soc_coursesimsoc_uart_rx_pending \build_soc_coursesimsoc_uart_tx_pending }
+  connect \builder_csr_bankarray_csrbank5_ev_status_r \builder_interface1_dat_w [1:0]
+  connect \builder_csr_bankarray_csrbank5_ev_status_w { \build_soc_coursesimsoc_uart_rx_fifo_readable \build_soc_coursesimsoc_uart_status_status [0] }
+  connect \builder_csr_bankarray_csrbank5_rxempty_r \builder_interface1_dat_w [0]
+  connect \builder_csr_bankarray_csrbank5_rxfull_r \builder_interface1_dat_w [0]
+  connect \builder_csr_bankarray_csrbank5_txempty_r \builder_interface1_dat_w [0]
+  connect \builder_csr_bankarray_csrbank5_txfull_r \builder_interface1_dat_w [0]
+  connect \builder_csr_bankarray_interface0_bank_bus_adr \builder_interface1_adr
+  connect \builder_csr_bankarray_interface0_bank_bus_dat_r [31:1] 31'0000000000000000000000000000000
+  connect \builder_csr_bankarray_interface0_bank_bus_dat_w \builder_interface1_dat_w
+  connect \builder_csr_bankarray_interface0_bank_bus_we \builder_interface1_we
+  connect \builder_csr_bankarray_interface1_bank_bus_adr \builder_interface1_adr
+  connect \builder_csr_bankarray_interface1_bank_bus_dat_w \builder_interface1_dat_w
+  connect \builder_csr_bankarray_interface1_bank_bus_we \builder_interface1_we
+  connect \builder_csr_bankarray_interface2_bank_bus_adr \builder_interface1_adr
+  connect \builder_csr_bankarray_interface2_bank_bus_dat_w \builder_interface1_dat_w
+  connect \builder_csr_bankarray_interface2_bank_bus_we \builder_interface1_we
+  connect \builder_csr_bankarray_interface3_bank_bus_adr \builder_interface1_adr
+  connect \builder_csr_bankarray_interface3_bank_bus_dat_w \builder_interface1_dat_w
+  connect \builder_csr_bankarray_interface3_bank_bus_we \builder_interface1_we
+  connect \builder_csr_bankarray_interface4_bank_bus_adr \builder_interface1_adr
+  connect \builder_csr_bankarray_interface4_bank_bus_dat_w \builder_interface1_dat_w
+  connect \builder_csr_bankarray_interface4_bank_bus_we \builder_interface1_we
+  connect \builder_csr_bankarray_interface5_bank_bus_adr \builder_interface1_adr
+  connect \builder_csr_bankarray_interface5_bank_bus_dat_r [31:8] 24'000000000000000000000000
+  connect \builder_csr_bankarray_interface5_bank_bus_dat_w \builder_interface1_dat_w
+  connect \builder_csr_bankarray_interface5_bank_bus_we \builder_interface1_we
+  connect \builder_csr_bankarray_sram_bus_adr \builder_interface1_adr
+  connect \builder_csr_bankarray_sram_bus_dat_w \builder_interface1_dat_w
+  connect \builder_csr_bankarray_sram_bus_we \builder_interface1_we
+  connect \builder_csr_interconnect_adr \builder_interface1_adr
+  connect \builder_csr_interconnect_dat_w \builder_interface1_dat_w
+  connect \builder_csr_interconnect_we \builder_interface1_we
+  connect \serial_source_valid \build_soc_coursesimsoc_uart_tx_fifo_readable
+  connect \student_mini_native_dma_bridge.native_rdata_valid_i \builder_litedramcore_new_master_rdata_valid14
+  connect \student_mini_native_dma_bridge.native_wdata_ready_i \builder_litedramcore_new_master_wdata_ready2
+  connect \student_mini_native_dma_bridge.u_native.native_rdata_valid_i \builder_litedramcore_new_master_rdata_valid14
+  connect \student_mini_native_dma_bridge.u_native.native_wdata_ready_i \builder_litedramcore_new_master_wdata_ready2
+  connect \sys_rst \build_soc_coursesimsoc_int_rst

@@ -1,0 +1,6 @@
+.agent/soc_full_synth_orig.sh: line 1: ﻿#!/usr/bin/env: No such file or directory
+written 620210
+yosys rc=0
+   Number of cells:              76428
+     vortex_sp_32x1024_w4           26
+-rwxrwxrwx 1 TJC TJC 10835441 Dec 18 01:13 /mnt/d/Tjc/yangchengshi/stu

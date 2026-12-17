@@ -380,6 +380,7 @@ def compile_program(args):
     const0, const1 = net("1'b0"), net("1'b1")
     driver = {}
     elements, flops, macros = [], [], []
+    q_to_iq = {}
     skipped = {}
 
     def drive(n, who):
@@ -495,6 +496,8 @@ def compile_program(args):
                     if clk_pin not in pin_net:
                         raise ValueError(f'{inst}: unsupported clocked_on {clk}')
                     flops.append(dict(clk=pin_net[clk_pin], pol=pol, iq=iq, ns=fn(ff['next_state']), clr=fn(ff['clear']), pre=fn(ff['preset'])))
+                    if 'Q' in pin_net:
+                        q_to_iq[pin_net['Q']] = iq
                 elif cell['latch']:
                     la = cell['latch']
                     if la['clear'] or la['preset']:
@@ -568,6 +571,19 @@ def compile_program(args):
             s = m['shape']
             p.write(f"M {s['dw']} {s['aw']} {max(s['nwm'], 1)} {m['clk0']} {m['csb0']} {m['clk1']} {m['csb1']} "
                     + ' '.join(map(str, m['addr0'])) + f" {len(m['wmask0'])} " + ' '.join(map(str, m['wmask0'] + m['din0'] + m['addr1'] + m['dout1'])) + '\n')
+    if getattr(args, 'init_list', None):
+        id_of = {n: i for i, n in enumerate(names)}
+        with (out / 'program.txt').open('a') as p:
+            for line in args.init_list.read_text().splitlines():
+                parts = line.split()
+                if len(parts) != 3:
+                    continue
+                wname, width, bits = parts[0], int(parts[1]), parts[2]
+                for k in range(width):
+                    bname = wname if width == 1 else f'{wname}[{k}]'
+                    if bits[width - 1 - k] == '1' and bname in id_of:
+                        nid = id_of[bname]
+                        p.write(f"S {q_to_iq.get(nid, nid)}\n")
     with (out / 'saifmap.txt').open('w') as s:
         s.write(saif_name(args.top) + '\n')
         for name in nl.port_order:
@@ -587,6 +603,9 @@ def compile_program(args):
                     emit(e[3])
                     s.write('X\n')
         emit(tree)
+    with (out / 'names.txt').open('w') as f:
+        for i, n in enumerate(names):
+            f.write(f'{i} {n}\n')
     summary = dict(top=args.top, nets=len(names), elements=len(elements), flops=len(flops), macros=len(macros),
                    macro_instances=[dict(name=m['name'], model=m['model']) for m in macros],
                    instances_simulated=count_cells(tree), physical_only_cells=skipped, max_level=max(level) if level else 0,
@@ -605,6 +624,8 @@ def main():
     c.add_argument('--top', required=True)
     c.add_argument('--macro-model', type=Path, action='append', default=[])
     c.add_argument('--module-netlist', action='append', default=[], help='MODULE=routed netlist of a hard block')
+    c.add_argument('--init-list', type=Path, default=None,
+                   help='initial values: "wire width bits" lines (yosys dump of the init attribute)')
     c.add_argument('--out', type=Path, required=True)
     args = parser.parse_args()
     sys.setrecursionlimit(10000)

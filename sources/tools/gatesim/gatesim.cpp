@@ -238,6 +238,7 @@ int main(int argc, char **argv) {
   std::ifstream prog(argv[1]);
   std::string line, tag;
   int nets = 0, const0 = -1, const1 = -1;
+  std::vector<int> init_ones;  /* S <net>: initial value 1 */
   std::unordered_map<std::string, std::vector<int>> ports;  // name -> nets lsb first
   std::vector<std::vector<int>> fan_lists, clk_lists, async_lists, ffan_lists;
   std::map<std::pair<int, int>, int> group_of;
@@ -269,6 +270,8 @@ int main(int argc, char **argv) {
       for (int i = 0; i < f.ns.n; ++i) ffan_lists[f.ns.in[i]].push_back(idx);
       for (const Fn *a : {&f.clr, &f.pre}) for (int i = 0; i < a->n; ++i) async_lists[a->in[i]].push_back(idx);
       flops.push_back(f);
+    } else if (tag == "S") {
+      int n; s >> n; init_ones.push_back(n);
     } else if (tag == "M") {
       Macro m; s >> m.dw >> m.aw >> m.nwm >> m.clk0 >> m.csb0 >> m.clk1 >> m.csb1;
       m.addr0 = read_ints(s, m.aw); int wm; s >> wm; m.wmask0 = read_ints(s, wm); m.din0 = read_ints(s, m.dw);
@@ -295,6 +298,7 @@ int main(int argc, char **argv) {
   flop_dirty.assign(flops.size(), 0);
   for (size_t f = 0; f < flops.size(); ++f) mark_flop(int(f));
   if (const1 >= 0) val[const1] = 1;
+  for (int n : init_ones) if (n >= 0 && n < nets) val[n] = 1;
   // Initial settle: every element evaluated once from the all-zero state.
   for (size_t i = 0; i < elems.size(); ++i) { queued[i] = 1; bucket[elems[i].level].push_back(int(i)); }
   propagate();

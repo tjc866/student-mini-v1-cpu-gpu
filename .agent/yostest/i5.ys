@@ -1,0 +1,5 @@
+read_verilog init3.v
+hierarchy -top t3
+proc
+opt
+select -list a:init

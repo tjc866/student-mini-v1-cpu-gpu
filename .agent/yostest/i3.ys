@@ -1,0 +1,6 @@
+read_verilog init2.v
+hierarchy -top t2
+proc
+opt
+dump r
+dump t2
