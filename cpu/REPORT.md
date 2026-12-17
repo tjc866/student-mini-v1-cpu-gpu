@@ -1982,7 +1982,7 @@ invalid writeback register: wid=0, PC=0x21149cdc, tmask=1101, rd=3 (#0)
 
 | 算子 | 怎么算 | 数值格式怎么变 | 谁走了硬件 |
 |---|---|---|---|
-| **P1 稀疏注意力** | Q×K 打分 → 选 top-k → softmax → 加权 V → BF16 输出 | INT8/INT16 输入 → **INT32 点积** → Q5.11 分数 → Q1.15 概率 → BF16 | 纯软件 |
+| **P1 稀疏注意力** | Q×K 打分 → 选 top-k → softmax → 加权 V → BF16 输出 | INT8 输入 → **INT32 点积** → Q5.11 分数 → Q1.15 指数 → BF16 | 纯软件 |
 | **P2 分段 softmax** | 把分数分段（splits）分别求 softmax 再合并 | 同上 | 纯软件 |
 | **P3 重量化 MoE 前向** | int8 矩阵乘 → 量化换算 → 路由专家 | INT32 累加 → **Q5.11**（`int32_scale_to_q5_11`）→ **Q10.22 到 INT8**（`q22_requantize_int8`，RQ8）| ✅ 两个原语 |
 
