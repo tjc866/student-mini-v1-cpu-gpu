@@ -13,7 +13,7 @@ opt_clean
 stat
 write_verilog -noattr $ROOT/gate/soc/soc_baseline_synth.v
 EOF
-cd "$ROOT/sources/build/student-mini/cpu/first-case-ok/soc/gateware" || exit 1
+cd "$ROOT/sources/build/student-mini/cpu/fe398d1a4c184f65ee2136b244e984af3754947c54bb4fd1ddd75bc2f555707c/soc/gateware" || exit 1
 timeout -k 10 3600 yosys /tmp/soc_synth_head.ys > "$ROOT/gate/logs/soc-synth-full.log" 2>&1
 echo "yosys rc=$?"
 grep -aE 'Number of cells' "$ROOT/gate/logs/soc-synth-full.log" | tail -1
