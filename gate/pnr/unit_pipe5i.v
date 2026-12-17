@@ -14844,6 +14844,28 @@ module w8a8_mmio (ack_o,
  wire [23:0] \u_rq.sig_q2 ;
  wire [47:0] \u_rq.val_q ;
 
+ sky130_fd_sc_hd__diode_2 ANTENNA_1 (.DIODE(_00329_));
+ sky130_fd_sc_hd__diode_2 ANTENNA_10 (.DIODE(\u_q511.s23_c [40]));
+ sky130_fd_sc_hd__diode_2 ANTENNA_11 (.DIODE(\u_q511.t1_4 [19]));
+ sky130_fd_sc_hd__diode_2 ANTENNA_12 (.DIODE(\u_q511.t1_4 [26]));
+ sky130_fd_sc_hd__diode_2 ANTENNA_13 (.DIODE(\u_q511.t1_4 [27]));
+ sky130_fd_sc_hd__diode_2 ANTENNA_14 (.DIODE(\u_q511.t1_4 [35]));
+ sky130_fd_sc_hd__diode_2 ANTENNA_15 (.DIODE(\u_q511.t1_4 [41]));
+ sky130_fd_sc_hd__diode_2 ANTENNA_16 (.DIODE(\u_rq.num_c [17]));
+ sky130_fd_sc_hd__diode_2 ANTENNA_17 (.DIODE(\u_rq.num_c [26]));
+ sky130_fd_sc_hd__diode_2 ANTENNA_18 (.DIODE(\u_rq.scale_q [0]));
+ sky130_fd_sc_hd__diode_2 ANTENNA_19 (.DIODE(\u_rq.scale_q [15]));
+ sky130_fd_sc_hd__diode_2 ANTENNA_2 (.DIODE(_01395_));
+ sky130_fd_sc_hd__diode_2 ANTENNA_20 (.DIODE(\u_rq.scale_q [16]));
+ sky130_fd_sc_hd__diode_2 ANTENNA_21 (.DIODE(\u_rq.scale_q [18]));
+ sky130_fd_sc_hd__diode_2 ANTENNA_22 (.DIODE(\u_rq.scale_q [21]));
+ sky130_fd_sc_hd__diode_2 ANTENNA_3 (.DIODE(clk_i));
+ sky130_fd_sc_hd__diode_2 ANTENNA_4 (.DIODE(dat_i[26]));
+ sky130_fd_sc_hd__diode_2 ANTENNA_5 (.DIODE(dat_i[30]));
+ sky130_fd_sc_hd__diode_2 ANTENNA_6 (.DIODE(\u_q511.mag_s0 [27]));
+ sky130_fd_sc_hd__diode_2 ANTENNA_7 (.DIODE(\u_q511.mag_s0 [28]));
+ sky130_fd_sc_hd__diode_2 ANTENNA_8 (.DIODE(\u_q511.pp2_c [7]));
+ sky130_fd_sc_hd__diode_2 ANTENNA_9 (.DIODE(\u_q511.prod_q[3] [44]));
  sky130_fd_sc_hd__clkinv_1 _14235_ (.A(dat_q[0]),
     .Y(_07671_));
  sky130_fd_sc_hd__nand2_1 _14236_ (.A(we_q),

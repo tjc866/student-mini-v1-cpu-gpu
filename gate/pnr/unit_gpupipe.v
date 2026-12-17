@@ -19280,6 +19280,8 @@ module w8a8_lane (clk_i,
  wire net329;
  wire net330;
  wire net331;
+ wire net332;
+ wire net333;
  wire [15:0] \q5d[0] ;
  wire [15:0] \q5d[1] ;
  wire [15:0] \q5d[2] ;
@@ -19364,6 +19366,37 @@ module w8a8_lane (clk_i,
  wire [23:0] \u_rq.sig_q2 ;
  wire [47:0] \u_rq.val_q ;
 
+ sky130_fd_sc_hd__diode_2 ANTENNA_1 (.DIODE(_06696_));
+ sky130_fd_sc_hd__diode_2 ANTENNA_10 (.DIODE(_18037_));
+ sky130_fd_sc_hd__diode_2 ANTENNA_11 (.DIODE(_18044_));
+ sky130_fd_sc_hd__diode_2 ANTENNA_12 (.DIODE(_18047_));
+ sky130_fd_sc_hd__diode_2 ANTENNA_13 (.DIODE(_18057_));
+ sky130_fd_sc_hd__diode_2 ANTENNA_14 (.DIODE(clk_i));
+ sky130_fd_sc_hd__diode_2 ANTENNA_15 (.DIODE(in_scale_i[16]));
+ sky130_fd_sc_hd__diode_2 ANTENNA_16 (.DIODE(in_value_i[0]));
+ sky130_fd_sc_hd__diode_2 ANTENNA_17 (.DIODE(in_value_i[13]));
+ sky130_fd_sc_hd__diode_2 ANTENNA_18 (.DIODE(in_value_i[31]));
+ sky130_fd_sc_hd__diode_2 ANTENNA_19 (.DIODE(in_value_i[6]));
+ sky130_fd_sc_hd__diode_2 ANTENNA_2 (.DIODE(_11533_));
+ sky130_fd_sc_hd__diode_2 ANTENNA_20 (.DIODE(net49));
+ sky130_fd_sc_hd__diode_2 ANTENNA_21 (.DIODE(net49));
+ sky130_fd_sc_hd__diode_2 ANTENNA_22 (.DIODE(net50));
+ sky130_fd_sc_hd__diode_2 ANTENNA_23 (.DIODE(net228));
+ sky130_fd_sc_hd__diode_2 ANTENNA_24 (.DIODE(_18039_));
+ sky130_fd_sc_hd__diode_2 ANTENNA_25 (.DIODE(_18039_));
+ sky130_fd_sc_hd__diode_2 ANTENNA_26 (.DIODE(in_value_i[11]));
+ sky130_fd_sc_hd__diode_2 ANTENNA_27 (.DIODE(net228));
+ sky130_fd_sc_hd__diode_2 ANTENNA_28 (.DIODE(clknet_0_clk_i));
+ sky130_fd_sc_hd__diode_2 ANTENNA_29 (.DIODE(clknet_0_clk_i));
+ sky130_fd_sc_hd__diode_2 ANTENNA_3 (.DIODE(_11547_));
+ sky130_fd_sc_hd__diode_2 ANTENNA_30 (.DIODE(in_value_i[30]));
+ sky130_fd_sc_hd__diode_2 ANTENNA_31 (.DIODE(in_scale_i[29]));
+ sky130_fd_sc_hd__diode_2 ANTENNA_4 (.DIODE(_11572_));
+ sky130_fd_sc_hd__diode_2 ANTENNA_5 (.DIODE(_12262_));
+ sky130_fd_sc_hd__diode_2 ANTENNA_6 (.DIODE(_14363_));
+ sky130_fd_sc_hd__diode_2 ANTENNA_7 (.DIODE(_15754_));
+ sky130_fd_sc_hd__diode_2 ANTENNA_8 (.DIODE(_15780_));
+ sky130_fd_sc_hd__diode_2 ANTENNA_9 (.DIODE(_18034_));
  sky130_fd_sc_hd__clkinv_1 _18453_ (.A(\u_rq.sig[8] [3]),
     .Y(_13139_));
  sky130_fd_sc_hd__nand2_1 _18454_ (.A(\u_rq.sig[7] [3]),
@@ -74459,7 +74492,7 @@ module w8a8_lane (clk_i,
     .Y(_11466_));
  sky130_fd_sc_hd__clkinv_1 _34818_ (.A(_11465_),
     .Y(_11467_));
- sky130_fd_sc_hd__nor2_1 _34819_ (.A(in_scale_i[27]),
+ sky130_fd_sc_hd__nor2_1 _34819_ (.A(net332),
     .B(_11467_),
     .Y(_11468_));
  sky130_fd_sc_hd__o21ai_0 _34820_ (.A1(_11466_),
@@ -74499,7 +74532,7 @@ module w8a8_lane (clk_i,
     .Y(_11476_));
  sky130_fd_sc_hd__clkinv_1 _34830_ (.A(_11475_),
     .Y(_11477_));
- sky130_fd_sc_hd__nor2_1 _34831_ (.A(in_scale_i[29]),
+ sky130_fd_sc_hd__nor2_1 _34831_ (.A(net333),
     .B(_11477_),
     .Y(_11478_));
  sky130_fd_sc_hd__o21ai_0 _34832_ (.A1(_11476_),
@@ -91421,6 +91454,10 @@ module w8a8_lane (clk_i,
     .X(net330));
  sky130_fd_sc_hd__dlygate4sd3_1 hold331 (.A(in_value_i[29]),
     .X(net331));
+ sky130_fd_sc_hd__dlygate4sd3_1 hold332 (.A(in_scale_i[27]),
+    .X(net332));
+ sky130_fd_sc_hd__dlygate4sd3_1 hold333 (.A(in_scale_i[29]),
+    .X(net333));
  sky130_fd_sc_hd__buf_16 load_slew10 (.A(net8),
     .X(net10));
  sky130_fd_sc_hd__buf_16 load_slew101 (.A(net102),

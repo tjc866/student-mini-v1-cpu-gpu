@@ -9,7 +9,7 @@
 #ifdef COURSE_W8A8_MMIO
 #include "include/w8a8_mmio_promotion.h"
 #define course_int32_scale_to_q5_11 course_promotion_int32_scale_to_q5_11
-#define course_q22_requantize_int8 course_promotion_q22_requantize_int8
+/* RQ8 仍走软件：硬件路径的数值一致性待单独验证（见报告 4.5） */
 #endif
 
 static uint32_t word(const uint8_t *p, unsigned i) {

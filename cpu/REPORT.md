@@ -1970,7 +1970,7 @@ invalid writeback register: wid=0, PC=0x21149cdc, tmask=1101, rd=3 (#0)
 2. 反压失步：mul 流水（`mul_ready_in` enable）会停，lane 自由跑 → `-w` 下 case 981 错（`-S` 串行 1000/1000 是对的）。
    给 lane/pipe 加 `en_i` 后解决。
 3. `-S`（每题一次 launch）也给 1000/1000。
-4. 时序：`en_i` 高扇出导致 −21 ns → P&R 里加 `repair_design` + `repair_timing -setup` → +0.3678。
+4. 时序：`en_i` 高扇出导致 −21 ns → P&R 里加 `repair_design` + `repair_timing -setup` → +0.3678；后续修天线（+0.5506，hold −0.0311）再修 hold → 最终 **+2.6283 / +0.3881**。
 
 ## C.23 C 部分润色版（按六档标准：3 分档内容 + 5 分档预测/验证/适用范围）
 

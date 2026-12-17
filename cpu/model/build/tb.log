@@ -2,5 +2,5 @@
 PASS - RTL matches the golden vectors
 - rtl/tb_w8a8.sv:100: Verilog $finish
 - S i m u l a t i o n   R e p o r t: Verilator 5.032 2025-01-01
-- Verilator: $finish at 5us; walltime 0.016 s; speed 674.478 us/s
-- Verilator: cpu 0.007 s on 1 threads; alloced 185 MB
+- Verilator: $finish at 5us; walltime 0.023 s; speed 607.081 us/s
+- Verilator: cpu 0.008 s on 1 threads; alloced 185 MB

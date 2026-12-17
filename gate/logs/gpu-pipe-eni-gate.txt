@@ -1,8 +1,8 @@
-=== 1) gatesim compile (routed en_i netlist) 11:24:11 ===
+=== 1) gatesim compile (routed en_i netlist) 17:29:45 ===
 compile rc=0
-{"top": "w8a8_lane", "nets": 25697, "elements": 23505, "flops": 2088, "macros": 0, "macro_instances": [], "instances_simulated": 21400, "physical_only_cells": {}, "max_level": 31, "undriven_nets": 0, "undriven_examples": []}
-=== 2) RTL dump（vortex pipe 副本带 en_i）11:24:14 ===
+{"top": "w8a8_lane", "nets": 25699, "elements": 23507, "flops": 2088, "macros": 0, "macro_instances": [], "instances_simulated": 21433, "physical_only_cells": {"sky130_fd_sc_hd__diode_2": 31}, "max_level": 31, "undriven_nets": 0, "undriven_examples": []}
+=== 2) RTL dump（vortex pipe 副本带 en_i）17:29:48 ===
 verilate rc=0
   轨迹 685 周期
-=== 3) gatesim 回放 11:24:22 ===
+=== 3) gatesim 回放 17:29:56 ===
 cycles=685 checked=684 mismatched=0 races=0 windows=1
