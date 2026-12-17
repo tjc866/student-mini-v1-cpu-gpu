@@ -1307,3 +1307,23 @@ A2 系数 ×0.85 → ×1.0（缺"优化前整芯片布线后网表 × 1000 题"�
   → 然后优化后整芯片（`sources/build/student-mini/cpu/f6e2969.../soc/gateware/sim.v`，同样流程）
 - 注意：hold WNS 在 repair 前是 −4.4 ns（945 endpoints）→ 时序大概率不合格，但 A2 只需要"布线后网表上算对"，不要求时序；
   D.2 的签核（单元级）已经完成，不依赖这个。
+
+## 追加：整芯片基线网表出来了（2026-12-17 23:43，提交见下）
+
+- **`gate/pnr/unit_full.v`**（10.3 MB）：76,402 cells + 18 宏，**面积 15,208,241 µm²，65% 利用率**
+  （5200×4600 die）。流程：`full_netlist.tcl`（floorplan→宏摆放→CTS→hold repair→global_route→写网表，
+  **跳过了 detailed_route**——detailed_route 太慢：0th iteration 30% 就 50 分钟、150k violations）
+- 时序：setup 最差 −20.87 ns（async recovery 路径），hold 最差 −0.0521 ns → **时序不合格**（不影响 A2 门级功能仿真）
+- 详细路由日志在 `gate/logs/pnr-full-raw.log`（被杀在 30%），网表流程日志 `pnr-fullnet-raw.log`
+- 下一步：**门级 1000 题**（整芯片 gatesim，45.79M 周期 ≈ 9.4 小时）；需要先录 45.79M 周期的端口轨迹
+  （DFI rddata 128b + serial）；然后优化后整芯片（`f6e2969…` sim.v 同流程）
+
+## 追加：整芯片 gatesim 程序编译成功（2026-12-18 01:3x，提交 b4b2031）
+
+- 发现 `unit_full.v`（OpenROAD 写出的网表）**18 个宏的 bus 输入（addr0/addr1/din0/wmask0）被写成 `_NC*` 悬空**，
+  单 bit 的 csb/clk 正常；常量 `one_/zero_` 也没有 assign → 网表不完整。
+- 修：`.agent/fix_macro_pin_nc.py`（从综合网表 `soc_baseline_synth_clean.v` 还原 90 个宏引脚连接；
+  转义名 `\name ` 尾部空格要保留，strip 会坏）+ 补 `assign one_=1'h1; assign zero_=1'h0;` → `gate/pnr/unit_full_fixed.v`
+- 编译：`gate/work/program-soc2/`（summary: nets 92964 / elements 85506 / flops 6736 / macros 18 / **undriven 0**）
+- 下一步：**录 45.79M 周期端口轨迹**（Verilator RTL 仿真，记录 DFI rddata 128b+valid、serial 输入、输出），
+  然后 `gate/work/gatesim program.txt saifmap.txt trace out`（≈9.4 小时）；再更新报告。
