@@ -18,7 +18,7 @@ Q511 与 RQ8 两个原语都硬件化。GPU 侧同样做了一条 custom-2 指�
 在真实 VexRiscv RTL 与 Vortex 上各跑一次完整生成，7 个 token 与冻结记录逐位一致，
 GPU 墙钟比 CPU 快 1.89×（见第 11 节）。
 
-**门级与物理（单元级）已完成**：CPU 的 `w8a8_mmio` 与 GPU 的 `w8a8_lane` 均已流水线化、通过布线后签核（Setup/Hold ≥ 0、DRC 0、天线 0）、门级回放 0 失配（§C.18、§C.22）；**优化前整芯片布线后网表 × 1000 题已补**（§C.24，109,998,624 个事件 0 失配）；**整芯片（SoC 级）优化后网表与物理仍未做**（§C.20）。
+**门级与物理（单元级）已完成**：CPU 的 `w8a8_mmio` 与 GPU 的 `w8a8_lane` 均已流水线化、通过布线后签核（Setup/Hold ≥ 0、DRC 0、天线 0）、门级回放 0 失配（§C.18、§C.22）；**优化前整芯片布线后网表 × 1000 题已补**（§C.24，109,998,624 个事件 0 失配）；**A3.5 CPU 已补**（§C.25：NanoChat 会话在优化后 SoC 的布线后网表上 0 失配）；**整芯片（SoC 级）优化后网表与物理（签核级）仍未做**（§C.20）。
 
 ---
 
@@ -628,7 +628,7 @@ export PATH="$PWD/.venv/bin:$PATH"
 
 **整芯片（SoC 级）的物理签核未做**：只做了 `w8a8_mmio` / `w8a8_lane` 单元。
    优化前整芯片布线后网表（自综合+布线，14 宏）的 1000 题已补（§C.24，0 失配）；优化后整芯片网表不存在 →
-   A3.5（Nano 在布线后网表上复现）未做。详见 §C.20、§C.24。
+   **A3.5 CPU 已补**（§C.25）；GPU 未做。详见 §C.20、§C.24、§C.25。
 2. **GPU 侧（`w8a8_lane`）已流水线化并签核**：q5_11 9 拍 / q22 19 拍对齐 19 拍；与 mul 流水同拍停（`en_i`）；**最终版** 布线后 **Setup +2.6283 / Hold +0.3881 / DRC 0 / 天线 0 / 面积 154,065 µm²**（31 个 diode_2）；中间版 +0.5506（hold −0.0311）/ 更早 +0.3678 / +0.0061 / DRC 0；4741 向量 RTL 0 失配、布线后网表门级回放 **684 拍 0 失配**、`-w` 1000 题 **1000/1000**。详见 §C.22。
 3. **SRAM 宏真 LIB 没有**（用自写的近似模型，`gate/models/vortex_sp_32x1024_w4_typ.lib`）→ 整芯片时序不可信。
 4. **内核版本差异**：见 3.2。
@@ -879,11 +879,11 @@ token 数与调用次数都没变，说明加速来自硬件而不是改变了�
 | A2.3 | 布局与非法输入（25–30）| §3.1 | 同上 | 逐位一致 |
 | A2.4 | 协议与恢复（31+）| §3.1、§C.15 | `gate/logs/vec-netlist-compare.txt` | 4741 向量 0 失配 |
 | **A2 系数（四处）** | §C.15、§C.21、§C.20、§C.24 | 优化前 RTL ✓｜优化后 RTL ✓｜**优化后布线后网表（算子单元）✓**｜**优化前布线后网表 ✓**（整芯片 109,998,624 事件 0 失配） | 系数 ×1.00 |
-| A3.1 | 12 道冻结题 | §11.1 | `data/nano/sessions.json` | 12/12 token 一致 |
-| A3.2 | 开放问题 | §C.9 | `gate/logs/` | 验证集 8 题 + 词表外 |
+| A3.1 | 12 道冻结题 | §11.1、§C.25 | `data/nano/sessions.json`、`gate/logs/gpu-nano-12-compare.txt` | CPU 12/12；**GPU 12/12**（Vortex rtlsim）|
+| A3.2 | 开放问题 | §C.9、§C.25 | `gate/logs/`、`gate/logs/gpu-nano-open-compare.txt` | CPU（C 模型）8+4；**GPU 8+4 与 C 模型一致** |
 | A3.3 | 不编造 | §C.7 | 同上 | 答不出时如实说不知道 |
 | A3.4 | 讲清原因 | §C.7 | — | 词表、参数量、训练内容 |
-| A3.5 | 真实执行（网表） | §11 | **RTL ✓；布线后网表 ✗** | 0/2 |
+| A3.5 | 真实执行（网表） | §11、§C.25 | `gate/out-nano/gatesim.json` | **CPU ✓（9,490,542 事件 0 失配，token 23,52,109,4）**；GPU ✗ → 1/2 |
 | A4.1 | 环境与命令 | §7 | `verify_all.sh` | **6/6 PASS** |
 | A4.2 | 种子与输入 | §10 | 结果 JSON 里的输入 SHA-256 | 有 |
 | A4.3 | 原始证据 | §10 | 每条结论旁的文件路径 | 有（26 条）|
@@ -1374,7 +1374,7 @@ C 参考模型（`sources/software/student_mini_native_nano.c`，与 RTL 同一�
 这本身也是对 106 字词表 + 11,344 参数模型的真实行为记录。
 
 > 限制：这两组结果来自 **C 参考模型（host）**，不是 RTL/网表；
-> A3.5（真实执行）要求 RTL + 布线后网表，见 C.10。
+> A3.5（真实执行）要求 RTL + 布线后网表：**CPU 已补（§C.25）**；见 C.10。
 
 ## C.10 B2.3 讲取舍（补面积/功耗）
 
@@ -1787,7 +1787,7 @@ static inline int32_t course_hw_q511(int32_t value, uint32_t scale_bits) {
 | **优化前 布线后网表** | ✅ **整芯片 109,998,624 个上升沿事件（45.79M 拍 + 尾段）回放 0 失配**（`gate/out-full-pnr/gatesim.json`；网表是自综合+布线的 14 宏优化前整芯片网表 `gate/pnr/unit_full.v`，不是课程包里的 `6_final.v.gz`）|
 | 优化后 RTL | ✅ 1000/1000 |
 | **优化后 布线后网表** | ⚠️ 只有 **`w8a8_mmio` 单元**的布线后网表（4741 算子向量，0 失配）；**整芯片没有** |
-| A3.5 Nano 在布线后网表上 | ❌ 需要整芯片优化后网表（优化前整芯片网表已有，§C.24；优化后整芯片网表未做）|
+| A3.5 Nano 在布线后网表上 | ✅ **CPU 已补**（§C.25：优化后 SoC 布线后网表 `gate/pnr/unit_nano.v`，9,490,542 事件 0 失配）；GPU ❌（需 Vortex 整芯片网表）|
 
 ### 还缺的三个条件（按代价排序）
 
@@ -2114,3 +2114,29 @@ GPU 侧：关指令 37,296,709 / 开指令 31,659,309（−15.1%）。
 
 **文件**：`gate/soc/soc_trace.txt`、`gate/pnr/unit_full.v`、`gate/pnr/unit_full_fixed.v`、
 `gate/work/program-soc-pnr/`、`gate/out-full-pnr/gatesim.json`、`gate/logs/gatesim-full-pnr.log`。
+
+---
+
+## C.25 A3.5 CPU：NanoChat 会话 token 在优化后整芯片布线后网表上复现（2026-12-19 00:32）
+
+**目标**：A3.5「回答来自 RTL 仿真，并在布线后网表上复现，token 相同」的 CPU 侧。
+
+| 项 | 内容 |
+|---|---|
+| SoC RTL | `sources/build/student-mini/native-cpu/679de991…/soc/gateware/sim.v`（NanoChat 的 "native-cpu" 构建，**含 `w8a8_mmio`**）→ DFI-cut + 16 grain→4 quad：`gate/soc/sim_nano_cut.v` |
+| 综合 | yosys：**95,538 cells + 14 宏** → `gate/soc/soc_nano_synth.v`（clean 版 `soc_nano_synth_clean.v`） |
+| 布线 | OpenROAD 14 宏（`gate/pnr/nano14_fast.tcl`：密度 0.25、`global_route … -allow_congestion`、**未做 hold 修复**）→ `gate/pnr/unit_nano.v`：面积 **12,075,224 µm²、51% 利用率**；宏引脚 70 个按 A2 法还原 → `unit_nano_fixed.v` |
+| 门级程序 | `gate/work/program-nano/`：nets 115,345 / elements 106,202 / flops 8,553 / macros 14 / **undriven 0** |
+| 端口轨迹 | RTL（VexRiscv_Full_4k）跑 NanoChat 会话 "你好呀"（镜像 `8dff2c5c`）：token `23 52 109 4`；`sim_init.cpp` 打 trace 补丁（重编 Vsim）→ `gate/soc/soc_trace_nano.txt`：**E 9,490,542**（5,651 条 I + 14,329 条 O）|
+| 门级回放 | gatesim2：`cycles=9,490,542 checked_cycles=9,490,542 mismatched_cycles=0 races=0`（`gate/out-nano/gatesim.json`；SAIF 28.8 MB）→ **布线后网表上该会话的 token 与 RTL 相同** |
+
+**A3.1/A3.2 GPU 也补了**：12 个冻结会话在 Vortex rtlsim 上 **12/12 token 一致**
+（`gate/logs/gpu-nano-12-compare.txt`）；8 个验证题 + 4 个词表外题在 GPU 上 **12/12 与 C 模型一致**
+（`gate/logs/gpu-nano-open-compare.txt`；image 由 `gate/logs/nano-q/qN/` 手搓 `user.utf8`+`prompt.tokens.u32` 段，`make run-rtlsim`）。
+
+**口径（重要）**：这份 nano 网表是"优化后 SoC"（含 `w8a8_mmio`，nano 的 RTL 会话就在这个构建上跑）的**全局布线后网表**；
+`-allow_congestion` 有残余拥塞、**没做 hold 修复** → 只用于 A3.5 的"网表上 token 复现"，不是签核证据。
+签核见 §C.18 / §C.22（单元级）与 §C.24（A2 优化前整芯片）。
+
+**证据**：`gate/out-nano/gatesim.json`、`gate/soc/soc_trace_nano.txt`、`gate/pnr/unit_nano.v`、
+`gate/work/program-nano/`、`gate/logs/gatesim-nano.log`、`gate/logs/gpu-nano-12*.txt`、`gate/logs/gpu-nano-open-*.txt`。

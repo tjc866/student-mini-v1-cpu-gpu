@@ -1,0 +1,20 @@
+CKPT cursor=612966 cycles=612966 checked=612966 mismatched=0
+CKPT cursor=1117191 cycles=1117191 checked=1117191 mismatched=0
+CKPT cursor=1625147 cycles=1625147 checked=1625147 mismatched=0
+CKPT cursor=2176166 cycles=2176166 checked=2176166 mismatched=0
+CKPT cursor=2686323 cycles=2686323 checked=2686323 mismatched=0
+CKPT cursor=3197807 cycles=3197807 checked=3197807 mismatched=0
+CKPT cursor=3715305 cycles=3715305 checked=3715305 mismatched=0
+CKPT cursor=4221411 cycles=4221411 checked=4221411 mismatched=0
+CKPT cursor=4721913 cycles=4721913 checked=4721913 mismatched=0
+CKPT cursor=5222823 cycles=5222823 checked=5222823 mismatched=0
+CKPT cursor=5723959 cycles=5723959 checked=5723959 mismatched=0
+CKPT cursor=6224479 cycles=6224479 checked=6224479 mismatched=0
+CKPT cursor=6726938 cycles=6726938 checked=6726938 mismatched=0
+CKPT cursor=7227102 cycles=7227102 checked=7227102 mismatched=0
+CKPT cursor=7727423 cycles=7727423 checked=7727423 mismatched=0
+CKPT cursor=8227428 cycles=8227428 checked=8227428 mismatched=0
+CKPT cursor=8727831 cycles=8727831 checked=8727831 mismatched=0
+CKPT cursor=9227876 cycles=9227876 checked=9227876 mismatched=0
+cycles=9490542 checked=9490542 mismatched=0 races=0 windows=1
+gatesim rc=0
