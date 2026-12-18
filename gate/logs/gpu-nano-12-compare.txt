@@ -1,0 +1,13 @@
+0a7fb585  PASS  你叫什么  expected=[67, 73, 58, 30, 68, 8, 4]  gpu=[67, 73, 58, 30, 68, 8, 4]  status=0 count=7 p1=1 p2=6 p3=26
+2cc31bf1  PASS  今天天气怎么样？  expected=[67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4]  gpu=[67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4]  status=0 count=11 p1=1 p2=10 p3=40
+2f4bd781  PASS  一加一等于几？  expected=[92, 16, 15, 8, 4]  gpu=[92, 16, 15, 8, 4]  status=0 count=5 p1=1 p2=4 p3=22
+6355661e  PASS  一加一等于几？  expected=[92, 16, 15, 8, 4]  gpu=[92, 16, 15, 8, 4]  status=0 count=5 p1=1 p2=4 p3=28
+7de13d49  PASS  今天天气怎么样？  expected=[67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4]  gpu=[67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4]  status=0 count=11 p1=1 p2=10 p3=42
+82311220  PASS  你叫什么  expected=[67, 73, 58, 30, 68, 8, 4]  gpu=[67, 73, 58, 30, 68, 8, 4]  status=0 count=7 p1=1 p2=6 p3=26
+8dff2c5c  PASS  你好呀  expected=[23, 52, 109, 4]  gpu=[23, 52, 109, 4]  status=0 count=4 p1=1 p2=3 p3=18
+b5590cc8  PASS  一加一等于几？  expected=[92, 16, 15, 8, 4]  gpu=[92, 16, 15, 8, 4]  status=0 count=5 p1=1 p2=4 p3=28
+bc17655f  PASS  你叫什么  expected=[67, 73, 58, 30, 68, 8, 4]  gpu=[67, 73, 58, 30, 68, 8, 4]  status=0 count=7 p1=1 p2=6 p3=26
+daff2462  PASS  你好呀  expected=[23, 52, 109, 4]  gpu=[23, 52, 109, 4]  status=0 count=4 p1=1 p2=3 p3=14
+eb4be20e  PASS  今天天气怎么样？  expected=[67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4]  gpu=[67, 69, 84, 97, 90, 56, 71, 51, 82, 8, 4]  status=0 count=11 p1=1 p2=10 p3=38
+ed5a20f6  PASS  你好呀  expected=[23, 52, 109, 4]  gpu=[23, 52, 109, 4]  status=0 count=4 p1=1 p2=3 p3=18
+GPU 12 会话: 一致 12 / 12

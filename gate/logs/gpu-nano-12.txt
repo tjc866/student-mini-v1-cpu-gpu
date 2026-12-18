@@ -1,0 +1,49 @@
+== 0a7fb585 rc=0 ==
+status=0 count=7 p1=1 p2=6 p3=26
+tokens: 67 73 58 30 68 8 4
+PERF: instrs=1498760, cycles=15628826, IPC=0.096
+== 2cc31bf1 rc=0 ==
+status=0 count=11 p1=1 p2=10 p3=40
+tokens: 67 69 84 97 90 56 71 51 82 8 4
+PERF: instrs=2409973, cycles=25167036, IPC=0.096
+== 2f4bd781 rc=0 ==
+status=0 count=5 p1=1 p2=4 p3=22
+tokens: 92 16 15 8 4
+PERF: instrs=1170314, cycles=12184466, IPC=0.096
+== 6355661e rc=0 ==
+status=0 count=5 p1=1 p2=4 p3=28
+tokens: 92 16 15 8 4
+PERF: instrs=1388880, cycles=14434423, IPC=0.096
+== 7de13d49 rc=0 ==
+status=0 count=11 p1=1 p2=10 p3=42
+tokens: 67 69 84 97 90 56 71 51 82 8 4
+PERF: instrs=2496262, cycles=26057852, IPC=0.096
+== 82311220 rc=0 ==
+status=0 count=7 p1=1 p2=6 p3=26
+tokens: 67 73 58 30 68 8 4
+PERF: instrs=1495683, cycles=15599472, IPC=0.096
+== 8dff2c5c rc=0 ==
+status=0 count=4 p1=1 p2=3 p3=18
+tokens: 23 52 109 4
+PERF: instrs=945240, cycles=9831626, IPC=0.096
+== b5590cc8 rc=0 ==
+status=0 count=5 p1=1 p2=4 p3=28
+tokens: 92 16 15 8 4
+PERF: instrs=1389046, cycles=14436320, IPC=0.096
+== bc17655f rc=0 ==
+status=0 count=7 p1=1 p2=6 p3=26
+tokens: 67 73 58 30 68 8 4
+PERF: instrs=1495910, cycles=15601750, IPC=0.096
+== daff2462 rc=0 ==
+status=0 count=4 p1=1 p2=3 p3=14
+tokens: 23 52 109 4
+PERF: instrs=803601, cycles=8377004, IPC=0.096
+== eb4be20e rc=0 ==
+status=0 count=11 p1=1 p2=10 p3=38
+tokens: 67 69 84 97 90 56 71 51 82 8 4
+PERF: instrs=2325991, cycles=24298815, IPC=0.096
+== ed5a20f6 rc=0 ==
+status=0 count=4 p1=1 p2=3 p3=18
+tokens: 23 52 109 4
+PERF: instrs=944281, cycles=9822812, IPC=0.096
+ALL_DONE
