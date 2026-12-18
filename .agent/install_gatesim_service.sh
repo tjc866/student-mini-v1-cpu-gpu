@@ -11,7 +11,7 @@ After=local-fs.target
 [Service]
 Type=simple
 ExecStart=/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/.agent/run_full_pnr_gatesim_ckpt.sh
-Restart=always
+Restart=on-failure
 RestartSec=5
 
 [Install]

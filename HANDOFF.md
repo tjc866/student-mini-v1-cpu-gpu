@@ -1565,10 +1565,12 @@ A2 系数 ×0.85 → ×1.0（缺"优化前整芯片布线后网表 × 1000 题"�
     中途 kill -9 @cursor=10294 → resume → `cycles=20001 checked=20001 mismatched=0 races=0`（与不中断一致）
   - 测试脚本 `.agent/ckpt_test.sh`
 - **修复 2：user systemd unit 保活**：`~/.config/systemd/user/gatesim-full.service`
-  （`Restart=always`，`ExecStart=.agent/run_full_pnr_gatesim_ckpt.sh`，脚本循环：已有 gatesim2 在跑就等、有
+  （`Restart=on-failure`，`ExecStart=.agent/run_full_pnr_gatesim_ckpt.sh`，脚本循环：已有 gatesim2 在跑就等、有
   `gatesim.json` 就停、否则带 `--ckpt` 续跑）+ `loginctl enable-linger TJC` → WSL 再重启会自动从 ckpt 续跑
   - 安装脚本 `.agent/install_gatesim_service.sh`
 - **当前**：gatesim2 pid 540 在跑（09:54 启动，`systemctl --user status gatesim-full`），
   每 500k cycles 写 `gate/out-full-pnr/ckpt.bin`（日志有 `CKPT cursor=...` 行），
   日志 `gate/logs/gatesim-full-pnr.log`；ETA ≈ 110M / 1375 ≈ 22.2h → 明早 ~08:00
 - 下一步：等 `gate/out-full-pnr/gatesim.json`（`mismatched_cycles` 应为 0）→ 报告里写 A2 优化前整芯片布线后网表 1000 题证据
+
+- 09:56 把 unit 的 Restart 改成 on-failure 并重启了一次（避免跑完后 gatesim.json 存在时无限重启打 DONE）；gatesim2 新 pid 772
