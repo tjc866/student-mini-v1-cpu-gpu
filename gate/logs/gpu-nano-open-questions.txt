@@ -1,0 +1,37 @@
+== 0 你好朋友呀 ==
+status=0 count=4 p1=1 p2=3 p3=22
+tokens: 23 52 109 4
+== 1 午安 ==
+status=0 count=4 p1=1 p2=3 p3=16
+tokens: 23 52 109 4
+== 2 请说你的名字 ==
+status=0 count=7 p1=1 p2=6 p3=30
+tokens: 67 73 58 30 68 8 4
+== 3 能介绍你吗 ==
+status=0 count=7 p1=1 p2=6 p3=28
+tokens: 67 73 58 30 68 8 4
+== 4 这会儿天气如何 ==
+status=0 count=11 p1=1 p2=10 p3=40
+tokens: 67 69 84 97 90 56 71 51 82 8 4
+== 5 此刻天气怎样 ==
+status=0 count=11 p1=1 p2=10 p3=38
+tokens: 67 69 84 97 90 56 71 51 82 8 4
+== 6 请计算1加1 ==
+status=0 count=5 p1=1 p2=4 p3=26
+tokens: 92 16 15 8 4
+== 7 告诉我一加一 ==
+status=0 count=5 p1=1 p2=4 p3=26
+tokens: 92 16 15 8 4
+== 8 根号5等于几？ ==
+status=0 count=11 p1=1 p2=10 p3=40
+tokens: 67 69 84 97 90 56 71 51 82 8 4
+== 9 根号5 ==
+status=0 count=11 p1=1 p2=10 p3=32
+tokens: 67 69 84 97 90 56 71 51 82 8 4
+== 10 今天股市怎么样？ ==
+status=0 count=11 p1=1 p2=10 p3=42
+tokens: 67 69 84 97 90 56 71 51 82 8 4
+== 11 你是谁发明的？ ==
+status=0 count=11 p1=1 p2=10 p3=40
+tokens: 67 69 84 97 90 56 71 51 82 8 4
+ALL_DONE
