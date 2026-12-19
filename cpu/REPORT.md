@@ -1771,7 +1771,7 @@ static inline int32_t course_hw_q511(int32_t value, uint32_t scale_bits) {
 |---|---|
 | 整芯片**基线**布线后网表 | ✅ **课程包自带**：`physical/cpu/top/6_final.v.gz`（57,360 个 sky130 单元，无 w8a8）、
 `6_final.def.gz`、`6_final.spef.gz`、`6_final.sdc`，`completion.json` = `PLATFORM_PHYSICAL_ROUTE_STAGE_PASS` |
-| 整芯片**优化后**网表 | ❌ **不存在**（我们只综合/布线了 `w8a8_mmio` 单元）|
+| 整芯片**优化后**网表 | ⚠️ 只有 **nano 构建的优化后 SoC 网表**（`gate/pnr/unit_nano.v`，§C.25，非签核）；**1000 题固件的优化后整芯片网表没有**（只综合/布线了 `w8a8_mmio` 单元）|
 | 作者的整芯片物理流程 | ❌ 不在包里（`config.mk` 里的路径指作者机器：`/mnt/c/Users/admin/...`、`/home/soclab/...`）|
 | 整芯片约束 | ✅ `sources/integration/student-mini/cpu_constraint.sdc`；`config.mk`：DIE 5200×4600、CORE 20..5180 / 20..4580、PLACE_DENSITY 0.30 |
 | ROM 宏 LEF/LIB（25 个）| ✅ `physical/cpu/rom-bank-XX/abstract/*.lef.gz`、`*_typ.lib.gz` |
@@ -1791,7 +1791,7 @@ static inline int32_t course_hw_q511(int32_t value, uint32_t scale_bits) {
 
 ### 还缺的三个条件（按代价排序）
 
-1. **整芯片“优化后”网表** ← 要重综合整颗 SoC（LiteX + VexRiscv + LiteDRAM + w8a8）；作者的 ORFS 流程不在包里
+1. **整芯片“优化后”网表（1000 题固件）** ← 要重综合整颗 SoC（LiteX + VexRiscv + LiteDRAM + w8a8）；nano 构建的优化后 SoC 网表已做（§C.25）；作者的 ORFS 流程不在包里
 2. ~~整芯片布线后网表上跑 1000 题~~ **已做**（优化前整芯片 14 宏网表，§C.24）；**优化后整芯片网表上跑 1000 题**仍缺（要重综合整颗 SoC）
 3. **SRAM 宏真 LIB** ← 只能自写近似（已做）
 
@@ -2128,7 +2128,7 @@ GPU 侧：关指令 37,296,709 / 开指令 31,659,309（−15.1%）。
 | 布线 | OpenROAD 14 宏（`gate/pnr/nano14_fast.tcl`：密度 0.25、`global_route … -allow_congestion`、**未做 hold 修复**）→ `gate/pnr/unit_nano.v`：面积 **12,075,224 µm²、51% 利用率**；宏引脚 70 个按 A2 法还原 → `unit_nano_fixed.v` |
 | 门级程序 | `gate/work/program-nano/`：nets 115,345 / elements 106,202 / flops 8,553 / macros 14 / **undriven 0** |
 | 端口轨迹 | RTL（VexRiscv_Full_4k）跑 NanoChat 会话 "你好呀"（镜像 `8dff2c5c`）：token `23 52 109 4`；`sim_init.cpp` 打 trace 补丁（重编 Vsim）→ `gate/soc/soc_trace_nano.txt`：**E 9,490,542**（5,651 条 I + 14,329 条 O）|
-| 门级回放 | gatesim2：`cycles=9,490,542 checked_cycles=9,490,542 mismatched_cycles=0 races=0`（`gate/out-nano/gatesim.json`；SAIF 28.8 MB）→ **布线后网表上该会话的 token 与 RTL 相同** |
+| 门级回放 | gatesim2：`cycles=9,490,542 checked_cycles=9,490,542 mismatched_cycles=0 races=0`（`gate/out-nano/gatesim.json`；SAIF 28.8 MB）→ **布线后网表上该会话的 token 与 RTL 相同**；UART 输出按 `soc_trace` 的 O 事件解码（`.agent/nano_uart_decode.py` → `gate/logs/nano-netlist-uart.txt`）得到 `STUDENT_NATIVE_TOKEN step=0 token=23 / step=1 token=52 / step=2 token=109 / step=3 token=4` 与 `STUDENT_NATIVE_CPU_COMPLETE count=4`，与 RTL console（`gate/logs/nano-rtl-trace.log`）一致 |
 
 **A3.1/A3.2 GPU 也补了**：12 个冻结会话在 Vortex rtlsim 上 **12/12 token 一致**
 （`gate/logs/gpu-nano-12-compare.txt`）；8 个验证题 + 4 个词表外题在 GPU 上 **12/12 与 C 模型一致**
