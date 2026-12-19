@@ -912,7 +912,7 @@ token 数与调用次数都没变，说明加速来自硬件而不是改变了�
 | A2.4 | 协议与恢复（31+）| §3.1、§C.15 | `gate/logs/vec-netlist-compare.txt` | 4741 向量 0 失配 |
 | **A2 系数（四处）** | §C.15、§C.21、§C.20、§C.24、§C.26、§C.27 | 优化前 RTL ✓｜优化后 RTL ✓｜**优化后布线后网表 ✓**（CPU 整芯片 1000 题，100,845,160 事件 0 失配，§C.26；CPU 算子单元 4741 向量；**GPU `w8a8_lane` 布线后网表在 1000 题全部 lane 事务上 0 失配，§C.27**）｜**优化前布线后网表 ✓**（CPU 整芯片 109,998,624 事件 0 失配） | 系数 ×1.00 |
 | A3.1 | 12 道冻结题 | §11.1、§C.25 | `data/nano/sessions.json`、`gate/logs/gpu-nano-12-compare.txt` | CPU 12/12；**GPU 12/12**（Vortex rtlsim）|
-| A3.2 | 开放问题 | §C.9、§C.25 | `gate/logs/`、`gate/logs/gpu-nano-open-compare.txt` | CPU（C 模型）8+4；**GPU 8+4 与 C 模型一致** |
+| A3.2 | 开放问题 | §C.9、§C.25、§C.29 | `gate/logs/cpu-nano-open-compare.txt`、`gate/logs/gpu-nano-open-compare.txt` | **CPU RTL 12/12**（8 验证 + 4 词表外，token 与 C 参考一致）；**GPU RTL 12/12** 一致 |
 | A3.3 | 不编造 | §C.7 | 同上 | 答不出时如实说不知道 |
 | A3.4 | 讲清原因 | §C.7 | — | 词表、参数量、训练内容 |
 | A3.5 | 真实执行（网表） | §11、§C.25、§C.28 | `gate/out-nano/gatesim.json`、`gate/out-gpu-calls-nano-{0..3}/gatesim.json` | **CPU ✓**（整芯片 9,490,542 事件 0 失配，token 23,52,109,4）；**GPU 事务级**：会话 tokens 67 73 58 30 68 8 4，每 lane 1,008 笔 lane 事务在 lane 布线后网表上 0 失配；整颗 GPU 网表不存在 → 1/2（GPU 由评阅人判） |
@@ -1418,7 +1418,8 @@ C 参考模型（`sources/software/student_mini_native_nano.c`，与 RTL 同一�
 模型输出固定为“我无法获知实时天气。”——**答非所问，但没有编造事实**（A3.3 口径）。
 这本身也是对 106 字词表 + 11,344 参数模型的真实行为记录。
 
-> 限制：这两组结果来自 **C 参考模型（host）**，不是 RTL/网表；
+> **2026-12-20 补**：同一批 12 个问题也在 **CPU 真实 RTL**（`native-cpu` harness，VexRiscv_Full_4k SoC）上逐个跑完：**12/12 token 与 C 参考逐个一致**（`gate/logs/cpu-nano-open-compare.txt`；每题 console 在 `sources/build/student-mini/native-cpu/<hash>/console.log`，§C.29）。
+> 早先的限制（C 参考模型，host）：
 > A3.5（真实执行）要求 RTL + 布线后网表：**CPU 已补（§C.25）**；见 C.10。
 
 ## C.10 B2.3 讲取舍（补面积/功耗）
@@ -2254,3 +2255,28 @@ interface + modport，yosys 不支持 → 无法综合；也没有 SDC/floorplan
 **证据**：`gate/logs/gpu-nano-session-dump.log`、`gate/logs/w8a8_lane_dump_nano.txt`、
 `gate/logs/gpu_lane_calls_nano_{0..3}.txt`、`gate/logs/gpu_lane_calls_nano_{0..3}.trace`、
 `gate/logs/gpu-lane-calls-nano-replay.txt`、`gate/out-gpu-calls-nano-{0..3}/gatesim.json`。
+
+---
+
+## C.29 A3.2 补：开放问题在 CPU RTL 上 12/12 一致（2026-12-20 01:30）
+
+**做什么**：A3.2 的"开放问题"（8 个验证集问题 + 4 个词表外问题）原来只有 **C 参考模型（host）** 的结果；
+这条用同一批问题的手工 image（`gate/logs/nano-q/q{0..11}/`，由基准 image 改 `user.utf8` + `prompt.tokens.u32` 段，同 §C.27）
+在 **CPU NanoChat RTL**（`sources/scripts/run_student_mini_native_cpu.py`：LiteX + VexRiscv_Full_4k SoC，image 烘进内存）上逐个跑完。
+
+| 项 | 结果 |
+|---|---|
+| 12 题（8 验证 + 4 词表外）| **CPU RTL 12/12 完成**（`STUDENT_NATIVE_CPU_COMPLETE`），token 与 C 参考**逐个一致** |
+| 例子：q0 你好朋友呀 / q1 午安 | `23 52 109 4`（与 C 参考一致）|
+| q2/q3 请说你的名字 / 能介绍你吗 | `67 73 58 30 68 8 4` ✓ |
+| q4/q5 这会儿天气如何 / 此刻天气怎样 | `67 69 84 97 90 56 71 51 82 8 4` ✓ |
+| q6/q7 请计算1加1 / 告诉我一加一 | `92 16 15 8 4` ✓ |
+| q8–q11 根号5等于几？/ 根号5 / 今天股市怎么样？/ 你是谁发明的？ | `67 69 84 97 90 56 71 51 82 8 4` ✓（词表外 → UNK → 同一条"无法获知实时天气"）|
+
+运行方式（已记 HANDOFF）：`PATH=sources/.venv/bin:$HOME/tools/riscv32-gnu-toolchain/bin:$HOME/tools/llvm-vortex/bin:$PATH`，
+`sources/.venv/bin/python3 sources/scripts/run_student_mini_native_cpu.py --image-dir gate/logs/nano-q/qN`
+（每题 ~18 min：整颗 SoC 重建 + RTL 仿真；12 题串行约 3 h）。
+
+**证据**：`gate/logs/cpu-nano-open-compare.txt`（12/12 PASS）、`gate/logs/cpu-nano-open-questions.txt`、
+`gate/logs/cpu-nano-q{0..11}.log`、每题 `sources/build/student-mini/native-cpu/<hash>/console.log`。
+GPU 侧同 12 题已在 RTL 上 12/12（`gate/logs/gpu-nano-open-compare.txt`，§C.25）。

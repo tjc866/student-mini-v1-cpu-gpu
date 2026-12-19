@@ -1,0 +1,12 @@
+== q0 你好朋友呀 == rc=0 complete=True tokens=23 52 109 4
+== q1 午安 == rc=0 complete=True tokens=23 52 109 4
+== q2 请说你的名字 == rc=0 complete=True tokens=67 73 58 30 68 8 4
+== q3 能介绍你吗 == rc=0 complete=True tokens=67 73 58 30 68 8 4
+== q4 这会儿天气如何 == rc=0 complete=True tokens=67 69 84 97 90 56 71 51 82 8 4
+== q5 此刻天气怎样 == rc=0 complete=True tokens=67 69 84 97 90 56 71 51 82 8 4
+== q6 请计算1加1 == rc=0 complete=True tokens=92 16 15 8 4
+== q7 告诉我一加一 == rc=0 complete=True tokens=92 16 15 8 4
+== q8 根号5等于几？ == rc=0 complete=True tokens=67 69 84 97 90 56 71 51 82 8 4
+== q9 根号5 == rc=0 complete=True tokens=67 69 84 97 90 56 71 51 82 8 4
+== q10 今天股市怎么样？ == rc=0 complete=True tokens=67 69 84 97 90 56 71 51 82 8 4
+== q11 你是谁发明的？ == rc=0 complete=True tokens=67 69 84 97 90 56 71 51 82 8 4
