@@ -880,7 +880,7 @@ token 数与调用次数都没变，说明加速来自硬件而不是改变了�
 | A2.2 | 数值边界（13–24）| §3.1 | 同上 | 逐位一致 |
 | A2.3 | 布局与非法输入（25–30）| §3.1 | 同上 | 逐位一致 |
 | A2.4 | 协议与恢复（31+）| §3.1、§C.15 | `gate/logs/vec-netlist-compare.txt` | 4741 向量 0 失配 |
-| **A2 系数（四处）** | §C.15、§C.21、§C.20、§C.24、§C.26 | 优化前 RTL ✓｜优化后 RTL ✓｜**优化后布线后网表 ✓**（整芯片 1000 题，100845160 事件 0 失配，§C.26；另有算子单元 4741 向量）｜**优化前布线后网表 ✓**（整芯片 109,998,624 事件 0 失配） | 系数 ×1.00 |
+| **A2 系数（四处）** | §C.15、§C.21、§C.20、§C.24、§C.26、§C.27 | 优化前 RTL ✓｜优化后 RTL ✓｜**优化后布线后网表 ✓**（CPU 整芯片 1000 题，100,845,160 事件 0 失配，§C.26；CPU 算子单元 4741 向量；**GPU `w8a8_lane` 布线后网表在 1000 题全部 lane 事务上 0 失配，§C.27**）｜**优化前布线后网表 ✓**（CPU 整芯片 109,998,624 事件 0 失配） | 系数 ×1.00 |
 | A3.1 | 12 道冻结题 | §11.1、§C.25 | `data/nano/sessions.json`、`gate/logs/gpu-nano-12-compare.txt` | CPU 12/12；**GPU 12/12**（Vortex rtlsim）|
 | A3.2 | 开放问题 | §C.9、§C.25 | `gate/logs/`、`gate/logs/gpu-nano-open-compare.txt` | CPU（C 模型）8+4；**GPU 8+4 与 C 模型一致** |
 | A3.3 | 不编造 | §C.7 | 同上 | 答不出时如实说不知道 |
@@ -1788,7 +1788,7 @@ static inline int32_t course_hw_q511(int32_t value, uint32_t scale_bits) {
 | 优化前 RTL | ✅ 1000/1000 |
 | **优化前 布线后网表** | ✅ **整芯片 109,998,624 个上升沿事件（45.79M 拍 + 尾段）回放 0 失配**（`gate/out-full-pnr/gatesim.json`；网表是自综合+布线的 14 宏优化前整芯片网表 `gate/pnr/unit_full.v`，不是课程包里的 `6_final.v.gz`）|
 | 优化后 RTL | ✅ 1000/1000 |
-| **优化后 布线后网表** | ✅ **整芯片 1000 题**：优化后 SoC 布线后网表 `gate/pnr/unit_opt.v` 上 gatesim 回放 `cycles=100845160 checked_cycles=100845160 mismatched_cycles=0 races=0` 0 失配（§C.26）；另有 `w8a8_mmio` 单元 4741 向量 0 失配 |
+| **优化后 布线后网表** | ✅ **整芯片 1000 题（CPU）**：`gate/pnr/unit_opt.v` 上 gatesim 回放 `cycles=100845160 checked_cycles=100845160 mismatched_cycles=0`（§C.26）；另有 CPU `w8a8_mmio` 单元 4741 向量 0 失配；**GPU `w8a8_lane` 布线后网表在 1000 题全部 lane 事务（每 lane 17,660 笔）上 0 失配（§C.27）** |
 | A3.5 Nano 在布线后网表上 | ✅ **CPU 已补**（§C.25：优化后 SoC 布线后网表 `gate/pnr/unit_nano.v`，9,490,542 事件 0 失配）；GPU ❌（需 Vortex 整芯片网表）|
 
 ### 还缺的三个条件（按代价排序）
@@ -2170,3 +2170,25 @@ GPU 侧：关指令 37,296,709 / 开指令 31,659,309（−15.1%）。
 **口径**：这份网表是优化后 SoC（非流水 w8a8 = 交付版本 34,571,201 拍那版）的**全局布线后网表**（`-allow_congestion`、未做 hold 修复）；
 签名级部分见 §C.18/C.22。**证据**：`gate/out-opt/gatesim.json`、`gate/soc/soc_trace_opt.txt`、`gate/pnr/unit_opt.v`、
 `gate/work/program-opt/`、`gate/logs/gatesim-opt.log`。
+
+---
+
+## C.27 A2 补齐：GPU 布线后网表 × 1000 题全部 lane 事务（2026-12-19 20:51）
+
+**做什么**：A2 的"优化后布线后网表"在 GPU 侧原来只有 `w8a8_lane` 单元的 4741 向量 / 684 拍；
+这条把它扩到 **官方 1000 题负载的全部 Q5.11 lane 事务**（仍是 lane 单元级，不是整颗 GPU 网表）。
+
+| 项 | 内容 |
+|---|---|
+| GPU RTL 1000 题 | Vortex rtlsim 跑 `w8a8ops -w`：`PERF cycles=31,686,899`、`DONE 1000 cases`（1000/1000 一致，见 §9/§C.22）|
+| lane 端口 dump | 在 `VX_alu_muldiv.sv` 的 `g_w8a8_lane` 加 `VX_W8A8_DUMP`（仅该宏定义时编译）：记录每笔 `in_valid_i` 的 (value, scale) → `gate/logs/w8a8_lane_dump_1000.txt`（2.8 MB）|
+| 事务清单 | **每 lane 17,660 笔**（4 lane 共 70,640）→ `gate/logs/gpu_lane_calls_{0..3}.txt` |
+| RTL 回放 | `gate/tb_lane_calls.cpp`（与 `tb_lane.cpp` 同节奏）在 lane RTL 上回放（`w8a8_lane.sv` + `*_pipe.sv`）→ 每 lane **117,694 拍**轨迹 `gate/logs/gpu_lane_calls_{0..3}.trace` |
+| 网表回放 | **最终版 GPU 布线后网表** `gate/pnr/unit_gpupipe.v`（`w8a8_lane`，Setup **+2.6283** / Hold **+0.3881** / DRC 0 / 天线 0，§C.22）的 gatesim 程序 `gate/unit-program-gpu-eni`：4 个 lane 各 `cycles=117,694, checked=117,693, mismatched_cycles=0`（`--check-from 1`，第 0 拍为时钟沿前复位态）|
+
+**证据**：`gate/logs/gpu-lane-calls-replay.txt`、`gate/out-gpu-calls-{0..3}/gatesim.json`、
+`gate/logs/w8a8_lane_dump_1000.txt`、`gate/logs/gpu_lane_calls_{0..3}.txt`、
+`gate/unit-tb-gpu/rtl_dump_calls_{0..3}.txt`、`gate/unit-tb-gpu/dump2trace_gpu.py`。
+
+**口径**：GPU 的**整芯片**布线后网表仍不存在（Vortex 整芯片未综合/布线）→ 这条是 `w8a8_lane` 单元网表、
+但覆盖的是 **1000 题真实负载的全部 lane 输入**（不是随机向量）；GPU 的通过率仍由 GPU RTL 1000/1000 给出。

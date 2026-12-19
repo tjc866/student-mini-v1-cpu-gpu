@@ -1,0 +1,23 @@
+=== 1) verilate tb_lane_calls 20:50:37 ===
+verilate rc=0
+=== lane 0 20:50:45 ===
+tb rc=0
+replayed 17652 calls, 117694 cycles
+  轨迹 117694 周期
+cycles=117694 checked=117693 mismatched=0 races=0 windows=1
+=== lane 1 20:50:51 ===
+tb rc=0
+replayed 17652 calls, 117694 cycles
+  轨迹 117694 周期
+cycles=117694 checked=117693 mismatched=0 races=0 windows=1
+=== lane 2 20:50:58 ===
+tb rc=0
+replayed 17652 calls, 117694 cycles
+  轨迹 117694 周期
+cycles=117694 checked=117693 mismatched=0 races=0 windows=1
+=== lane 3 20:51:06 ===
+tb rc=0
+replayed 17652 calls, 117694 cycles
+  轨迹 117694 周期
+cycles=117694 checked=117693 mismatched=0 races=0 windows=1
+ALL_DONE
