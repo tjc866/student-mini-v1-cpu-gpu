@@ -1,0 +1,112 @@
+{
+  "top": "sim",
+  "nets": 112952,
+  "elements": 103809,
+  "flops": 8553,
+  "macros": 14,
+  "macro_instances": [
+    {
+      "name": "VexRiscv.IBusCachedPlugin_cache.banks_0.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "VexRiscv.IBusCachedPlugin_cache.ways_0_tags.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "VexRiscv.dataCache_1.ways_0_data_symbol0.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "VexRiscv.dataCache_1.ways_0_data_symbol1.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "VexRiscv.dataCache_1.ways_0_data_symbol2.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "VexRiscv.dataCache_1.ways_0_data_symbol3.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "VexRiscv.dataCache_1.ways_0_tags.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "data_mem_quad0.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "data_mem_quad1.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "data_mem_quad2.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "data_mem_quad3.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "sram.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "sram.0.1.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    },
+    {
+      "name": "tag_mem.0.0.u_macro",
+      "model": "vortex_sp_32x1024_w4"
+    }
+  ],
+  "instances_simulated": 95258,
+  "physical_only_cells": {},
+  "max_level": 41,
+  "undriven_nets": 0,
+  "undriven_examples": [],
+  "ports": {
+    "build_soc_coursesimsoc_dfi_p0_rddata_valid": {
+      "direction": "input",
+      "width": 1
+    },
+    "serial_source_valid": {
+      "direction": "output",
+      "width": 1
+    },
+    "sim_trace": {
+      "direction": "output",
+      "width": 1
+    },
+    "serial_sink_ready": {
+      "direction": "output",
+      "width": 1
+    },
+    "serial_sink_valid": {
+      "direction": "input",
+      "width": 1
+    },
+    "serial_source_ready": {
+      "direction": "input",
+      "width": 1
+    },
+    "sys_clk": {
+      "direction": "input",
+      "width": 1
+    },
+    "build_soc_coursesimsoc_dfi_p0_rddata": {
+      "direction": "input",
+      "width": 128
+    },
+    "serial_sink_data": {
+      "direction": "input",
+      "width": 8
+    },
+    "serial_source_data": {
+      "direction": "output",
+      "width": 8
+    }
+  }
+}
