@@ -1,0 +1,21 @@
+=== lane 0 21:38:49 ===
+tb rc=0
+replayed 1000 calls, 6685 cycles
+  轨迹 6685 周期
+cycles=6685 checked=6684 mismatched=0 races=0 windows=1
+=== lane 1 21:38:51 ===
+tb rc=0
+replayed 1000 calls, 6685 cycles
+  轨迹 6685 周期
+cycles=6685 checked=6684 mismatched=0 races=0 windows=1
+=== lane 2 21:38:53 ===
+tb rc=0
+replayed 1000 calls, 6685 cycles
+  轨迹 6685 周期
+cycles=6685 checked=6684 mismatched=0 races=0 windows=1
+=== lane 3 21:38:54 ===
+tb rc=0
+replayed 1000 calls, 6685 cycles
+  轨迹 6685 周期
+cycles=6685 checked=6684 mismatched=0 races=0 windows=1
+ALL_DONE

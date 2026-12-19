@@ -885,7 +885,7 @@ token 数与调用次数都没变，说明加速来自硬件而不是改变了�
 | A3.2 | 开放问题 | §C.9、§C.25 | `gate/logs/`、`gate/logs/gpu-nano-open-compare.txt` | CPU（C 模型）8+4；**GPU 8+4 与 C 模型一致** |
 | A3.3 | 不编造 | §C.7 | 同上 | 答不出时如实说不知道 |
 | A3.4 | 讲清原因 | §C.7 | — | 词表、参数量、训练内容 |
-| A3.5 | 真实执行（网表） | §11、§C.25 | `gate/out-nano/gatesim.json` | **CPU ✓（9,490,542 事件 0 失配，token 23,52,109,4）**；GPU ✗ → 1/2 |
+| A3.5 | 真实执行（网表） | §11、§C.25、§C.28 | `gate/out-nano/gatesim.json`、`gate/out-gpu-calls-nano-{0..3}/gatesim.json` | **CPU ✓**（整芯片 9,490,542 事件 0 失配，token 23,52,109,4）；**GPU 事务级**：会话 tokens 67 73 58 30 68 8 4，每 lane 1,008 笔 lane 事务在 lane 布线后网表上 0 失配；整颗 GPU 网表不存在 → 1/2（GPU 由评阅人判） |
 | A4.1 | 环境与命令 | §7 | `verify_all.sh` | **6/6 PASS** |
 | A4.2 | 种子与输入 | §10 | 结果 JSON 里的输入 SHA-256 | 有 |
 | A4.3 | 原始证据 | §10 | 每条结论旁的文件路径 | 有（26 条）|
@@ -2192,3 +2192,22 @@ GPU 侧：关指令 37,296,709 / 开指令 31,659,309（−15.1%）。
 
 **口径**：GPU 的**整芯片**布线后网表仍不存在（Vortex 整芯片未综合/布线）→ 这条是 `w8a8_lane` 单元网表、
 但覆盖的是 **1000 题真实负载的全部 lane 输入**（不是随机向量）；GPU 的通过率仍由 GPU RTL 1000/1000 给出。
+
+---
+
+## C.28 A3.5 GPU（事务级）：NanoChat 会话的 lane 事务在布线后网表上 0 失配（2026-12-19 21:38）
+
+- GPU NanoChat 会话 "你叫什么"（image `0a7fb585`）在 Vortex rtlsim 上：**tokens `67 73 58 30 68 8 4`**、
+  `status=0 count=7 p1=1 p2=6 p3=26`、`PERF cycles=15,628,826` —— 与 CPU 版 token 一致（§11.6、§C.14）
+- 用 `VX_W8A8_DUMP` 录该会话 `w8a8_lane` 事务：**每 lane 1,008 笔** → `gate/logs/gpu_lane_calls_nano_{0..3}.txt`
+- `gate/tb_lane_calls.cpp` 回放（每 lane 1000 笔有效 + 8 拍 warmup）→ 每 lane **6,685 拍**轨迹 →
+  最终版 GPU 布线后网表 `gate/pnr/unit_gpupipe.v`（程序 `gate/unit-program-gpu-eni`）：
+  **4 个 lane 各 `cycles=6,685, checked=6,684, mismatched_cycles=0`**（`gate/out-gpu-calls-nano-{0..3}/gatesim.json`）
+
+**口径**：**整颗 GPU 的布线后网表不存在**（Vortex 为手写 SystemVerilog，`hw/rtl/interfaces/` 46 个
+interface + modport，yosys 不支持 → 无法综合；也没有 SDC/floorplan/宏视图），所以这条是**lane 事务级**：
+会话中"硬件新增部分"（`w8a8_lane`）的每个输入在布线后网表上复现 RTL 的输出；token 记录来自 GPU RTL（与 CPU 一致）。
+
+**证据**：`gate/logs/gpu-nano-session-dump.log`、`gate/logs/w8a8_lane_dump_nano.txt`、
+`gate/logs/gpu_lane_calls_nano_{0..3}.txt`、`gate/logs/gpu_lane_calls_nano_{0..3}.trace`、
+`gate/logs/gpu-lane-calls-nano-replay.txt`、`gate/out-gpu-calls-nano-{0..3}/gatesim.json`。
