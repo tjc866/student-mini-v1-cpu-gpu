@@ -861,6 +861,16 @@ PERF: instrs=1,594,001  cycles=16,594,168  IPC=0.096
 **P3 快了整整一倍**——正是调用 Q5.11 / RQ8 硬件的那部分。
 token 数与调用次数都没变，说明加速来自硬件而不是改变了计算。
 
+**D.4 的三个时间（清单要求写出来；主指标 = 整次会话时间，因为改的是 P3）**
+
+| 指标 | 基线 | 优化 | 加速 |
+|---|---:|---:|---:|
+| 首个 token 时间（cycles → ms @100 MHz）| 2,981,795 → 29.8 ms | 2,675,318 → 26.8 ms | 1.115× |
+| 每个 token 平均（(总 − 首个)/6）| 778,623 → 7.79 ms | 732,263 → 7.32 ms | 1.063× |
+| **整次会话（主指标）** | 7,653,532 → 76.5 ms | **7,068,896 → 70.7 ms** | **1.083×** |
+
+数据来自会话 console 的 `STUDENT_NATIVE_TOKEN … elapsed_cycles=0:…`（基线 `gate/logs/nano-console-0a7fb585….log`、优化 `gate/logs/nano-hardware-console.log`）。
+
 会话整体只快 8.3%，因为 P1/P2 仍走软件（它们不调用这两个原语）；
 这也说明**下一步该把 P1/P2 里的换算也接上**。
 
@@ -1134,17 +1144,27 @@ P3 平均每题的周期 = 25,341,660 / 330 = 76,793
 
 ### B3.1 时序方程（真实数值代入）
 
-**Setup**（`gate/pnr/timing_max.rpt`）：
+**最终版（流水线化后，`gate/pnr/timing_pipe5i_max.rpt` / `timing_pipe5i_min.rpt`）**：
+
+```
+T_clk ≥ T_cq + T_comb + T_setup + T_skew
+10.0 ns = 8.89 ns（布线后实际路径 + 时钟不确定度） + 1.1083 ns（slack） → MET ✓
+```
+
+- **Setup**：WNS **+1.1083 ns**（MET）✓　**Hold**：**+0.2684 ns**（MET）✓（异步复位 `rst_ni` 按惯例 false path）
+- 逐级：q22 19 级 → 6.97 ns/级；q5_11 9 级 → 5.84 ns/级；集成后无连线 STA **6.72 ns**（§C.18、§C.19）
+
+**历史（流水线化前，`gate/pnr/timing_max.rpt` / `timing_min.rpt`）**：
 
 ```
 T_clk ≥ T_cq + T_comb + T_setup + T_skew
 10.0 ns ≥ 366.07 ns + ...  → slack = −357.07 ns      ✗
 ```
 
-**Hold**（`gate/pnr/timing_min.rpt`）：slack = **+9.64 ns**（MET）✓
-**Recovery**（异步复位释放）：slack = **+9.64 ns**（MET）✓
+- Setup 违例的根因是 366.07 ns 的 81 位组合除法（流水线化后消除）
+- Hold **+9.64 ns**（MET）✓；Recovery（异步复位释放）**+9.64 ns**（MET）✓
 
-**结论**：只有 setup 违例，根因是 366.07 ns 的 81 位组合除法。
+**结论**：最终版 Setup/Hold 均为正（与 §C.18 签核数字一致）；负 slack 的是流水线化前的历史记录。
 
 ### B3.2 测试条件
 
@@ -1154,10 +1174,13 @@ T_clk ≥ T_cq + T_comb + T_setup + T_skew
 | 电压 | 1.8 V | liberty 文件名 `tt_025C_1v80` |
 | 温度 | 25℃ | 同上 |
 | 工艺角 | tt | 同上 |
+| 翻转率（α）| **0.00473**（SAIF 全设计平均，100 MHz）| `gate/unit-tb/out/window.saif`（§C.8.2）|
 | 输入/输出延时 | 各 1.0 ns | `gate/pnr/final2.tcl` |
 | 布线层 | met1–met5 | `merged.lef` |
-| 单元数 | 57,831 | `gate/unit-program/summary.json` |
-| 面积 | 306,411 µm²（35%）| `gate/pnr/timing_max.rpt` |
+| 单元数 | 57,831（流水线化前）| `gate/unit-program/summary.json` |
+| 面积 | 306,411 µm²（35%，流水线化前）；**最终版 130,742 µm²（26%）** | `gate/pnr/timing_max.rpt`、`timing_pipe5i_max.rpt`（§C.18）|
+
+注：GPU（Vortex，400 MHz）与 CPU 用同一工艺/库（sky130hd tt、1.8 V、25℃）；GPU 单元级签核数字见 §C.22（Setup **+2.6283** / Hold **+0.3881**）。
 
 ### B3.3 正确性论证
 
