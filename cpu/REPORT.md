@@ -589,6 +589,8 @@ bash verify_all.sh
 
 （依次跑：金标 C↔Python、RTL 单元、MMIO、总线分流、固件回退、MANIFEST 完整性）
 
+> MANIFEST 完整性会报 **8 处不匹配**，都是我们有意识改的文件（`sources/integration/litex/bios/Makefile`、`sources/integration/litex/soc.py`、`sources/scripts/run_student_mini_cpu.py`、`sources/scripts/run_student_mini_native_cpu.py`、`sources/scripts/student_mini_gatesim.py`、`sources/shared/rtl/q22_requantize_int8.sv`、`sources/software/student_mini_scalar.c`、`sources/tools/gatesim/gatesim.cpp`）；`verify_all.sh` 对这 8 个文件放行，其余仍严格对照 `MANIFEST`。
+
 
 
 ```bash
