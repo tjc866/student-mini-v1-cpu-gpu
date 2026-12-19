@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430"><rect width="760" height="430" fill="#ffffff"/><text x="380.0" y="28" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold">图 2  A2 四处 1000 题：四处全部 0 失配</text>
+<text x="70" y="95" font-family="DejaVu Sans, Arial, sans-serif" font-size="16">① 优化前 RTL</text>
+<text x="360" y="95" font-family="DejaVu Sans, Arial, sans-serif" font-size="16">1000 / 1000</text>
+<text x="640" y="95" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#1a8f3c" font-weight="bold">✓</text>
+<line x1="60" y1="107" x2="700" y2="107" stroke="#e2e2e2"/>
+<text x="70" y="157" font-family="DejaVu Sans, Arial, sans-serif" font-size="16">② 优化后 RTL</text>
+<text x="360" y="157" font-family="DejaVu Sans, Arial, sans-serif" font-size="16">1000 / 1000</text>
+<text x="640" y="157" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#1a8f3c" font-weight="bold">✓</text>
+<line x1="60" y1="169" x2="700" y2="169" stroke="#e2e2e2"/>
+<text x="70" y="219" font-family="DejaVu Sans, Arial, sans-serif" font-size="16">③ 优化前整芯片布线后网表</text>
+<text x="360" y="219" font-family="DejaVu Sans, Arial, sans-serif" font-size="16">109,998,624 事件 0 失配</text>
+<text x="640" y="219" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#1a8f3c" font-weight="bold">✓</text>
+<line x1="60" y1="231" x2="700" y2="231" stroke="#e2e2e2"/>
+<text x="70" y="281" font-family="DejaVu Sans, Arial, sans-serif" font-size="16">④ 优化后整芯片布线后网表</text>
+<text x="360" y="281" font-family="DejaVu Sans, Arial, sans-serif" font-size="16">100,845,160 事件 0 失配</text>
+<text x="640" y="281" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#1a8f3c" font-weight="bold">✓</text>
+<line x1="60" y1="293" x2="700" y2="293" stroke="#e2e2e2"/>
+<text x="60" y="373" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#333">另：GPU 优化后 lane 网表在 1000 题全部 lane 事务（每 lane 17,660 笔）上 0 失配（§C.27）；优化前/后整芯片网表为全局布线功能级（非签核）</text>
+<text x="40" y="416" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#333">证据：gate/out-full-pnr/gatesim.json、gate/out-opt/gatesim.json、cpu/evidence/run-optimized-v2/</text></svg>

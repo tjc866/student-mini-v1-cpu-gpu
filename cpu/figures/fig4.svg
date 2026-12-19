@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430"><rect width="760" height="430" fill="#ffffff"/><text x="380.0" y="28" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold">图 4  NanoChat 会话三个时间 (ms)：主指标“整次会话”1.083×</text>
+<line x1="90" y1="70" x2="90" y2="340" stroke="#444" stroke-width="1.5"/>
+<line x1="90" y1="340" x2="710" y2="340" stroke="#444" stroke-width="1.5"/>
+<line x1="90" y1="340.0" x2="710" y2="340.0" stroke="#e2e2e2"/>
+<text x="82" y="344.0" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#555">0.00</text>
+<line x1="90" y1="272.5" x2="710" y2="272.5" stroke="#e2e2e2"/>
+<text x="82" y="276.5" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#555">22.50</text>
+<line x1="90" y1="205.0" x2="710" y2="205.0" stroke="#e2e2e2"/>
+<text x="82" y="209.0" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#555">45.00</text>
+<line x1="90" y1="137.5" x2="710" y2="137.5" stroke="#e2e2e2"/>
+<text x="82" y="141.5" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#555">67.50</text>
+<line x1="90" y1="70.0" x2="710" y2="70.0" stroke="#e2e2e2"/>
+<text x="82" y="74.0" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#555">90.00</text>
+<text x="18" y="205.0" transform="rotate(-90 18 205.0)" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#555">ms</text>
+<rect x="124.8" y="250.6" width="64.6" height="89.4" fill="#9aa5b1"/>
+<text x="157.0" y="244.6" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12">29.80</text>
+<rect x="197.3" y="259.6" width="64.6" height="80.4" fill="#2f6fed"/>
+<text x="229.6" y="253.6" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12">26.80</text>
+<text x="193.3" y="360" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13">首个 token</text>
+<rect x="331.4" y="316.6" width="64.6" height="23.4" fill="#9aa5b1"/>
+<text x="363.7" y="310.6" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12">7.79</text>
+<rect x="404.0" y="318.0" width="64.6" height="22.0" fill="#2f6fed"/>
+<text x="436.3" y="312.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12">7.32</text>
+<text x="400.0" y="360" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13">每个 token</text>
+<rect x="538.1" y="110.5" width="64.6" height="229.5" fill="#9aa5b1"/>
+<text x="570.4" y="104.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12">76.50</text>
+<rect x="610.7" y="127.9" width="64.6" height="212.1" fill="#2f6fed"/>
+<text x="643.0" y="121.9" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12">70.70</text>
+<text x="606.7" y="360" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13">整次会话</text>
+<rect x="540" y="36" width="14" height="12" fill="#9aa5b1"/><text x="560" y="46" font-family="DejaVu Sans, Arial, sans-serif" font-size="12">基线</text>
+<rect x="615" y="36" width="14" height="12" fill="#2f6fed"/><text x="635" y="46" font-family="DejaVu Sans, Arial, sans-serif" font-size="12">优化后</text>
+<text x="40" y="416" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#333">主指标 = 整次会话（改的是 P3）；CPU 1.083×；GPU 会话 1.0618×；三个数都来自 token 行 elapsed_cycles</text></svg>

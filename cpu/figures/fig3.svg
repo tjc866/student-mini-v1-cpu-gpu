@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430"><rect width="760" height="430" fill="#ffffff"/><text x="380.0" y="28" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold">图 3  单元级布线后签核 WNS (ns)：四个裕量均为正 (MET)</text>
+<line x1="90" y1="70" x2="90" y2="340" stroke="#444" stroke-width="1.5"/>
+<line x1="90" y1="340" x2="710" y2="340" stroke="#444" stroke-width="1.5"/>
+<line x1="90" y1="340.0" x2="710" y2="340.0" stroke="#e2e2e2"/>
+<text x="82" y="344.0" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#555">0.00</text>
+<line x1="90" y1="272.5" x2="710" y2="272.5" stroke="#e2e2e2"/>
+<text x="82" y="276.5" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#555">0.75</text>
+<line x1="90" y1="205.0" x2="710" y2="205.0" stroke="#e2e2e2"/>
+<text x="82" y="209.0" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#555">1.50</text>
+<line x1="90" y1="137.5" x2="710" y2="137.5" stroke="#e2e2e2"/>
+<text x="82" y="141.5" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#555">2.25</text>
+<line x1="90" y1="70.0" x2="710" y2="70.0" stroke="#e2e2e2"/>
+<text x="82" y="74.0" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#555">3.00</text>
+<rect x="128.8" y="240.3" width="77.5" height="99.7" fill="#2f6fed"/>
+<text x="167.5" y="234.3" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13">+1.1083</text>
+<text x="167.5" y="360" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13">CPU Setup</text>
+<rect x="283.8" y="315.8" width="77.5" height="24.2" fill="#2f6fed"/>
+<text x="322.5" y="309.8" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13">+0.2684</text>
+<text x="322.5" y="360" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13">CPU Hold</text>
+<rect x="438.8" y="103.5" width="77.5" height="236.5" fill="#2f6fed"/>
+<text x="477.5" y="97.5" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13">+2.6283</text>
+<text x="477.5" y="360" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13">GPU Setup</text>
+<rect x="593.8" y="305.1" width="77.5" height="34.9" fill="#2f6fed"/>
+<text x="632.5" y="299.1" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13">+0.3881</text>
+<text x="632.5" y="360" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13">GPU Hold</text>
+<text x="40" y="416" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#333">DRC 0 / 天线 0；CPU 130,742 µm²、GPU 154,065 µm²（§C.18 / §C.22）</text></svg>
