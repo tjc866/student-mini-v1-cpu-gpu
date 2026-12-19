@@ -18,7 +18,7 @@ Q511 与 RQ8 两个原语都硬件化。GPU 侧同样做了一条 custom-2 指�
 在真实 VexRiscv RTL 与 Vortex 上各跑一次完整生成，7 个 token 与冻结记录逐位一致，
 GPU 墙钟比 CPU 快 1.89×（见第 11 节）。
 
-**门级与物理（单元级）已完成**：CPU 的 `w8a8_mmio` 与 GPU 的 `w8a8_lane` 均已流水线化、通过布线后签核（Setup/Hold ≥ 0、DRC 0、天线 0）、门级回放 0 失配（§C.18、§C.22）；**优化前整芯片布线后网表 × 1000 题已补**（§C.24，109,998,624 个事件 0 失配）；**A3.5 CPU 已补**（§C.25：NanoChat 会话在优化后 SoC 的布线后网表上 0 失配）；**整芯片（SoC 级）优化后网表与物理（签核级）仍未做**（§C.20）。
+**优化前整芯片布线后网表 × 1000 题已补**（§C.24，109,998,624 个事件 0 失配）；**优化后整芯片布线后网表 × 1000 题已补**（§C.26，100845160 个事件 0 失配）；**A3.5 CPU 已补**
 
 ---
 
@@ -626,7 +626,7 @@ export PATH="$PWD/.venv/bin:$PATH"
 
 **仍未完成 / 局限**
 
-1. **整芯片（SoC 级）的物理签核未做**：只做了 `w8a8_mmio` / `w8a8_lane` 单元。
+1. **整芯片（SoC 级）的物理签核未做**：只做了 `w8a8_mmio` / `w8a8_lane` 单元（A2 的两处整芯片布线后网表已补：优化前 §C.24、优化后 §C.26）。
    优化前整芯片布线后网表（自综合+布线，14 宏）的 1000 题已补（§C.24，0 失配）；优化后整芯片（1000 题固件）网表不存在 →
    **A3.5 CPU 已补**（§C.25）；GPU 未做。详见 §C.20、§C.24、§C.25。
 2. **GPU 侧（`w8a8_lane`）已流水线化并签核**：q5_11 9 拍 / q22 19 拍对齐 19 拍；与 mul 流水同拍停（`en_i`）；**最终版** 布线后 **Setup +2.6283 / Hold +0.3881 / DRC 0 / 天线 0 / 面积 154,065 µm²**（31 个 diode_2）；中间版 +0.5506（hold −0.0311）/ 更早 +0.3678 / +0.0061 / DRC 0；4741 向量 RTL 0 失配、布线后网表门级回放 **684 拍 0 失配**、`-w` 1000 题 **1000/1000**。详见 §C.22。
@@ -878,7 +878,7 @@ token 数与调用次数都没变，说明加速来自硬件而不是改变了�
 | A2.2 | 数值边界（13–24）| §3.1 | 同上 | 逐位一致 |
 | A2.3 | 布局与非法输入（25–30）| §3.1 | 同上 | 逐位一致 |
 | A2.4 | 协议与恢复（31+）| §3.1、§C.15 | `gate/logs/vec-netlist-compare.txt` | 4741 向量 0 失配 |
-| **A2 系数（四处）** | §C.15、§C.21、§C.20、§C.24 | 优化前 RTL ✓｜优化后 RTL ✓｜**优化后布线后网表（算子单元）✓**｜**优化前布线后网表 ✓**（整芯片 109,998,624 事件 0 失配） | 系数 ×1.00 |
+| **A2 系数（四处）** | §C.15、§C.21、§C.20、§C.24、§C.26 | 优化前 RTL ✓｜优化后 RTL ✓｜**优化后布线后网表 ✓**（整芯片 1000 题，100845160 事件 0 失配，§C.26；另有算子单元 4741 向量）｜**优化前布线后网表 ✓**（整芯片 109,998,624 事件 0 失配） | 系数 ×1.00 |
 | A3.1 | 12 道冻结题 | §11.1、§C.25 | `data/nano/sessions.json`、`gate/logs/gpu-nano-12-compare.txt` | CPU 12/12；**GPU 12/12**（Vortex rtlsim）|
 | A3.2 | 开放问题 | §C.9、§C.25 | `gate/logs/`、`gate/logs/gpu-nano-open-compare.txt` | CPU（C 模型）8+4；**GPU 8+4 与 C 模型一致** |
 | A3.3 | 不编造 | §C.7 | 同上 | 答不出时如实说不知道 |
@@ -1786,7 +1786,7 @@ static inline int32_t course_hw_q511(int32_t value, uint32_t scale_bits) {
 | 优化前 RTL | ✅ 1000/1000 |
 | **优化前 布线后网表** | ✅ **整芯片 109,998,624 个上升沿事件（45.79M 拍 + 尾段）回放 0 失配**（`gate/out-full-pnr/gatesim.json`；网表是自综合+布线的 14 宏优化前整芯片网表 `gate/pnr/unit_full.v`，不是课程包里的 `6_final.v.gz`）|
 | 优化后 RTL | ✅ 1000/1000 |
-| **优化后 布线后网表** | ⚠️ 只有 **`w8a8_mmio` 单元**的布线后网表（4741 算子向量，0 失配）；**整芯片没有** |
+| **优化后 布线后网表** | ✅ **整芯片 1000 题**：优化后 SoC 布线后网表 `gate/pnr/unit_opt.v` 上 gatesim 回放 `cycles=100845160 checked_cycles=100845160 mismatched_cycles=0 races=0` 0 失配（§C.26）；另有 `w8a8_mmio` 单元 4741 向量 0 失配 |
 | A3.5 Nano 在布线后网表上 | ✅ **CPU 已补**（§C.25：优化后 SoC 布线后网表 `gate/pnr/unit_nano.v`，9,490,542 事件 0 失配）；GPU ❌（需 Vortex 整芯片网表）|
 
 ### 还缺的三个条件（按代价排序）
@@ -2149,3 +2149,22 @@ GPU 侧：关指令 37,296,709 / 开指令 31,659,309（−15.1%）。
 
 **证据**：`gate/out-nano/gatesim.json`、`gate/soc/soc_trace_nano.txt`、`gate/pnr/unit_nano.v`、
 `gate/work/program-nano/`、`gate/logs/gatesim-nano.log`、`gate/logs/gpu-nano-12*.txt`、`gate/logs/gpu-nano-open-*.txt`。
+
+---
+
+## C.26 A2 第四处之二：优化后整芯片布线后网表 × 1000 题（2026-12-19）
+
+**做什么**：A2 四处里"优化后布线后网表"原来只有 `w8a8_mmio` 单元（4741 向量）；这条补**整芯片 1000 题**。
+
+| 项 | 内容 |
+|---|---|
+| 优化后 RTL | `sources/build/student-mini/cpu/dc2ccfbd…/soc/gateware/sim.v`（2026-12-10 构建；**非流水** w8a8，commit `778f1bc` 版 `w8a8_mmio.sv`/`q22_requantize_int8.sv`；流水版是后来 D.2 用的，二者时序不同，不能混用）|
+| 综合 | 用 `gate/soc/rtl_778f/` 的 12-10 版 w8a8 RTL + DFI-cut/grain-quad 的 `gate/soc/sim_opt_cut.v` → **129,190 cells + 14 宏** |
+| 布线 | `gate/pnr/opt14_fast.tcl`（密度 0.25、`global_route … -allow_congestion`、未做 hold 修复）→ `gate/pnr/unit_opt.v`（**12,217,490 µm²、52% 利用率**）；70 个宏引脚还原 → `unit_opt_fixed.v` |
+| 门级程序 | `gate/work/program-opt/`：nets 144,205 / elements 136,945 / flops 6,670 / macros 14 / **undriven 0** |
+| 端口轨迹 | 优化后 RTL 的 1000 题仿真（`STUDENT_CPU_COMPLETE count=1000`）端口轨迹 `gate/soc/soc_trace_opt.txt`（E 100,845,160）|
+| 门级回放 | gatesim2：`cycles=100845160 checked_cycles=100845160 mismatched_cycles=0 races=0`（`gate/out-opt/gatesim.json`）→ **优化后整芯片布线后网表上 1000 题 0 失配** |
+
+**口径**：这份网表是优化后 SoC（非流水 w8a8 = 交付版本 34,571,201 拍那版）的**全局布线后网表**（`-allow_congestion`、未做 hold 修复）；
+签名级部分见 §C.18/C.22。**证据**：`gate/out-opt/gatesim.json`、`gate/soc/soc_trace_opt.txt`、`gate/pnr/unit_opt.v`、
+`gate/work/program-opt/`、`gate/logs/gatesim-opt.log`。
