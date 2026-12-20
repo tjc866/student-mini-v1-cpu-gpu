@@ -91,6 +91,16 @@ P3 的每行计算里，最贵的不是乘加，而是**量化换算**（Q5.11 �
 
 两者都要求 **缩放因子合法**：有限、正、且落在 `[2^-16, 2^16]`；否则返回错误码由软件回退。
 
+**A1.2 数值范围的边界用例覆盖**（`data/golden/vectors.jsonl` 1000 题的 `case.scenario` 统计）：
+
+- **K ≤ 4**：P1 的 `topk` ∈ {1, 2, 4}（30 / 280 / 20 题）；`topk-exceeds-length` 10 题（topk 超过 length，期望被拒）
+- **split ∈ {1,2,4}**：P2 的 `splits` ∈ {1, 2, 4}（30 / 270 / 30 题）；`bad-split` 10 题（splits=3，故意非法 → 期望错误状态）
+- **上下界 / 饱和**：`int8-min` / `int8-max`（各 30）、`scale-min` / `scale-max`（各 30）、`saturate-min` / `saturate-max`（各 30）
+- **非法输入**：`scale-zero` / `scale-negative` / `scale-nan` / `scale-positive-inf` / `scale-negative-inf`（各 30）、`bad-length`（20）、`bad-expert` / `bad-hidden`（各 10）
+- **协议与恢复**：`backpressure` / `response-hold` / `reset-recovery`（各 30）、`dma-error`（30）
+
+→ 这些 1000 题在 RTL（优化前/后）与整芯片布线后网表（优化前/后）四处 **1000/1000 逐位通过**（§C.24、§C.26）。
+
 ### 2.3 复用而不是重写
 
 包内已有 `int32_scale_to_q5_11.sv` 与 `q22_requantize_int8.sv`，且已在 P1/P3 的加速器链里例化过。
@@ -610,6 +620,21 @@ bash verify_all.sh
 （依次跑：金标 C↔Python、RTL 单元、MMIO、总线分流、固件回退、MANIFEST 完整性）
 
 > MANIFEST 完整性会报 **8 处不匹配**，都是我们有意识改的文件（`sources/integration/litex/bios/Makefile`、`sources/integration/litex/soc.py`、`sources/scripts/run_student_mini_cpu.py`、`sources/scripts/run_student_mini_native_cpu.py`、`sources/scripts/student_mini_gatesim.py`、`sources/shared/rtl/q22_requantize_int8.sv`、`sources/software/student_mini_scalar.c`、`sources/tools/gatesim/gatesim.cpp`）；`verify_all.sh` 对这 8 个文件放行，其余仍严格对照 `MANIFEST`。
+
+**本机环境（实测用）**
+
+| 工具 | 版本 | 用在哪 |
+|---|---|---|
+| Verilator | 5.040（`~/tools/verilator-5.040`）| RTL 仿真（CPU 1000 题、GPU `w8a8ops`、NanoChat RTL）|
+| yosys | 0.52 | 综合（`gate/soc/*.ys`）|
+| OpenROAD | `90e29809`（`sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/build/bin/openroad`）| P&R / STA |
+| sky130hd liberty | `.volare/…/sky130_fd_sc_hd__tt_025C_1v80.lib` | 综合 / STA / 功耗 |
+| Python | `sources/.venv`（3.14，含 litex / meson / ninja）| 构建 SoC / 脚本 |
+| RISC-V 工具链 | `~/tools/riscv32-gnu-toolchain`、`~/tools/llvm-vortex` | BIOS / GPU kernel 编译 |
+| g++ | 系统 gcc | gatesim 编译 |
+
+一键：`bash verify_all.sh` → **6/6 PASS**（需上述工具在 PATH）。
+
 
 
 
