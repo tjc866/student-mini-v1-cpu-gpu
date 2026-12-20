@@ -2343,3 +2343,20 @@ GPU 侧同 12 题已在 RTL 上 12/12（`gate/logs/gpu-nano-open-compare.txt`，
 → 所以 **A3.5 GPU 的"整颗 GPU 网表"仍不做**，但理由从"综合不了"改成"**综合可行，P&R 无流程 + 规模是 CPU 的 8.5×**"，并留证据：
 `gate/logs/vortex-whole-syn-stat.txt`、`-sram.txt`、`-syn.log`、`-syn.sdc`；
 `hw/syn/yosys/build_Vortex/out/Vortex_mapped.v`（131 MB）。
+
+### C.30.1 P&R 探针：整颗 Vortex 的布局布线能不能跑？能（2026-12-20 14:41–16:38）
+
+先更正 C.30 里"没有 P&R 流程、规模 8.5× 会挂"的悲观判断：**实测跑通了**（nangate45 库、RAM 黑盒先拿掉）。
+
+| 步骤 | 结果 |
+|---|---|
+| 读网表进 OpenROAD | 报 `ORD-2013`：**41 个 `$paramod$…\VX_sp/dp_ram_asic` 没有 LEF master**（参数化黑盒）→ 首轮用"拿掉 41 个 RAM 实例"的网表 `gate/pnr/vortex_noram.v`（131 MB）只测布局布线能力 |
+| floorplan | die 1500×1500 µm、`global_placement -density 0.55`、`detailed_placement` → **~6 分钟**；47% 利用率、面积 1,049,508 µm² |
+| global_route（`-congestion_iterations 5 -allow_congestion`）| **两轮各 ~53 分钟，均 0 拥塞**；使用率 20.84%、总连线 **16,364,768 µm**、过孔 3,808,598、3D 使用 15,835,660 |
+| 输出 | `gate/pnr/vortex_probe_routed.v`（124 MB）、`vortex_probe_routed.def`（103 MB）|
+| 资源 | 全程 **~1 小时 56 分**、峰值内存 ~5.6 GB（WSL 7.8 GB 内）|
+
+**结论**：整颗 Vortex 的 floorplan/布局/布线在这台机器上**可行（一轮 ~2 小时）**——之前"P&R 会挂"的担心不成立。
+**还差**：41 个参数化 RAM 黑盒的**宏模型**（5 种类型，LEF+LIB）才能出带存储器的整颗网表；之后是 gatesim 编译（1.1M cells）与回放（NanoChat 15.6M 周期 / 1000 题 31.7M 周期）。
+
+**证据**：`gate/logs/vortex-pnr-probe2.log`、`gate/logs/vortex-pnr-route.log`、`gate/pnr/vortex_pnr_probe.tcl`、`gate/pnr/vortex_pnr_route.tcl`、`gate/pnr/vortex_noram.v`、`gate/pnr/vortex_probe_routed.{v,def}`。
