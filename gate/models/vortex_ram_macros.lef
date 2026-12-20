@@ -1,0 +1,8382 @@
+VERSION 5.8 ;
+BUSBITCHARS "[]" ;
+DIVIDERCHAR "/" ;
+
+MACRO VX_RAM_A
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 78.28 BY 70.00 ;
+  SYMMETRY X Y ;
+  PIN clk
+    DIRECTION INPUT ;
+    USE CLOCK ;
+    PORT
+      LAYER metal2 ;
+        RECT 0.500 0.000 0.966 0.200 ;
+    END
+  END clk
+  PIN reset
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 1.431 0.000 1.897 0.200 ;
+    END
+  END reset
+  PIN read
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 2.362 0.000 2.828 0.200 ;
+    END
+  END read
+  PIN write
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 3.293 0.000 3.759 0.200 ;
+    END
+  END write
+  PIN addr[0]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 4.224 0.000 4.690 0.200 ;
+    END
+  END addr[0]
+  PIN addr[1]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 5.155 0.000 5.621 0.200 ;
+    END
+  END addr[1]
+  PIN addr[2]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 6.087 0.000 6.552 0.200 ;
+    END
+  END addr[2]
+  PIN addr[3]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 7.018 0.000 7.483 0.200 ;
+    END
+  END addr[3]
+  PIN addr[4]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 7.949 0.000 8.414 0.200 ;
+    END
+  END addr[4]
+  PIN addr[5]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 8.880 0.000 9.345 0.200 ;
+    END
+  END addr[5]
+  PIN addr[6]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 9.811 0.000 10.276 0.200 ;
+    END
+  END addr[6]
+  PIN wren[0]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 10.742 0.000 11.207 0.200 ;
+    END
+  END wren[0]
+  PIN wren[1]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 11.673 0.000 12.139 0.200 ;
+    END
+  END wren[1]
+  PIN wren[2]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 12.604 0.000 13.070 0.200 ;
+    END
+  END wren[2]
+  PIN wren[3]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 13.535 0.000 14.001 0.200 ;
+    END
+  END wren[3]
+  PIN wren[4]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 14.466 0.000 14.932 0.200 ;
+    END
+  END wren[4]
+  PIN wren[5]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 15.397 0.000 15.863 0.200 ;
+    END
+  END wren[5]
+  PIN wren[6]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 16.328 0.000 16.794 0.200 ;
+    END
+  END wren[6]
+  PIN wren[7]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 17.260 0.000 17.725 0.200 ;
+    END
+  END wren[7]
+  PIN wdata[0]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 18.191 0.000 18.656 0.200 ;
+    END
+  END wdata[0]
+  PIN wdata[1]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 19.122 0.000 19.587 0.200 ;
+    END
+  END wdata[1]
+  PIN wdata[2]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 20.053 0.000 20.518 0.200 ;
+    END
+  END wdata[2]
+  PIN wdata[3]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 20.984 0.000 21.449 0.200 ;
+    END
+  END wdata[3]
+  PIN wdata[4]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 21.915 0.000 22.380 0.200 ;
+    END
+  END wdata[4]
+  PIN wdata[5]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 22.846 0.000 23.312 0.200 ;
+    END
+  END wdata[5]
+  PIN wdata[6]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 23.777 0.000 24.243 0.200 ;
+    END
+  END wdata[6]
+  PIN wdata[7]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 24.708 0.000 25.174 0.200 ;
+    END
+  END wdata[7]
+  PIN wdata[8]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 25.639 0.000 26.105 0.200 ;
+    END
+  END wdata[8]
+  PIN wdata[9]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 26.570 0.000 27.036 0.200 ;
+    END
+  END wdata[9]
+  PIN wdata[10]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 27.501 0.000 27.967 0.200 ;
+    END
+  END wdata[10]
+  PIN wdata[11]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 28.433 0.000 28.898 0.200 ;
+    END
+  END wdata[11]
+  PIN wdata[12]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 29.364 0.000 29.829 0.200 ;
+    END
+  END wdata[12]
+  PIN wdata[13]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 30.295 0.000 30.760 0.200 ;
+    END
+  END wdata[13]
+  PIN wdata[14]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 31.226 0.000 31.691 0.200 ;
+    END
+  END wdata[14]
+  PIN wdata[15]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 32.157 0.000 32.622 0.200 ;
+    END
+  END wdata[15]
+  PIN wdata[16]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 33.088 0.000 33.553 0.200 ;
+    END
+  END wdata[16]
+  PIN wdata[17]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 34.019 0.000 34.485 0.200 ;
+    END
+  END wdata[17]
+  PIN wdata[18]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 34.950 0.000 35.416 0.200 ;
+    END
+  END wdata[18]
+  PIN wdata[19]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 35.881 0.000 36.347 0.200 ;
+    END
+  END wdata[19]
+  PIN wdata[20]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 36.812 0.000 37.278 0.200 ;
+    END
+  END wdata[20]
+  PIN wdata[21]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 37.743 0.000 38.209 0.200 ;
+    END
+  END wdata[21]
+  PIN wdata[22]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 38.674 0.000 39.140 0.200 ;
+    END
+  END wdata[22]
+  PIN wdata[23]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 39.606 0.000 40.071 0.200 ;
+    END
+  END wdata[23]
+  PIN wdata[24]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 40.537 0.000 41.002 0.200 ;
+    END
+  END wdata[24]
+  PIN wdata[25]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 41.468 0.000 41.933 0.200 ;
+    END
+  END wdata[25]
+  PIN wdata[26]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 42.399 0.000 42.864 0.200 ;
+    END
+  END wdata[26]
+  PIN wdata[27]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 43.330 0.000 43.795 0.200 ;
+    END
+  END wdata[27]
+  PIN wdata[28]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 44.261 0.000 44.727 0.200 ;
+    END
+  END wdata[28]
+  PIN wdata[29]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 45.192 0.000 45.658 0.200 ;
+    END
+  END wdata[29]
+  PIN wdata[30]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 46.123 0.000 46.589 0.200 ;
+    END
+  END wdata[30]
+  PIN wdata[31]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 47.054 0.000 47.520 0.200 ;
+    END
+  END wdata[31]
+  PIN wdata[32]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 47.985 0.000 48.451 0.200 ;
+    END
+  END wdata[32]
+  PIN wdata[33]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 48.916 0.000 49.382 0.200 ;
+    END
+  END wdata[33]
+  PIN wdata[34]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 49.847 0.000 50.313 0.200 ;
+    END
+  END wdata[34]
+  PIN wdata[35]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 50.779 0.000 51.244 0.200 ;
+    END
+  END wdata[35]
+  PIN wdata[36]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 51.710 0.000 52.175 0.200 ;
+    END
+  END wdata[36]
+  PIN wdata[37]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 52.641 0.000 53.106 0.200 ;
+    END
+  END wdata[37]
+  PIN wdata[38]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 53.572 0.000 54.037 0.200 ;
+    END
+  END wdata[38]
+  PIN wdata[39]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 54.503 0.000 54.968 0.200 ;
+    END
+  END wdata[39]
+  PIN wdata[40]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 55.434 0.000 55.900 0.200 ;
+    END
+  END wdata[40]
+  PIN wdata[41]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 56.365 0.000 56.831 0.200 ;
+    END
+  END wdata[41]
+  PIN wdata[42]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 57.296 0.000 57.762 0.200 ;
+    END
+  END wdata[42]
+  PIN wdata[43]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 58.227 0.000 58.693 0.200 ;
+    END
+  END wdata[43]
+  PIN wdata[44]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 59.158 0.000 59.624 0.200 ;
+    END
+  END wdata[44]
+  PIN wdata[45]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 60.089 0.000 60.555 0.200 ;
+    END
+  END wdata[45]
+  PIN wdata[46]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 61.020 0.000 61.486 0.200 ;
+    END
+  END wdata[46]
+  PIN wdata[47]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 61.952 0.000 62.417 0.200 ;
+    END
+  END wdata[47]
+  PIN wdata[48]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 62.883 0.000 63.348 0.200 ;
+    END
+  END wdata[48]
+  PIN wdata[49]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 63.814 0.000 64.279 0.200 ;
+    END
+  END wdata[49]
+  PIN wdata[50]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 64.745 0.000 65.210 0.200 ;
+    END
+  END wdata[50]
+  PIN wdata[51]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 65.676 0.000 66.141 0.200 ;
+    END
+  END wdata[51]
+  PIN wdata[52]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 66.607 0.000 67.073 0.200 ;
+    END
+  END wdata[52]
+  PIN wdata[53]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 67.538 0.000 68.004 0.200 ;
+    END
+  END wdata[53]
+  PIN wdata[54]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 68.469 0.000 68.935 0.200 ;
+    END
+  END wdata[54]
+  PIN wdata[55]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 69.400 0.000 69.866 0.200 ;
+    END
+  END wdata[55]
+  PIN wdata[56]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 70.331 0.000 70.797 0.200 ;
+    END
+  END wdata[56]
+  PIN wdata[57]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 71.262 0.000 71.728 0.200 ;
+    END
+  END wdata[57]
+  PIN wdata[58]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 72.193 0.000 72.659 0.200 ;
+    END
+  END wdata[58]
+  PIN wdata[59]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 73.125 0.000 73.590 0.200 ;
+    END
+  END wdata[59]
+  PIN wdata[60]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 74.056 0.000 74.521 0.200 ;
+    END
+  END wdata[60]
+  PIN wdata[61]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 74.987 0.000 75.452 0.200 ;
+    END
+  END wdata[61]
+  PIN wdata[62]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 75.918 0.000 76.383 0.200 ;
+    END
+  END wdata[62]
+  PIN wdata[63]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 76.849 0.000 77.314 0.200 ;
+    END
+  END wdata[63]
+  PIN rdata[0]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 77.780 69.800 78.246 70.000 ;
+    END
+  END rdata[0]
+  PIN rdata[1]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 78.711 69.800 79.177 70.000 ;
+    END
+  END rdata[1]
+  PIN rdata[2]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 79.642 69.800 80.108 70.000 ;
+    END
+  END rdata[2]
+  PIN rdata[3]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 80.573 69.800 81.039 70.000 ;
+    END
+  END rdata[3]
+  PIN rdata[4]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 81.504 69.800 81.970 70.000 ;
+    END
+  END rdata[4]
+  PIN rdata[5]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 82.435 69.800 82.901 70.000 ;
+    END
+  END rdata[5]
+  PIN rdata[6]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 83.367 69.800 83.832 70.000 ;
+    END
+  END rdata[6]
+  PIN rdata[7]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 84.298 69.800 84.763 70.000 ;
+    END
+  END rdata[7]
+  PIN rdata[8]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 85.229 69.800 85.694 70.000 ;
+    END
+  END rdata[8]
+  PIN rdata[9]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 86.160 69.800 86.625 70.000 ;
+    END
+  END rdata[9]
+  PIN rdata[10]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 87.091 69.800 87.556 70.000 ;
+    END
+  END rdata[10]
+  PIN rdata[11]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 88.022 69.800 88.487 70.000 ;
+    END
+  END rdata[11]
+  PIN rdata[12]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 88.953 69.800 89.419 70.000 ;
+    END
+  END rdata[12]
+  PIN rdata[13]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 89.884 69.800 90.350 70.000 ;
+    END
+  END rdata[13]
+  PIN rdata[14]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 90.815 69.800 91.281 70.000 ;
+    END
+  END rdata[14]
+  PIN rdata[15]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 91.746 69.800 92.212 70.000 ;
+    END
+  END rdata[15]
+  PIN rdata[16]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 92.677 69.800 93.143 70.000 ;
+    END
+  END rdata[16]
+  PIN rdata[17]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 93.608 69.800 94.074 70.000 ;
+    END
+  END rdata[17]
+  PIN rdata[18]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 94.540 69.800 95.005 70.000 ;
+    END
+  END rdata[18]
+  PIN rdata[19]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 95.471 69.800 95.936 70.000 ;
+    END
+  END rdata[19]
+  PIN rdata[20]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 96.402 69.800 96.867 70.000 ;
+    END
+  END rdata[20]
+  PIN rdata[21]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 97.333 69.800 97.798 70.000 ;
+    END
+  END rdata[21]
+  PIN rdata[22]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 98.264 69.800 98.729 70.000 ;
+    END
+  END rdata[22]
+  PIN rdata[23]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 99.195 69.800 99.660 70.000 ;
+    END
+  END rdata[23]
+  PIN rdata[24]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 100.126 69.800 100.592 70.000 ;
+    END
+  END rdata[24]
+  PIN rdata[25]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 101.057 69.800 101.523 70.000 ;
+    END
+  END rdata[25]
+  PIN rdata[26]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 101.988 69.800 102.454 70.000 ;
+    END
+  END rdata[26]
+  PIN rdata[27]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 102.919 69.800 103.385 70.000 ;
+    END
+  END rdata[27]
+  PIN rdata[28]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 103.850 69.800 104.316 70.000 ;
+    END
+  END rdata[28]
+  PIN rdata[29]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 104.781 69.800 105.247 70.000 ;
+    END
+  END rdata[29]
+  PIN rdata[30]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 105.713 69.800 106.178 70.000 ;
+    END
+  END rdata[30]
+  PIN rdata[31]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 106.644 69.800 107.109 70.000 ;
+    END
+  END rdata[31]
+  PIN rdata[32]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 107.575 69.800 108.040 70.000 ;
+    END
+  END rdata[32]
+  PIN rdata[33]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 108.506 69.800 108.971 70.000 ;
+    END
+  END rdata[33]
+  PIN rdata[34]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 109.437 69.800 109.902 70.000 ;
+    END
+  END rdata[34]
+  PIN rdata[35]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 110.368 69.800 110.833 70.000 ;
+    END
+  END rdata[35]
+  PIN rdata[36]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 111.299 69.800 111.765 70.000 ;
+    END
+  END rdata[36]
+  PIN rdata[37]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 112.230 69.800 112.696 70.000 ;
+    END
+  END rdata[37]
+  PIN rdata[38]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 113.161 69.800 113.627 70.000 ;
+    END
+  END rdata[38]
+  PIN rdata[39]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 114.092 69.800 114.558 70.000 ;
+    END
+  END rdata[39]
+  PIN rdata[40]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 115.023 69.800 115.489 70.000 ;
+    END
+  END rdata[40]
+  PIN rdata[41]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 115.954 69.800 116.420 70.000 ;
+    END
+  END rdata[41]
+  PIN rdata[42]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 116.886 69.800 117.351 70.000 ;
+    END
+  END rdata[42]
+  PIN rdata[43]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 117.817 69.800 118.282 70.000 ;
+    END
+  END rdata[43]
+  PIN rdata[44]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 118.748 69.800 119.213 70.000 ;
+    END
+  END rdata[44]
+  PIN rdata[45]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 119.679 69.800 120.144 70.000 ;
+    END
+  END rdata[45]
+  PIN rdata[46]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 120.610 69.800 121.075 70.000 ;
+    END
+  END rdata[46]
+  PIN rdata[47]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 121.541 69.800 122.007 70.000 ;
+    END
+  END rdata[47]
+  PIN rdata[48]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 122.472 69.800 122.938 70.000 ;
+    END
+  END rdata[48]
+  PIN rdata[49]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 123.403 69.800 123.869 70.000 ;
+    END
+  END rdata[49]
+  PIN rdata[50]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 124.334 69.800 124.800 70.000 ;
+    END
+  END rdata[50]
+  PIN rdata[51]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 125.265 69.800 125.731 70.000 ;
+    END
+  END rdata[51]
+  PIN rdata[52]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 126.196 69.800 126.662 70.000 ;
+    END
+  END rdata[52]
+  PIN rdata[53]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 127.127 69.800 127.593 70.000 ;
+    END
+  END rdata[53]
+  PIN rdata[54]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 128.059 69.800 128.524 70.000 ;
+    END
+  END rdata[54]
+  PIN rdata[55]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 128.990 69.800 129.455 70.000 ;
+    END
+  END rdata[55]
+  PIN rdata[56]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 129.921 69.800 130.386 70.000 ;
+    END
+  END rdata[56]
+  PIN rdata[57]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 130.852 69.800 131.317 70.000 ;
+    END
+  END rdata[57]
+  PIN rdata[58]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 131.783 69.800 132.248 70.000 ;
+    END
+  END rdata[58]
+  PIN rdata[59]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 132.714 69.800 133.180 70.000 ;
+    END
+  END rdata[59]
+  PIN rdata[60]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 133.645 69.800 134.111 70.000 ;
+    END
+  END rdata[60]
+  PIN rdata[61]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 134.576 69.800 135.042 70.000 ;
+    END
+  END rdata[61]
+  PIN rdata[62]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 135.507 69.800 135.973 70.000 ;
+    END
+  END rdata[62]
+  PIN rdata[63]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 136.438 69.800 136.904 70.000 ;
+    END
+  END rdata[63]
+END VX_RAM_A
+
+MACRO VX_RAM_B
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 78.28 BY 70.00 ;
+  SYMMETRY X Y ;
+  PIN clk
+    DIRECTION INPUT ;
+    USE CLOCK ;
+    PORT
+      LAYER metal2 ;
+        RECT 0.500 0.000 0.745 0.200 ;
+    END
+  END clk
+  PIN reset
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 0.989 0.000 1.234 0.200 ;
+    END
+  END reset
+  PIN read
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 1.478 0.000 1.723 0.200 ;
+    END
+  END read
+  PIN write
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 1.967 0.000 2.212 0.200 ;
+    END
+  END write
+  PIN raddr[0]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 2.456 0.000 2.701 0.200 ;
+    END
+  END raddr[0]
+  PIN raddr[1]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 2.946 0.000 3.190 0.200 ;
+    END
+  END raddr[1]
+  PIN raddr[2]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 3.435 0.000 3.679 0.200 ;
+    END
+  END raddr[2]
+  PIN raddr[3]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 3.924 0.000 4.168 0.200 ;
+    END
+  END raddr[3]
+  PIN raddr[4]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 4.413 0.000 4.657 0.200 ;
+    END
+  END raddr[4]
+  PIN raddr[5]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 4.902 0.000 5.147 0.200 ;
+    END
+  END raddr[5]
+  PIN waddr[0]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 5.391 0.000 5.636 0.200 ;
+    END
+  END waddr[0]
+  PIN waddr[1]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 5.880 0.000 6.125 0.200 ;
+    END
+  END waddr[1]
+  PIN waddr[2]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 6.369 0.000 6.614 0.200 ;
+    END
+  END waddr[2]
+  PIN waddr[3]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 6.858 0.000 7.103 0.200 ;
+    END
+  END waddr[3]
+  PIN wren[0]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 7.348 0.000 7.592 0.200 ;
+    END
+  END wren[0]
+  PIN wren[1]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 7.837 0.000 8.081 0.200 ;
+    END
+  END wren[1]
+  PIN wren[2]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 8.326 0.000 8.570 0.200 ;
+    END
+  END wren[2]
+  PIN wren[3]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 8.815 0.000 9.059 0.200 ;
+    END
+  END wren[3]
+  PIN wren[4]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 9.304 0.000 9.549 0.200 ;
+    END
+  END wren[4]
+  PIN wren[5]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 9.793 0.000 10.038 0.200 ;
+    END
+  END wren[5]
+  PIN wren[6]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 10.282 0.000 10.527 0.200 ;
+    END
+  END wren[6]
+  PIN wren[7]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 10.771 0.000 11.016 0.200 ;
+    END
+  END wren[7]
+  PIN wren[8]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 11.261 0.000 11.505 0.200 ;
+    END
+  END wren[8]
+  PIN wren[9]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 11.750 0.000 11.994 0.200 ;
+    END
+  END wren[9]
+  PIN wren[10]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 12.239 0.000 12.483 0.200 ;
+    END
+  END wren[10]
+  PIN wren[11]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 12.728 0.000 12.972 0.200 ;
+    END
+  END wren[11]
+  PIN wren[12]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 13.217 0.000 13.462 0.200 ;
+    END
+  END wren[12]
+  PIN wren[13]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 13.706 0.000 13.951 0.200 ;
+    END
+  END wren[13]
+  PIN wren[14]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 14.195 0.000 14.440 0.200 ;
+    END
+  END wren[14]
+  PIN wren[15]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 14.684 0.000 14.929 0.200 ;
+    END
+  END wren[15]
+  PIN wdata[0]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 15.173 0.000 15.418 0.200 ;
+    END
+  END wdata[0]
+  PIN wdata[1]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 15.663 0.000 15.907 0.200 ;
+    END
+  END wdata[1]
+  PIN wdata[2]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 16.152 0.000 16.396 0.200 ;
+    END
+  END wdata[2]
+  PIN wdata[3]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 16.641 0.000 16.885 0.200 ;
+    END
+  END wdata[3]
+  PIN wdata[4]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 17.130 0.000 17.374 0.200 ;
+    END
+  END wdata[4]
+  PIN wdata[5]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 17.619 0.000 17.864 0.200 ;
+    END
+  END wdata[5]
+  PIN wdata[6]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 18.108 0.000 18.353 0.200 ;
+    END
+  END wdata[6]
+  PIN wdata[7]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 18.597 0.000 18.842 0.200 ;
+    END
+  END wdata[7]
+  PIN wdata[8]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 19.086 0.000 19.331 0.200 ;
+    END
+  END wdata[8]
+  PIN wdata[9]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 19.575 0.000 19.820 0.200 ;
+    END
+  END wdata[9]
+  PIN wdata[10]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 20.065 0.000 20.309 0.200 ;
+    END
+  END wdata[10]
+  PIN wdata[11]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 20.554 0.000 20.798 0.200 ;
+    END
+  END wdata[11]
+  PIN wdata[12]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 21.043 0.000 21.287 0.200 ;
+    END
+  END wdata[12]
+  PIN wdata[13]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 21.532 0.000 21.776 0.200 ;
+    END
+  END wdata[13]
+  PIN wdata[14]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 22.021 0.000 22.266 0.200 ;
+    END
+  END wdata[14]
+  PIN wdata[15]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 22.510 0.000 22.755 0.200 ;
+    END
+  END wdata[15]
+  PIN wdata[16]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 22.999 0.000 23.244 0.200 ;
+    END
+  END wdata[16]
+  PIN wdata[17]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 23.488 0.000 23.733 0.200 ;
+    END
+  END wdata[17]
+  PIN wdata[18]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 23.977 0.000 24.222 0.200 ;
+    END
+  END wdata[18]
+  PIN wdata[19]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 24.467 0.000 24.711 0.200 ;
+    END
+  END wdata[19]
+  PIN wdata[20]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 24.956 0.000 25.200 0.200 ;
+    END
+  END wdata[20]
+  PIN wdata[21]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 25.445 0.000 25.689 0.200 ;
+    END
+  END wdata[21]
+  PIN wdata[22]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 25.934 0.000 26.178 0.200 ;
+    END
+  END wdata[22]
+  PIN wdata[23]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 26.423 0.000 26.668 0.200 ;
+    END
+  END wdata[23]
+  PIN wdata[24]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 26.912 0.000 27.157 0.200 ;
+    END
+  END wdata[24]
+  PIN wdata[25]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 27.401 0.000 27.646 0.200 ;
+    END
+  END wdata[25]
+  PIN wdata[26]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 27.890 0.000 28.135 0.200 ;
+    END
+  END wdata[26]
+  PIN wdata[27]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 28.379 0.000 28.624 0.200 ;
+    END
+  END wdata[27]
+  PIN wdata[28]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 28.869 0.000 29.113 0.200 ;
+    END
+  END wdata[28]
+  PIN wdata[29]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 29.358 0.000 29.602 0.200 ;
+    END
+  END wdata[29]
+  PIN wdata[30]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 29.847 0.000 30.091 0.200 ;
+    END
+  END wdata[30]
+  PIN wdata[31]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 30.336 0.000 30.581 0.200 ;
+    END
+  END wdata[31]
+  PIN wdata[32]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 30.825 0.000 31.070 0.200 ;
+    END
+  END wdata[32]
+  PIN wdata[33]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 31.314 0.000 31.559 0.200 ;
+    END
+  END wdata[33]
+  PIN wdata[34]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 31.803 0.000 32.048 0.200 ;
+    END
+  END wdata[34]
+  PIN wdata[35]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 32.292 0.000 32.537 0.200 ;
+    END
+  END wdata[35]
+  PIN wdata[36]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 32.782 0.000 33.026 0.200 ;
+    END
+  END wdata[36]
+  PIN wdata[37]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 33.271 0.000 33.515 0.200 ;
+    END
+  END wdata[37]
+  PIN wdata[38]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 33.760 0.000 34.004 0.200 ;
+    END
+  END wdata[38]
+  PIN wdata[39]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 34.249 0.000 34.493 0.200 ;
+    END
+  END wdata[39]
+  PIN wdata[40]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 34.738 0.000 34.983 0.200 ;
+    END
+  END wdata[40]
+  PIN wdata[41]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 35.227 0.000 35.472 0.200 ;
+    END
+  END wdata[41]
+  PIN wdata[42]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 35.716 0.000 35.961 0.200 ;
+    END
+  END wdata[42]
+  PIN wdata[43]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 36.205 0.000 36.450 0.200 ;
+    END
+  END wdata[43]
+  PIN wdata[44]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 36.694 0.000 36.939 0.200 ;
+    END
+  END wdata[44]
+  PIN wdata[45]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 37.184 0.000 37.428 0.200 ;
+    END
+  END wdata[45]
+  PIN wdata[46]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 37.673 0.000 37.917 0.200 ;
+    END
+  END wdata[46]
+  PIN wdata[47]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 38.162 0.000 38.406 0.200 ;
+    END
+  END wdata[47]
+  PIN wdata[48]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 38.651 0.000 38.895 0.200 ;
+    END
+  END wdata[48]
+  PIN wdata[49]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 39.140 0.000 39.385 0.200 ;
+    END
+  END wdata[49]
+  PIN wdata[50]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 39.629 0.000 39.874 0.200 ;
+    END
+  END wdata[50]
+  PIN wdata[51]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 40.118 0.000 40.363 0.200 ;
+    END
+  END wdata[51]
+  PIN wdata[52]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 40.607 0.000 40.852 0.200 ;
+    END
+  END wdata[52]
+  PIN wdata[53]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 41.096 0.000 41.341 0.200 ;
+    END
+  END wdata[53]
+  PIN wdata[54]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 41.586 0.000 41.830 0.200 ;
+    END
+  END wdata[54]
+  PIN wdata[55]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 42.075 0.000 42.319 0.200 ;
+    END
+  END wdata[55]
+  PIN wdata[56]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 42.564 0.000 42.808 0.200 ;
+    END
+  END wdata[56]
+  PIN wdata[57]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 43.053 0.000 43.297 0.200 ;
+    END
+  END wdata[57]
+  PIN wdata[58]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 43.542 0.000 43.787 0.200 ;
+    END
+  END wdata[58]
+  PIN wdata[59]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 44.031 0.000 44.276 0.200 ;
+    END
+  END wdata[59]
+  PIN wdata[60]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 44.520 0.000 44.765 0.200 ;
+    END
+  END wdata[60]
+  PIN wdata[61]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 45.009 0.000 45.254 0.200 ;
+    END
+  END wdata[61]
+  PIN wdata[62]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 45.498 0.000 45.743 0.200 ;
+    END
+  END wdata[62]
+  PIN wdata[63]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 45.988 0.000 46.232 0.200 ;
+    END
+  END wdata[63]
+  PIN wdata[64]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 46.477 0.000 46.721 0.200 ;
+    END
+  END wdata[64]
+  PIN wdata[65]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 46.966 0.000 47.210 0.200 ;
+    END
+  END wdata[65]
+  PIN wdata[66]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 47.455 0.000 47.699 0.200 ;
+    END
+  END wdata[66]
+  PIN wdata[67]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 47.944 0.000 48.189 0.200 ;
+    END
+  END wdata[67]
+  PIN wdata[68]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 48.433 0.000 48.678 0.200 ;
+    END
+  END wdata[68]
+  PIN wdata[69]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 48.922 0.000 49.167 0.200 ;
+    END
+  END wdata[69]
+  PIN wdata[70]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 49.411 0.000 49.656 0.200 ;
+    END
+  END wdata[70]
+  PIN wdata[71]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 49.901 0.000 50.145 0.200 ;
+    END
+  END wdata[71]
+  PIN wdata[72]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 50.390 0.000 50.634 0.200 ;
+    END
+  END wdata[72]
+  PIN wdata[73]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 50.879 0.000 51.123 0.200 ;
+    END
+  END wdata[73]
+  PIN wdata[74]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 51.368 0.000 51.612 0.200 ;
+    END
+  END wdata[74]
+  PIN wdata[75]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 51.857 0.000 52.102 0.200 ;
+    END
+  END wdata[75]
+  PIN wdata[76]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 52.346 0.000 52.591 0.200 ;
+    END
+  END wdata[76]
+  PIN wdata[77]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 52.835 0.000 53.080 0.200 ;
+    END
+  END wdata[77]
+  PIN wdata[78]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 53.324 0.000 53.569 0.200 ;
+    END
+  END wdata[78]
+  PIN wdata[79]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 53.813 0.000 54.058 0.200 ;
+    END
+  END wdata[79]
+  PIN wdata[80]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 54.303 0.000 54.547 0.200 ;
+    END
+  END wdata[80]
+  PIN wdata[81]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 54.792 0.000 55.036 0.200 ;
+    END
+  END wdata[81]
+  PIN wdata[82]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 55.281 0.000 55.525 0.200 ;
+    END
+  END wdata[82]
+  PIN wdata[83]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 55.770 0.000 56.014 0.200 ;
+    END
+  END wdata[83]
+  PIN wdata[84]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 56.259 0.000 56.504 0.200 ;
+    END
+  END wdata[84]
+  PIN wdata[85]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 56.748 0.000 56.993 0.200 ;
+    END
+  END wdata[85]
+  PIN wdata[86]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 57.237 0.000 57.482 0.200 ;
+    END
+  END wdata[86]
+  PIN wdata[87]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 57.726 0.000 57.971 0.200 ;
+    END
+  END wdata[87]
+  PIN wdata[88]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 58.215 0.000 58.460 0.200 ;
+    END
+  END wdata[88]
+  PIN wdata[89]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 58.705 0.000 58.949 0.200 ;
+    END
+  END wdata[89]
+  PIN wdata[90]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 59.194 0.000 59.438 0.200 ;
+    END
+  END wdata[90]
+  PIN wdata[91]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 59.683 0.000 59.927 0.200 ;
+    END
+  END wdata[91]
+  PIN wdata[92]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 60.172 0.000 60.416 0.200 ;
+    END
+  END wdata[92]
+  PIN wdata[93]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 60.661 0.000 60.906 0.200 ;
+    END
+  END wdata[93]
+  PIN wdata[94]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 61.150 0.000 61.395 0.200 ;
+    END
+  END wdata[94]
+  PIN wdata[95]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 61.639 0.000 61.884 0.200 ;
+    END
+  END wdata[95]
+  PIN wdata[96]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 62.128 0.000 62.373 0.200 ;
+    END
+  END wdata[96]
+  PIN wdata[97]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 62.617 0.000 62.862 0.200 ;
+    END
+  END wdata[97]
+  PIN wdata[98]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 63.107 0.000 63.351 0.200 ;
+    END
+  END wdata[98]
+  PIN wdata[99]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 63.596 0.000 63.840 0.200 ;
+    END
+  END wdata[99]
+  PIN wdata[100]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 64.085 0.000 64.329 0.200 ;
+    END
+  END wdata[100]
+  PIN wdata[101]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 64.574 0.000 64.818 0.200 ;
+    END
+  END wdata[101]
+  PIN wdata[102]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 65.063 0.000 65.308 0.200 ;
+    END
+  END wdata[102]
+  PIN wdata[103]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 65.552 0.000 65.797 0.200 ;
+    END
+  END wdata[103]
+  PIN wdata[104]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 66.041 0.000 66.286 0.200 ;
+    END
+  END wdata[104]
+  PIN wdata[105]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 66.530 0.000 66.775 0.200 ;
+    END
+  END wdata[105]
+  PIN wdata[106]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 67.019 0.000 67.264 0.200 ;
+    END
+  END wdata[106]
+  PIN wdata[107]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 67.509 0.000 67.753 0.200 ;
+    END
+  END wdata[107]
+  PIN wdata[108]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 67.998 0.000 68.242 0.200 ;
+    END
+  END wdata[108]
+  PIN wdata[109]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 68.487 0.000 68.731 0.200 ;
+    END
+  END wdata[109]
+  PIN wdata[110]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 68.976 0.000 69.221 0.200 ;
+    END
+  END wdata[110]
+  PIN wdata[111]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 69.465 0.000 69.710 0.200 ;
+    END
+  END wdata[111]
+  PIN wdata[112]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 69.954 0.000 70.199 0.200 ;
+    END
+  END wdata[112]
+  PIN wdata[113]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 70.443 0.000 70.688 0.200 ;
+    END
+  END wdata[113]
+  PIN wdata[114]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 70.932 0.000 71.177 0.200 ;
+    END
+  END wdata[114]
+  PIN wdata[115]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 71.422 0.000 71.666 0.200 ;
+    END
+  END wdata[115]
+  PIN wdata[116]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 71.911 0.000 72.155 0.200 ;
+    END
+  END wdata[116]
+  PIN wdata[117]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 72.400 0.000 72.644 0.200 ;
+    END
+  END wdata[117]
+  PIN wdata[118]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 72.889 0.000 73.133 0.200 ;
+    END
+  END wdata[118]
+  PIN wdata[119]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 73.378 0.000 73.623 0.200 ;
+    END
+  END wdata[119]
+  PIN wdata[120]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 73.867 0.000 74.112 0.200 ;
+    END
+  END wdata[120]
+  PIN wdata[121]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 74.356 0.000 74.601 0.200 ;
+    END
+  END wdata[121]
+  PIN wdata[122]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 74.845 0.000 75.090 0.200 ;
+    END
+  END wdata[122]
+  PIN wdata[123]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 75.334 0.000 75.579 0.200 ;
+    END
+  END wdata[123]
+  PIN wdata[124]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 75.824 0.000 76.068 0.200 ;
+    END
+  END wdata[124]
+  PIN wdata[125]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 76.313 0.000 76.557 0.200 ;
+    END
+  END wdata[125]
+  PIN wdata[126]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 76.802 0.000 77.046 0.200 ;
+    END
+  END wdata[126]
+  PIN wdata[127]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 77.291 0.000 77.535 0.200 ;
+    END
+  END wdata[127]
+  PIN rdata[0]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 77.780 69.800 78.025 70.000 ;
+    END
+  END rdata[0]
+  PIN rdata[1]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 78.269 69.800 78.514 70.000 ;
+    END
+  END rdata[1]
+  PIN rdata[2]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 78.758 69.800 79.003 70.000 ;
+    END
+  END rdata[2]
+  PIN rdata[3]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 79.247 69.800 79.492 70.000 ;
+    END
+  END rdata[3]
+  PIN rdata[4]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 79.736 69.800 79.981 70.000 ;
+    END
+  END rdata[4]
+  PIN rdata[5]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 80.226 69.800 80.470 70.000 ;
+    END
+  END rdata[5]
+  PIN rdata[6]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 80.715 69.800 80.959 70.000 ;
+    END
+  END rdata[6]
+  PIN rdata[7]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 81.204 69.800 81.448 70.000 ;
+    END
+  END rdata[7]
+  PIN rdata[8]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 81.693 69.800 81.937 70.000 ;
+    END
+  END rdata[8]
+  PIN rdata[9]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 82.182 69.800 82.427 70.000 ;
+    END
+  END rdata[9]
+  PIN rdata[10]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 82.671 69.800 82.916 70.000 ;
+    END
+  END rdata[10]
+  PIN rdata[11]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 83.160 69.800 83.405 70.000 ;
+    END
+  END rdata[11]
+  PIN rdata[12]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 83.649 69.800 83.894 70.000 ;
+    END
+  END rdata[12]
+  PIN rdata[13]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 84.138 69.800 84.383 70.000 ;
+    END
+  END rdata[13]
+  PIN rdata[14]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 84.628 69.800 84.872 70.000 ;
+    END
+  END rdata[14]
+  PIN rdata[15]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 85.117 69.800 85.361 70.000 ;
+    END
+  END rdata[15]
+  PIN rdata[16]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 85.606 69.800 85.850 70.000 ;
+    END
+  END rdata[16]
+  PIN rdata[17]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 86.095 69.800 86.339 70.000 ;
+    END
+  END rdata[17]
+  PIN rdata[18]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 86.584 69.800 86.829 70.000 ;
+    END
+  END rdata[18]
+  PIN rdata[19]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 87.073 69.800 87.318 70.000 ;
+    END
+  END rdata[19]
+  PIN rdata[20]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 87.562 69.800 87.807 70.000 ;
+    END
+  END rdata[20]
+  PIN rdata[21]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 88.051 69.800 88.296 70.000 ;
+    END
+  END rdata[21]
+  PIN rdata[22]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 88.541 69.800 88.785 70.000 ;
+    END
+  END rdata[22]
+  PIN rdata[23]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 89.030 69.800 89.274 70.000 ;
+    END
+  END rdata[23]
+  PIN rdata[24]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 89.519 69.800 89.763 70.000 ;
+    END
+  END rdata[24]
+  PIN rdata[25]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 90.008 69.800 90.252 70.000 ;
+    END
+  END rdata[25]
+  PIN rdata[26]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 90.497 69.800 90.742 70.000 ;
+    END
+  END rdata[26]
+  PIN rdata[27]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 90.986 69.800 91.231 70.000 ;
+    END
+  END rdata[27]
+  PIN rdata[28]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 91.475 69.800 91.720 70.000 ;
+    END
+  END rdata[28]
+  PIN rdata[29]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 91.964 69.800 92.209 70.000 ;
+    END
+  END rdata[29]
+  PIN rdata[30]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 92.453 69.800 92.698 70.000 ;
+    END
+  END rdata[30]
+  PIN rdata[31]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 92.943 69.800 93.187 70.000 ;
+    END
+  END rdata[31]
+  PIN rdata[32]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 93.432 69.800 93.676 70.000 ;
+    END
+  END rdata[32]
+  PIN rdata[33]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 93.921 69.800 94.165 70.000 ;
+    END
+  END rdata[33]
+  PIN rdata[34]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 94.410 69.800 94.654 70.000 ;
+    END
+  END rdata[34]
+  PIN rdata[35]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 94.899 69.800 95.144 70.000 ;
+    END
+  END rdata[35]
+  PIN rdata[36]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 95.388 69.800 95.633 70.000 ;
+    END
+  END rdata[36]
+  PIN rdata[37]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 95.877 69.800 96.122 70.000 ;
+    END
+  END rdata[37]
+  PIN rdata[38]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 96.366 69.800 96.611 70.000 ;
+    END
+  END rdata[38]
+  PIN rdata[39]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 96.855 69.800 97.100 70.000 ;
+    END
+  END rdata[39]
+  PIN rdata[40]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 97.345 69.800 97.589 70.000 ;
+    END
+  END rdata[40]
+  PIN rdata[41]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 97.834 69.800 98.078 70.000 ;
+    END
+  END rdata[41]
+  PIN rdata[42]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 98.323 69.800 98.567 70.000 ;
+    END
+  END rdata[42]
+  PIN rdata[43]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 98.812 69.800 99.056 70.000 ;
+    END
+  END rdata[43]
+  PIN rdata[44]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 99.301 69.800 99.546 70.000 ;
+    END
+  END rdata[44]
+  PIN rdata[45]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 99.790 69.800 100.035 70.000 ;
+    END
+  END rdata[45]
+  PIN rdata[46]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 100.279 69.800 100.524 70.000 ;
+    END
+  END rdata[46]
+  PIN rdata[47]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 100.768 69.800 101.013 70.000 ;
+    END
+  END rdata[47]
+  PIN rdata[48]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 101.257 69.800 101.502 70.000 ;
+    END
+  END rdata[48]
+  PIN rdata[49]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 101.747 69.800 101.991 70.000 ;
+    END
+  END rdata[49]
+  PIN rdata[50]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 102.236 69.800 102.480 70.000 ;
+    END
+  END rdata[50]
+  PIN rdata[51]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 102.725 69.800 102.969 70.000 ;
+    END
+  END rdata[51]
+  PIN rdata[52]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 103.214 69.800 103.458 70.000 ;
+    END
+  END rdata[52]
+  PIN rdata[53]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 103.703 69.800 103.948 70.000 ;
+    END
+  END rdata[53]
+  PIN rdata[54]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 104.192 69.800 104.437 70.000 ;
+    END
+  END rdata[54]
+  PIN rdata[55]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 104.681 69.800 104.926 70.000 ;
+    END
+  END rdata[55]
+  PIN rdata[56]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 105.170 69.800 105.415 70.000 ;
+    END
+  END rdata[56]
+  PIN rdata[57]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 105.659 69.800 105.904 70.000 ;
+    END
+  END rdata[57]
+  PIN rdata[58]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 106.149 69.800 106.393 70.000 ;
+    END
+  END rdata[58]
+  PIN rdata[59]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 106.638 69.800 106.882 70.000 ;
+    END
+  END rdata[59]
+  PIN rdata[60]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 107.127 69.800 107.371 70.000 ;
+    END
+  END rdata[60]
+  PIN rdata[61]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 107.616 69.800 107.861 70.000 ;
+    END
+  END rdata[61]
+  PIN rdata[62]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 108.105 69.800 108.350 70.000 ;
+    END
+  END rdata[62]
+  PIN rdata[63]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 108.594 69.800 108.839 70.000 ;
+    END
+  END rdata[63]
+  PIN rdata[64]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 109.083 69.800 109.328 70.000 ;
+    END
+  END rdata[64]
+  PIN rdata[65]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 109.572 69.800 109.817 70.000 ;
+    END
+  END rdata[65]
+  PIN rdata[66]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 110.062 69.800 110.306 70.000 ;
+    END
+  END rdata[66]
+  PIN rdata[67]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 110.551 69.800 110.795 70.000 ;
+    END
+  END rdata[67]
+  PIN rdata[68]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 111.040 69.800 111.284 70.000 ;
+    END
+  END rdata[68]
+  PIN rdata[69]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 111.529 69.800 111.773 70.000 ;
+    END
+  END rdata[69]
+  PIN rdata[70]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 112.018 69.800 112.263 70.000 ;
+    END
+  END rdata[70]
+  PIN rdata[71]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 112.507 69.800 112.752 70.000 ;
+    END
+  END rdata[71]
+  PIN rdata[72]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 112.996 69.800 113.241 70.000 ;
+    END
+  END rdata[72]
+  PIN rdata[73]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 113.485 69.800 113.730 70.000 ;
+    END
+  END rdata[73]
+  PIN rdata[74]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 113.974 69.800 114.219 70.000 ;
+    END
+  END rdata[74]
+  PIN rdata[75]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 114.464 69.800 114.708 70.000 ;
+    END
+  END rdata[75]
+  PIN rdata[76]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 114.953 69.800 115.197 70.000 ;
+    END
+  END rdata[76]
+  PIN rdata[77]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 115.442 69.800 115.686 70.000 ;
+    END
+  END rdata[77]
+  PIN rdata[78]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 115.931 69.800 116.175 70.000 ;
+    END
+  END rdata[78]
+  PIN rdata[79]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 116.420 69.800 116.665 70.000 ;
+    END
+  END rdata[79]
+  PIN rdata[80]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 116.909 69.800 117.154 70.000 ;
+    END
+  END rdata[80]
+  PIN rdata[81]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 117.398 69.800 117.643 70.000 ;
+    END
+  END rdata[81]
+  PIN rdata[82]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 117.887 69.800 118.132 70.000 ;
+    END
+  END rdata[82]
+  PIN rdata[83]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 118.376 69.800 118.621 70.000 ;
+    END
+  END rdata[83]
+  PIN rdata[84]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 118.866 69.800 119.110 70.000 ;
+    END
+  END rdata[84]
+  PIN rdata[85]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 119.355 69.800 119.599 70.000 ;
+    END
+  END rdata[85]
+  PIN rdata[86]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 119.844 69.800 120.088 70.000 ;
+    END
+  END rdata[86]
+  PIN rdata[87]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 120.333 69.800 120.577 70.000 ;
+    END
+  END rdata[87]
+  PIN rdata[88]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 120.822 69.800 121.067 70.000 ;
+    END
+  END rdata[88]
+  PIN rdata[89]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 121.311 69.800 121.556 70.000 ;
+    END
+  END rdata[89]
+  PIN rdata[90]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 121.800 69.800 122.045 70.000 ;
+    END
+  END rdata[90]
+  PIN rdata[91]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 122.289 69.800 122.534 70.000 ;
+    END
+  END rdata[91]
+  PIN rdata[92]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 122.778 69.800 123.023 70.000 ;
+    END
+  END rdata[92]
+  PIN rdata[93]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 123.268 69.800 123.512 70.000 ;
+    END
+  END rdata[93]
+  PIN rdata[94]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 123.757 69.800 124.001 70.000 ;
+    END
+  END rdata[94]
+  PIN rdata[95]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 124.246 69.800 124.490 70.000 ;
+    END
+  END rdata[95]
+  PIN rdata[96]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 124.735 69.800 124.979 70.000 ;
+    END
+  END rdata[96]
+  PIN rdata[97]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 125.224 69.800 125.469 70.000 ;
+    END
+  END rdata[97]
+  PIN rdata[98]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 125.713 69.800 125.958 70.000 ;
+    END
+  END rdata[98]
+  PIN rdata[99]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 126.202 69.800 126.447 70.000 ;
+    END
+  END rdata[99]
+  PIN rdata[100]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 126.691 69.800 126.936 70.000 ;
+    END
+  END rdata[100]
+  PIN rdata[101]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 127.181 69.800 127.425 70.000 ;
+    END
+  END rdata[101]
+  PIN rdata[102]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 127.670 69.800 127.914 70.000 ;
+    END
+  END rdata[102]
+  PIN rdata[103]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 128.159 69.800 128.403 70.000 ;
+    END
+  END rdata[103]
+  PIN rdata[104]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 128.648 69.800 128.892 70.000 ;
+    END
+  END rdata[104]
+  PIN rdata[105]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 129.137 69.800 129.382 70.000 ;
+    END
+  END rdata[105]
+  PIN rdata[106]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 129.626 69.800 129.871 70.000 ;
+    END
+  END rdata[106]
+  PIN rdata[107]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 130.115 69.800 130.360 70.000 ;
+    END
+  END rdata[107]
+  PIN rdata[108]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 130.604 69.800 130.849 70.000 ;
+    END
+  END rdata[108]
+  PIN rdata[109]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 131.093 69.800 131.338 70.000 ;
+    END
+  END rdata[109]
+  PIN rdata[110]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 131.583 69.800 131.827 70.000 ;
+    END
+  END rdata[110]
+  PIN rdata[111]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 132.072 69.800 132.316 70.000 ;
+    END
+  END rdata[111]
+  PIN rdata[112]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 132.561 69.800 132.805 70.000 ;
+    END
+  END rdata[112]
+  PIN rdata[113]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 133.050 69.800 133.294 70.000 ;
+    END
+  END rdata[113]
+  PIN rdata[114]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 133.539 69.800 133.784 70.000 ;
+    END
+  END rdata[114]
+  PIN rdata[115]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 134.028 69.800 134.273 70.000 ;
+    END
+  END rdata[115]
+  PIN rdata[116]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 134.517 69.800 134.762 70.000 ;
+    END
+  END rdata[116]
+  PIN rdata[117]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 135.006 69.800 135.251 70.000 ;
+    END
+  END rdata[117]
+  PIN rdata[118]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 135.495 69.800 135.740 70.000 ;
+    END
+  END rdata[118]
+  PIN rdata[119]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 135.985 69.800 136.229 70.000 ;
+    END
+  END rdata[119]
+  PIN rdata[120]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 136.474 69.800 136.718 70.000 ;
+    END
+  END rdata[120]
+  PIN rdata[121]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 136.963 69.800 137.207 70.000 ;
+    END
+  END rdata[121]
+  PIN rdata[122]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 137.452 69.800 137.696 70.000 ;
+    END
+  END rdata[122]
+  PIN rdata[123]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 137.941 69.800 138.186 70.000 ;
+    END
+  END rdata[123]
+  PIN rdata[124]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 138.430 69.800 138.675 70.000 ;
+    END
+  END rdata[124]
+  PIN rdata[125]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 138.919 69.800 139.164 70.000 ;
+    END
+  END rdata[125]
+  PIN rdata[126]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 139.408 69.800 139.653 70.000 ;
+    END
+  END rdata[126]
+  PIN rdata[127]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 139.897 69.800 140.142 70.000 ;
+    END
+  END rdata[127]
+END VX_RAM_B
+
+MACRO VX_RAM_C
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 152.19 BY 107.80 ;
+  SYMMETRY X Y ;
+  PIN clk
+    DIRECTION INPUT ;
+    USE CLOCK ;
+    PORT
+      LAYER metal2 ;
+        RECT 0.500 0.000 2.012 0.200 ;
+    END
+  END clk
+  PIN reset
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 3.524 0.000 5.036 0.200 ;
+    END
+  END reset
+  PIN read
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 6.548 0.000 8.059 0.200 ;
+    END
+  END read
+  PIN write
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 9.571 0.000 11.083 0.200 ;
+    END
+  END write
+  PIN addr[0]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 12.595 0.000 14.107 0.200 ;
+    END
+  END addr[0]
+  PIN addr[1]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 15.619 0.000 17.131 0.200 ;
+    END
+  END addr[1]
+  PIN addr[2]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 18.643 0.000 20.155 0.200 ;
+    END
+  END addr[2]
+  PIN addr[3]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 21.667 0.000 23.179 0.200 ;
+    END
+  END addr[3]
+  PIN addr[4]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 24.690 0.000 26.202 0.200 ;
+    END
+  END addr[4]
+  PIN addr[5]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 27.714 0.000 29.226 0.200 ;
+    END
+  END addr[5]
+  PIN addr[6]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 30.738 0.000 32.250 0.200 ;
+    END
+  END addr[6]
+  PIN addr[7]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 33.762 0.000 35.274 0.200 ;
+    END
+  END addr[7]
+  PIN addr[8]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 36.786 0.000 38.298 0.200 ;
+    END
+  END addr[8]
+  PIN addr[9]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 39.809 0.000 41.321 0.200 ;
+    END
+  END addr[9]
+  PIN wren[0]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 42.833 0.000 44.345 0.200 ;
+    END
+  END wren[0]
+  PIN wren[1]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 45.857 0.000 47.369 0.200 ;
+    END
+  END wren[1]
+  PIN wren[2]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 48.881 0.000 50.393 0.200 ;
+    END
+  END wren[2]
+  PIN wren[3]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 51.905 0.000 53.417 0.200 ;
+    END
+  END wren[3]
+  PIN wdata[0]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 54.928 0.000 56.440 0.200 ;
+    END
+  END wdata[0]
+  PIN wdata[1]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 57.952 0.000 59.464 0.200 ;
+    END
+  END wdata[1]
+  PIN wdata[2]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 60.976 0.000 62.488 0.200 ;
+    END
+  END wdata[2]
+  PIN wdata[3]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 64.000 0.000 65.512 0.200 ;
+    END
+  END wdata[3]
+  PIN wdata[4]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 67.024 0.000 68.536 0.200 ;
+    END
+  END wdata[4]
+  PIN wdata[5]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 70.047 0.000 71.559 0.200 ;
+    END
+  END wdata[5]
+  PIN wdata[6]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 73.071 0.000 74.583 0.200 ;
+    END
+  END wdata[6]
+  PIN wdata[7]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 76.095 0.000 77.607 0.200 ;
+    END
+  END wdata[7]
+  PIN wdata[8]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 79.119 0.000 80.631 0.200 ;
+    END
+  END wdata[8]
+  PIN wdata[9]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 82.143 0.000 83.654 0.200 ;
+    END
+  END wdata[9]
+  PIN wdata[10]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 85.166 0.000 86.678 0.200 ;
+    END
+  END wdata[10]
+  PIN wdata[11]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 88.190 0.000 89.702 0.200 ;
+    END
+  END wdata[11]
+  PIN wdata[12]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 91.214 0.000 92.726 0.200 ;
+    END
+  END wdata[12]
+  PIN wdata[13]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 94.238 0.000 95.750 0.200 ;
+    END
+  END wdata[13]
+  PIN wdata[14]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 97.262 0.000 98.773 0.200 ;
+    END
+  END wdata[14]
+  PIN wdata[15]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 100.285 0.000 101.797 0.200 ;
+    END
+  END wdata[15]
+  PIN wdata[16]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 103.309 0.000 104.821 0.200 ;
+    END
+  END wdata[16]
+  PIN wdata[17]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 106.333 0.000 107.845 0.200 ;
+    END
+  END wdata[17]
+  PIN wdata[18]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 109.357 0.000 110.869 0.200 ;
+    END
+  END wdata[18]
+  PIN wdata[19]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 112.381 0.000 113.892 0.200 ;
+    END
+  END wdata[19]
+  PIN wdata[20]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 115.404 0.000 116.916 0.200 ;
+    END
+  END wdata[20]
+  PIN wdata[21]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 118.428 0.000 119.940 0.200 ;
+    END
+  END wdata[21]
+  PIN wdata[22]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 121.452 0.000 122.964 0.200 ;
+    END
+  END wdata[22]
+  PIN wdata[23]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 124.476 0.000 125.988 0.200 ;
+    END
+  END wdata[23]
+  PIN wdata[24]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 127.500 0.000 129.011 0.200 ;
+    END
+  END wdata[24]
+  PIN wdata[25]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 130.523 0.000 132.035 0.200 ;
+    END
+  END wdata[25]
+  PIN wdata[26]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 133.547 0.000 135.059 0.200 ;
+    END
+  END wdata[26]
+  PIN wdata[27]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 136.571 0.000 138.083 0.200 ;
+    END
+  END wdata[27]
+  PIN wdata[28]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 139.595 0.000 141.107 0.200 ;
+    END
+  END wdata[28]
+  PIN wdata[29]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 142.619 0.000 144.130 0.200 ;
+    END
+  END wdata[29]
+  PIN wdata[30]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 145.642 0.000 147.154 0.200 ;
+    END
+  END wdata[30]
+  PIN wdata[31]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 148.666 0.000 150.178 0.200 ;
+    END
+  END wdata[31]
+  PIN rdata[0]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 151.690 107.600 153.202 107.800 ;
+    END
+  END rdata[0]
+  PIN rdata[1]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 154.714 107.600 156.226 107.800 ;
+    END
+  END rdata[1]
+  PIN rdata[2]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 157.738 107.600 159.249 107.800 ;
+    END
+  END rdata[2]
+  PIN rdata[3]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 160.761 107.600 162.273 107.800 ;
+    END
+  END rdata[3]
+  PIN rdata[4]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 163.785 107.600 165.297 107.800 ;
+    END
+  END rdata[4]
+  PIN rdata[5]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 166.809 107.600 168.321 107.800 ;
+    END
+  END rdata[5]
+  PIN rdata[6]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 169.833 107.600 171.345 107.800 ;
+    END
+  END rdata[6]
+  PIN rdata[7]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 172.857 107.600 174.368 107.800 ;
+    END
+  END rdata[7]
+  PIN rdata[8]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 175.880 107.600 177.392 107.800 ;
+    END
+  END rdata[8]
+  PIN rdata[9]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 178.904 107.600 180.416 107.800 ;
+    END
+  END rdata[9]
+  PIN rdata[10]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 181.928 107.600 183.440 107.800 ;
+    END
+  END rdata[10]
+  PIN rdata[11]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 184.952 107.600 186.464 107.800 ;
+    END
+  END rdata[11]
+  PIN rdata[12]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 187.976 107.600 189.487 107.800 ;
+    END
+  END rdata[12]
+  PIN rdata[13]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 190.999 107.600 192.511 107.800 ;
+    END
+  END rdata[13]
+  PIN rdata[14]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 194.023 107.600 195.535 107.800 ;
+    END
+  END rdata[14]
+  PIN rdata[15]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 197.047 107.600 198.559 107.800 ;
+    END
+  END rdata[15]
+  PIN rdata[16]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 200.071 107.600 201.583 107.800 ;
+    END
+  END rdata[16]
+  PIN rdata[17]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 203.095 107.600 204.606 107.800 ;
+    END
+  END rdata[17]
+  PIN rdata[18]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 206.118 107.600 207.630 107.800 ;
+    END
+  END rdata[18]
+  PIN rdata[19]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 209.142 107.600 210.654 107.800 ;
+    END
+  END rdata[19]
+  PIN rdata[20]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 212.166 107.600 213.678 107.800 ;
+    END
+  END rdata[20]
+  PIN rdata[21]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 215.190 107.600 216.702 107.800 ;
+    END
+  END rdata[21]
+  PIN rdata[22]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 218.214 107.600 219.725 107.800 ;
+    END
+  END rdata[22]
+  PIN rdata[23]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 221.237 107.600 222.749 107.800 ;
+    END
+  END rdata[23]
+  PIN rdata[24]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 224.261 107.600 225.773 107.800 ;
+    END
+  END rdata[24]
+  PIN rdata[25]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 227.285 107.600 228.797 107.800 ;
+    END
+  END rdata[25]
+  PIN rdata[26]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 230.309 107.600 231.821 107.800 ;
+    END
+  END rdata[26]
+  PIN rdata[27]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 233.333 107.600 234.844 107.800 ;
+    END
+  END rdata[27]
+  PIN rdata[28]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 236.356 107.600 237.868 107.800 ;
+    END
+  END rdata[28]
+  PIN rdata[29]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 239.380 107.600 240.892 107.800 ;
+    END
+  END rdata[29]
+  PIN rdata[30]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 242.404 107.600 243.916 107.800 ;
+    END
+  END rdata[30]
+  PIN rdata[31]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 245.428 107.600 246.940 107.800 ;
+    END
+  END rdata[31]
+END VX_RAM_C
+
+MACRO VX_RAM_D
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 78.47 BY 42.00 ;
+  SYMMETRY X Y ;
+  PIN clk
+    DIRECTION INPUT ;
+    USE CLOCK ;
+    PORT
+      LAYER metal2 ;
+        RECT 0.500 0.000 0.574 0.200 ;
+    END
+  END clk
+  PIN reset
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 0.648 0.000 0.721 0.200 ;
+    END
+  END reset
+  PIN read
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 0.795 0.000 0.869 0.200 ;
+    END
+  END read
+  PIN write
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 0.943 0.000 1.016 0.200 ;
+    END
+  END write
+  PIN wren
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 1.090 0.000 1.164 0.200 ;
+    END
+  END wren
+  PIN addr[0]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 1.238 0.000 1.312 0.200 ;
+    END
+  END addr[0]
+  PIN addr[1]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 1.385 0.000 1.459 0.200 ;
+    END
+  END addr[1]
+  PIN addr[2]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 1.533 0.000 1.607 0.200 ;
+    END
+  END addr[2]
+  PIN addr[3]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 1.680 0.000 1.754 0.200 ;
+    END
+  END addr[3]
+  PIN addr[4]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 1.828 0.000 1.902 0.200 ;
+    END
+  END addr[4]
+  PIN addr[5]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 1.976 0.000 2.049 0.200 ;
+    END
+  END addr[5]
+  PIN addr[6]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 2.123 0.000 2.197 0.200 ;
+    END
+  END addr[6]
+  PIN addr[7]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 2.271 0.000 2.345 0.200 ;
+    END
+  END addr[7]
+  PIN wdata[0]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 2.418 0.000 2.492 0.200 ;
+    END
+  END wdata[0]
+  PIN wdata[1]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 2.566 0.000 2.640 0.200 ;
+    END
+  END wdata[1]
+  PIN wdata[2]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 2.713 0.000 2.787 0.200 ;
+    END
+  END wdata[2]
+  PIN wdata[3]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 2.861 0.000 2.935 0.200 ;
+    END
+  END wdata[3]
+  PIN wdata[4]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 3.009 0.000 3.082 0.200 ;
+    END
+  END wdata[4]
+  PIN wdata[5]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 3.156 0.000 3.230 0.200 ;
+    END
+  END wdata[5]
+  PIN wdata[6]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 3.304 0.000 3.377 0.200 ;
+    END
+  END wdata[6]
+  PIN wdata[7]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 3.451 0.000 3.525 0.200 ;
+    END
+  END wdata[7]
+  PIN wdata[8]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 3.599 0.000 3.673 0.200 ;
+    END
+  END wdata[8]
+  PIN wdata[9]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 3.746 0.000 3.820 0.200 ;
+    END
+  END wdata[9]
+  PIN wdata[10]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 3.894 0.000 3.968 0.200 ;
+    END
+  END wdata[10]
+  PIN wdata[11]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 4.041 0.000 4.115 0.200 ;
+    END
+  END wdata[11]
+  PIN wdata[12]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 4.189 0.000 4.263 0.200 ;
+    END
+  END wdata[12]
+  PIN wdata[13]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 4.337 0.000 4.410 0.200 ;
+    END
+  END wdata[13]
+  PIN wdata[14]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 4.484 0.000 4.558 0.200 ;
+    END
+  END wdata[14]
+  PIN wdata[15]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 4.632 0.000 4.706 0.200 ;
+    END
+  END wdata[15]
+  PIN wdata[16]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 4.779 0.000 4.853 0.200 ;
+    END
+  END wdata[16]
+  PIN wdata[17]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 4.927 0.000 5.001 0.200 ;
+    END
+  END wdata[17]
+  PIN wdata[18]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 5.074 0.000 5.148 0.200 ;
+    END
+  END wdata[18]
+  PIN wdata[19]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 5.222 0.000 5.296 0.200 ;
+    END
+  END wdata[19]
+  PIN wdata[20]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 5.370 0.000 5.443 0.200 ;
+    END
+  END wdata[20]
+  PIN wdata[21]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 5.517 0.000 5.591 0.200 ;
+    END
+  END wdata[21]
+  PIN wdata[22]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 5.665 0.000 5.738 0.200 ;
+    END
+  END wdata[22]
+  PIN wdata[23]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 5.812 0.000 5.886 0.200 ;
+    END
+  END wdata[23]
+  PIN wdata[24]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 5.960 0.000 6.034 0.200 ;
+    END
+  END wdata[24]
+  PIN wdata[25]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 6.107 0.000 6.181 0.200 ;
+    END
+  END wdata[25]
+  PIN wdata[26]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 6.255 0.000 6.329 0.200 ;
+    END
+  END wdata[26]
+  PIN wdata[27]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 6.402 0.000 6.476 0.200 ;
+    END
+  END wdata[27]
+  PIN wdata[28]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 6.550 0.000 6.624 0.200 ;
+    END
+  END wdata[28]
+  PIN wdata[29]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 6.698 0.000 6.771 0.200 ;
+    END
+  END wdata[29]
+  PIN wdata[30]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 6.845 0.000 6.919 0.200 ;
+    END
+  END wdata[30]
+  PIN wdata[31]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 6.993 0.000 7.067 0.200 ;
+    END
+  END wdata[31]
+  PIN wdata[32]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 7.140 0.000 7.214 0.200 ;
+    END
+  END wdata[32]
+  PIN wdata[33]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 7.288 0.000 7.362 0.200 ;
+    END
+  END wdata[33]
+  PIN wdata[34]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 7.435 0.000 7.509 0.200 ;
+    END
+  END wdata[34]
+  PIN wdata[35]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 7.583 0.000 7.657 0.200 ;
+    END
+  END wdata[35]
+  PIN wdata[36]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 7.731 0.000 7.804 0.200 ;
+    END
+  END wdata[36]
+  PIN wdata[37]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 7.878 0.000 7.952 0.200 ;
+    END
+  END wdata[37]
+  PIN wdata[38]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 8.026 0.000 8.099 0.200 ;
+    END
+  END wdata[38]
+  PIN wdata[39]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 8.173 0.000 8.247 0.200 ;
+    END
+  END wdata[39]
+  PIN wdata[40]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 8.321 0.000 8.395 0.200 ;
+    END
+  END wdata[40]
+  PIN wdata[41]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 8.468 0.000 8.542 0.200 ;
+    END
+  END wdata[41]
+  PIN wdata[42]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 8.616 0.000 8.690 0.200 ;
+    END
+  END wdata[42]
+  PIN wdata[43]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 8.763 0.000 8.837 0.200 ;
+    END
+  END wdata[43]
+  PIN wdata[44]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 8.911 0.000 8.985 0.200 ;
+    END
+  END wdata[44]
+  PIN wdata[45]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 9.059 0.000 9.132 0.200 ;
+    END
+  END wdata[45]
+  PIN wdata[46]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 9.206 0.000 9.280 0.200 ;
+    END
+  END wdata[46]
+  PIN wdata[47]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 9.354 0.000 9.427 0.200 ;
+    END
+  END wdata[47]
+  PIN wdata[48]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 9.501 0.000 9.575 0.200 ;
+    END
+  END wdata[48]
+  PIN wdata[49]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 9.649 0.000 9.723 0.200 ;
+    END
+  END wdata[49]
+  PIN wdata[50]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 9.796 0.000 9.870 0.200 ;
+    END
+  END wdata[50]
+  PIN wdata[51]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 9.944 0.000 10.018 0.200 ;
+    END
+  END wdata[51]
+  PIN wdata[52]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 10.092 0.000 10.165 0.200 ;
+    END
+  END wdata[52]
+  PIN wdata[53]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 10.239 0.000 10.313 0.200 ;
+    END
+  END wdata[53]
+  PIN wdata[54]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 10.387 0.000 10.460 0.200 ;
+    END
+  END wdata[54]
+  PIN wdata[55]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 10.534 0.000 10.608 0.200 ;
+    END
+  END wdata[55]
+  PIN wdata[56]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 10.682 0.000 10.756 0.200 ;
+    END
+  END wdata[56]
+  PIN wdata[57]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 10.829 0.000 10.903 0.200 ;
+    END
+  END wdata[57]
+  PIN wdata[58]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 10.977 0.000 11.051 0.200 ;
+    END
+  END wdata[58]
+  PIN wdata[59]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 11.124 0.000 11.198 0.200 ;
+    END
+  END wdata[59]
+  PIN wdata[60]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 11.272 0.000 11.346 0.200 ;
+    END
+  END wdata[60]
+  PIN wdata[61]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 11.420 0.000 11.493 0.200 ;
+    END
+  END wdata[61]
+  PIN wdata[62]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 11.567 0.000 11.641 0.200 ;
+    END
+  END wdata[62]
+  PIN wdata[63]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 11.715 0.000 11.788 0.200 ;
+    END
+  END wdata[63]
+  PIN wdata[64]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 11.862 0.000 11.936 0.200 ;
+    END
+  END wdata[64]
+  PIN wdata[65]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 12.010 0.000 12.084 0.200 ;
+    END
+  END wdata[65]
+  PIN wdata[66]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 12.157 0.000 12.231 0.200 ;
+    END
+  END wdata[66]
+  PIN wdata[67]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 12.305 0.000 12.379 0.200 ;
+    END
+  END wdata[67]
+  PIN wdata[68]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 12.453 0.000 12.526 0.200 ;
+    END
+  END wdata[68]
+  PIN wdata[69]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 12.600 0.000 12.674 0.200 ;
+    END
+  END wdata[69]
+  PIN wdata[70]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 12.748 0.000 12.821 0.200 ;
+    END
+  END wdata[70]
+  PIN wdata[71]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 12.895 0.000 12.969 0.200 ;
+    END
+  END wdata[71]
+  PIN wdata[72]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 13.043 0.000 13.117 0.200 ;
+    END
+  END wdata[72]
+  PIN wdata[73]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 13.190 0.000 13.264 0.200 ;
+    END
+  END wdata[73]
+  PIN wdata[74]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 13.338 0.000 13.412 0.200 ;
+    END
+  END wdata[74]
+  PIN wdata[75]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 13.485 0.000 13.559 0.200 ;
+    END
+  END wdata[75]
+  PIN wdata[76]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 13.633 0.000 13.707 0.200 ;
+    END
+  END wdata[76]
+  PIN wdata[77]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 13.781 0.000 13.854 0.200 ;
+    END
+  END wdata[77]
+  PIN wdata[78]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 13.928 0.000 14.002 0.200 ;
+    END
+  END wdata[78]
+  PIN wdata[79]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 14.076 0.000 14.149 0.200 ;
+    END
+  END wdata[79]
+  PIN wdata[80]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 14.223 0.000 14.297 0.200 ;
+    END
+  END wdata[80]
+  PIN wdata[81]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 14.371 0.000 14.445 0.200 ;
+    END
+  END wdata[81]
+  PIN wdata[82]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 14.518 0.000 14.592 0.200 ;
+    END
+  END wdata[82]
+  PIN wdata[83]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 14.666 0.000 14.740 0.200 ;
+    END
+  END wdata[83]
+  PIN wdata[84]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 14.814 0.000 14.887 0.200 ;
+    END
+  END wdata[84]
+  PIN wdata[85]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 14.961 0.000 15.035 0.200 ;
+    END
+  END wdata[85]
+  PIN wdata[86]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 15.109 0.000 15.182 0.200 ;
+    END
+  END wdata[86]
+  PIN wdata[87]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 15.256 0.000 15.330 0.200 ;
+    END
+  END wdata[87]
+  PIN wdata[88]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 15.404 0.000 15.478 0.200 ;
+    END
+  END wdata[88]
+  PIN wdata[89]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 15.551 0.000 15.625 0.200 ;
+    END
+  END wdata[89]
+  PIN wdata[90]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 15.699 0.000 15.773 0.200 ;
+    END
+  END wdata[90]
+  PIN wdata[91]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 15.846 0.000 15.920 0.200 ;
+    END
+  END wdata[91]
+  PIN wdata[92]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 15.994 0.000 16.068 0.200 ;
+    END
+  END wdata[92]
+  PIN wdata[93]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 16.142 0.000 16.215 0.200 ;
+    END
+  END wdata[93]
+  PIN wdata[94]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 16.289 0.000 16.363 0.200 ;
+    END
+  END wdata[94]
+  PIN wdata[95]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 16.437 0.000 16.510 0.200 ;
+    END
+  END wdata[95]
+  PIN wdata[96]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 16.584 0.000 16.658 0.200 ;
+    END
+  END wdata[96]
+  PIN wdata[97]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 16.732 0.000 16.806 0.200 ;
+    END
+  END wdata[97]
+  PIN wdata[98]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 16.879 0.000 16.953 0.200 ;
+    END
+  END wdata[98]
+  PIN wdata[99]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 17.027 0.000 17.101 0.200 ;
+    END
+  END wdata[99]
+  PIN wdata[100]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 17.174 0.000 17.248 0.200 ;
+    END
+  END wdata[100]
+  PIN wdata[101]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 17.322 0.000 17.396 0.200 ;
+    END
+  END wdata[101]
+  PIN wdata[102]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 17.470 0.000 17.543 0.200 ;
+    END
+  END wdata[102]
+  PIN wdata[103]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 17.617 0.000 17.691 0.200 ;
+    END
+  END wdata[103]
+  PIN wdata[104]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 17.765 0.000 17.839 0.200 ;
+    END
+  END wdata[104]
+  PIN wdata[105]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 17.912 0.000 17.986 0.200 ;
+    END
+  END wdata[105]
+  PIN wdata[106]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 18.060 0.000 18.134 0.200 ;
+    END
+  END wdata[106]
+  PIN wdata[107]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 18.207 0.000 18.281 0.200 ;
+    END
+  END wdata[107]
+  PIN wdata[108]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 18.355 0.000 18.429 0.200 ;
+    END
+  END wdata[108]
+  PIN wdata[109]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 18.503 0.000 18.576 0.200 ;
+    END
+  END wdata[109]
+  PIN wdata[110]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 18.650 0.000 18.724 0.200 ;
+    END
+  END wdata[110]
+  PIN wdata[111]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 18.798 0.000 18.871 0.200 ;
+    END
+  END wdata[111]
+  PIN wdata[112]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 18.945 0.000 19.019 0.200 ;
+    END
+  END wdata[112]
+  PIN wdata[113]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 19.093 0.000 19.167 0.200 ;
+    END
+  END wdata[113]
+  PIN wdata[114]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 19.240 0.000 19.314 0.200 ;
+    END
+  END wdata[114]
+  PIN wdata[115]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 19.388 0.000 19.462 0.200 ;
+    END
+  END wdata[115]
+  PIN wdata[116]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 19.535 0.000 19.609 0.200 ;
+    END
+  END wdata[116]
+  PIN wdata[117]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 19.683 0.000 19.757 0.200 ;
+    END
+  END wdata[117]
+  PIN wdata[118]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 19.831 0.000 19.904 0.200 ;
+    END
+  END wdata[118]
+  PIN wdata[119]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 19.978 0.000 20.052 0.200 ;
+    END
+  END wdata[119]
+  PIN wdata[120]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 20.126 0.000 20.200 0.200 ;
+    END
+  END wdata[120]
+  PIN wdata[121]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 20.273 0.000 20.347 0.200 ;
+    END
+  END wdata[121]
+  PIN wdata[122]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 20.421 0.000 20.495 0.200 ;
+    END
+  END wdata[122]
+  PIN wdata[123]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 20.568 0.000 20.642 0.200 ;
+    END
+  END wdata[123]
+  PIN wdata[124]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 20.716 0.000 20.790 0.200 ;
+    END
+  END wdata[124]
+  PIN wdata[125]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 20.864 0.000 20.937 0.200 ;
+    END
+  END wdata[125]
+  PIN wdata[126]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 21.011 0.000 21.085 0.200 ;
+    END
+  END wdata[126]
+  PIN wdata[127]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 21.159 0.000 21.232 0.200 ;
+    END
+  END wdata[127]
+  PIN wdata[128]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 21.306 0.000 21.380 0.200 ;
+    END
+  END wdata[128]
+  PIN wdata[129]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 21.454 0.000 21.528 0.200 ;
+    END
+  END wdata[129]
+  PIN wdata[130]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 21.601 0.000 21.675 0.200 ;
+    END
+  END wdata[130]
+  PIN wdata[131]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 21.749 0.000 21.823 0.200 ;
+    END
+  END wdata[131]
+  PIN wdata[132]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 21.896 0.000 21.970 0.200 ;
+    END
+  END wdata[132]
+  PIN wdata[133]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 22.044 0.000 22.118 0.200 ;
+    END
+  END wdata[133]
+  PIN wdata[134]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 22.192 0.000 22.265 0.200 ;
+    END
+  END wdata[134]
+  PIN wdata[135]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 22.339 0.000 22.413 0.200 ;
+    END
+  END wdata[135]
+  PIN wdata[136]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 22.487 0.000 22.561 0.200 ;
+    END
+  END wdata[136]
+  PIN wdata[137]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 22.634 0.000 22.708 0.200 ;
+    END
+  END wdata[137]
+  PIN wdata[138]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 22.782 0.000 22.856 0.200 ;
+    END
+  END wdata[138]
+  PIN wdata[139]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 22.929 0.000 23.003 0.200 ;
+    END
+  END wdata[139]
+  PIN wdata[140]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 23.077 0.000 23.151 0.200 ;
+    END
+  END wdata[140]
+  PIN wdata[141]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 23.225 0.000 23.298 0.200 ;
+    END
+  END wdata[141]
+  PIN wdata[142]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 23.372 0.000 23.446 0.200 ;
+    END
+  END wdata[142]
+  PIN wdata[143]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 23.520 0.000 23.593 0.200 ;
+    END
+  END wdata[143]
+  PIN wdata[144]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 23.667 0.000 23.741 0.200 ;
+    END
+  END wdata[144]
+  PIN wdata[145]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 23.815 0.000 23.889 0.200 ;
+    END
+  END wdata[145]
+  PIN wdata[146]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 23.962 0.000 24.036 0.200 ;
+    END
+  END wdata[146]
+  PIN wdata[147]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 24.110 0.000 24.184 0.200 ;
+    END
+  END wdata[147]
+  PIN wdata[148]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 24.257 0.000 24.331 0.200 ;
+    END
+  END wdata[148]
+  PIN wdata[149]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 24.405 0.000 24.479 0.200 ;
+    END
+  END wdata[149]
+  PIN wdata[150]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 24.553 0.000 24.626 0.200 ;
+    END
+  END wdata[150]
+  PIN wdata[151]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 24.700 0.000 24.774 0.200 ;
+    END
+  END wdata[151]
+  PIN wdata[152]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 24.848 0.000 24.921 0.200 ;
+    END
+  END wdata[152]
+  PIN wdata[153]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 24.995 0.000 25.069 0.200 ;
+    END
+  END wdata[153]
+  PIN wdata[154]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 25.143 0.000 25.217 0.200 ;
+    END
+  END wdata[154]
+  PIN wdata[155]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 25.290 0.000 25.364 0.200 ;
+    END
+  END wdata[155]
+  PIN wdata[156]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 25.438 0.000 25.512 0.200 ;
+    END
+  END wdata[156]
+  PIN wdata[157]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 25.586 0.000 25.659 0.200 ;
+    END
+  END wdata[157]
+  PIN wdata[158]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 25.733 0.000 25.807 0.200 ;
+    END
+  END wdata[158]
+  PIN wdata[159]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 25.881 0.000 25.954 0.200 ;
+    END
+  END wdata[159]
+  PIN wdata[160]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 26.028 0.000 26.102 0.200 ;
+    END
+  END wdata[160]
+  PIN wdata[161]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 26.176 0.000 26.250 0.200 ;
+    END
+  END wdata[161]
+  PIN wdata[162]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 26.323 0.000 26.397 0.200 ;
+    END
+  END wdata[162]
+  PIN wdata[163]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 26.471 0.000 26.545 0.200 ;
+    END
+  END wdata[163]
+  PIN wdata[164]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 26.618 0.000 26.692 0.200 ;
+    END
+  END wdata[164]
+  PIN wdata[165]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 26.766 0.000 26.840 0.200 ;
+    END
+  END wdata[165]
+  PIN wdata[166]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 26.914 0.000 26.987 0.200 ;
+    END
+  END wdata[166]
+  PIN wdata[167]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 27.061 0.000 27.135 0.200 ;
+    END
+  END wdata[167]
+  PIN wdata[168]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 27.209 0.000 27.282 0.200 ;
+    END
+  END wdata[168]
+  PIN wdata[169]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 27.356 0.000 27.430 0.200 ;
+    END
+  END wdata[169]
+  PIN wdata[170]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 27.504 0.000 27.578 0.200 ;
+    END
+  END wdata[170]
+  PIN wdata[171]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 27.651 0.000 27.725 0.200 ;
+    END
+  END wdata[171]
+  PIN wdata[172]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 27.799 0.000 27.873 0.200 ;
+    END
+  END wdata[172]
+  PIN wdata[173]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 27.947 0.000 28.020 0.200 ;
+    END
+  END wdata[173]
+  PIN wdata[174]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 28.094 0.000 28.168 0.200 ;
+    END
+  END wdata[174]
+  PIN wdata[175]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 28.242 0.000 28.315 0.200 ;
+    END
+  END wdata[175]
+  PIN wdata[176]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 28.389 0.000 28.463 0.200 ;
+    END
+  END wdata[176]
+  PIN wdata[177]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 28.537 0.000 28.611 0.200 ;
+    END
+  END wdata[177]
+  PIN wdata[178]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 28.684 0.000 28.758 0.200 ;
+    END
+  END wdata[178]
+  PIN wdata[179]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 28.832 0.000 28.906 0.200 ;
+    END
+  END wdata[179]
+  PIN wdata[180]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 28.979 0.000 29.053 0.200 ;
+    END
+  END wdata[180]
+  PIN wdata[181]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 29.127 0.000 29.201 0.200 ;
+    END
+  END wdata[181]
+  PIN wdata[182]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 29.275 0.000 29.348 0.200 ;
+    END
+  END wdata[182]
+  PIN wdata[183]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 29.422 0.000 29.496 0.200 ;
+    END
+  END wdata[183]
+  PIN wdata[184]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 29.570 0.000 29.643 0.200 ;
+    END
+  END wdata[184]
+  PIN wdata[185]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 29.717 0.000 29.791 0.200 ;
+    END
+  END wdata[185]
+  PIN wdata[186]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 29.865 0.000 29.939 0.200 ;
+    END
+  END wdata[186]
+  PIN wdata[187]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 30.012 0.000 30.086 0.200 ;
+    END
+  END wdata[187]
+  PIN wdata[188]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 30.160 0.000 30.234 0.200 ;
+    END
+  END wdata[188]
+  PIN wdata[189]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 30.308 0.000 30.381 0.200 ;
+    END
+  END wdata[189]
+  PIN wdata[190]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 30.455 0.000 30.529 0.200 ;
+    END
+  END wdata[190]
+  PIN wdata[191]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 30.603 0.000 30.676 0.200 ;
+    END
+  END wdata[191]
+  PIN wdata[192]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 30.750 0.000 30.824 0.200 ;
+    END
+  END wdata[192]
+  PIN wdata[193]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 30.898 0.000 30.972 0.200 ;
+    END
+  END wdata[193]
+  PIN wdata[194]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 31.045 0.000 31.119 0.200 ;
+    END
+  END wdata[194]
+  PIN wdata[195]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 31.193 0.000 31.267 0.200 ;
+    END
+  END wdata[195]
+  PIN wdata[196]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 31.340 0.000 31.414 0.200 ;
+    END
+  END wdata[196]
+  PIN wdata[197]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 31.488 0.000 31.562 0.200 ;
+    END
+  END wdata[197]
+  PIN wdata[198]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 31.636 0.000 31.709 0.200 ;
+    END
+  END wdata[198]
+  PIN wdata[199]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 31.783 0.000 31.857 0.200 ;
+    END
+  END wdata[199]
+  PIN wdata[200]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 31.931 0.000 32.004 0.200 ;
+    END
+  END wdata[200]
+  PIN wdata[201]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 32.078 0.000 32.152 0.200 ;
+    END
+  END wdata[201]
+  PIN wdata[202]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 32.226 0.000 32.300 0.200 ;
+    END
+  END wdata[202]
+  PIN wdata[203]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 32.373 0.000 32.447 0.200 ;
+    END
+  END wdata[203]
+  PIN wdata[204]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 32.521 0.000 32.595 0.200 ;
+    END
+  END wdata[204]
+  PIN wdata[205]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 32.668 0.000 32.742 0.200 ;
+    END
+  END wdata[205]
+  PIN wdata[206]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 32.816 0.000 32.890 0.200 ;
+    END
+  END wdata[206]
+  PIN wdata[207]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 32.964 0.000 33.037 0.200 ;
+    END
+  END wdata[207]
+  PIN wdata[208]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 33.111 0.000 33.185 0.200 ;
+    END
+  END wdata[208]
+  PIN wdata[209]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 33.259 0.000 33.333 0.200 ;
+    END
+  END wdata[209]
+  PIN wdata[210]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 33.406 0.000 33.480 0.200 ;
+    END
+  END wdata[210]
+  PIN wdata[211]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 33.554 0.000 33.628 0.200 ;
+    END
+  END wdata[211]
+  PIN wdata[212]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 33.701 0.000 33.775 0.200 ;
+    END
+  END wdata[212]
+  PIN wdata[213]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 33.849 0.000 33.923 0.200 ;
+    END
+  END wdata[213]
+  PIN wdata[214]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 33.997 0.000 34.070 0.200 ;
+    END
+  END wdata[214]
+  PIN wdata[215]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 34.144 0.000 34.218 0.200 ;
+    END
+  END wdata[215]
+  PIN wdata[216]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 34.292 0.000 34.365 0.200 ;
+    END
+  END wdata[216]
+  PIN wdata[217]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 34.439 0.000 34.513 0.200 ;
+    END
+  END wdata[217]
+  PIN wdata[218]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 34.587 0.000 34.661 0.200 ;
+    END
+  END wdata[218]
+  PIN wdata[219]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 34.734 0.000 34.808 0.200 ;
+    END
+  END wdata[219]
+  PIN wdata[220]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 34.882 0.000 34.956 0.200 ;
+    END
+  END wdata[220]
+  PIN wdata[221]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 35.029 0.000 35.103 0.200 ;
+    END
+  END wdata[221]
+  PIN wdata[222]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 35.177 0.000 35.251 0.200 ;
+    END
+  END wdata[222]
+  PIN wdata[223]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 35.325 0.000 35.398 0.200 ;
+    END
+  END wdata[223]
+  PIN wdata[224]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 35.472 0.000 35.546 0.200 ;
+    END
+  END wdata[224]
+  PIN wdata[225]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 35.620 0.000 35.694 0.200 ;
+    END
+  END wdata[225]
+  PIN wdata[226]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 35.767 0.000 35.841 0.200 ;
+    END
+  END wdata[226]
+  PIN wdata[227]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 35.915 0.000 35.989 0.200 ;
+    END
+  END wdata[227]
+  PIN wdata[228]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 36.062 0.000 36.136 0.200 ;
+    END
+  END wdata[228]
+  PIN wdata[229]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 36.210 0.000 36.284 0.200 ;
+    END
+  END wdata[229]
+  PIN wdata[230]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 36.358 0.000 36.431 0.200 ;
+    END
+  END wdata[230]
+  PIN wdata[231]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 36.505 0.000 36.579 0.200 ;
+    END
+  END wdata[231]
+  PIN wdata[232]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 36.653 0.000 36.726 0.200 ;
+    END
+  END wdata[232]
+  PIN wdata[233]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 36.800 0.000 36.874 0.200 ;
+    END
+  END wdata[233]
+  PIN wdata[234]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 36.948 0.000 37.022 0.200 ;
+    END
+  END wdata[234]
+  PIN wdata[235]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 37.095 0.000 37.169 0.200 ;
+    END
+  END wdata[235]
+  PIN wdata[236]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 37.243 0.000 37.317 0.200 ;
+    END
+  END wdata[236]
+  PIN wdata[237]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 37.390 0.000 37.464 0.200 ;
+    END
+  END wdata[237]
+  PIN wdata[238]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 37.538 0.000 37.612 0.200 ;
+    END
+  END wdata[238]
+  PIN wdata[239]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 37.686 0.000 37.759 0.200 ;
+    END
+  END wdata[239]
+  PIN wdata[240]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 37.833 0.000 37.907 0.200 ;
+    END
+  END wdata[240]
+  PIN wdata[241]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 37.981 0.000 38.055 0.200 ;
+    END
+  END wdata[241]
+  PIN wdata[242]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 38.128 0.000 38.202 0.200 ;
+    END
+  END wdata[242]
+  PIN wdata[243]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 38.276 0.000 38.350 0.200 ;
+    END
+  END wdata[243]
+  PIN wdata[244]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 38.423 0.000 38.497 0.200 ;
+    END
+  END wdata[244]
+  PIN wdata[245]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 38.571 0.000 38.645 0.200 ;
+    END
+  END wdata[245]
+  PIN wdata[246]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 38.719 0.000 38.792 0.200 ;
+    END
+  END wdata[246]
+  PIN wdata[247]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 38.866 0.000 38.940 0.200 ;
+    END
+  END wdata[247]
+  PIN wdata[248]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 39.014 0.000 39.087 0.200 ;
+    END
+  END wdata[248]
+  PIN wdata[249]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 39.161 0.000 39.235 0.200 ;
+    END
+  END wdata[249]
+  PIN wdata[250]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 39.309 0.000 39.383 0.200 ;
+    END
+  END wdata[250]
+  PIN wdata[251]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 39.456 0.000 39.530 0.200 ;
+    END
+  END wdata[251]
+  PIN wdata[252]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 39.604 0.000 39.678 0.200 ;
+    END
+  END wdata[252]
+  PIN wdata[253]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 39.751 0.000 39.825 0.200 ;
+    END
+  END wdata[253]
+  PIN wdata[254]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 39.899 0.000 39.973 0.200 ;
+    END
+  END wdata[254]
+  PIN wdata[255]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 40.047 0.000 40.120 0.200 ;
+    END
+  END wdata[255]
+  PIN wdata[256]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 40.194 0.000 40.268 0.200 ;
+    END
+  END wdata[256]
+  PIN wdata[257]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 40.342 0.000 40.415 0.200 ;
+    END
+  END wdata[257]
+  PIN wdata[258]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 40.489 0.000 40.563 0.200 ;
+    END
+  END wdata[258]
+  PIN wdata[259]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 40.637 0.000 40.711 0.200 ;
+    END
+  END wdata[259]
+  PIN wdata[260]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 40.784 0.000 40.858 0.200 ;
+    END
+  END wdata[260]
+  PIN wdata[261]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 40.932 0.000 41.006 0.200 ;
+    END
+  END wdata[261]
+  PIN wdata[262]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 41.080 0.000 41.153 0.200 ;
+    END
+  END wdata[262]
+  PIN wdata[263]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 41.227 0.000 41.301 0.200 ;
+    END
+  END wdata[263]
+  PIN wdata[264]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 41.375 0.000 41.448 0.200 ;
+    END
+  END wdata[264]
+  PIN wdata[265]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 41.522 0.000 41.596 0.200 ;
+    END
+  END wdata[265]
+  PIN wdata[266]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 41.670 0.000 41.744 0.200 ;
+    END
+  END wdata[266]
+  PIN wdata[267]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 41.817 0.000 41.891 0.200 ;
+    END
+  END wdata[267]
+  PIN wdata[268]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 41.965 0.000 42.039 0.200 ;
+    END
+  END wdata[268]
+  PIN wdata[269]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 42.112 0.000 42.186 0.200 ;
+    END
+  END wdata[269]
+  PIN wdata[270]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 42.260 0.000 42.334 0.200 ;
+    END
+  END wdata[270]
+  PIN wdata[271]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 42.408 0.000 42.481 0.200 ;
+    END
+  END wdata[271]
+  PIN wdata[272]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 42.555 0.000 42.629 0.200 ;
+    END
+  END wdata[272]
+  PIN wdata[273]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 42.703 0.000 42.776 0.200 ;
+    END
+  END wdata[273]
+  PIN wdata[274]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 42.850 0.000 42.924 0.200 ;
+    END
+  END wdata[274]
+  PIN wdata[275]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 42.998 0.000 43.072 0.200 ;
+    END
+  END wdata[275]
+  PIN wdata[276]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 43.145 0.000 43.219 0.200 ;
+    END
+  END wdata[276]
+  PIN wdata[277]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 43.293 0.000 43.367 0.200 ;
+    END
+  END wdata[277]
+  PIN wdata[278]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 43.441 0.000 43.514 0.200 ;
+    END
+  END wdata[278]
+  PIN wdata[279]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 43.588 0.000 43.662 0.200 ;
+    END
+  END wdata[279]
+  PIN wdata[280]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 43.736 0.000 43.809 0.200 ;
+    END
+  END wdata[280]
+  PIN wdata[281]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 43.883 0.000 43.957 0.200 ;
+    END
+  END wdata[281]
+  PIN wdata[282]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 44.031 0.000 44.105 0.200 ;
+    END
+  END wdata[282]
+  PIN wdata[283]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 44.178 0.000 44.252 0.200 ;
+    END
+  END wdata[283]
+  PIN wdata[284]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 44.326 0.000 44.400 0.200 ;
+    END
+  END wdata[284]
+  PIN wdata[285]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 44.473 0.000 44.547 0.200 ;
+    END
+  END wdata[285]
+  PIN wdata[286]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 44.621 0.000 44.695 0.200 ;
+    END
+  END wdata[286]
+  PIN wdata[287]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 44.769 0.000 44.842 0.200 ;
+    END
+  END wdata[287]
+  PIN wdata[288]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 44.916 0.000 44.990 0.200 ;
+    END
+  END wdata[288]
+  PIN wdata[289]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 45.064 0.000 45.137 0.200 ;
+    END
+  END wdata[289]
+  PIN wdata[290]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 45.211 0.000 45.285 0.200 ;
+    END
+  END wdata[290]
+  PIN wdata[291]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 45.359 0.000 45.433 0.200 ;
+    END
+  END wdata[291]
+  PIN wdata[292]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 45.506 0.000 45.580 0.200 ;
+    END
+  END wdata[292]
+  PIN wdata[293]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 45.654 0.000 45.728 0.200 ;
+    END
+  END wdata[293]
+  PIN wdata[294]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 45.802 0.000 45.875 0.200 ;
+    END
+  END wdata[294]
+  PIN wdata[295]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 45.949 0.000 46.023 0.200 ;
+    END
+  END wdata[295]
+  PIN wdata[296]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 46.097 0.000 46.170 0.200 ;
+    END
+  END wdata[296]
+  PIN wdata[297]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 46.244 0.000 46.318 0.200 ;
+    END
+  END wdata[297]
+  PIN wdata[298]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 46.392 0.000 46.466 0.200 ;
+    END
+  END wdata[298]
+  PIN wdata[299]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 46.539 0.000 46.613 0.200 ;
+    END
+  END wdata[299]
+  PIN wdata[300]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 46.687 0.000 46.761 0.200 ;
+    END
+  END wdata[300]
+  PIN wdata[301]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 46.834 0.000 46.908 0.200 ;
+    END
+  END wdata[301]
+  PIN wdata[302]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 46.982 0.000 47.056 0.200 ;
+    END
+  END wdata[302]
+  PIN wdata[303]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 47.130 0.000 47.203 0.200 ;
+    END
+  END wdata[303]
+  PIN wdata[304]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 47.277 0.000 47.351 0.200 ;
+    END
+  END wdata[304]
+  PIN wdata[305]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 47.425 0.000 47.498 0.200 ;
+    END
+  END wdata[305]
+  PIN wdata[306]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 47.572 0.000 47.646 0.200 ;
+    END
+  END wdata[306]
+  PIN wdata[307]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 47.720 0.000 47.794 0.200 ;
+    END
+  END wdata[307]
+  PIN wdata[308]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 47.867 0.000 47.941 0.200 ;
+    END
+  END wdata[308]
+  PIN wdata[309]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 48.015 0.000 48.089 0.200 ;
+    END
+  END wdata[309]
+  PIN wdata[310]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 48.162 0.000 48.236 0.200 ;
+    END
+  END wdata[310]
+  PIN wdata[311]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 48.310 0.000 48.384 0.200 ;
+    END
+  END wdata[311]
+  PIN wdata[312]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 48.458 0.000 48.531 0.200 ;
+    END
+  END wdata[312]
+  PIN wdata[313]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 48.605 0.000 48.679 0.200 ;
+    END
+  END wdata[313]
+  PIN wdata[314]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 48.753 0.000 48.827 0.200 ;
+    END
+  END wdata[314]
+  PIN wdata[315]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 48.900 0.000 48.974 0.200 ;
+    END
+  END wdata[315]
+  PIN wdata[316]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 49.048 0.000 49.122 0.200 ;
+    END
+  END wdata[316]
+  PIN wdata[317]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 49.195 0.000 49.269 0.200 ;
+    END
+  END wdata[317]
+  PIN wdata[318]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 49.343 0.000 49.417 0.200 ;
+    END
+  END wdata[318]
+  PIN wdata[319]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 49.491 0.000 49.564 0.200 ;
+    END
+  END wdata[319]
+  PIN wdata[320]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 49.638 0.000 49.712 0.200 ;
+    END
+  END wdata[320]
+  PIN wdata[321]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 49.786 0.000 49.859 0.200 ;
+    END
+  END wdata[321]
+  PIN wdata[322]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 49.933 0.000 50.007 0.200 ;
+    END
+  END wdata[322]
+  PIN wdata[323]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 50.081 0.000 50.155 0.200 ;
+    END
+  END wdata[323]
+  PIN wdata[324]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 50.228 0.000 50.302 0.200 ;
+    END
+  END wdata[324]
+  PIN wdata[325]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 50.376 0.000 50.450 0.200 ;
+    END
+  END wdata[325]
+  PIN wdata[326]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 50.523 0.000 50.597 0.200 ;
+    END
+  END wdata[326]
+  PIN wdata[327]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 50.671 0.000 50.745 0.200 ;
+    END
+  END wdata[327]
+  PIN wdata[328]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 50.819 0.000 50.892 0.200 ;
+    END
+  END wdata[328]
+  PIN wdata[329]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 50.966 0.000 51.040 0.200 ;
+    END
+  END wdata[329]
+  PIN wdata[330]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 51.114 0.000 51.188 0.200 ;
+    END
+  END wdata[330]
+  PIN wdata[331]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 51.261 0.000 51.335 0.200 ;
+    END
+  END wdata[331]
+  PIN wdata[332]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 51.409 0.000 51.483 0.200 ;
+    END
+  END wdata[332]
+  PIN wdata[333]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 51.556 0.000 51.630 0.200 ;
+    END
+  END wdata[333]
+  PIN wdata[334]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 51.704 0.000 51.778 0.200 ;
+    END
+  END wdata[334]
+  PIN wdata[335]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 51.852 0.000 51.925 0.200 ;
+    END
+  END wdata[335]
+  PIN wdata[336]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 51.999 0.000 52.073 0.200 ;
+    END
+  END wdata[336]
+  PIN wdata[337]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 52.147 0.000 52.220 0.200 ;
+    END
+  END wdata[337]
+  PIN wdata[338]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 52.294 0.000 52.368 0.200 ;
+    END
+  END wdata[338]
+  PIN wdata[339]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 52.442 0.000 52.516 0.200 ;
+    END
+  END wdata[339]
+  PIN wdata[340]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 52.589 0.000 52.663 0.200 ;
+    END
+  END wdata[340]
+  PIN wdata[341]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 52.737 0.000 52.811 0.200 ;
+    END
+  END wdata[341]
+  PIN wdata[342]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 52.884 0.000 52.958 0.200 ;
+    END
+  END wdata[342]
+  PIN wdata[343]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 53.032 0.000 53.106 0.200 ;
+    END
+  END wdata[343]
+  PIN wdata[344]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 53.180 0.000 53.253 0.200 ;
+    END
+  END wdata[344]
+  PIN wdata[345]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 53.327 0.000 53.401 0.200 ;
+    END
+  END wdata[345]
+  PIN wdata[346]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 53.475 0.000 53.549 0.200 ;
+    END
+  END wdata[346]
+  PIN wdata[347]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 53.622 0.000 53.696 0.200 ;
+    END
+  END wdata[347]
+  PIN wdata[348]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 53.770 0.000 53.844 0.200 ;
+    END
+  END wdata[348]
+  PIN wdata[349]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 53.917 0.000 53.991 0.200 ;
+    END
+  END wdata[349]
+  PIN wdata[350]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 54.065 0.000 54.139 0.200 ;
+    END
+  END wdata[350]
+  PIN wdata[351]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 54.213 0.000 54.286 0.200 ;
+    END
+  END wdata[351]
+  PIN wdata[352]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 54.360 0.000 54.434 0.200 ;
+    END
+  END wdata[352]
+  PIN wdata[353]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 54.508 0.000 54.581 0.200 ;
+    END
+  END wdata[353]
+  PIN wdata[354]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 54.655 0.000 54.729 0.200 ;
+    END
+  END wdata[354]
+  PIN wdata[355]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 54.803 0.000 54.877 0.200 ;
+    END
+  END wdata[355]
+  PIN wdata[356]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 54.950 0.000 55.024 0.200 ;
+    END
+  END wdata[356]
+  PIN wdata[357]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 55.098 0.000 55.172 0.200 ;
+    END
+  END wdata[357]
+  PIN wdata[358]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 55.245 0.000 55.319 0.200 ;
+    END
+  END wdata[358]
+  PIN wdata[359]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 55.393 0.000 55.467 0.200 ;
+    END
+  END wdata[359]
+  PIN wdata[360]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 55.541 0.000 55.614 0.200 ;
+    END
+  END wdata[360]
+  PIN wdata[361]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 55.688 0.000 55.762 0.200 ;
+    END
+  END wdata[361]
+  PIN wdata[362]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 55.836 0.000 55.909 0.200 ;
+    END
+  END wdata[362]
+  PIN wdata[363]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 55.983 0.000 56.057 0.200 ;
+    END
+  END wdata[363]
+  PIN wdata[364]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 56.131 0.000 56.205 0.200 ;
+    END
+  END wdata[364]
+  PIN wdata[365]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 56.278 0.000 56.352 0.200 ;
+    END
+  END wdata[365]
+  PIN wdata[366]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 56.426 0.000 56.500 0.200 ;
+    END
+  END wdata[366]
+  PIN wdata[367]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 56.574 0.000 56.647 0.200 ;
+    END
+  END wdata[367]
+  PIN wdata[368]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 56.721 0.000 56.795 0.200 ;
+    END
+  END wdata[368]
+  PIN wdata[369]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 56.869 0.000 56.942 0.200 ;
+    END
+  END wdata[369]
+  PIN wdata[370]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 57.016 0.000 57.090 0.200 ;
+    END
+  END wdata[370]
+  PIN wdata[371]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 57.164 0.000 57.238 0.200 ;
+    END
+  END wdata[371]
+  PIN wdata[372]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 57.311 0.000 57.385 0.200 ;
+    END
+  END wdata[372]
+  PIN wdata[373]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 57.459 0.000 57.533 0.200 ;
+    END
+  END wdata[373]
+  PIN wdata[374]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 57.606 0.000 57.680 0.200 ;
+    END
+  END wdata[374]
+  PIN wdata[375]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 57.754 0.000 57.828 0.200 ;
+    END
+  END wdata[375]
+  PIN wdata[376]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 57.902 0.000 57.975 0.200 ;
+    END
+  END wdata[376]
+  PIN wdata[377]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 58.049 0.000 58.123 0.200 ;
+    END
+  END wdata[377]
+  PIN wdata[378]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 58.197 0.000 58.270 0.200 ;
+    END
+  END wdata[378]
+  PIN wdata[379]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 58.344 0.000 58.418 0.200 ;
+    END
+  END wdata[379]
+  PIN wdata[380]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 58.492 0.000 58.566 0.200 ;
+    END
+  END wdata[380]
+  PIN wdata[381]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 58.639 0.000 58.713 0.200 ;
+    END
+  END wdata[381]
+  PIN wdata[382]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 58.787 0.000 58.861 0.200 ;
+    END
+  END wdata[382]
+  PIN wdata[383]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 58.935 0.000 59.008 0.200 ;
+    END
+  END wdata[383]
+  PIN wdata[384]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 59.082 0.000 59.156 0.200 ;
+    END
+  END wdata[384]
+  PIN wdata[385]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 59.230 0.000 59.303 0.200 ;
+    END
+  END wdata[385]
+  PIN wdata[386]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 59.377 0.000 59.451 0.200 ;
+    END
+  END wdata[386]
+  PIN wdata[387]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 59.525 0.000 59.599 0.200 ;
+    END
+  END wdata[387]
+  PIN wdata[388]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 59.672 0.000 59.746 0.200 ;
+    END
+  END wdata[388]
+  PIN wdata[389]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 59.820 0.000 59.894 0.200 ;
+    END
+  END wdata[389]
+  PIN wdata[390]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 59.967 0.000 60.041 0.200 ;
+    END
+  END wdata[390]
+  PIN wdata[391]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 60.115 0.000 60.189 0.200 ;
+    END
+  END wdata[391]
+  PIN wdata[392]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 60.263 0.000 60.336 0.200 ;
+    END
+  END wdata[392]
+  PIN wdata[393]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 60.410 0.000 60.484 0.200 ;
+    END
+  END wdata[393]
+  PIN wdata[394]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 60.558 0.000 60.631 0.200 ;
+    END
+  END wdata[394]
+  PIN wdata[395]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 60.705 0.000 60.779 0.200 ;
+    END
+  END wdata[395]
+  PIN wdata[396]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 60.853 0.000 60.927 0.200 ;
+    END
+  END wdata[396]
+  PIN wdata[397]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 61.000 0.000 61.074 0.200 ;
+    END
+  END wdata[397]
+  PIN wdata[398]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 61.148 0.000 61.222 0.200 ;
+    END
+  END wdata[398]
+  PIN wdata[399]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 61.296 0.000 61.369 0.200 ;
+    END
+  END wdata[399]
+  PIN wdata[400]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 61.443 0.000 61.517 0.200 ;
+    END
+  END wdata[400]
+  PIN wdata[401]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 61.591 0.000 61.664 0.200 ;
+    END
+  END wdata[401]
+  PIN wdata[402]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 61.738 0.000 61.812 0.200 ;
+    END
+  END wdata[402]
+  PIN wdata[403]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 61.886 0.000 61.960 0.200 ;
+    END
+  END wdata[403]
+  PIN wdata[404]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 62.033 0.000 62.107 0.200 ;
+    END
+  END wdata[404]
+  PIN wdata[405]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 62.181 0.000 62.255 0.200 ;
+    END
+  END wdata[405]
+  PIN wdata[406]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 62.328 0.000 62.402 0.200 ;
+    END
+  END wdata[406]
+  PIN wdata[407]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 62.476 0.000 62.550 0.200 ;
+    END
+  END wdata[407]
+  PIN wdata[408]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 62.624 0.000 62.697 0.200 ;
+    END
+  END wdata[408]
+  PIN wdata[409]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 62.771 0.000 62.845 0.200 ;
+    END
+  END wdata[409]
+  PIN wdata[410]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 62.919 0.000 62.992 0.200 ;
+    END
+  END wdata[410]
+  PIN wdata[411]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 63.066 0.000 63.140 0.200 ;
+    END
+  END wdata[411]
+  PIN wdata[412]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 63.214 0.000 63.288 0.200 ;
+    END
+  END wdata[412]
+  PIN wdata[413]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 63.361 0.000 63.435 0.200 ;
+    END
+  END wdata[413]
+  PIN wdata[414]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 63.509 0.000 63.583 0.200 ;
+    END
+  END wdata[414]
+  PIN wdata[415]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 63.656 0.000 63.730 0.200 ;
+    END
+  END wdata[415]
+  PIN wdata[416]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 63.804 0.000 63.878 0.200 ;
+    END
+  END wdata[416]
+  PIN wdata[417]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 63.952 0.000 64.025 0.200 ;
+    END
+  END wdata[417]
+  PIN wdata[418]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 64.099 0.000 64.173 0.200 ;
+    END
+  END wdata[418]
+  PIN wdata[419]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 64.247 0.000 64.321 0.200 ;
+    END
+  END wdata[419]
+  PIN wdata[420]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 64.394 0.000 64.468 0.200 ;
+    END
+  END wdata[420]
+  PIN wdata[421]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 64.542 0.000 64.616 0.200 ;
+    END
+  END wdata[421]
+  PIN wdata[422]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 64.689 0.000 64.763 0.200 ;
+    END
+  END wdata[422]
+  PIN wdata[423]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 64.837 0.000 64.911 0.200 ;
+    END
+  END wdata[423]
+  PIN wdata[424]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 64.985 0.000 65.058 0.200 ;
+    END
+  END wdata[424]
+  PIN wdata[425]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 65.132 0.000 65.206 0.200 ;
+    END
+  END wdata[425]
+  PIN wdata[426]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 65.280 0.000 65.353 0.200 ;
+    END
+  END wdata[426]
+  PIN wdata[427]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 65.427 0.000 65.501 0.200 ;
+    END
+  END wdata[427]
+  PIN wdata[428]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 65.575 0.000 65.649 0.200 ;
+    END
+  END wdata[428]
+  PIN wdata[429]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 65.722 0.000 65.796 0.200 ;
+    END
+  END wdata[429]
+  PIN wdata[430]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 65.870 0.000 65.944 0.200 ;
+    END
+  END wdata[430]
+  PIN wdata[431]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 66.017 0.000 66.091 0.200 ;
+    END
+  END wdata[431]
+  PIN wdata[432]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 66.165 0.000 66.239 0.200 ;
+    END
+  END wdata[432]
+  PIN wdata[433]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 66.313 0.000 66.386 0.200 ;
+    END
+  END wdata[433]
+  PIN wdata[434]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 66.460 0.000 66.534 0.200 ;
+    END
+  END wdata[434]
+  PIN wdata[435]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 66.608 0.000 66.682 0.200 ;
+    END
+  END wdata[435]
+  PIN wdata[436]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 66.755 0.000 66.829 0.200 ;
+    END
+  END wdata[436]
+  PIN wdata[437]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 66.903 0.000 66.977 0.200 ;
+    END
+  END wdata[437]
+  PIN wdata[438]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 67.050 0.000 67.124 0.200 ;
+    END
+  END wdata[438]
+  PIN wdata[439]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 67.198 0.000 67.272 0.200 ;
+    END
+  END wdata[439]
+  PIN wdata[440]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 67.346 0.000 67.419 0.200 ;
+    END
+  END wdata[440]
+  PIN wdata[441]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 67.493 0.000 67.567 0.200 ;
+    END
+  END wdata[441]
+  PIN wdata[442]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 67.641 0.000 67.714 0.200 ;
+    END
+  END wdata[442]
+  PIN wdata[443]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 67.788 0.000 67.862 0.200 ;
+    END
+  END wdata[443]
+  PIN wdata[444]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 67.936 0.000 68.010 0.200 ;
+    END
+  END wdata[444]
+  PIN wdata[445]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 68.083 0.000 68.157 0.200 ;
+    END
+  END wdata[445]
+  PIN wdata[446]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 68.231 0.000 68.305 0.200 ;
+    END
+  END wdata[446]
+  PIN wdata[447]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 68.378 0.000 68.452 0.200 ;
+    END
+  END wdata[447]
+  PIN wdata[448]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 68.526 0.000 68.600 0.200 ;
+    END
+  END wdata[448]
+  PIN wdata[449]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 68.674 0.000 68.747 0.200 ;
+    END
+  END wdata[449]
+  PIN wdata[450]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 68.821 0.000 68.895 0.200 ;
+    END
+  END wdata[450]
+  PIN wdata[451]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 68.969 0.000 69.043 0.200 ;
+    END
+  END wdata[451]
+  PIN wdata[452]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 69.116 0.000 69.190 0.200 ;
+    END
+  END wdata[452]
+  PIN wdata[453]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 69.264 0.000 69.338 0.200 ;
+    END
+  END wdata[453]
+  PIN wdata[454]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 69.411 0.000 69.485 0.200 ;
+    END
+  END wdata[454]
+  PIN wdata[455]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 69.559 0.000 69.633 0.200 ;
+    END
+  END wdata[455]
+  PIN wdata[456]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 69.707 0.000 69.780 0.200 ;
+    END
+  END wdata[456]
+  PIN wdata[457]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 69.854 0.000 69.928 0.200 ;
+    END
+  END wdata[457]
+  PIN wdata[458]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 70.002 0.000 70.075 0.200 ;
+    END
+  END wdata[458]
+  PIN wdata[459]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 70.149 0.000 70.223 0.200 ;
+    END
+  END wdata[459]
+  PIN wdata[460]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 70.297 0.000 70.371 0.200 ;
+    END
+  END wdata[460]
+  PIN wdata[461]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 70.444 0.000 70.518 0.200 ;
+    END
+  END wdata[461]
+  PIN wdata[462]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 70.592 0.000 70.666 0.200 ;
+    END
+  END wdata[462]
+  PIN wdata[463]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 70.739 0.000 70.813 0.200 ;
+    END
+  END wdata[463]
+  PIN wdata[464]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 70.887 0.000 70.961 0.200 ;
+    END
+  END wdata[464]
+  PIN wdata[465]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 71.035 0.000 71.108 0.200 ;
+    END
+  END wdata[465]
+  PIN wdata[466]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 71.182 0.000 71.256 0.200 ;
+    END
+  END wdata[466]
+  PIN wdata[467]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 71.330 0.000 71.403 0.200 ;
+    END
+  END wdata[467]
+  PIN wdata[468]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 71.477 0.000 71.551 0.200 ;
+    END
+  END wdata[468]
+  PIN wdata[469]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 71.625 0.000 71.699 0.200 ;
+    END
+  END wdata[469]
+  PIN wdata[470]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 71.772 0.000 71.846 0.200 ;
+    END
+  END wdata[470]
+  PIN wdata[471]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 71.920 0.000 71.994 0.200 ;
+    END
+  END wdata[471]
+  PIN wdata[472]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 72.068 0.000 72.141 0.200 ;
+    END
+  END wdata[472]
+  PIN wdata[473]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 72.215 0.000 72.289 0.200 ;
+    END
+  END wdata[473]
+  PIN wdata[474]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 72.363 0.000 72.436 0.200 ;
+    END
+  END wdata[474]
+  PIN wdata[475]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 72.510 0.000 72.584 0.200 ;
+    END
+  END wdata[475]
+  PIN wdata[476]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 72.658 0.000 72.732 0.200 ;
+    END
+  END wdata[476]
+  PIN wdata[477]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 72.805 0.000 72.879 0.200 ;
+    END
+  END wdata[477]
+  PIN wdata[478]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 72.953 0.000 73.027 0.200 ;
+    END
+  END wdata[478]
+  PIN wdata[479]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 73.100 0.000 73.174 0.200 ;
+    END
+  END wdata[479]
+  PIN wdata[480]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 73.248 0.000 73.322 0.200 ;
+    END
+  END wdata[480]
+  PIN wdata[481]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 73.396 0.000 73.469 0.200 ;
+    END
+  END wdata[481]
+  PIN wdata[482]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 73.543 0.000 73.617 0.200 ;
+    END
+  END wdata[482]
+  PIN wdata[483]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 73.691 0.000 73.764 0.200 ;
+    END
+  END wdata[483]
+  PIN wdata[484]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 73.838 0.000 73.912 0.200 ;
+    END
+  END wdata[484]
+  PIN wdata[485]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 73.986 0.000 74.060 0.200 ;
+    END
+  END wdata[485]
+  PIN wdata[486]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 74.133 0.000 74.207 0.200 ;
+    END
+  END wdata[486]
+  PIN wdata[487]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 74.281 0.000 74.355 0.200 ;
+    END
+  END wdata[487]
+  PIN wdata[488]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 74.429 0.000 74.502 0.200 ;
+    END
+  END wdata[488]
+  PIN wdata[489]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 74.576 0.000 74.650 0.200 ;
+    END
+  END wdata[489]
+  PIN wdata[490]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 74.724 0.000 74.797 0.200 ;
+    END
+  END wdata[490]
+  PIN wdata[491]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 74.871 0.000 74.945 0.200 ;
+    END
+  END wdata[491]
+  PIN wdata[492]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 75.019 0.000 75.093 0.200 ;
+    END
+  END wdata[492]
+  PIN wdata[493]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 75.166 0.000 75.240 0.200 ;
+    END
+  END wdata[493]
+  PIN wdata[494]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 75.314 0.000 75.388 0.200 ;
+    END
+  END wdata[494]
+  PIN wdata[495]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 75.461 0.000 75.535 0.200 ;
+    END
+  END wdata[495]
+  PIN wdata[496]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 75.609 0.000 75.683 0.200 ;
+    END
+  END wdata[496]
+  PIN wdata[497]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 75.757 0.000 75.830 0.200 ;
+    END
+  END wdata[497]
+  PIN wdata[498]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 75.904 0.000 75.978 0.200 ;
+    END
+  END wdata[498]
+  PIN wdata[499]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 76.052 0.000 76.125 0.200 ;
+    END
+  END wdata[499]
+  PIN wdata[500]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 76.199 0.000 76.273 0.200 ;
+    END
+  END wdata[500]
+  PIN wdata[501]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 76.347 0.000 76.421 0.200 ;
+    END
+  END wdata[501]
+  PIN wdata[502]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 76.494 0.000 76.568 0.200 ;
+    END
+  END wdata[502]
+  PIN wdata[503]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 76.642 0.000 76.716 0.200 ;
+    END
+  END wdata[503]
+  PIN wdata[504]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 76.790 0.000 76.863 0.200 ;
+    END
+  END wdata[504]
+  PIN wdata[505]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 76.937 0.000 77.011 0.200 ;
+    END
+  END wdata[505]
+  PIN wdata[506]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 77.085 0.000 77.158 0.200 ;
+    END
+  END wdata[506]
+  PIN wdata[507]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 77.232 0.000 77.306 0.200 ;
+    END
+  END wdata[507]
+  PIN wdata[508]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 77.380 0.000 77.454 0.200 ;
+    END
+  END wdata[508]
+  PIN wdata[509]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 77.527 0.000 77.601 0.200 ;
+    END
+  END wdata[509]
+  PIN wdata[510]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 77.675 0.000 77.749 0.200 ;
+    END
+  END wdata[510]
+  PIN wdata[511]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 77.822 0.000 77.896 0.200 ;
+    END
+  END wdata[511]
+  PIN rdata[0]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 77.970 41.800 78.044 42.000 ;
+    END
+  END rdata[0]
+  PIN rdata[1]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 78.118 41.800 78.191 42.000 ;
+    END
+  END rdata[1]
+  PIN rdata[2]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 78.265 41.800 78.339 42.000 ;
+    END
+  END rdata[2]
+  PIN rdata[3]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 78.413 41.800 78.486 42.000 ;
+    END
+  END rdata[3]
+  PIN rdata[4]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 78.560 41.800 78.634 42.000 ;
+    END
+  END rdata[4]
+  PIN rdata[5]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 78.708 41.800 78.782 42.000 ;
+    END
+  END rdata[5]
+  PIN rdata[6]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 78.855 41.800 78.929 42.000 ;
+    END
+  END rdata[6]
+  PIN rdata[7]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 79.003 41.800 79.077 42.000 ;
+    END
+  END rdata[7]
+  PIN rdata[8]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 79.150 41.800 79.224 42.000 ;
+    END
+  END rdata[8]
+  PIN rdata[9]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 79.298 41.800 79.372 42.000 ;
+    END
+  END rdata[9]
+  PIN rdata[10]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 79.446 41.800 79.519 42.000 ;
+    END
+  END rdata[10]
+  PIN rdata[11]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 79.593 41.800 79.667 42.000 ;
+    END
+  END rdata[11]
+  PIN rdata[12]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 79.741 41.800 79.815 42.000 ;
+    END
+  END rdata[12]
+  PIN rdata[13]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 79.888 41.800 79.962 42.000 ;
+    END
+  END rdata[13]
+  PIN rdata[14]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 80.036 41.800 80.110 42.000 ;
+    END
+  END rdata[14]
+  PIN rdata[15]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 80.183 41.800 80.257 42.000 ;
+    END
+  END rdata[15]
+  PIN rdata[16]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 80.331 41.800 80.405 42.000 ;
+    END
+  END rdata[16]
+  PIN rdata[17]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 80.479 41.800 80.552 42.000 ;
+    END
+  END rdata[17]
+  PIN rdata[18]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 80.626 41.800 80.700 42.000 ;
+    END
+  END rdata[18]
+  PIN rdata[19]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 80.774 41.800 80.847 42.000 ;
+    END
+  END rdata[19]
+  PIN rdata[20]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 80.921 41.800 80.995 42.000 ;
+    END
+  END rdata[20]
+  PIN rdata[21]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 81.069 41.800 81.143 42.000 ;
+    END
+  END rdata[21]
+  PIN rdata[22]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 81.216 41.800 81.290 42.000 ;
+    END
+  END rdata[22]
+  PIN rdata[23]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 81.364 41.800 81.438 42.000 ;
+    END
+  END rdata[23]
+  PIN rdata[24]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 81.511 41.800 81.585 42.000 ;
+    END
+  END rdata[24]
+  PIN rdata[25]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 81.659 41.800 81.733 42.000 ;
+    END
+  END rdata[25]
+  PIN rdata[26]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 81.807 41.800 81.880 42.000 ;
+    END
+  END rdata[26]
+  PIN rdata[27]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 81.954 41.800 82.028 42.000 ;
+    END
+  END rdata[27]
+  PIN rdata[28]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 82.102 41.800 82.176 42.000 ;
+    END
+  END rdata[28]
+  PIN rdata[29]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 82.249 41.800 82.323 42.000 ;
+    END
+  END rdata[29]
+  PIN rdata[30]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 82.397 41.800 82.471 42.000 ;
+    END
+  END rdata[30]
+  PIN rdata[31]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 82.544 41.800 82.618 42.000 ;
+    END
+  END rdata[31]
+END VX_RAM_D
+
+MACRO VX_RAM_E
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 74.48 BY 124.60 ;
+  SYMMETRY X Y ;
+  PIN clk
+    DIRECTION INPUT ;
+    USE CLOCK ;
+    PORT
+      LAYER metal2 ;
+        RECT 0.500 0.000 1.442 0.200 ;
+    END
+  END clk
+  PIN reset
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 2.384 0.000 3.326 0.200 ;
+    END
+  END reset
+  PIN read
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 4.268 0.000 5.210 0.200 ;
+    END
+  END read
+  PIN write
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 6.152 0.000 7.094 0.200 ;
+    END
+  END write
+  PIN wren
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 8.036 0.000 8.978 0.200 ;
+    END
+  END wren
+  PIN raddr[0]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 9.921 0.000 10.863 0.200 ;
+    END
+  END raddr[0]
+  PIN raddr[1]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 11.805 0.000 12.747 0.200 ;
+    END
+  END raddr[1]
+  PIN raddr[2]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 13.689 0.000 14.631 0.200 ;
+    END
+  END raddr[2]
+  PIN raddr[3]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 15.573 0.000 16.515 0.200 ;
+    END
+  END raddr[3]
+  PIN raddr[4]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 17.457 0.000 18.399 0.200 ;
+    END
+  END raddr[4]
+  PIN raddr[5]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 19.341 0.000 20.283 0.200 ;
+    END
+  END raddr[5]
+  PIN waddr[0]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 21.225 0.000 22.167 0.200 ;
+    END
+  END waddr[0]
+  PIN waddr[1]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 23.109 0.000 24.051 0.200 ;
+    END
+  END waddr[1]
+  PIN waddr[2]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 24.993 0.000 25.935 0.200 ;
+    END
+  END waddr[2]
+  PIN waddr[3]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 26.877 0.000 27.819 0.200 ;
+    END
+  END waddr[3]
+  PIN waddr[4]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 28.762 0.000 29.704 0.200 ;
+    END
+  END waddr[4]
+  PIN waddr[5]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 30.646 0.000 31.588 0.200 ;
+    END
+  END waddr[5]
+  PIN waddr[6]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 32.530 0.000 33.472 0.200 ;
+    END
+  END waddr[6]
+  PIN waddr[7]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 34.414 0.000 35.356 0.200 ;
+    END
+  END waddr[7]
+  PIN wdata[0]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 36.298 0.000 37.240 0.200 ;
+    END
+  END wdata[0]
+  PIN wdata[1]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 38.182 0.000 39.124 0.200 ;
+    END
+  END wdata[1]
+  PIN wdata[2]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 40.066 0.000 41.008 0.200 ;
+    END
+  END wdata[2]
+  PIN wdata[3]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 41.950 0.000 42.892 0.200 ;
+    END
+  END wdata[3]
+  PIN wdata[4]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 43.834 0.000 44.776 0.200 ;
+    END
+  END wdata[4]
+  PIN wdata[5]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 45.718 0.000 46.661 0.200 ;
+    END
+  END wdata[5]
+  PIN wdata[6]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 47.603 0.000 48.545 0.200 ;
+    END
+  END wdata[6]
+  PIN wdata[7]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 49.487 0.000 50.429 0.200 ;
+    END
+  END wdata[7]
+  PIN wdata[8]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 51.371 0.000 52.313 0.200 ;
+    END
+  END wdata[8]
+  PIN wdata[9]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 53.255 0.000 54.197 0.200 ;
+    END
+  END wdata[9]
+  PIN wdata[10]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 55.139 0.000 56.081 0.200 ;
+    END
+  END wdata[10]
+  PIN wdata[11]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 57.023 0.000 57.965 0.200 ;
+    END
+  END wdata[11]
+  PIN wdata[12]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 58.907 0.000 59.849 0.200 ;
+    END
+  END wdata[12]
+  PIN wdata[13]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 60.791 0.000 61.733 0.200 ;
+    END
+  END wdata[13]
+  PIN wdata[14]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 62.675 0.000 63.617 0.200 ;
+    END
+  END wdata[14]
+  PIN wdata[15]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 64.559 0.000 65.502 0.200 ;
+    END
+  END wdata[15]
+  PIN wdata[16]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 66.444 0.000 67.386 0.200 ;
+    END
+  END wdata[16]
+  PIN wdata[17]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 68.328 0.000 69.270 0.200 ;
+    END
+  END wdata[17]
+  PIN wdata[18]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 70.212 0.000 71.154 0.200 ;
+    END
+  END wdata[18]
+  PIN wdata[19]
+    DIRECTION INPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 72.096 0.000 73.038 0.200 ;
+    END
+  END wdata[19]
+  PIN rdata[0]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 73.980 124.400 74.922 124.600 ;
+    END
+  END rdata[0]
+  PIN rdata[1]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 75.864 124.400 76.806 124.600 ;
+    END
+  END rdata[1]
+  PIN rdata[2]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 77.748 124.400 78.690 124.600 ;
+    END
+  END rdata[2]
+  PIN rdata[3]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 79.632 124.400 80.574 124.600 ;
+    END
+  END rdata[3]
+  PIN rdata[4]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 81.516 124.400 82.458 124.600 ;
+    END
+  END rdata[4]
+  PIN rdata[5]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 83.401 124.400 84.343 124.600 ;
+    END
+  END rdata[5]
+  PIN rdata[6]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 85.285 124.400 86.227 124.600 ;
+    END
+  END rdata[6]
+  PIN rdata[7]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 87.169 124.400 88.111 124.600 ;
+    END
+  END rdata[7]
+  PIN rdata[8]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 89.053 124.400 89.995 124.600 ;
+    END
+  END rdata[8]
+  PIN rdata[9]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 90.937 124.400 91.879 124.600 ;
+    END
+  END rdata[9]
+  PIN rdata[10]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 92.821 124.400 93.763 124.600 ;
+    END
+  END rdata[10]
+  PIN rdata[11]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 94.705 124.400 95.647 124.600 ;
+    END
+  END rdata[11]
+  PIN rdata[12]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 96.589 124.400 97.531 124.600 ;
+    END
+  END rdata[12]
+  PIN rdata[13]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 98.473 124.400 99.415 124.600 ;
+    END
+  END rdata[13]
+  PIN rdata[14]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 100.357 124.400 101.299 124.600 ;
+    END
+  END rdata[14]
+  PIN rdata[15]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 102.242 124.400 103.184 124.600 ;
+    END
+  END rdata[15]
+  PIN rdata[16]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 104.126 124.400 105.068 124.600 ;
+    END
+  END rdata[16]
+  PIN rdata[17]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 106.010 124.400 106.952 124.600 ;
+    END
+  END rdata[17]
+  PIN rdata[18]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 107.894 124.400 108.836 124.600 ;
+    END
+  END rdata[18]
+  PIN rdata[19]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 109.778 124.400 110.720 124.600 ;
+    END
+  END rdata[19]
+  PIN rdata[20]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 111.662 124.400 112.604 124.600 ;
+    END
+  END rdata[20]
+  PIN rdata[21]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 113.546 124.400 114.488 124.600 ;
+    END
+  END rdata[21]
+  PIN rdata[22]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 115.430 124.400 116.372 124.600 ;
+    END
+  END rdata[22]
+  PIN rdata[23]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 117.314 124.400 118.256 124.600 ;
+    END
+  END rdata[23]
+  PIN rdata[24]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 119.198 124.400 120.141 124.600 ;
+    END
+  END rdata[24]
+  PIN rdata[25]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 121.083 124.400 122.025 124.600 ;
+    END
+  END rdata[25]
+  PIN rdata[26]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 122.967 124.400 123.909 124.600 ;
+    END
+  END rdata[26]
+  PIN rdata[27]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 124.851 124.400 125.793 124.600 ;
+    END
+  END rdata[27]
+  PIN rdata[28]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 126.735 124.400 127.677 124.600 ;
+    END
+  END rdata[28]
+  PIN rdata[29]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 128.619 124.400 129.561 124.600 ;
+    END
+  END rdata[29]
+  PIN rdata[30]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 130.503 124.400 131.445 124.600 ;
+    END
+  END rdata[30]
+  PIN rdata[31]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 132.387 124.400 133.329 124.600 ;
+    END
+  END rdata[31]
+  PIN rdata[32]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 134.271 124.400 135.213 124.600 ;
+    END
+  END rdata[32]
+  PIN rdata[33]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 136.155 124.400 137.097 124.600 ;
+    END
+  END rdata[33]
+  PIN rdata[34]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 138.039 124.400 138.982 124.600 ;
+    END
+  END rdata[34]
+  PIN rdata[35]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 139.924 124.400 140.866 124.600 ;
+    END
+  END rdata[35]
+  PIN rdata[36]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 141.808 124.400 142.750 124.600 ;
+    END
+  END rdata[36]
+  PIN rdata[37]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 143.692 124.400 144.634 124.600 ;
+    END
+  END rdata[37]
+  PIN rdata[38]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 145.576 124.400 146.518 124.600 ;
+    END
+  END rdata[38]
+  PIN rdata[39]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 147.460 124.400 148.402 124.600 ;
+    END
+  END rdata[39]
+  PIN rdata[40]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 149.344 124.400 150.286 124.600 ;
+    END
+  END rdata[40]
+  PIN rdata[41]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 151.228 124.400 152.170 124.600 ;
+    END
+  END rdata[41]
+  PIN rdata[42]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 153.112 124.400 154.054 124.600 ;
+    END
+  END rdata[42]
+  PIN rdata[43]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 154.996 124.400 155.938 124.600 ;
+    END
+  END rdata[43]
+  PIN rdata[44]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 156.881 124.400 157.823 124.600 ;
+    END
+  END rdata[44]
+  PIN rdata[45]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 158.765 124.400 159.707 124.600 ;
+    END
+  END rdata[45]
+  PIN rdata[46]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 160.649 124.400 161.591 124.600 ;
+    END
+  END rdata[46]
+  PIN rdata[47]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 162.533 124.400 163.475 124.600 ;
+    END
+  END rdata[47]
+  PIN rdata[48]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 164.417 124.400 165.359 124.600 ;
+    END
+  END rdata[48]
+  PIN rdata[49]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 166.301 124.400 167.243 124.600 ;
+    END
+  END rdata[49]
+  PIN rdata[50]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 168.185 124.400 169.127 124.600 ;
+    END
+  END rdata[50]
+  PIN rdata[51]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 170.069 124.400 171.011 124.600 ;
+    END
+  END rdata[51]
+  PIN rdata[52]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 171.953 124.400 172.895 124.600 ;
+    END
+  END rdata[52]
+  PIN rdata[53]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 173.837 124.400 174.779 124.600 ;
+    END
+  END rdata[53]
+  PIN rdata[54]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 175.722 124.400 176.664 124.600 ;
+    END
+  END rdata[54]
+  PIN rdata[55]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 177.606 124.400 178.548 124.600 ;
+    END
+  END rdata[55]
+  PIN rdata[56]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 179.490 124.400 180.432 124.600 ;
+    END
+  END rdata[56]
+  PIN rdata[57]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 181.374 124.400 182.316 124.600 ;
+    END
+  END rdata[57]
+  PIN rdata[58]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 183.258 124.400 184.200 124.600 ;
+    END
+  END rdata[58]
+  PIN rdata[59]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 185.142 124.400 186.084 124.600 ;
+    END
+  END rdata[59]
+  PIN rdata[60]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 187.026 124.400 187.968 124.600 ;
+    END
+  END rdata[60]
+  PIN rdata[61]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 188.910 124.400 189.852 124.600 ;
+    END
+  END rdata[61]
+  PIN rdata[62]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 190.794 124.400 191.736 124.600 ;
+    END
+  END rdata[62]
+  PIN rdata[63]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 192.678 124.400 193.621 124.600 ;
+    END
+  END rdata[63]
+  PIN rdata[64]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 194.563 124.400 195.505 124.600 ;
+    END
+  END rdata[64]
+  PIN rdata[65]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 196.447 124.400 197.389 124.600 ;
+    END
+  END rdata[65]
+  PIN rdata[66]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 198.331 124.400 199.273 124.600 ;
+    END
+  END rdata[66]
+  PIN rdata[67]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 200.215 124.400 201.157 124.600 ;
+    END
+  END rdata[67]
+  PIN rdata[68]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 202.099 124.400 203.041 124.600 ;
+    END
+  END rdata[68]
+  PIN rdata[69]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 203.983 124.400 204.925 124.600 ;
+    END
+  END rdata[69]
+  PIN rdata[70]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 205.867 124.400 206.809 124.600 ;
+    END
+  END rdata[70]
+  PIN rdata[71]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 207.751 124.400 208.693 124.600 ;
+    END
+  END rdata[71]
+  PIN rdata[72]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 209.635 124.400 210.577 124.600 ;
+    END
+  END rdata[72]
+  PIN rdata[73]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 211.519 124.400 212.462 124.600 ;
+    END
+  END rdata[73]
+  PIN rdata[74]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 213.404 124.400 214.346 124.600 ;
+    END
+  END rdata[74]
+  PIN rdata[75]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 215.288 124.400 216.230 124.600 ;
+    END
+  END rdata[75]
+  PIN rdata[76]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 217.172 124.400 218.114 124.600 ;
+    END
+  END rdata[76]
+  PIN rdata[77]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 219.056 124.400 219.998 124.600 ;
+    END
+  END rdata[77]
+  PIN rdata[78]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 220.940 124.400 221.882 124.600 ;
+    END
+  END rdata[78]
+  PIN rdata[79]
+    DIRECTION OUTPUT ;
+    PORT
+      LAYER metal2 ;
+        RECT 222.824 124.400 223.766 124.600 ;
+    END
+  END rdata[79]
+END VX_RAM_E
+
+END LIBRARY

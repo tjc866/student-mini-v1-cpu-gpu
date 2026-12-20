@@ -1,0 +1,239 @@
+library(vortex_ram_macros) {
+  technology (cmos);
+  delay_model : table_lookup;
+  time_unit : "1ns";
+  voltage_unit : "1V";
+  current_unit : "1uA";
+  leakage_power_unit : "1nw";
+  nom_process : 1;
+  nom_temperature : 25.000;
+  nom_voltage : 1.1;
+  capacitive_load_unit (1,ff);
+  pulling_resistance_unit : "1kohm";
+  slew_derate_from_library : 1.000;
+  slew_lower_threshold_pct_fall : 20.000;
+  slew_upper_threshold_pct_fall : 80.000;
+  slew_lower_threshold_pct_rise : 20.000;
+  slew_upper_threshold_pct_rise : 80.000;
+  input_threshold_pct_fall : 50.000;
+  input_threshold_pct_rise : 50.000;
+  output_threshold_pct_fall : 50.000;
+  output_threshold_pct_rise : 50.000;
+  type (VX_RAM_A_ADDR) {
+    base_type : array ;
+    data_type : bit ;
+    bit_width : 7;
+    bit_from : 6;
+    bit_to : 0 ;
+    downto : true ;
+  }
+  type (VX_RAM_A_WREN) {
+    base_type : array ;
+    data_type : bit ;
+    bit_width : 8;
+    bit_from : 7;
+    bit_to : 0 ;
+    downto : true ;
+  }
+  type (VX_RAM_A_WDATA) {
+    base_type : array ;
+    data_type : bit ;
+    bit_width : 64;
+    bit_from : 63;
+    bit_to : 0 ;
+    downto : true ;
+  }
+  type (VX_RAM_A_RDATA) {
+    base_type : array ;
+    data_type : bit ;
+    bit_width : 64;
+    bit_from : 63;
+    bit_to : 0 ;
+    downto : true ;
+  }
+  type (VX_RAM_B_RADDR) {
+    base_type : array ;
+    data_type : bit ;
+    bit_width : 6;
+    bit_from : 5;
+    bit_to : 0 ;
+    downto : true ;
+  }
+  type (VX_RAM_B_WADDR) {
+    base_type : array ;
+    data_type : bit ;
+    bit_width : 4;
+    bit_from : 3;
+    bit_to : 0 ;
+    downto : true ;
+  }
+  type (VX_RAM_B_WREN) {
+    base_type : array ;
+    data_type : bit ;
+    bit_width : 16;
+    bit_from : 15;
+    bit_to : 0 ;
+    downto : true ;
+  }
+  type (VX_RAM_B_WDATA) {
+    base_type : array ;
+    data_type : bit ;
+    bit_width : 128;
+    bit_from : 127;
+    bit_to : 0 ;
+    downto : true ;
+  }
+  type (VX_RAM_B_RDATA) {
+    base_type : array ;
+    data_type : bit ;
+    bit_width : 128;
+    bit_from : 127;
+    bit_to : 0 ;
+    downto : true ;
+  }
+  type (VX_RAM_C_ADDR) {
+    base_type : array ;
+    data_type : bit ;
+    bit_width : 10;
+    bit_from : 9;
+    bit_to : 0 ;
+    downto : true ;
+  }
+  type (VX_RAM_C_WREN) {
+    base_type : array ;
+    data_type : bit ;
+    bit_width : 4;
+    bit_from : 3;
+    bit_to : 0 ;
+    downto : true ;
+  }
+  type (VX_RAM_C_WDATA) {
+    base_type : array ;
+    data_type : bit ;
+    bit_width : 32;
+    bit_from : 31;
+    bit_to : 0 ;
+    downto : true ;
+  }
+  type (VX_RAM_C_RDATA) {
+    base_type : array ;
+    data_type : bit ;
+    bit_width : 32;
+    bit_from : 31;
+    bit_to : 0 ;
+    downto : true ;
+  }
+  type (VX_RAM_D_ADDR) {
+    base_type : array ;
+    data_type : bit ;
+    bit_width : 8;
+    bit_from : 7;
+    bit_to : 0 ;
+    downto : true ;
+  }
+  type (VX_RAM_D_WDATA) {
+    base_type : array ;
+    data_type : bit ;
+    bit_width : 512;
+    bit_from : 511;
+    bit_to : 0 ;
+    downto : true ;
+  }
+  type (VX_RAM_D_RDATA) {
+    base_type : array ;
+    data_type : bit ;
+    bit_width : 32;
+    bit_from : 31;
+    bit_to : 0 ;
+    downto : true ;
+  }
+  type (VX_RAM_E_RADDR) {
+    base_type : array ;
+    data_type : bit ;
+    bit_width : 6;
+    bit_from : 5;
+    bit_to : 0 ;
+    downto : true ;
+  }
+  type (VX_RAM_E_WADDR) {
+    base_type : array ;
+    data_type : bit ;
+    bit_width : 8;
+    bit_from : 7;
+    bit_to : 0 ;
+    downto : true ;
+  }
+  type (VX_RAM_E_WDATA) {
+    base_type : array ;
+    data_type : bit ;
+    bit_width : 20;
+    bit_from : 19;
+    bit_to : 0 ;
+    downto : true ;
+  }
+  type (VX_RAM_E_RDATA) {
+    base_type : array ;
+    data_type : bit ;
+    bit_width : 80;
+    bit_from : 79;
+    bit_to : 0 ;
+    downto : true ;
+  }
+  cell(VX_RAM_A) {
+    area : 5479.600;
+    pin(clk) { direction : input; }
+    pin(reset) { direction : input; }
+    pin(read) { direction : input; }
+    pin(write) { direction : input; }
+    bus(addr) { bus_type : VX_RAM_A_ADDR; direction : input; }
+    bus(wren) { bus_type : VX_RAM_A_WREN; direction : input; }
+    bus(wdata) { bus_type : VX_RAM_A_WDATA; direction : input; }
+    bus(rdata) { bus_type : VX_RAM_A_RDATA; direction : output; }
+  }
+  cell(VX_RAM_B) {
+    area : 5479.600;
+    pin(clk) { direction : input; }
+    pin(reset) { direction : input; }
+    pin(read) { direction : input; }
+    pin(write) { direction : input; }
+    bus(raddr) { bus_type : VX_RAM_B_RADDR; direction : input; }
+    bus(waddr) { bus_type : VX_RAM_B_WADDR; direction : input; }
+    bus(wren) { bus_type : VX_RAM_B_WREN; direction : input; }
+    bus(wdata) { bus_type : VX_RAM_B_WDATA; direction : input; }
+    bus(rdata) { bus_type : VX_RAM_B_RDATA; direction : output; }
+  }
+  cell(VX_RAM_C) {
+    area : 16406.082;
+    pin(clk) { direction : input; }
+    pin(reset) { direction : input; }
+    pin(read) { direction : input; }
+    pin(write) { direction : input; }
+    bus(addr) { bus_type : VX_RAM_C_ADDR; direction : input; }
+    bus(wren) { bus_type : VX_RAM_C_WREN; direction : input; }
+    bus(wdata) { bus_type : VX_RAM_C_WDATA; direction : input; }
+    bus(rdata) { bus_type : VX_RAM_C_RDATA; direction : output; }
+  }
+  cell(VX_RAM_D) {
+    area : 3295.740;
+    pin(clk) { direction : input; }
+    pin(reset) { direction : input; }
+    pin(read) { direction : input; }
+    pin(write) { direction : input; }
+    pin(wren) { direction : input; }
+    bus(addr) { bus_type : VX_RAM_D_ADDR; direction : input; }
+    bus(wdata) { bus_type : VX_RAM_D_WDATA; direction : input; }
+    bus(rdata) { bus_type : VX_RAM_D_RDATA; direction : output; }
+  }
+  cell(VX_RAM_E) {
+    area : 9280.208;
+    pin(clk) { direction : input; }
+    pin(reset) { direction : input; }
+    pin(read) { direction : input; }
+    pin(write) { direction : input; }
+    pin(wren) { direction : input; }
+    bus(raddr) { bus_type : VX_RAM_E_RADDR; direction : input; }
+    bus(waddr) { bus_type : VX_RAM_E_WADDR; direction : input; }
+    bus(wdata) { bus_type : VX_RAM_E_WDATA; direction : input; }
+    bus(rdata) { bus_type : VX_RAM_E_RDATA; direction : output; }
+  }
+}

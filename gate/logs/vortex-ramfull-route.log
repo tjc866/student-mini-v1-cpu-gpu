@@ -1,0 +1,438 @@
+OpenROAD 90e29809c3d41f5ad289576e4c0c05b80c700bcd 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 8 thread(s).
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/flow/platforms/nangate45/lef/NangateOpenCellLibrary.tech.lef, created 22 layers, 27 vias
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/flow/platforms/nangate45/lef/NangateOpenCellLibrary.macro.mod.lef, created 135 library cells
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/models/vortex_ram_macros.lef, created 5 library cells
+[WARNING STA-0200] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/vortex_ramfull.v line 3647997, instance \g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.issue.g_slices[0].issue_slice.operands.g_collectors[0].opc_unit.g_gpr_rams[0].gpr_ram.g_asic.dp_ram_asic  port waddr size 4 does not match net size 6.
+[WARNING STA-0200] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/vortex_ramfull.v line 3648008, instance \g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.issue.g_slices[0].issue_slice.operands.g_collectors[0].opc_unit.g_gpr_rams[1].gpr_ram.g_asic.dp_ram_asic  port waddr size 4 does not match net size 6.
+[WARNING STA-0200] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/vortex_ramfull.v line 3648019, instance \g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.issue.g_slices[0].issue_slice.operands.g_collectors[0].opc_unit.g_gpr_rams[2].gpr_ram.g_asic.dp_ram_asic  port waddr size 4 does not match net size 6.
+[WARNING STA-0200] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/vortex_ramfull.v line 3648030, instance \g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.issue.g_slices[0].issue_slice.operands.g_collectors[0].opc_unit.g_gpr_rams[3].gpr_ram.g_asic.dp_ram_asic  port waddr size 4 does not match net size 6.
+[WARNING STA-0200] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/vortex_ramfull.v line 3648081, instance \g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_data.g_data_slice[0].data_store.g_asic.sp_ram_asic  port wdata size 512 does not match net size 32.
+[WARNING STA-0200] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/vortex_ramfull.v line 3648091, instance \g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_data.g_data_slice[10].data_store.g_asic.sp_ram_asic  port wdata size 512 does not match net size 32.
+[WARNING STA-0200] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/vortex_ramfull.v line 3648101, instance \g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_data.g_data_slice[11].data_store.g_asic.sp_ram_asic  port wdata size 512 does not match net size 32.
+[WARNING STA-0200] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/vortex_ramfull.v line 3648111, instance \g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_data.g_data_slice[12].data_store.g_asic.sp_ram_asic  port wdata size 512 does not match net size 32.
+[WARNING STA-0200] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/vortex_ramfull.v line 3648121, instance \g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_data.g_data_slice[13].data_store.g_asic.sp_ram_asic  port wdata size 512 does not match net size 32.
+[WARNING STA-0200] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/vortex_ramfull.v line 3648131, instance \g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_data.g_data_slice[14].data_store.g_asic.sp_ram_asic  port wdata size 512 does not match net size 32.
+[WARNING STA-0200] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/vortex_ramfull.v line 3648141, instance \g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_data.g_data_slice[15].data_store.g_asic.sp_ram_asic  port wdata size 512 does not match net size 32.
+[WARNING STA-0200] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/vortex_ramfull.v line 3648151, instance \g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_data.g_data_slice[1].data_store.g_asic.sp_ram_asic  port wdata size 512 does not match net size 32.
+[WARNING STA-0200] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/vortex_ramfull.v line 3648161, instance \g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_data.g_data_slice[2].data_store.g_asic.sp_ram_asic  port wdata size 512 does not match net size 32.
+[WARNING STA-0200] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/vortex_ramfull.v line 3648171, instance \g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_data.g_data_slice[3].data_store.g_asic.sp_ram_asic  port wdata size 512 does not match net size 32.
+[WARNING STA-0200] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/vortex_ramfull.v line 3648181, instance \g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_data.g_data_slice[4].data_store.g_asic.sp_ram_asic  port wdata size 512 does not match net size 32.
+[WARNING STA-0200] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/vortex_ramfull.v line 3648191, instance \g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_data.g_data_slice[5].data_store.g_asic.sp_ram_asic  port wdata size 512 does not match net size 32.
+[WARNING STA-0200] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/vortex_ramfull.v line 3648201, instance \g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_data.g_data_slice[6].data_store.g_asic.sp_ram_asic  port wdata size 512 does not match net size 32.
+[WARNING STA-0200] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/vortex_ramfull.v line 3648211, instance \g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_data.g_data_slice[7].data_store.g_asic.sp_ram_asic  port wdata size 512 does not match net size 32.
+[WARNING STA-0200] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/vortex_ramfull.v line 3648221, instance \g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_data.g_data_slice[8].data_store.g_asic.sp_ram_asic  port wdata size 512 does not match net size 32.
+[WARNING STA-0200] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/vortex_ramfull.v line 3648231, instance \g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_data.g_data_slice[9].data_store.g_asic.sp_ram_asic  port wdata size 512 does not match net size 32.
+[WARNING STA-0200] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/vortex_ramfull.v line 3648241, instance \g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_tags.tag_store.g_asic.dp_ram_asic  port waddr size 8 does not match net size 6.
+[WARNING STA-0200] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/vortex_ramfull.v line 3648241, instance \g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_tags.tag_store.g_asic.dp_ram_asic  port wdata size 20 does not match net size 80.
+[WARNING STA-0200] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/vortex_ramfull.v line 3648241, instance \g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.g_banks[0].bank.cache_tags.tag_store.g_asic.dp_ram_asic  port wren size 1 does not match net size 4.
+[INFO IFP-0001] Added 1142 rows of 8421 site FreePDK45_38x28_10R_NP_162NW_34O.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 1600.000 1600.000 ) um
+[INFO IFP-0101] Core BBox: (  0.000  0.000 ) ( 1599.990 1598.800 ) um
+[INFO IFP-0102] Core area:                      2558064.012 um^2
+[INFO IFP-0103] Total instances area:           1286736.430 um^2
+[INFO IFP-0104] Effective utilization:                0.503
+[INFO IFP-0105] Number of instances:                 549451
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.dcache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[0\].data_store.g_asic.sp_ram_asic to the track-grid. 0 out of 146 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.dcache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[0\].data_store.g_asic.sp_ram_asic placed. Bounding box (100.080um, 60.000um), (178.360um, 130.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.dcache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[1\].data_store.g_asic.sp_ram_asic to the track-grid. 0 out of 146 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.dcache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[1\].data_store.g_asic.sp_ram_asic placed. Bounding box (350.120um, 60.000um), (428.400um, 130.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.dcache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[2\].data_store.g_asic.sp_ram_asic to the track-grid. 0 out of 146 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.dcache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[2\].data_store.g_asic.sp_ram_asic placed. Bounding box (600.160um, 60.000um), (678.440um, 130.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.dcache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[3\].data_store.g_asic.sp_ram_asic to the track-grid. 0 out of 146 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.dcache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[3\].data_store.g_asic.sp_ram_asic placed. Bounding box (850.010um, 60.000um), (928.290um, 130.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.dcache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[4\].data_store.g_asic.sp_ram_asic to the track-grid. 0 out of 146 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.dcache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[4\].data_store.g_asic.sp_ram_asic placed. Bounding box (1100.050um, 60.000um), (1178.330um, 130.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.dcache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[5\].data_store.g_asic.sp_ram_asic to the track-grid. 0 out of 146 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.dcache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[5\].data_store.g_asic.sp_ram_asic placed. Bounding box (1350.090um, 60.000um), (1428.370um, 130.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.dcache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[6\].data_store.g_asic.sp_ram_asic to the track-grid. 0 out of 146 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.dcache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[6\].data_store.g_asic.sp_ram_asic placed. Bounding box (100.080um, 285.000um), (178.360um, 355.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.dcache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[7\].data_store.g_asic.sp_ram_asic to the track-grid. 0 out of 146 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.dcache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[7\].data_store.g_asic.sp_ram_asic placed. Bounding box (350.120um, 285.000um), (428.400um, 355.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.dcache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[1\].bank.cache_data.g_data_slice\[0\].data_store.g_asic.sp_ram_asic to the track-grid. 0 out of 146 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.dcache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[1\].bank.cache_data.g_data_slice\[0\].data_store.g_asic.sp_ram_asic placed. Bounding box (600.160um, 285.000um), (678.440um, 355.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.dcache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[1\].bank.cache_data.g_data_slice\[1\].data_store.g_asic.sp_ram_asic to the track-grid. 0 out of 146 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.dcache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[1\].bank.cache_data.g_data_slice\[1\].data_store.g_asic.sp_ram_asic placed. Bounding box (850.010um, 285.000um), (928.290um, 355.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.dcache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[1\].bank.cache_data.g_data_slice\[2\].data_store.g_asic.sp_ram_asic to the track-grid. 0 out of 146 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.dcache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[1\].bank.cache_data.g_data_slice\[2\].data_store.g_asic.sp_ram_asic placed. Bounding box (1100.050um, 285.000um), (1178.330um, 355.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.dcache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[1\].bank.cache_data.g_data_slice\[3\].data_store.g_asic.sp_ram_asic to the track-grid. 0 out of 146 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.dcache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[1\].bank.cache_data.g_data_slice\[3\].data_store.g_asic.sp_ram_asic placed. Bounding box (1350.090um, 285.000um), (1428.370um, 355.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.dcache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[1\].bank.cache_data.g_data_slice\[4\].data_store.g_asic.sp_ram_asic to the track-grid. 0 out of 146 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.dcache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[1\].bank.cache_data.g_data_slice\[4\].data_store.g_asic.sp_ram_asic placed. Bounding box (100.080um, 510.000um), (178.360um, 580.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.dcache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[1\].bank.cache_data.g_data_slice\[5\].data_store.g_asic.sp_ram_asic to the track-grid. 0 out of 146 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.dcache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[1\].bank.cache_data.g_data_slice\[5\].data_store.g_asic.sp_ram_asic placed. Bounding box (350.120um, 510.000um), (428.400um, 580.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.dcache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[1\].bank.cache_data.g_data_slice\[6\].data_store.g_asic.sp_ram_asic to the track-grid. 0 out of 146 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.dcache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[1\].bank.cache_data.g_data_slice\[6\].data_store.g_asic.sp_ram_asic placed. Bounding box (600.160um, 510.000um), (678.440um, 580.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.dcache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[1\].bank.cache_data.g_data_slice\[7\].data_store.g_asic.sp_ram_asic to the track-grid. 0 out of 146 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.dcache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[1\].bank.cache_data.g_data_slice\[7\].data_store.g_asic.sp_ram_asic placed. Bounding box (850.010um, 510.000um), (928.290um, 580.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.g_cores\[0\].core.issue.g_slices\[0\].issue_slice.operands.g_collectors\[0\].opc_unit.g_gpr_rams\[0\].gpr_ram.g_asic.dp_ram_asic to the track-grid. 0 out of 285 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.g_cores\[0\].core.issue.g_slices\[0\].issue_slice.operands.g_collectors\[0\].opc_unit.g_gpr_rams\[0\].gpr_ram.g_asic.dp_ram_asic placed. Bounding box (1100.035um, 510.000um), (1178.315um, 580.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.g_cores\[0\].core.issue.g_slices\[0\].issue_slice.operands.g_collectors\[0\].opc_unit.g_gpr_rams\[1\].gpr_ram.g_asic.dp_ram_asic to the track-grid. 0 out of 285 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.g_cores\[0\].core.issue.g_slices\[0\].issue_slice.operands.g_collectors\[0\].opc_unit.g_gpr_rams\[1\].gpr_ram.g_asic.dp_ram_asic placed. Bounding box (1350.075um, 510.000um), (1428.355um, 580.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.g_cores\[0\].core.issue.g_slices\[0\].issue_slice.operands.g_collectors\[0\].opc_unit.g_gpr_rams\[2\].gpr_ram.g_asic.dp_ram_asic to the track-grid. 0 out of 285 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.g_cores\[0\].core.issue.g_slices\[0\].issue_slice.operands.g_collectors\[0\].opc_unit.g_gpr_rams\[2\].gpr_ram.g_asic.dp_ram_asic placed. Bounding box (100.065um, 735.000um), (178.345um, 805.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.g_cores\[0\].core.issue.g_slices\[0\].issue_slice.operands.g_collectors\[0\].opc_unit.g_gpr_rams\[3\].gpr_ram.g_asic.dp_ram_asic to the track-grid. 0 out of 285 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.g_cores\[0\].core.issue.g_slices\[0\].issue_slice.operands.g_collectors\[0\].opc_unit.g_gpr_rams\[3\].gpr_ram.g_asic.dp_ram_asic placed. Bounding box (350.105um, 735.000um), (428.385um, 805.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.g_cores\[0\].core.mem_unit.local_mem.g_data_store\[0\].lmem_store.g_asic.sp_ram_asic to the track-grid. 1 out of 81 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.g_cores\[0\].core.mem_unit.local_mem.g_data_store\[0\].lmem_store.g_asic.sp_ram_asic placed. Bounding box (600.015um, 735.000um), (752.205um, 842.800um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.g_cores\[0\].core.mem_unit.local_mem.g_data_store\[1\].lmem_store.g_asic.sp_ram_asic to the track-grid. 1 out of 81 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.g_cores\[0\].core.mem_unit.local_mem.g_data_store\[1\].lmem_store.g_asic.sp_ram_asic placed. Bounding box (850.055um, 735.000um), (1002.245um, 842.800um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.g_cores\[0\].core.mem_unit.local_mem.g_data_store\[2\].lmem_store.g_asic.sp_ram_asic to the track-grid. 1 out of 81 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.g_cores\[0\].core.mem_unit.local_mem.g_data_store\[2\].lmem_store.g_asic.sp_ram_asic placed. Bounding box (1100.095um, 735.000um), (1252.285um, 842.800um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.g_cores\[0\].core.mem_unit.local_mem.g_data_store\[3\].lmem_store.g_asic.sp_ram_asic to the track-grid. 1 out of 81 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.g_cores\[0\].core.mem_unit.local_mem.g_data_store\[3\].lmem_store.g_asic.sp_ram_asic placed. Bounding box (1350.135um, 735.000um), (1502.325um, 842.800um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[0\].data_store.g_asic.sp_ram_asic to the track-grid. 3 out of 556 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[0\].data_store.g_asic.sp_ram_asic placed. Bounding box (100.110um, 960.000um), (178.580um, 1002.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[10\].data_store.g_asic.sp_ram_asic to the track-grid. 3 out of 556 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[10\].data_store.g_asic.sp_ram_asic placed. Bounding box (350.150um, 960.000um), (428.620um, 1002.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[11\].data_store.g_asic.sp_ram_asic to the track-grid. 3 out of 556 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[11\].data_store.g_asic.sp_ram_asic placed. Bounding box (600.000um, 960.000um), (678.470um, 1002.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[12\].data_store.g_asic.sp_ram_asic to the track-grid. 3 out of 556 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[12\].data_store.g_asic.sp_ram_asic placed. Bounding box (850.040um, 960.000um), (928.510um, 1002.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[13\].data_store.g_asic.sp_ram_asic to the track-grid. 3 out of 556 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[13\].data_store.g_asic.sp_ram_asic placed. Bounding box (1100.080um, 960.000um), (1178.550um, 1002.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[14\].data_store.g_asic.sp_ram_asic to the track-grid. 3 out of 556 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[14\].data_store.g_asic.sp_ram_asic placed. Bounding box (1350.120um, 960.000um), (1428.590um, 1002.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[15\].data_store.g_asic.sp_ram_asic to the track-grid. 3 out of 556 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[15\].data_store.g_asic.sp_ram_asic placed. Bounding box (100.110um, 1185.000um), (178.580um, 1227.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[1\].data_store.g_asic.sp_ram_asic to the track-grid. 3 out of 556 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[1\].data_store.g_asic.sp_ram_asic placed. Bounding box (350.150um, 1185.000um), (428.620um, 1227.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[2\].data_store.g_asic.sp_ram_asic to the track-grid. 3 out of 556 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[2\].data_store.g_asic.sp_ram_asic placed. Bounding box (600.000um, 1185.000um), (678.470um, 1227.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[3\].data_store.g_asic.sp_ram_asic to the track-grid. 3 out of 556 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[3\].data_store.g_asic.sp_ram_asic placed. Bounding box (850.040um, 1185.000um), (928.510um, 1227.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[4\].data_store.g_asic.sp_ram_asic to the track-grid. 3 out of 556 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[4\].data_store.g_asic.sp_ram_asic placed. Bounding box (1100.080um, 1185.000um), (1178.550um, 1227.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[5\].data_store.g_asic.sp_ram_asic to the track-grid. 3 out of 556 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[5\].data_store.g_asic.sp_ram_asic placed. Bounding box (1350.120um, 1185.000um), (1428.590um, 1227.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[6\].data_store.g_asic.sp_ram_asic to the track-grid. 3 out of 556 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[6\].data_store.g_asic.sp_ram_asic placed. Bounding box (100.110um, 1410.000um), (178.580um, 1452.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[7\].data_store.g_asic.sp_ram_asic to the track-grid. 3 out of 556 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[7\].data_store.g_asic.sp_ram_asic placed. Bounding box (350.150um, 1410.000um), (428.620um, 1452.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[8\].data_store.g_asic.sp_ram_asic to the track-grid. 3 out of 556 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[8\].data_store.g_asic.sp_ram_asic placed. Bounding box (600.000um, 1410.000um), (678.470um, 1452.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[9\].data_store.g_asic.sp_ram_asic to the track-grid. 3 out of 556 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_data.g_data_slice\[9\].data_store.g_asic.sp_ram_asic placed. Bounding box (850.040um, 1410.000um), (928.510um, 1452.000um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_tags.tag_store.g_asic.dp_ram_asic to the track-grid. 1 out of 118 pins were aligned.
+[INFO MPL-0035] Macro g_clusters\[0\].cluster.g_sockets\[0\].socket.icache.g_cache_wrap\[0\].cache_wrap.g_cache.cache.g_banks\[0\].bank.cache_tags.tag_store.g_asic.dp_ram_asic placed. Bounding box (1100.000um, 1410.000um), (1174.480um, 1534.600um). Orientation R0
+RAMFULL_MACROS_PLACED 41
+Found 41 macro blocks.
+Using 2 tracks default min distance between IO pins.
+[INFO PPL-0001] Number of available slots 19822
+[INFO PPL-0002] Number of I/O             2361
+[INFO PPL-0003] Number of I/O w/sink      2359
+[INFO PPL-0004] Number of I/O w/o sink    2
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 2006374.38 um.
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 2000
+[INFO GPL-0003] SiteSize: (  0.190  1.400 ) um
+[INFO GPL-0004] CoreBBox: (  0.000  0.000 ) ( 1599.990 1598.800 ) um
+[INFO GPL-0016] Core area:                  2558064.012 um^2
+[INFO GPL-0036] Movable instances area:     1049508.054 um^2
+[INFO GPL-0037] Total instances area:       1291079.678 um^2
+[INFO GPL-0035] Pin density area adjust:     81287.254 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:            549451
+[INFO GPL-0007] Movable instances:              549410
+[INFO GPL-0008] Fixed instances:                    41
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                 650950
+[INFO GPL-0011] Number of pins:                2005099
+[INFO GPL-0012] Die BBox:       (  0.000  0.000 ) ( 1600.000 1600.000 ) um
+[INFO GPL-0013] Placement BBox: (  0.000  0.000 ) ( 1599.990 1598.800 ) um
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                2558064.012 um^2
+[INFO GPL-0017] Fixed instances area:       241571.624 um^2
+[INFO GPL-0018] Movable instances area:     1130795.308 um^2
+[INFO GPL-0019] Utilization:                    48.815 %
+[INFO GPL-0020] Standard cells area:        1130795.308 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 0	Core center = 549410	Region center = 0
+[InitialPlace]  Iter: 1 conjugate gradient residual: 0.00068256 HPWL: 22751898220
+[InitialPlace]  Iter: 2 conjugate gradient residual: 0.00049732 HPWL: 15410995394
+[InitialPlace]  Iter: 3 conjugate gradient residual: 0.00053846 HPWL: 15266925228
+[InitialPlace]  Iter: 4 conjugate gradient residual: 0.00040649 HPWL: 15169504862
+[InitialPlace]  Iter: 5 conjugate gradient residual: 0.00031727 HPWL: 15072470516
+[InitialPlace]  Iter: 6 conjugate gradient residual: 0.00021383 HPWL: 15021377556
+[InitialPlace]  Iter: 7 conjugate gradient residual: 0.00016546 HPWL: 15003474936
+[InitialPlace]  Iter: 8 conjugate gradient residual: 0.00007379 HPWL: 14982763452
+[InitialPlace]  Iter: 9 conjugate gradient residual: 0.00007390 HPWL: 14951737436
+[InitialPlace]  Iter: 10 conjugate gradient residual: 0.00005127 HPWL: 14924793908
+[InitialPlace]  Iter: 11 conjugate gradient residual: 0.00003687 HPWL: 14892457533
+[InitialPlace]  Iter: 12 conjugate gradient residual: 0.00005636 HPWL: 14874282104
+[InitialPlace]  Iter: 13 conjugate gradient residual: 0.00003621 HPWL: 14851020306
+[InitialPlace]  Iter: 14 conjugate gradient residual: 0.00003909 HPWL: 14843998342
+[InitialPlace]  Iter: 15 conjugate gradient residual: 0.00003686 HPWL: 14832465146
+[InitialPlace]  Iter: 16 conjugate gradient residual: 0.00003113 HPWL: 14828452334
+[InitialPlace]  Iter: 17 conjugate gradient residual: 0.00004440 HPWL: 14816514159
+[InitialPlace]  Iter: 18 conjugate gradient residual: 0.00006311 HPWL: 14811020044
+[InitialPlace]  Iter: 19 conjugate gradient residual: 0.00003392 HPWL: 14799154679
+[InitialPlace]  Iter: 20 conjugate gradient residual: 0.00003232 HPWL: 14793335479
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.5500
+[INFO GPL-0024] Movable insts average area:      2.058 um^2
+[INFO GPL-0025] Ideal bin area:                  3.742 um^2
+[INFO GPL-0026] Ideal bin count:                683575
+[INFO GPL-0027] Total bin area:             2558064.012 um^2
+[INFO GPL-0028] Bin count (X, Y):         512 ,    512
+[INFO GPL-0029] Bin size (W * H):       3.125 *  3.123 um
+[INFO GPL-0030] Number of bins:                 262144
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9948 |  5.507798e+06 |   +0.00% |  4.90e-17 |      
+       10 |   0.9801 |  7.201601e+06 |  +30.75% |  7.83e-17 |      
+       20 |   0.9672 |  7.439692e+06 |   +3.31% |  1.27e-16 |      
+       30 |   0.9543 |  7.539933e+06 |   +1.35% |  2.07e-16 |      
+       40 |   0.9463 |  7.517163e+06 |   -0.30% |  3.37e-16 |      
+       50 |   0.9407 |  7.466203e+06 |   -0.68% |  5.49e-16 |      
+       60 |   0.9383 |  7.428622e+06 |   -0.50% |  8.95e-16 |      
+       70 |   0.9359 |  7.394146e+06 |   -0.46% |  1.46e-15 |      
+       80 |   0.9339 |  7.367618e+06 |   -0.36% |  2.37e-15 |      
+       90 |   0.9324 |  7.363913e+06 |   -0.05% |  3.87e-15 |      
+      100 |   0.9315 |  7.372103e+06 |   +0.11% |  6.30e-15 |      
+      110 |   0.9295 |  7.386013e+06 |   +0.19% |  1.03e-14 |      
+      120 |   0.9279 |  7.393937e+06 |   +0.11% |  1.67e-14 |      
+      130 |   0.9280 |  7.400741e+06 |   +0.09% |  2.72e-14 |      
+      140 |   0.9282 |  7.411590e+06 |   +0.15% |  4.43e-14 |      
+      150 |   0.9284 |  7.426722e+06 |   +0.20% |  7.22e-14 |      
+      160 |   0.9284 |  7.447957e+06 |   +0.29% |  1.18e-13 |      
+      170 |   0.9279 |  7.479652e+06 |   +0.43% |  1.91e-13 |      
+      180 |   0.9270 |  7.527526e+06 |   +0.64% |  3.12e-13 |      
+      190 |   0.9263 |  7.602918e+06 |   +1.00% |  5.07e-13 |      
+      200 |   0.9249 |  7.720624e+06 |   +1.55% |  8.26e-13 |      
+      210 |   0.9224 |  7.907547e+06 |   +2.42% |  1.34e-12 |      
+      220 |   0.9174 |  8.192212e+06 |   +3.60% |  2.18e-12 |      
+      230 |   0.9097 |  8.581112e+06 |   +4.75% |  3.54e-12 |      
+      240 |   0.8967 |  9.145242e+06 |   +6.57% |  5.73e-12 |      
+      250 |   0.8740 |  1.006018e+07 |  +10.00% |  9.26e-12 |      
+      260 |   0.8450 |  1.109467e+07 |  +10.28% |  1.49e-11 |      
+      270 |   0.8097 |  1.210990e+07 |   +9.15% |  2.41e-11 |      
+      280 |   0.7837 |  1.303987e+07 |   +7.68% |  3.89e-11 |      
+      290 |   0.7546 |  1.391723e+07 |   +6.73% |  6.28e-11 |      
+      300 |   0.7183 |  1.464545e+07 |   +5.23% |  1.02e-10 |      
+      310 |   0.6919 |  1.492317e+07 |   +1.90% |  1.65e-10 |      
+      320 |   0.6717 |  1.509778e+07 |   +1.17% |  2.68e-10 |      
+      330 |   0.6381 |  1.567201e+07 |   +3.80% |  4.35e-10 |      
+      340 |   0.6044 |  1.630911e+07 |   +4.07% |  7.03e-10 |      
+      350 |   0.5653 |  1.613674e+07 |   -1.06% |  1.14e-09 |      
+      360 |   0.5387 |  1.528749e+07 |   -5.26% |  1.86e-09 |      
+      370 |   0.4926 |  1.573852e+07 |   +2.95% |  3.02e-09 |      
+      380 |   0.4554 |  1.503019e+07 |   -4.50% |  4.92e-09 |      
+      390 |   0.4122 |  1.481646e+07 |   -1.42% |  8.01e-09 |      
+      400 |   0.3704 |  1.457399e+07 |   -1.64% |  1.30e-08 |      
+      410 |   0.3300 |  1.418369e+07 |   -2.68% |  2.06e-08 |      
+      420 |   0.3008 |  1.385645e+07 |   -2.31% |  3.03e-08 |      
+      430 |   0.2690 |  1.361482e+07 |   -1.74% |  4.47e-08 |      
+      440 |   0.2395 |  1.340194e+07 |   -1.56% |  6.58e-08 |      
+      450 |   0.2115 |  1.323953e+07 |   -1.21% |  9.70e-08 |      
+      460 |   0.1849 |  1.310729e+07 |   -1.00% |  1.43e-07 |      
+      470 |   0.1598 |  1.300957e+07 |   -0.75% |  2.10e-07 |      
+      480 |   0.1373 |  1.293523e+07 |   -0.57% |  3.10e-07 |      
+      490 |   0.1175 |  1.288098e+07 |   -0.42% |  4.57e-07 |      
+      500 |   0.1014 |  1.284079e+07 |   -0.31% |  6.73e-07 |      
+      501 |   0.0998 |  1.283740e+07 |          |  7.27e-07 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 501
+[INFO GPL-1002] Placed Cell Area            1130795.3078
+[INFO GPL-1003] Available Free Area         2316492.3880
+[INFO GPL-1004] Minimum Feasible Density        0.4900 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.5424
+[INFO GPL-1008]     - For 80% usage of free space: 0.6102
+[INFO GPL-1009]     - For 50% usage of free space: 0.9763
+[INFO GPL-1014] Final placement area: 1130795.31 (+0.00%)
+[INFO GPL-1018] Final HPWL (um): 12841933.39
+RAMFULL_GP_DONE
+[INFO DPL-0006] Core area: 2558064.01 um^2
+[INFO DPL-0007] Movable instances area: 1049508.05 um^2
+[INFO DPL-0008] Fixed instances area within core: 237228.38 um^2
+[INFO DPL-0009] Utilization: 50.3%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (5 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 549410 cells
+[INFO DPL-0393]   height 30 row(s): 16 cells
+[INFO DPL-0393]   height 50 row(s): 20 cells
+[INFO DPL-0393]   height 77 row(s): 4 cells
+[INFO DPL-0393]   height 89 row(s): 1 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |     202770 |     58440 |    143664
+        1 |        946 |       362 |       584
+        2 |          5 |         5 |         0
+        3 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 3.
+[INFO DPL-0500] Runtime: 16.35s
+Placement Analysis
+---------------------------------
+total displacement     733627.7 u
+average displacement        1.3 u
+max displacement           43.1 u
+original HPWL        12841933.4 u
+legalized HPWL       13271685.3 u
+delta HPWL                    3 %
+
+RAMFULL_DP_DONE
+[INFO GRT-0020] Min routing layer: metal2
+[INFO GRT-0021] Max routing layer: metal10
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer metal1  Track-Pitch = 0.1400  line-2-Via Pitch: 0.1350
+[INFO GRT-0088] Layer metal2  Track-Pitch = 0.1900  line-2-Via Pitch: 0.1400
+[INFO GRT-0088] Layer metal3  Track-Pitch = 0.1400  line-2-Via Pitch: 0.1400
+[INFO GRT-0088] Layer metal4  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal5  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal6  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal7  Track-Pitch = 0.8000  line-2-Via Pitch: 0.8000
+[INFO GRT-0088] Layer metal8  Track-Pitch = 0.8000  line-2-Via Pitch: 0.8000
+[INFO GRT-0088] Layer metal9  Track-Pitch = 1.6000  line-2-Via Pitch: 1.6000
+[INFO GRT-0088] Layer metal10 Track-Pitch = 1.6000  line-2-Via Pitch: 1.6000
+[INFO GRT-0003] Macros: 41
+[INFO GRT-0004] Blockages: 0
+[INFO GRT-0019] Found 0 clock nets.
+[WARNING GRT-0281] Net _0102990_ has a large fanout of 4353 terminals.
+[WARNING GRT-0281] Net _0102991_ has a large fanout of 2177 terminals.
+[WARNING GRT-0281] Net _0102992_ has a large fanout of 1089 terminals.
+[WARNING GRT-0281] Net _0103019_ has a large fanout of 4353 terminals.
+[WARNING GRT-0281] Net _0103020_ has a large fanout of 2177 terminals.
+[WARNING GRT-0281] Net _0103021_ has a large fanout of 1089 terminals.
+[WARNING GRT-0281] Net _0103023_ has a large fanout of 1035 terminals.
+[WARNING GRT-0281] Net _0103025_ has a large fanout of 1035 terminals.
+[WARNING GRT-0281] Net clk has a large fanout of 97824 terminals.
+[WARNING GRT-0281] Net reset has a large fanout of 5131 terminals.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 97824
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+metal1     Horizontal          0             0          0.00%
+metal2     Vertical      4700919       4705521          -0.10%
+metal3     Horizontal    6399680       6399680          0.00%
+metal4     Vertical      3199840       3199840          0.00%
+metal5     Horizontal    3199840       3199840          0.00%
+metal6     Vertical      3199840       3199840          0.00%
+metal7     Horizontal    1119440       1119440          0.00%
+metal8     Vertical      1119440       1119440          0.00%
+metal9     Horizontal     559440        559440          0.00%
+metal10    Vertical       559440        559440          0.00%
+---------------------------------------------------------------
+
+[INFO GRT-0101] Running extra iterations to remove congestion.
+[INFO GRT-0102] Start extra iteration 1/5
+[INFO GRT-0197] Via related to pin nodes: 3159015
+[INFO GRT-0198] Via related Steiner nodes: 53359
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 3879674
+[INFO GRT-0112] Final usage 3D: 16903090
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Congestion
+---------------------------------------------------------------------------------------
+metal1               0             0            0.00%             0 /  0 /  0
+metal2         4705521       1757463           37.35%             0 /  0 /  0
+metal3         6399680       2555702           39.93%             0 /  0 /  0
+metal4         3199840        504965           15.78%             0 /  0 /  0
+metal5         3199840        380916           11.90%             0 /  0 /  0
+metal6         3199840         59028            1.84%             0 /  0 /  0
+metal7         1119440          5791            0.52%             0 /  0 /  0
+metal8         1119440           203            0.02%             0 /  0 /  0
+metal9          559440             0            0.00%             0 /  0 /  0
+metal10         559440             0            0.00%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total         24062481       5264068           21.88%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 18885277 um
+[INFO GRT-0014] Routed nets: 556800
+[INFO GRT-0303] Global routing runtime = 01:03:05
+RAMFULL_GR1_DONE
+[INFO GRT-0020] Min routing layer: metal2
+[INFO GRT-0021] Max routing layer: metal10
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer metal1  Track-Pitch = 0.1400  line-2-Via Pitch: 0.1350
+[INFO GRT-0088] Layer metal2  Track-Pitch = 0.1900  line-2-Via Pitch: 0.1400
+[INFO GRT-0088] Layer metal3  Track-Pitch = 0.1400  line-2-Via Pitch: 0.1400
+[INFO GRT-0088] Layer metal4  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal5  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal6  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal7  Track-Pitch = 0.8000  line-2-Via Pitch: 0.8000
+[INFO GRT-0088] Layer metal8  Track-Pitch = 0.8000  line-2-Via Pitch: 0.8000
+[INFO GRT-0088] Layer metal9  Track-Pitch = 1.6000  line-2-Via Pitch: 1.6000
+[INFO GRT-0088] Layer metal10 Track-Pitch = 1.6000  line-2-Via Pitch: 1.6000
+[INFO GRT-0003] Macros: 41
+[INFO GRT-0004] Blockages: 0
+[INFO GRT-0019] Found 0 clock nets.
+[WARNING GRT-0281] Net _0102990_ has a large fanout of 4353 terminals.
+[WARNING GRT-0281] Net _0102991_ has a large fanout of 2177 terminals.
+[WARNING GRT-0281] Net _0102992_ has a large fanout of 1089 terminals.
+[WARNING GRT-0281] Net _0103019_ has a large fanout of 4353 terminals.
+[WARNING GRT-0281] Net _0103020_ has a large fanout of 2177 terminals.
+[WARNING GRT-0281] Net _0103021_ has a large fanout of 1089 terminals.
+[WARNING GRT-0281] Net _0103023_ has a large fanout of 1035 terminals.
+[WARNING GRT-0281] Net _0103025_ has a large fanout of 1035 terminals.
+[WARNING GRT-0281] Net clk has a large fanout of 97824 terminals.
+[WARNING GRT-0281] Net reset has a large fanout of 5131 terminals.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 97824
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+metal1     Horizontal          0             0          0.00%
+metal2     Vertical      4700919       4705521          -0.10%
+metal3     Horizontal    6399680       6399680          0.00%
+metal4     Vertical      3199840       3199840          0.00%
+metal5     Horizontal    3199840       3199840          0.00%
+metal6     Vertical      3199840       3199840          0.00%
+metal7     Horizontal    1119440       1119440          0.00%
+metal8     Vertical      1119440       1119440          0.00%
+metal9     Horizontal     559440        559440          0.00%
+metal10    Vertical       559440        559440          0.00%
+---------------------------------------------------------------
+
+[INFO GRT-0101] Running extra iterations to remove congestion.
+[INFO GRT-0102] Start extra iteration 1/5
+[INFO GRT-0197] Via related to pin nodes: 3159015
+[INFO GRT-0198] Via related Steiner nodes: 53359
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 3879674
+[INFO GRT-0112] Final usage 3D: 16903090
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Congestion
+---------------------------------------------------------------------------------------
+metal1               0             0            0.00%             0 /  0 /  0
+metal2         4705521       1757463           37.35%             0 /  0 /  0
+metal3         6399680       2555702           39.93%             0 /  0 /  0
+metal4         3199840        504965           15.78%             0 /  0 /  0
+metal5         3199840        380916           11.90%             0 /  0 /  0
+metal6         3199840         59028            1.84%             0 /  0 /  0
+metal7         1119440          5791            0.52%             0 /  0 /  0
+metal8         1119440           203            0.02%             0 /  0 /  0
+metal9          559440             0            0.00%             0 /  0 /  0
+metal10         559440             0            0.00%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total         24062481       5264068           21.88%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 18885277 um
+[INFO GRT-0014] Routed nets: 556800
+[INFO GRT-0303] Global routing runtime = 01:02:50
+RAMFULL_GR2_DONE
+RAMFULL_ALL_DONE
