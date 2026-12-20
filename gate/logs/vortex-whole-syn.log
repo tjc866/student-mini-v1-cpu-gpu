@@ -1,0 +1,86 @@
+make: Entering directory '/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys'
+cd build_Vortex; TOP=Vortex \
+SRC_FILE=sources.txt \
+SDC_FILE=/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/project.sdc \
+BB_MODULES="VX_dp_ram_asic,VX_sp_ram_asic" \
+PDK=nangate45 \
+LIB_TGT=/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/libs/NangateOpenCellLibrary_typical.lib \
+TOOL_DIR=/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/scripts \
+RUN_SYNTH=1 \
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/run_synth.sh
+[run_synth] TOP=Vortex  RUN_SYNTH=1 RUN_MAP=1 RUN_STA=0
+[run_synth] PDK=nangate45  Liberty=1
+[run_synth] Sources=1  Incdirs=0  Defines=0
+[run_synth] ABC_PERIOD=1250.0 ps
+[run_synth] Resolved SDC: out/Vortex.resolved.sdc
+[run_synth] Writing out/synth.ys
+TIME gen-ys            stage=00:00:00  total=00:00:00
+[run_synth] /home/TJC/tools/yosys/bin/yosys -q -s out/synth.ys -l reports/yosys.log
+Warning: Selection "VX_dp_ram_asic" did not match any module.
+Warning: Selection "VX_sp_ram_asic" did not match any module.
+Warning: Replacing memory \vd with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:49062
+Warning: Replacing memory \hid with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:49011
+Warning: Replacing memory \opd with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:49009
+Warning: Replacing memory \v5d with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:48992
+Warning: Replacing memory \svd with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:48990
+Warning: Replacing memory \q5d with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:48988
+Warning: Replacing memory \res with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:774
+Warning: Replacing memory \cmpv with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:772
+Warning: Replacing memory \quo with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:770
+Warning: Replacing memory \rem with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:768
+Warning: Replacing memory \sig with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:766
+Warning: Replacing memory \sgn with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:764
+Warning: Replacing memory \ovf with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:762
+Warning: Replacing memory \inv with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:760
+Warning: Replacing memory \v with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:758
+Warning: Replacing memory \res_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:354
+Warning: Replacing memory \st_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:352
+Warning: Replacing memory \hb_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:350
+Warning: Replacing memory \sat_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:348
+Warning: Replacing memory \q16_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:346
+Warning: Replacing memory \p_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:344
+Warning: Replacing memory \rs_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:342
+Warning: Replacing memory \neg_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:340
+Warning: Replacing memory \shf_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:338
+Warning: Replacing memory \lo_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:336
+Warning: Replacing memory \t1_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:334
+Warning: Replacing memory \prod_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:332
+Warning: Replacing memory \s23_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:330
+Warning: Replacing memory \s01_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:328
+Warning: Replacing memory \pp3_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:326
+Warning: Replacing memory \pp2_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:324
+Warning: Replacing memory \pp1_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:322
+Warning: Replacing memory \pp0_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:320
+Warning: Replacing memory \z_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:318
+Warning: Replacing memory \sv_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:316
+Warning: Replacing memory \sh_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:314
+Warning: Replacing memory \sig_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:312
+Warning: Replacing memory \mag_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:310
+Warning: Replacing memory \sign_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:308
+Warning: Replacing memory \v_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:306
+Warning: Latch inferred for signal `\Vortex.\g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.scheduler.sv2v_autoblock_5.i [1:0]' from process `\Vortex.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:15596$12714': $auto$proc_dlatch.cc:543:proc_dlatch$49304
+Warning: Latch inferred for signal `\Vortex.\g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.scheduler.sv2v_autoblock_5.i [2]' from process `\Vortex.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:15596$12714': $auto$proc_dlatch.cc:545:proc_dlatch$49307
+Warning: Latch inferred for signal `\Vortex.\g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.scheduler.sv2v_autoblock_5.i [31:3]' from process `\Vortex.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:15596$12714': $auto$proc_dlatch.cc:543:proc_dlatch$49310
+Warning: Latch inferred for signal `\Vortex.\g_clusters[0].cluster.g_sockets[0].socket.dcache.g_cache_wrap[0].cache_wrap.g_cache.cache.cache_init.sv2v_autoblock_2.i' from process `\Vortex.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:12050$12109': $auto$proc_dlatch.cc:545:proc_dlatch$49415
+Warning: Latch inferred for signal `\Vortex.\g_clusters[0].cluster.g_sockets[0].socket.icache.g_cache_wrap[0].cache_wrap.g_cache.cache.cache_init.sv2v_autoblock_1.i' from process `\Vortex.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/build_Vortex/project.v:8607$12031': $auto$proc_dlatch.cc:545:proc_dlatch$49518
+TIME yosys             stage=00:09:40  total=00:09:40
+[run_synth] stripped 'signed' from 52 net declarations (OpenSTA reader limitation)
+TIME strip-signed      stage=00:00:46  total=00:10:26
+[run_synth] Running SRAM Area Estimator...
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys/sram_cost.py:46: SyntaxWarning: "\V" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\V"? A raw string is also an option.
+  Handles Yosys prefixing (e.g., '$paramod$...\VX_sp_ram_asic').
+
+================================================================================
+SRAM AREA ESTIMATION (Connectivity Inference)
+  Top Module  : Vortex
+  Target RAMs : ['VX_sp_ram_asic', 'VX_dp_ram_asic']
+  Scanning    : Data Ports=['wdata', 'rdata'] | Addr Ports=['addr', 'waddr', 'raddr']
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+TOTAL SRAM ESTIMATED AREA: 47210.4000 um^2
+================================================================================
+
+
+DONE. Top: Vortex  |  RUN_SYNTH=1  RUN_MAP=1  RUN_STA=0
+TOTAL ELAPSED: 00:10:33
+make: Leaving directory '/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/syn/yosys'

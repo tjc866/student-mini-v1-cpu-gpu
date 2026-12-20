@@ -1,0 +1,88 @@
+
+27. Printing statistics.
+
+=== Vortex ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+   550854        - wires
+   680696        - wire bits
+     3735        - public wires
+   133577        - public wire bits
+       21        - ports
+     2361        - port bits
+   549451 1.05E+06 cells
+       16        -   $paramod$2e7359fdc66b73aba1b75aa79b56c3f24530e5b9\VX_sp_ram_asic
+        1        -   $paramod$3370250a62681b1200c6e0a5ebed3d40da551855\VX_dp_ram_asic
+        4        -   $paramod$ae4746eaa5e681f3c098d86b748a628e60d89bda\VX_sp_ram_asic
+        4        -   $paramod$b023a74627f324355c77cd0aa0a6751c32ff7ef1\VX_dp_ram_asic
+       16        -   $paramod$cf0af4cac4fe8670b00d3f31849629bb3ee95b0c\VX_sp_ram_asic
+     6847 7.29E+03   AND2_X1
+        4     5.32   AND2_X2
+     6161  8194.13   AND3_X1
+        5     7.98   AND3_X2
+      593  946.428   AND4_X1
+       16   29.792   AND4_X2
+        5    17.29   AND4_X4
+     1738  2311.54   AOI211_X1
+        4    9.576   AOI211_X2
+    25068 2.67E+04   AOI21_X1
+        8   14.896   AOI21_X2
+        1    3.458   AOI21_X4
+     1745  2785.02   AOI221_X1
+      130   276.64   AOI222_X1
+     1059  1408.47   AOI22_X1
+    22258 1.78E+04   BUF_X1
+       10    10.64   BUF_X2
+       17   31.654   BUF_X4
+        2    6.916   BUF_X8
+     4701 3.75E+03   CLKBUF_X1
+        3    3.192   CLKBUF_X2
+        3     3.99   CLKBUF_X3
+     2717 1.45E+04   DFFR_X1
+    95065  4.3E+05   DFF_X1
+    18795  9998.94   INV_X1
+   161273    3E+05   MUX2_X1
+    55751 4.45E+04   NAND2_X1
+        4     5.32   NAND2_X2
+    10114 1.08E+04   NAND3_X1
+     5196  6910.68   NAND4_X1
+       10    23.94   NAND4_X2
+    17906 1.43E+04   NOR2_X1
+     6216 6.61E+03   NOR3_X1
+       14   26.068   NOR3_X2
+     3565  4741.45   NOR4_X1
+        4    9.576   NOR4_X2
+        4   19.152   NOR4_X4
+     1147  1525.51   OAI211_X1
+        3    7.182   OAI211_X2
+        4   18.088   OAI211_X4
+    47503 5.05E+04   OAI21_X1
+      726 1.16E+03   OAI221_X1
+       23   48.944   OAI222_X1
+      608   808.64   OAI22_X1
+        2    4.788   OAI22_X2
+      196  364.952   OAI33_X1
+     4028 4.29E+03   OR2_X1
+        4     5.32   OR2_X2
+      703   934.99   OR3_X1
+        7   11.172   OR3_X2
+        1    2.926   OR3_X4
+      683 1.09E+03   OR4_X1
+       10    18.62   OR4_X2
+        6   20.748   OR4_X4
+    30150  48119.4   XNOR2_X1
+    16594 2.65E+04   XOR2_X1
+
+   Area for cell type $paramod$ae4746eaa5e681f3c098d86b748a628e60d89bda\VX_sp_ram_asic is unknown!
+   Area for cell type $paramod$b023a74627f324355c77cd0aa0a6751c32ff7ef1\VX_dp_ram_asic is unknown!
+   Area for cell type $paramod$2e7359fdc66b73aba1b75aa79b56c3f24530e5b9\VX_sp_ram_asic is unknown!
+   Area for cell type $paramod$cf0af4cac4fe8670b00d3f31849629bb3ee95b0c\VX_sp_ram_asic is unknown!
+   Area for cell type $paramod$3370250a62681b1200c6e0a5ebed3d40da551855\VX_dp_ram_asic is unknown!
+
+   Chip area for module '\Vortex': 1049508.054000
+     of which used for sequential elements: 444338.370000 (42.34%)
+
+   Estimated number of transistors:          0+
+
