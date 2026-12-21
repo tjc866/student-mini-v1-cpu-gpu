@@ -42,6 +42,11 @@ struct Macro {
   std::vector<int> addr0, wmask0, din0, addr1, dout1;
   int csb0_r = 1, csb1_r = 1; uint32_t addr0_r = 0, addr1_r = 0; std::vector<uint8_t> wmask0_r, din0_r, mem;
   uint64_t reads = 0, writes = 0;   // accesses performed (whole run)
+  // Vortex-style synchronous RAM macro: one clock, read-first, wren byte/word mask.
+  int kind = 0;                     // 0 = OpenRAM 2-port, 1 = VX SP, 2 = VX DP
+  int vclk = -1, vread = -1, vwrite = -1;
+  int wrenw = 0, awr = 0, aww = 0;
+  std::vector<int> vwren, vraddr, vwaddr, vwdata, vrdata;
 };
 struct Group { int pol; std::vector<int> dirty; };
 
@@ -159,6 +164,25 @@ static void settle() {
     // write of port 0 and then the read of port 1.
     for (auto [mi, ev] : mfire) {
       Macro &m = macros[mi];
+      if (m.kind != 0) {
+        // Vortex-style synchronous RAM: at the rising clock edge the read
+        // returns the old word (read-first) and then the write takes effect.
+        if (ev == 0) {
+          uint32_t ra = bits_value(m.vraddr), wa = bits_value(m.vwaddr);
+          if (val[m.vread]) {
+            ++m.reads;
+            for (int i = 0; i < m.dw; ++i)
+              dout_updates.push_back({m.vrdata[i], m.mem[size_t(ra) * m.dw + i]});
+          }
+          if (val[m.vwrite]) {
+            ++m.writes;
+            int slice = m.wrenw > 0 ? m.dw / m.wrenw : m.dw;
+            for (int i = 0; i < m.dw; ++i)
+              if (m.wrenw == 0 || val[m.vwren[i / slice]]) m.mem[size_t(wa) * m.dw + i] = val[m.vwdata[i]];
+          }
+        }
+        continue;
+      }
       if (ev == 0) {
         m.csb0_r = val[m.csb0]; m.addr0_r = bits_value(m.addr0);
         for (int i = 0; i < m.nwm; ++i) m.wmask0_r[i] = m.wmask0.empty() ? 1 : val[m.wmask0[i]];
@@ -284,6 +308,20 @@ int main(int argc, char **argv) {
       clk_lists[m.clk0].push_back(-(2 * idx + 0) - 1);
       clk_lists[m.clk1].push_back(-(2 * idx + 1) - 1);
       macros.push_back(std::move(m));
+    } else if (tag == "V") {
+      Macro m; int kind;
+      s >> kind >> m.dw >> m.awr >> m.aww >> m.wrenw >> m.vclk >> m.vread >> m.vwrite;
+      m.kind = kind;
+      m.vwren = read_ints(s, m.wrenw);
+      m.vraddr = read_ints(s, m.awr);
+      m.vwaddr = read_ints(s, m.aww);
+      m.vwdata = read_ints(s, m.dw);
+      m.vrdata = read_ints(s, m.dw);
+      m.aw = m.awr; m.nwm = m.wrenw > 0 ? m.wrenw : 1;
+      m.mem.assign(size_t(m.dw) << m.awr, 0);
+      int idx = int(macros.size());
+      clk_lists[m.vclk].push_back(-(2 * idx + 0) - 1);
+      macros.push_back(std::move(m));
     }
   }
   auto csr = [](std::vector<std::vector<int>> &lists, std::vector<int> &off, std::vector<int> &flat) {
@@ -403,8 +441,12 @@ int main(int argc, char **argv) {
   std::vector<int> dump_nets;
   if (const char* dc = std::getenv("GS_DUMP_CYCLE")) dump_cycle = std::atol(dc);
   if (const char* dn = std::getenv("GS_DUMP_NETS")) {
-    std::stringstream s2(dn); std::string it;
-    while (std::getline(s2, it, ',')) if (!it.empty()) dump_nets.push_back(std::atoi(it.c_str()));
+    if (std::string(dn) == "ALL") {
+      for (int i = 0; i < nets; ++i) dump_nets.push_back(i);
+    } else {
+      std::stringstream s2(dn); std::string it;
+      while (std::getline(s2, it, ',')) if (!it.empty()) dump_nets.push_back(std::atoi(it.c_str()));
+    }
   }
   if (!markers) { now = uint64_t(begin_cycle) * 10000; }
   auto run_cycle = [&](long k) {
@@ -414,9 +456,12 @@ int main(int argc, char **argv) {
     if (!inputs_now.empty()) for (size_t i = 0; i < in_nets.size(); ++i) set_net(in_nets[i], inputs_now[i]);
     settle();
     if ((dump_cycle >= 0 && k == dump_cycle) || (dump_from >= 0 && k >= dump_from && k <= dump_to)) {
-      std::fprintf(stderr, "DUMP %ld", k);
-      for (int idx : dump_nets) std::fprintf(stderr, " %d=%d", idx, int(val[idx]));
-      std::fprintf(stderr, "\n");
+      // Buffered so a full-netlist dump (hundreds of thousands of nets) is fast.
+      std::string line2 = "DUMP " + std::to_string(k);
+      char tmpb[40];
+      for (int idx : dump_nets) { std::snprintf(tmpb, sizeof tmpb, " %d=%d", idx, int(val[idx])); line2 += tmpb; }
+      line2 += "\n";
+      std::fwrite(line2.data(), 1, line2.size(), stderr);
     }
     if (!cur_out.empty() && k >= check_from) {
       // A bit is compared only when all of its qualifying output bits (e.g.

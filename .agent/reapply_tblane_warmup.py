@@ -1,0 +1,12 @@
+from pathlib import Path
+p = Path('/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/tb_lane.cpp')
+t = p.read_text()
+if 'dump(); tick(); cycle++; }\n    top.rst_ni = 1;' not in t:
+    t = t.replace("    for (int i = 0; i < 5; i++) { tick(); cycle++; }\n    top.rst_ni = 1;",
+                  "    for (int i = 0; i < 5; i++) { dump(); tick(); cycle++; }\n    top.rst_ni = 1;")
+    t = t.replace("        top.in_scale_i = rnd();\n        tick(); cycle++;\n    }\n    top.in_valid_i = 0; tick(); cycle++;",
+                  "        top.in_scale_i = rnd();\n        dump(); tick(); cycle++;\n    }\n    top.in_valid_i = 0; dump(); tick(); cycle++;")
+    p.write_text(t)
+    print('warmup dump restored')
+else:
+    print('already')

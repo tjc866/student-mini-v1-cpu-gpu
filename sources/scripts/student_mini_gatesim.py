@@ -357,12 +357,27 @@ def parse_netlist(path: Path, top: str) -> Netlist:
     return nl
 
 
-def macro_shape(model: Path) -> dict:
-    text = model.read_text()
+def macro_shape_text(text: str) -> dict:
     name = re.search(r'^module\s+(\w+)', text, re.M).group(1)
+    if 'WRENW' in text:
+        # Vortex-style single-clock synchronous RAM (read/write/wren/addr/wdata/rdata).
+        get = lambda key: int(re.search(r'parameter\s+' + key + r'\s*=\s*(\d+)', text).group(1))
+        style = 'vxdp' if 'raddr' in text else 'vxsp'
+        return dict(name=name, style=style, dw=get('DATA_WIDTH'), aw=get('ADDR_WIDTH'),
+                    wrenw=get('WRENW'), nwm=get('WRENW'))
     get = lambda key: int(re.search(r'parameter\s+' + key + r'\s*=\s*(\d+)', text).group(1))
     nwm = get('NUM_WMASKS') if 'NUM_WMASKS' in text else 0
     return dict(name=name, dw=get('DATA_WIDTH'), aw=get('ADDR_WIDTH'), nwm=nwm)
+
+
+def macro_shape(model: Path) -> dict:
+    return macro_shape_text(model.read_text())
+
+
+def macro_shapes(model: Path) -> list:
+    """All module definitions in one macro-model file (Vortex RAM file has five)."""
+    text = model.read_text()
+    return [macro_shape_text(m.group(0)) for m in re.finditer(r'(?ms)^module\b.*?^endmodule\b', text)]
 
 
 def saif_name(name: str) -> str:
@@ -376,7 +391,10 @@ def count_cells(entries):
 
 def compile_program(args):
     cells = liberty_cells(args.liberty)
-    shapes = {s['name']: s for s in (macro_shape(m) for m in args.macro_model)}
+    shapes = {}
+    for _mm in args.macro_model:
+        for _s in macro_shapes(_mm):
+            shapes[_s['name']] = _s
     nl = parse_netlist(args.netlist, args.top)
     ids = {}
     names = []
@@ -452,6 +470,26 @@ def compile_program(args):
                 continue
             if cell_type in shapes:
                 s = shapes[cell_type]
+                if s.get('style'):
+                    # Vortex-style synchronous RAM: clk/read/write/wren/addr/wdata/rdata
+                    m = dict(name=full, model=cell_type, shape=s)
+                    for p, bits in pins.items():
+                        m[p] = [lnet(b) for b in bits]
+                    ok = len(m.get('clk', [])) == 1 and len(m.get('read', [])) == 1 and len(m.get('write', [])) == 1
+                    if ok and s['style'] == 'vxdp':
+                        ok = len(m.get('raddr', [])) == s['aw'] and len(m.get('waddr', [])) == s['aw']
+                    elif ok:
+                        ok = len(m.get('addr', [])) == s['aw']
+                        if ok:
+                            m['raddr'] = m['addr']; m['waddr'] = m['addr']
+                    ok = ok and len(m.get('wdata', [])) == s['dw'] and len(m.get('rdata', [])) == s['dw'] and len(m.get('wren', [])) == s['wrenw']
+                    if not ok:
+                        raise ValueError(f'macro {inst}: pin widths differ from model {cell_type}')
+                    for n in m['rdata']:
+                        drive(n, full)
+                    macros.append(m)
+                    out.append(('I', inst, [(f'{p}[{i}]' if len(bits) > 1 else p, lnet(b)) for p, bits in pins.items() for i, b in enumerate(bits)]))
+                    continue
                 get = lambda p, w: [lnet(b) for b in pins.get(p, [])] if w else []
                 m = dict(name=full, model=cell_type, shape=s, clk0=lnet(pins['clk0'][0]), csb0=lnet(pins['csb0'][0]), clk1=lnet(pins['clk1'][0]),
                          csb1=lnet(pins['csb1'][0]), addr0=get('addr0', 1), wmask0=get('wmask0', s['nwm']), din0=get('din0', 1),
@@ -579,6 +617,12 @@ def compile_program(args):
             p.write(f"F {f['clk']} {f['pol']} {f['iq']} {fmt(f['ns'])} {fmt(f['clr'])} {fmt(f['pre'])}\n")
         for m in macros:
             s = m['shape']
+            if s.get('style'):
+                # V kind dw awr aww wrenw clk read write wren.. raddr.. waddr.. wdata.. rdata..
+                kind = 1 if s['style'] == 'vxsp' else 2
+                p.write(f"V {kind} {s['dw']} {s['aw']} {s['aw']} {s['wrenw']} {m['clk'][0]} {m['read'][0]} {m['write'][0]} "
+                        + ' '.join(map(str, m['wren'] + m['raddr'] + m['waddr'] + m['wdata'] + m['rdata'])) + '\n')
+                continue
             p.write(f"M {s['dw']} {s['aw']} {max(s['nwm'], 1)} {m['clk0']} {m['csb0']} {m['clk1']} {m['csb1']} "
                     + ' '.join(map(str, m['addr0'])) + f" {len(m['wmask0'])} " + ' '.join(map(str, m['wmask0'] + m['din0'] + m['addr1'] + m['dout1'])) + '\n')
     if getattr(args, 'init_list', None):
