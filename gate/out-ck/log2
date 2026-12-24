@@ -1,0 +1,5 @@
+RESUME cursor=10294 cycles=10294 checked=10294 mismatched=0
+CKPT cursor=13344 cycles=13344 checked=13344 mismatched=0
+CKPT cursor=16348 cycles=16348 checked=16348 mismatched=0
+CKPT cursor=19398 cycles=19398 checked=19398 mismatched=0
+cycles=20001 checked=20001 mismatched=0 races=0 windows=1
