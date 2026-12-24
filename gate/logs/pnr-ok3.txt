@@ -1,0 +1,11 @@
+=== 模式 plain 15:48:42 ===
+  rc=1
+[ERROR IFP-0035] use -site to add placement rows.
+Error: ok3.tcl, 9 IFP-0035
+=== 模式 site 15:48:46 ===
+  rc=1
+Error: ok3.tcl, 8 invalid command name "get_db"
+=== 模式 site2 15:48:50 ===
+  rc=1
+Error: ok3.tcl, 8 invalid command name "set_placement_site"
+三种模式都失败

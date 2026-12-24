@@ -1,0 +1,15 @@
+=== 命令长度: 11101 字符 ===
+残留 -flto: 0
+spdlog: /home/TJC/tools/local/lib/libspdlog.a
+=== 直接链接 10:07:25 ===
+rc=1 10:14:14
+<artificial>:(.text.unlikely+0x29d): undefined reference to `spdlog::logger::err_handler_(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: <artificial>:(.text.unlikely+0x342): undefined reference to `spdlog::logger::err_handler_(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: <artificial>:(.text.unlikely+0x387): undefined reference to `spdlog::logger::err_handler_(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'
+<artificial>:(.text.unlikely+0x6f3): undefined reference to `spdlog::logger::err_handler_(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: <artificial>:(.text.unlikely+0x75c): undefined reference to `spdlog::logger::err_handler_(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'
+仍未生成
+<artificial>:(.text.unlikely+0x6f3): undefined reference to `spdlog::logger::err_handler_(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: <artificial>:(.text.unlikely+0x75c): undefined reference to `spdlog::logger::err_handler_(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /tmp/ccjaymJH.ltrans0.ltrans.o:<artificial>:(.text.unlikely+0x834): more undefined references to `spdlog::logger::err_handler_(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)' follow
+collect2: error: ld returned 1 exit status

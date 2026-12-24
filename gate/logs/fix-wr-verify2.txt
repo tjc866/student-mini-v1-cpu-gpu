@@ -1,0 +1,8 @@
+=== 综合 17:55:22 ===
+synth rc=0
+   Number of cells:              14408
+   Number of cells:              16929
+=== gatesim 比对 17:55:28 ===
+compile rc=0
+replay rc=1
+cycles=208609 checked=208604 mismatched=39850 races=0 windows=1

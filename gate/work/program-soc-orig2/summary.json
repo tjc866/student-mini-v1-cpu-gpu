@@ -1,7 +1,7 @@
 {
   "top": "sim",
-  "nets": 105508,
-  "elements": 96330,
+  "nets": 107324,
+  "elements": 99366,
   "flops": 6501,
   "macros": 26,
   "macro_instances": [
@@ -113,7 +113,7 @@
   "instances_simulated": 76417,
   "physical_only_cells": {},
   "max_level": 41,
-  "undriven_nets": 1700,
+  "undriven_nets": 483,
   "undriven_examples": [
     "_000016_[31]",
     "_000017_[31]",
@@ -127,14 +127,14 @@
     "_000026_[129]",
     "_000032_[9]",
     "_000033_[9]",
-    "VexRiscv.execute_to_memory_BRANCH_CALC  [31:1]",
-    "VexRiscv._zz_CsrPlugin_csrMapping_writeDataSignal[0]",
-    "VexRiscv._zz_CsrPlugin_csrMapping_writeDataSignal[1]",
-    "VexRiscv._zz_CsrPlugin_csrMapping_writeDataSignal[2]",
-    "VexRiscv._zz_CsrPlugin_csrMapping_writeDataSignal[3]",
-    "VexRiscv._zz_CsrPlugin_csrMapping_writeDataSignal[4]",
-    "VexRiscv._zz_CsrPlugin_csrMapping_writeDataSignal[5]",
-    "VexRiscv._zz_CsrPlugin_csrMapping_writeDataSignal[6]"
+    "VexRiscv.CsrPlugin_selfException_payload_code[3]",
+    "VexRiscv.IBusCachedPlugin_decodeExceptionPort_payload_code[3]",
+    "VexRiscv.IBusCachedPlugin_cache.io_cpu_prefetch_pc[12]",
+    "VexRiscv.IBusCachedPlugin_cache.io_cpu_prefetch_pc[13]",
+    "VexRiscv.IBusCachedPlugin_cache.io_cpu_prefetch_pc[14]",
+    "VexRiscv.IBusCachedPlugin_cache.io_cpu_prefetch_pc[15]",
+    "VexRiscv.IBusCachedPlugin_cache.io_cpu_prefetch_pc[16]",
+    "VexRiscv.IBusCachedPlugin_cache.io_cpu_prefetch_pc[17]"
   ],
   "ports": {
     "build_soc_coursesimsoc_dfi_p0_rddata": {

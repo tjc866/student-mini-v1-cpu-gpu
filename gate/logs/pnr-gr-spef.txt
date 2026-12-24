@@ -1,0 +1,10 @@
+=== global_route + SPEF 14:34:13 ===
+=== global_route + SPEF 14:34:13 ===
+rc=0 14:35:15
+GR_SPEF_DONE
+             9.7721   slack (MET)
+          -526.8555   slack (VIOLATED)
+rc=0 14:35:15
+GR_SPEF_DONE
+             9.7721   slack (MET)
+          -526.8555   slack (VIOLATED)

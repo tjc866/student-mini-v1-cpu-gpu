@@ -1,0 +1,1 @@
+{"top": "w8a8_lane", "nets": 57406, "elements": 57225, "flops": 57, "macros": 0, "macro_instances": [], "instances_simulated": 57041, "physical_only_cells": {}, "max_level": 743, "undriven_nets": 6, "undriven_examples": ["g_reg.valid_q [2]", "u_rq.shift  [31]", "u_q511.shift  [31]", "u_q511.extended [55:0]", "g_reg.status_q[2]", "g_reg.result_q[2]  [14:0]"]}

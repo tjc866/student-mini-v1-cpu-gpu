@@ -1,0 +1,5 @@
+shift=-2  mismatched=300
+shift=-1  mismatched=200
+shift=0  mismatched=100
+shift=1  mismatched=99
+shift=2  mismatched=99

@@ -1,0 +1,6 @@
+=== P&R 15:46:30 ===
+rc=1 15:46:32
+[ERROR ORD-2013] instance _057630_ LEF master sky130_fd_sc_hd__clkinv_1 not found.
+Error: ok2.tcl, 5 ORD-2013
+--- 面积 ---
+--- 时序 WNS ---

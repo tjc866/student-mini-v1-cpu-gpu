@@ -1,0 +1,7 @@
+=== repair_timing 试验 20:46:49 ===
+rc=1 20:47:33
+Error: repair2.tcl, 20 RSZ-0089
+--- before ---
+           9.67   slack (MET)
+        -357.12   slack (VIOLATED)
+--- after ---

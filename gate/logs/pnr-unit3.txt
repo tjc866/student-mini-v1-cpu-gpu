@@ -1,0 +1,9 @@
+techlef: /home/TJC/.volare/volare/sky130/versions/7519dfb04400f224f140749cda44ee7de6f5e095/sky130A/libs.ref/sky130_fd_sc_hd/techlef/sky130_fd_sc_hd.tlef
+=== 1) 重新综合（-noexpr）===
+rc=0
+-rwxrwxrwx 1 TJC TJC 8.5M Dec 14 13:31 /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/unit/w8a8_mmio_gate2.v
+=== 2) P&R ===
+rc=1 13:31:36
+[WARNING ODB-0229] Error: library (sky130_fd_sc_hd) already exists
+[ERROR STA-0171] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/unit/w8a8_mmio_gate2.v line 65712, syntax error
+Error: unit.tcl, 4 STA-0171

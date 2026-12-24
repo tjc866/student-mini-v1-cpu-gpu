@@ -1,0 +1,306 @@
+OpenROAD 90e29809c3d41f5ad289576e4c0c05b80c700bcd 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/merged.lef at line 791.
+
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/merged.lef at line 69777.
+
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/merged.lef, created 13 layers, 25 vias, 441 library cells
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/fullchip/rom-bank-00.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/fullchip/rom-bank-01.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/fullchip/rom-bank-02.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/fullchip/rom-bank-03.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/fullchip/rom-bank-04.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/fullchip/rom-bank-05.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/fullchip/rom-bank-06.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/fullchip/rom-bank-07.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/fullchip/rom-bank-08.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/fullchip/rom-bank-09.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/fullchip/rom-bank-10.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/fullchip/rom-bank-11.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/fullchip/rom-bank-12.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/fullchip/rom-bank-13.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/fullchip/rom-bank-14.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/fullchip/rom-bank-15.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/fullchip/rom-bank-16.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/fullchip/rom-bank-17.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/fullchip/rom-bank-18.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/fullchip/rom-bank-19.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/fullchip/rom-bank-20.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/fullchip/rom-bank-21.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/fullchip/rom-bank-22.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/fullchip/rom-bank-23.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/fullchip/rom-bank-24.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/models/vortex_sp_32x1024_w4.lef, created 1 library cells
+[WARNING STA-1171] /home/TJC/.volare/volare/sky130/versions/7519dfb04400f224f140749cda44ee7de6f5e095/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 23, default_fanout_load is 0.0.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr0[9] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr0[8] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr0[7] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr0[6] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr0[5] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr0[4] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr0[3] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr0[2] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr0[1] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr0[0] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr1[9] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr1[8] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr1[7] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr1[6] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr1[5] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr1[4] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr1[3] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr1[2] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr1[1] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr1[0] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[31] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[30] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[29] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[28] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[27] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[26] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[25] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[24] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[23] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[22] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[21] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[20] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[19] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[18] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[17] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[16] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[15] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[14] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[13] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[12] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[11] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[10] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[9] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[8] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[7] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[6] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[5] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[4] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[3] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[2] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[1] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[0] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[31] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[30] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[29] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[28] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[27] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[26] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[25] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[24] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[23] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[22] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[21] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[20] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[19] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[18] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[17] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[16] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[15] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[14] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[13] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[12] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[11] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[10] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[9] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[8] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[7] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[6] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[5] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[4] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[3] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[2] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[1] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[0] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin wmask0[3] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin wmask0[2] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin wmask0[1] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin wmask0[0] missing from LEF macro.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 60302, instance \VexRiscv.IBusCachedPlugin_cache.banks_0.0.0.storage  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 60302, instance \VexRiscv.IBusCachedPlugin_cache.banks_0.0.0.storage  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 60302, instance \VexRiscv.IBusCachedPlugin_cache.banks_0.0.0.storage  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 60302, instance \VexRiscv.IBusCachedPlugin_cache.banks_0.0.0.storage  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 60302, instance \VexRiscv.IBusCachedPlugin_cache.banks_0.0.0.storage  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 60641, instance \VexRiscv.IBusCachedPlugin_cache.ways_0_tags.0.0.storage  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 60641, instance \VexRiscv.IBusCachedPlugin_cache.ways_0_tags.0.0.storage  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 60641, instance \VexRiscv.IBusCachedPlugin_cache.ways_0_tags.0.0.storage  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 60641, instance \VexRiscv.IBusCachedPlugin_cache.ways_0_tags.0.0.storage  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 60641, instance \VexRiscv.IBusCachedPlugin_cache.ways_0_tags.0.0.storage  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 60769, instance \VexRiscv.RegFilePlugin_regFile.0.0.storage  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 60769, instance \VexRiscv.RegFilePlugin_regFile.0.0.storage  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 60769, instance \VexRiscv.RegFilePlugin_regFile.0.0.storage  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 60769, instance \VexRiscv.RegFilePlugin_regFile.0.0.storage  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 60769, instance \VexRiscv.RegFilePlugin_regFile.0.0.storage  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 60872, instance \VexRiscv.RegFilePlugin_regFile.1.0.storage  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 60872, instance \VexRiscv.RegFilePlugin_regFile.1.0.storage  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 60872, instance \VexRiscv.RegFilePlugin_regFile.1.0.storage  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 60872, instance \VexRiscv.RegFilePlugin_regFile.1.0.storage  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 60872, instance \VexRiscv.RegFilePlugin_regFile.1.0.storage  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 62397, instance \VexRiscv.dataCache_1.ways_0_data_merged.0.0.storage  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 62397, instance \VexRiscv.dataCache_1.ways_0_data_merged.0.0.storage  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 62397, instance \VexRiscv.dataCache_1.ways_0_data_merged.0.0.storage  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 62397, instance \VexRiscv.dataCache_1.ways_0_data_merged.0.0.storage  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 62397, instance \VexRiscv.dataCache_1.ways_0_data_merged.0.0.storage  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 62558, instance \VexRiscv.dataCache_1.ways_0_tags.0.0.storage  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 62558, instance \VexRiscv.dataCache_1.ways_0_tags.0.0.storage  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 62558, instance \VexRiscv.dataCache_1.ways_0_tags.0.0.storage  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 62558, instance \VexRiscv.dataCache_1.ways_0_tags.0.0.storage  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 62558, instance \VexRiscv.dataCache_1.ways_0_tags.0.0.storage  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 199096, instance \data_mem_quad0.0.0.storage  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 199096, instance \data_mem_quad0.0.0.storage  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 199096, instance \data_mem_quad0.0.0.storage  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 199096, instance \data_mem_quad0.0.0.storage  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 199096, instance \data_mem_quad0.0.0.storage  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 199191, instance \data_mem_quad1.0.0.storage  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 199191, instance \data_mem_quad1.0.0.storage  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 199191, instance \data_mem_quad1.0.0.storage  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 199191, instance \data_mem_quad1.0.0.storage  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 199191, instance \data_mem_quad1.0.0.storage  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 199286, instance \data_mem_quad2.0.0.storage  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 199286, instance \data_mem_quad2.0.0.storage  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 199286, instance \data_mem_quad2.0.0.storage  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 199286, instance \data_mem_quad2.0.0.storage  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 199286, instance \data_mem_quad2.0.0.storage  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 199381, instance \data_mem_quad3.0.0.storage  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 199381, instance \data_mem_quad3.0.0.storage  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 199381, instance \data_mem_quad3.0.0.storage  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 199381, instance \data_mem_quad3.0.0.storage  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 199381, instance \data_mem_quad3.0.0.storage  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 213298, instance \sram.0.0.storage  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 213298, instance \sram.0.0.storage  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 213298, instance \sram.0.0.storage  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 213298, instance \sram.0.0.storage  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 213298, instance \sram.0.0.storage  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 213391, instance \sram.0.1.storage  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 213391, instance \sram.0.1.storage  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 213391, instance \sram.0.1.storage  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 213391, instance \sram.0.1.storage  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/netlist/top.v line 213391, instance \sram.0.1.storage  port wmask0 not found.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr0[0] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr0[1] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr0[2] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr0[3] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr0[4] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr0[5] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr0[6] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr0[7] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr0[8] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr0[9] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr1[0] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr1[1] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr1[2] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr1[3] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr1[4] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr1[5] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr1[6] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr1[7] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr1[8] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr1[9] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[0] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[1] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[2] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[3] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[4] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[5] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[6] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[7] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[8] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[9] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[10] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[11] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[12] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[13] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[14] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[15] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[16] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[17] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[18] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[19] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[20] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[21] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[22] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[23] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[24] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[25] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[26] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[27] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[28] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[29] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[30] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[31] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin wmask0[0] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin wmask0[1] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin wmask0[2] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin wmask0[3] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[0] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[1] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[2] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[3] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[4] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[5] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[6] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[7] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[8] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[9] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[10] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[11] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[12] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[13] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[14] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[15] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[16] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[17] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[18] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[19] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[20] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[21] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[22] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[23] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[24] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[25] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[26] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[27] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[28] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[29] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[30] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[31] missing from liberty cell.
+[INFO IFP-0001] Added 1694 rows of 11313 site unithd.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 5204.000 4608.000 ) um
+[INFO IFP-0101] Core BBox: (  0.000  0.000 ) ( 5203.980 4607.680 ) um
+[INFO IFP-0102] Core area:                     23978274.566 um^2
+[INFO IFP-0103] Total instances area:          12866319.312 um^2
+[INFO IFP-0104] Effective utilization:                0.537
+[INFO IFP-0105] Number of instances:                  57397
+[WARNING MPL-0002] Could not align all pins of the macro sram.0.0.storage to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro sram.0.0.storage placed. Bounding box (185.740um, 469.760um), (940.300um, 1549.760um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro sram.0.1.storage to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro sram.0.1.storage placed. Bounding box (1030.300um, 469.760um), (1784.860um, 1549.760um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro data_mem_quad0.0.0.storage to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro data_mem_quad0.0.0.storage placed. Bounding box (1874.860um, 469.760um), (2629.420um, 1549.760um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro data_mem_quad1.0.0.storage to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro data_mem_quad1.0.0.storage placed. Bounding box (2735.060um, 469.760um), (3489.620um, 1549.760um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro data_mem_quad2.0.0.storage to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro data_mem_quad2.0.0.storage placed. Bounding box (3579.620um, 469.760um), (4334.180um, 1549.760um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro data_mem_quad3.0.0.storage to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro data_mem_quad3.0.0.storage placed. Bounding box (4424.180um, 469.760um), (5178.740um, 1549.760um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro VexRiscv.IBusCachedPlugin_cache.banks_0.0.0.storage to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro VexRiscv.IBusCachedPlugin_cache.banks_0.0.0.storage placed. Bounding box (185.740um, 3519.560um), (940.300um, 4599.560um). Orientation MX
+[WARNING MPL-0002] Could not align all pins of the macro VexRiscv.IBusCachedPlugin_cache.ways_0_tags.0.0.storage to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro VexRiscv.IBusCachedPlugin_cache.ways_0_tags.0.0.storage placed. Bounding box (1030.300um, 3519.560um), (1784.860um, 4599.560um). Orientation MX
+[WARNING MPL-0002] Could not align all pins of the macro VexRiscv.RegFilePlugin_regFile.0.0.storage to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro VexRiscv.RegFilePlugin_regFile.0.0.storage placed. Bounding box (1874.860um, 3519.560um), (2629.420um, 4599.560um). Orientation MX
+[WARNING MPL-0002] Could not align all pins of the macro VexRiscv.RegFilePlugin_regFile.1.0.storage to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro VexRiscv.RegFilePlugin_regFile.1.0.storage placed. Bounding box (2735.060um, 3519.560um), (3489.620um, 4599.560um). Orientation MX
+[WARNING MPL-0002] Could not align all pins of the macro VexRiscv.dataCache_1.ways_0_data_merged.0.0.storage to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro VexRiscv.dataCache_1.ways_0_data_merged.0.0.storage placed. Bounding box (3579.620um, 3519.560um), (4334.180um, 4599.560um). Orientation MX
+[WARNING MPL-0002] Could not align all pins of the macro VexRiscv.dataCache_1.ways_0_tags.0.0.storage to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro VexRiscv.dataCache_1.ways_0_tags.0.0.storage placed. Bounding box (4424.180um, 3519.560um), (5178.740um, 4599.560um). Orientation MX
+[ERROR MPL-0041] Couldn't place mini_rom.bank_00. Found overlap with other macros: sram.0.0.storage.
+Error: fullchip_place.tcl, 16 MPL-0041

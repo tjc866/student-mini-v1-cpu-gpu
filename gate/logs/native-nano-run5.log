@@ -1,0 +1,2 @@
+{"work": "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/build/student-mini/native-cpu/b42d11b52ea24feca1d0eadbfff1fbf3c60719e908e98ce7f6994fc2712c6391", "stage": "WAITING_FOR_SERIAL_QUEUE"}
+{"work": "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/build/student-mini/native-cpu/b42d11b52ea24feca1d0eadbfff1fbf3c60719e908e98ce7f6994fc2712c6391", "complete": true, "reason": "Actual target transcript collected; independent token/state join, quality, physical and release gates remain separate"}

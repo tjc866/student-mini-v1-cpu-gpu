@@ -1,0 +1,31 @@
+OpenROAD 90e29809c3d41f5ad289576e4c0c05b80c700bcd 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/merged.lef at line 791.
+
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/merged.lef at line 69777.
+
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/merged.lef, created 13 layers, 25 vias, 441 library cells
+[WARNING STA-1171] /home/TJC/.volare/volare/sky130/versions/7519dfb04400f224f140749cda44ee7de6f5e095/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 23, default_fanout_load is 0.0.
+[WARNING STA-0441] set_input_delay relative to a clock defined on the same port/pin not allowed.
+[INFO IFP-0107] Defining die area using utilization: 35.00% and aspect ratio: 1.
+[WARNING IFP-0028] Core area lower left (2.000, 2.000) snapped to (2.300, 2.720).
+[INFO IFP-0001] Added 343 rows of 2032 site unithd.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 939.315 939.315 ) um
+[INFO IFP-0101] Core BBox: (  2.300  2.720 ) ( 937.020 935.680 ) um
+[INFO IFP-0102] Core area:                       872056.371 um^2
+[INFO IFP-0103] Total instances area:            306186.157 um^2
+[INFO IFP-0104] Effective utilization:                0.351
+[INFO IFP-0105] Number of instances:                  57831
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: (  2.300  2.720 ) ( 937.020 935.680 ) um
+[INFO GPL-0016] Core area:                  872056.371 um^2
+[INFO GPL-0036] Movable instances area:     306186.157 um^2
+[INFO GPL-0037] Total instances area:       306186.157 um^2
+[INFO GPL-0035] Pin density area adjust:     27533.073 um^2
+[ERROR GPL-0326] ack_o toplevel port is not placed.
+Error: ok6.tcl, 10 GPL-0326

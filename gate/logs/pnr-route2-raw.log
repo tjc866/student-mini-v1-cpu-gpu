@@ -1,0 +1,370 @@
+OpenROAD 90e29809c3d41f5ad289576e4c0c05b80c700bcd 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/merged.lef at line 791.
+
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/merged.lef at line 69777.
+
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/merged.lef, created 13 layers, 25 vias, 441 library cells
+[WARNING STA-1171] /home/TJC/.volare/volare/sky130/versions/7519dfb04400f224f140749cda44ee7de6f5e095/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 23, default_fanout_load is 0.0.
+[WARNING STA-0441] set_input_delay relative to a clock defined on the same port/pin not allowed.
+[INFO IFP-0107] Defining die area using utilization: 35.00% and aspect ratio: 1.
+[WARNING IFP-0028] Core area lower left (2.000, 2.000) snapped to (2.300, 2.720).
+[INFO IFP-0001] Added 343 rows of 2032 site unithd.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 939.315 939.315 ) um
+[INFO IFP-0101] Core BBox: (  2.300  2.720 ) ( 937.020 935.680 ) um
+[INFO IFP-0102] Core area:                       872056.371 um^2
+[INFO IFP-0103] Total instances area:            306186.157 um^2
+[INFO IFP-0104] Effective utilization:                0.351
+[INFO IFP-0105] Number of instances:                  57831
+Found 0 macro blocks.
+Using 2 tracks default min distance between IO pins.
+[INFO PPL-0001] Number of available slots 3412
+[INFO PPL-0002] Number of I/O             101
+[INFO PPL-0003] Number of I/O w/sink      75
+[INFO PPL-0004] Number of I/O w/o sink    26
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 36518.10 um.
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: (  2.300  2.720 ) ( 937.020 935.680 ) um
+[INFO GPL-0016] Core area:                  872056.371 um^2
+[INFO GPL-0036] Movable instances area:     306186.157 um^2
+[INFO GPL-0037] Total instances area:       306186.157 um^2
+[INFO GPL-0035] Pin density area adjust:     27533.073 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:             57831
+[INFO GPL-0007] Movable instances:               57831
+[INFO GPL-0008] Fixed instances:                     0
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                  57958
+[INFO GPL-0011] Number of pins:                 203507
+[INFO GPL-0012] Die BBox:       (  0.000  0.000 ) ( 939.315 939.315 ) um
+[INFO GPL-0013] Placement BBox: (  2.300  2.720 ) ( 937.020 935.680 ) um
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                872056.371 um^2
+[INFO GPL-0017] Fixed instances area:            0.000 um^2
+[INFO GPL-0018] Movable instances area:     333719.229 um^2
+[INFO GPL-0019] Utilization:                    38.268 %
+[INFO GPL-0020] Standard cells area:        333719.229 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 0	Core center = 57831	Region center = 0
+[InitialPlace]  Iter: 1 conjugate gradient residual: 0.00707618 HPWL: 412392075
+[InitialPlace]  Iter: 2 conjugate gradient residual: 0.01000320 HPWL: 371276190
+[InitialPlace]  Iter: 3 conjugate gradient residual: 0.00648512 HPWL: 368622279
+[InitialPlace]  Iter: 4 conjugate gradient residual: 0.00892585 HPWL: 369591575
+[InitialPlace]  Iter: 5 conjugate gradient residual: 0.00625784 HPWL: 367791553
+[InitialPlace]  Iter: 6 conjugate gradient residual: 0.00815264 HPWL: 368398118
+[InitialPlace]  Iter: 7 conjugate gradient residual: 0.00706837 HPWL: 366482837
+[InitialPlace]  Iter: 8 conjugate gradient residual: 0.00599810 HPWL: 367097531
+[InitialPlace]  Iter: 9 conjugate gradient residual: 0.00462525 HPWL: 365651385
+[InitialPlace]  Iter: 10 conjugate gradient residual: 0.00201496 HPWL: 366321627
+[InitialPlace]  Iter: 11 conjugate gradient residual: 0.00087654 HPWL: 364802742
+[InitialPlace]  Iter: 12 conjugate gradient residual: 0.00059576 HPWL: 365431276
+[InitialPlace]  Iter: 13 conjugate gradient residual: 0.00050437 HPWL: 364030088
+[InitialPlace]  Iter: 14 conjugate gradient residual: 0.00058575 HPWL: 364663888
+[InitialPlace]  Iter: 15 conjugate gradient residual: 0.00051546 HPWL: 363238278
+[InitialPlace]  Iter: 16 conjugate gradient residual: 0.00045628 HPWL: 363878128
+[InitialPlace]  Iter: 17 conjugate gradient residual: 0.00060027 HPWL: 362502335
+[InitialPlace]  Iter: 18 conjugate gradient residual: 0.00049048 HPWL: 363144925
+[InitialPlace]  Iter: 19 conjugate gradient residual: 0.00059564 HPWL: 361776770
+[InitialPlace]  Iter: 20 conjugate gradient residual: 0.00067551 HPWL: 362433168
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.6000
+[INFO GPL-0024] Movable insts average area:      5.771 um^2
+[INFO GPL-0025] Ideal bin area:                  9.618 um^2
+[INFO GPL-0026] Ideal bin count:                 90672
+[INFO GPL-0027] Total bin area:             872056.371 um^2
+[INFO GPL-0028] Bin count (X, Y):         256 ,    256
+[INFO GPL-0029] Bin size (W * H):       3.651 *  3.644 um
+[INFO GPL-0030] Number of bins:                  65536
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9973 |  8.586101e+04 |   +0.00% |  4.03e-17 |      
+       10 |   0.9923 |  1.156714e+05 |  +34.72% |  6.54e-17 |      
+       20 |   0.9904 |  1.139913e+05 |   -1.45% |  1.06e-16 |      
+       30 |   0.9899 |  1.208469e+05 |   +6.01% |  1.73e-16 |      
+       40 |   0.9898 |  1.280742e+05 |   +5.98% |  2.82e-16 |      
+       50 |   0.9899 |  1.323291e+05 |   +3.32% |  4.59e-16 |      
+       60 |   0.9899 |  1.337974e+05 |   +1.11% |  7.48e-16 |      
+       70 |   0.9899 |  1.341665e+05 |   +0.28% |  1.22e-15 |      
+       80 |   0.9899 |  1.343627e+05 |   +0.15% |  1.98e-15 |      
+       90 |   0.9899 |  1.345100e+05 |   +0.11% |  3.23e-15 |      
+      100 |   0.9900 |  1.346034e+05 |   +0.07% |  5.27e-15 |      
+      110 |   0.9900 |  1.347342e+05 |   +0.10% |  8.58e-15 |      
+      120 |   0.9900 |  1.350598e+05 |   +0.24% |  1.40e-14 |      
+      130 |   0.9900 |  1.356625e+05 |   +0.45% |  2.28e-14 |      
+      140 |   0.9900 |  1.364843e+05 |   +0.61% |  3.71e-14 |      
+      150 |   0.9900 |  1.374696e+05 |   +0.72% |  6.04e-14 |      
+      160 |   0.9898 |  1.388091e+05 |   +0.97% |  9.83e-14 |      
+      170 |   0.9896 |  1.410720e+05 |   +1.63% |  1.60e-13 |      
+      180 |   0.9889 |  1.452182e+05 |   +2.94% |  2.61e-13 |      
+      190 |   0.9877 |  1.520882e+05 |   +4.73% |  4.24e-13 |      
+      200 |   0.9854 |  1.623667e+05 |   +6.76% |  6.90e-13 |      
+      210 |   0.9814 |  1.774161e+05 |   +9.27% |  1.12e-12 |      
+      220 |   0.9754 |  1.994037e+05 |  +12.39% |  1.82e-12 |      
+      230 |   0.9669 |  2.303059e+05 |  +15.50% |  2.96e-12 |      
+      240 |   0.9543 |  2.717820e+05 |  +18.01% |  4.80e-12 |      
+      250 |   0.9366 |  3.244896e+05 |  +19.39% |  7.78e-12 |      
+      260 |   0.9130 |  3.887398e+05 |  +19.80% |  1.26e-11 |      
+      270 |   0.8845 |  4.706219e+05 |  +21.06% |  2.03e-11 |      
+      280 |   0.8545 |  5.660413e+05 |  +20.28% |  3.28e-11 |      
+      290 |   0.8257 |  6.434406e+05 |  +13.67% |  5.29e-11 |      
+      300 |   0.7939 |  7.187245e+05 |  +11.70% |  8.55e-11 |      
+      310 |   0.7556 |  8.056677e+05 |  +12.10% |  1.38e-10 |      
+      320 |   0.7163 |  8.649295e+05 |   +7.36% |  2.23e-10 |      
+      330 |   0.6754 |  9.122775e+05 |   +5.47% |  3.62e-10 |      
+      340 |   0.6272 |  1.017286e+06 |  +11.51% |  5.82e-10 |      
+      350 |   0.5903 |  9.950296e+05 |   -2.19% |  9.47e-10 |      
+      360 |   0.5414 |  1.042247e+06 |   +4.75% |  1.54e-09 |      
+      370 |   0.5045 |  9.956406e+05 |   -4.47% |  2.50e-09 |      
+      380 |   0.4578 |  1.058715e+06 |   +6.34% |  4.04e-09 |      
+      390 |   0.4241 |  1.059011e+06 |   +0.03% |  6.56e-09 |      
+      400 |   0.3948 |  1.028093e+06 |   -2.92% |  1.07e-08 |      
+      410 |   0.3648 |  1.004659e+06 |   -2.28% |  1.74e-08 |      
+      420 |   0.3381 |  9.931700e+05 |   -1.14% |  2.75e-08 |      
+      430 |   0.3168 |  9.749404e+05 |   -1.84% |  4.05e-08 |      
+      440 |   0.2952 |  9.676361e+05 |   -0.75% |  5.97e-08 |      
+      450 |   0.2720 |  9.602199e+05 |   -0.77% |  8.80e-08 |      
+      460 |   0.2488 |  9.556805e+05 |   -0.47% |  1.30e-07 |      
+      470 |   0.2259 |  9.536521e+05 |   -0.21% |  1.91e-07 |      
+      480 |   0.2031 |  9.532429e+05 |   -0.04% |  2.81e-07 |      
+      490 |   0.1806 |  9.542639e+05 |   +0.11% |  4.14e-07 |      
+      500 |   0.1588 |  9.560463e+05 |   +0.19% |  6.10e-07 |      
+      510 |   0.1383 |  9.584403e+05 |   +0.25% |  8.99e-07 |      
+      520 |   0.1210 |  9.553409e+05 |   -0.32% |  1.32e-06 |      
+      530 |   0.1052 |  9.571806e+05 |   +0.19% |  1.95e-06 |      
+      533 |   0.0999 |  9.585015e+05 |          |  2.28e-06 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 533
+[INFO GPL-1002] Placed Cell Area            333719.2294
+[INFO GPL-1003] Available Free Area         872056.3712
+[INFO GPL-1004] Minimum Feasible Density        0.3900 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.4252
+[INFO GPL-1008]     - For 80% usage of free space: 0.4784
+[INFO GPL-1009]     - For 50% usage of free space: 0.7654
+[INFO GPL-1014] Final placement area: 333719.23 (+0.00%)
+[INFO GPL-1018] Final HPWL (um): 959722.93
+[INFO DPL-0006] Core area: 872056.37 um^2
+[INFO DPL-0007] Movable instances area: 306186.16 um^2
+[INFO DPL-0008] Fixed instances area within core: 0.00 um^2
+[INFO DPL-0009] Utilization: 35.1%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 57831 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |       4856 |      2156 |      2700
+        1 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 1.
+[INFO DPL-0500] Runtime: 0.83s
+Placement Analysis
+---------------------------------
+total displacement     145929.3 u
+average displacement        2.5 u
+max displacement            8.7 u
+original HPWL          959722.9 u
+legalized HPWL        1037370.5 u
+delta HPWL                    8 %
+
+[WARNING CTS-0104] Clock wire resistance/capacitance values are zero.
+Use set_wire_rc to set them.
+[INFO CTS-0050] Root buffer is sky130_fd_sc_hd__buf_2.
+[INFO CTS-0051] Sink buffer is sky130_fd_sc_hd__buf_2.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    sky130_fd_sc_hd__buf_2
+[INFO CTS-0049] Characterization buffer is sky130_fd_sc_hd__buf_2.
+[INFO CTS-0007] Net "clk_i" found for clock "clk".
+[INFO CTS-0010]  Clock net "clk_i" has 168 sinks.
+[INFO CTS-0008] TritonCTS found 1 clock nets.
+[INFO CTS-0097] Characterization used 1 buffer(s) types.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk_i.
+[INFO CTS-0028]  Total number of sinks: 168.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0023]  Original sink region: [(408745, 820020), (520985, 934260)].
+[INFO CTS-0024]  Normalized sink region: [(30.0548, 60.2956), (38.3077, 68.6956)].
+[INFO CTS-0025]     Width:  8.2529.
+[INFO CTS-0026]     Height: 8.4000.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 84
+    Sub-region size: 8.2529 X 4.2000
+[INFO CTS-0034]     Segment length (rounded): 2.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 42
+    Sub-region size: 4.1265 X 4.2000
+[INFO CTS-0034]     Segment length (rounded): 2.
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 21
+    Sub-region size: 4.1265 X 2.1000
+[INFO CTS-0034]     Segment length (rounded): 1.
+ Level 4
+    Direction: Horizontal
+    Sinks per sub-region: 11
+    Sub-region size: 2.0632 X 2.1000
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 168.
+[INFO CTS-0018]     Created 17 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 17 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 5:1, 7:1, 8:1, 9:3, 10:2, 11:2, 12:1, 13:3, 14:2..
+[INFO CTS-0017]     Max level of the clock tree: 4.
+[INFO CTS-0098] Clock net "clk_i"
+[INFO CTS-0099]  Sinks 182
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 132.05 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0207]  Dummy loads inserted 14
+[INFO CTS-0500] Runtime: 1.00s
+=== 网表里的 one_ 网 ===
+Net one_
+ Pin capacitance: 0.00
+ Wire capacitance: 0.00
+ Total capacitance: 0.00
+ Number of drivers: 0
+ Number of loads: 0
+ Number of pins: 0
+
+report_net: 
+总网数: 57977
+[INFO DRT-0149] Reading tech and libs.
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+
+Units:                1000
+Number of layers:     13
+Number of macros:     441
+Number of vias:       25
+Number of viarulegen: 25
+
+[INFO DRT-0150] Reading design.
+[WARNING DRT-0120] Large net _000279_ has 125 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _001498_ has 132 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _001575_ has 136 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _001707_ has 129 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _002265_ has 159 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _002301_ has 127 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _002411_ has 126 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _002532_ has 129 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _002897_ has 167 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _002928_ has 115 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _003005_ has 126 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _003097_ has 111 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _003109_ has 155 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _003225_ has 132 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _003269_ has 133 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _003621_ has 145 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _003997_ has 120 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _004915_ has 157 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _005795_ has 152 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _006687_ has 151 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _007546_ has 159 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _008434_ has 160 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _009292_ has 158 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _010175_ has 155 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _011038_ has 162 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _011896_ has 152 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _012729_ has 108 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _012758_ has 143 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _013279_ has 140 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _013433_ has 137 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _013455_ has 138 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _013488_ has 121 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _013627_ has 145 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _014481_ has 141 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _015342_ has 138 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _015402_ has 105 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _015908_ has 149 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _016200_ has 138 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _017065_ has 143 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _017936_ has 144 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _018130_ has 122 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _018825_ has 150 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _019698_ has 150 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _020575_ has 155 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _021462_ has 151 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _022355_ has 154 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _023248_ has 150 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _024108_ has 149 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _025006_ has 130 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _025890_ has 154 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _026726_ has 142 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _027628_ has 137 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _028537_ has 136 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _029420_ has 135 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _030276_ has 142 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _031127_ has 129 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _031993_ has 146 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _032887_ has 145 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _033782_ has 141 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _034681_ has 143 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _035571_ has 144 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _036449_ has 147 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _037317_ has 142 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _038154_ has 132 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _039013_ has 136 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _039871_ has 154 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _040673_ has 159 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _041488_ has 142 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _042345_ has 170 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _043169_ has 162 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _044017_ has 174 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _044830_ has 176 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _045667_ has 169 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _046483_ has 163 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _047385_ has 140 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _048221_ has 167 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _049065_ has 147 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _049894_ has 162 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _050806_ has 162 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _051676_ has 150 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _053681_ has 105 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _053682_ has 110 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _054601_ has 270 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _054755_ has 134 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _054766_ has 147 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _054777_ has 147 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _054810_ has 139 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _054821_ has 149 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _054832_ has 145 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _054843_ has 143 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _057278_ has 144 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _057322_ has 111 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _057333_ has 136 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _057366_ has 118 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _057377_ has 136 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _057414_ has 127 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _057443_ has 117 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _057476_ has 124 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _057509_ has 114 pins which may impact routing performance. Consider optimization.
+[ERROR DRT-0305] Net one_ of signal type POWER is not routable by TritonRoute. Move to special nets.
+Error: route2.tcl, 27 DRT-0305

@@ -1,0 +1,108 @@
+[  0%] Building CXX object third-party/stb_truetype/CMakeFiles/stb_truetype.dir/stb_truetype.cpp.o
+[  0%] Building CXX object third-party/lodepng/CMakeFiles/lodepng.dir/lodepng.cpp.o
+[  0%] Building CXX object src/CMakeFiles/cli_completer.dir/cli_completer.cc.o
+[  0%] Linking CXX static library libstb_truetype.a
+[  0%] Building CXX object _deps/fmt-build/CMakeFiles/fmt.dir/src/format.cc.o
+[  0%] Built target stb_truetype
+[  0%] Linking CXX static library liblodepng.a
+[  0%] Built target lodepng
+[  0%] Building CXX object src/odb/src/def/CMakeFiles/defzlib.dir/defzlib/defzlib.cpp.o
+[  0%] Linking CXX static library libcli_completer.a
+[  0%] Building CXX object _deps/fmt-build/CMakeFiles/fmt.dir/src/os.cc.o
+[  0%] Linking CXX static library libdefzlib.a
+[  0%] Built target defzlib
+[  0%] Built target cli_completer
+[  0%] Building CXX object src/odb/src/lef/CMakeFiles/lefzlib.dir/lefzlib/lefzlib.cpp.o
+[  0%] Linking CXX static library ../../third-party/slang-elab/third_party/slang/lib/libfmt.a
+[  0%] Built target fmt
+[  0%] Linking CXX static library liblefzlib.a
+[  0%] Built target lefzlib
+[  0%] Building CXX object src/odb/src/lef/CMakeFiles/lef.dir/lef/crypt.cpp.o
+[  0%] Building CXX object src/odb/src/lef/CMakeFiles/lef.dir/lef/lefiArray.cpp.o
+[  0%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/defiAlias.cpp.o
+[  0%] Building CXX object src/odb/src/lef/CMakeFiles/lef.dir/lef/lefiCrossTalk.cpp.o
+[  0%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/defiAssertion.cpp.o
+[  0%] Building CXX object src/odb/src/lef/CMakeFiles/lef.dir/lef/lefiDebug.cpp.o
+[  0%] Building CXX object src/odb/src/lef/CMakeFiles/lef.dir/lef/lefiEncryptInt.cpp.o
+[  0%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/defiBlockage.cpp.o
+[  0%] Building CXX object src/odb/src/lef/CMakeFiles/lef.dir/lef/lefiLayer.cpp.o
+[  0%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/defiComponent.cpp.o
+[  0%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/defiDebug.cpp.o
+[  0%] Building CXX object src/odb/src/lef/CMakeFiles/lef.dir/lef/lefiMacro.cpp.o
+[  0%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/defiFill.cpp.o
+[  0%] Building CXX object src/odb/src/lef/CMakeFiles/lef.dir/lef/lefiMisc.cpp.o
+[  0%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/defiFPC.cpp.o
+[  0%] Building CXX object src/odb/src/lef/CMakeFiles/lef.dir/lef/lefiNonDefault.cpp.o
+[  0%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/defiGroup.cpp.o
+[  0%] Building CXX object src/odb/src/lef/CMakeFiles/lef.dir/lef/lefiProp.cpp.o
+[  0%] Building CXX object src/odb/src/lef/CMakeFiles/lef.dir/lef/lefiPropType.cpp.o
+[  1%] Building CXX object src/odb/src/lef/CMakeFiles/lef.dir/lef/lefiTBExt.cpp.o
+[  1%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/defiIOTiming.cpp.o
+[  1%] Building CXX object src/odb/src/lef/CMakeFiles/lef.dir/lef/lefiUnits.cpp.o
+[  1%] Building CXX object src/odb/src/lef/CMakeFiles/lef.dir/lef/lefiVia.cpp.o
+[  1%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/defiMisc.cpp.o
+[  1%] Building CXX object src/odb/src/lef/CMakeFiles/lef.dir/lef/lefiViaRule.cpp.o
+[  1%] Building CXX object src/odb/src/lef/CMakeFiles/lef.dir/lef/lef_keywords.cpp.o
+[  1%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/defiNet.cpp.o
+[  1%] Building CXX object src/odb/src/lef/CMakeFiles/lef.dir/lef/lefrCallbacks.cpp.o
+[  1%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/defiNonDefault.cpp.o
+[  1%] Building CXX object src/odb/src/lef/CMakeFiles/lef.dir/lef/lefrData.cpp.o
+[  1%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/defiPartition.cpp.o
+[  1%] Building CXX object src/odb/src/lef/CMakeFiles/lef.dir/lef/lefrReader.cpp.o
+[  1%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/defiPath.cpp.o
+[  1%] Building CXX object src/odb/src/lef/CMakeFiles/lef.dir/lef/lefrSettings.cpp.o
+[  1%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/defiPinCap.cpp.o
+[  1%] Building CXX object src/odb/src/lef/CMakeFiles/lef.dir/lef/lefwWriterCalls.cpp.o
+[  1%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/defiPinProp.cpp.o
+[  1%] Building CXX object src/odb/src/lef/CMakeFiles/lef.dir/lef/lefwWriter.cpp.o
+[  1%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/defiProp.cpp.o
+[  1%] Building CXX object src/odb/src/lef/CMakeFiles/lef.dir/lef_parser.cpp.o
+[  1%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/defiPropType.cpp.o
+[  1%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/defiRegion.cpp.o
+[  1%] Linking CXX static library liblef.a
+[  1%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/defiRowTrack.cpp.o
+[  1%] Built target lef
+[  1%] Built target linenoise
+[  1%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/defiScanchain.cpp.o
+[  1%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/defiSite.cpp.o
+[  1%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/defiSlot.cpp.o
+[  1%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/defiTimingDisable.cpp.o
+[  1%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/defiUtil.cpp.o
+[  1%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/defiVia.cpp.o
+[  1%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/def_keywords.cpp.o
+[  1%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/defrCallbacks.cpp.o
+[  1%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/defrData.cpp.o
+[  1%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/defrReader.cpp.o
+[  3%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/defrSettings.cpp.o
+[  3%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/defwWriterCalls.cpp.o
+[  3%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def/defwWriter.cpp.o
+[  3%] Building CXX object src/odb/src/def/CMakeFiles/def.dir/def_parser.cpp.o
+[  3%] Linking CXX static library libdef.a
+[  3%] Built target def
+[  3%] Built target gui_RUNTIME_HEADER
+[  3%] Building CXX object src/ppl/src/munkres/CMakeFiles/Munkres.dir/src/Hungarian.cpp.o
+[  3%] Linking CXX static library libMunkres.a
+[  3%] Built target Munkres
+[  3%] Building CXX object src/sta/CMakeFiles/OpenSTA.dir/app/StaMain.cc.o
+[  3%] Building CXX object src/utl/CMakeFiles/utl_py.dir/CMakeFiles/utl_py.dir/Logger-pyPYTHON_wrap.cxx.o
+[  3%] Building CXX object src/sta/CMakeFiles/OpenSTA.dir/dcalc/ArcDcalcWaveforms.cc.o
+[  3%] Building CXX object src/sta/CMakeFiles/OpenSTA.dir/dcalc/ArcDelayCalc.cc.o
+[  3%] Building CXX object src/utl/CMakeFiles/utl_py.dir/utl_py-pythonInitVar.cc.o
+[  3%] Linking CXX static library _utl_py.a
+[  3%] Built target utl_py
+[  3%] Building CXX object src/sta/CMakeFiles/OpenSTA.dir/dcalc/ArnoldiDelayCalc.cc.o
+[  3%] Building CXX object src/sta/CMakeFiles/OpenSTA.dir/dcalc/ArnoldiReduce.cc.o
+[  3%] Building CXX object src/utl/CMakeFiles/utl_lib.dir/src/Metrics.cpp.o
+[  3%] Building CXX object src/sta/CMakeFiles/OpenSTA.dir/dcalc/CcsCeffDelayCalc.cc.o
+[  3%] Building CXX object src/utl/CMakeFiles/utl_lib.dir/src/CFileUtils.cpp.o
+[  3%] Building CXX object src/sta/CMakeFiles/OpenSTA.dir/dcalc/Delay.cc.o
+[  3%] Building CXX object src/sta/CMakeFiles/OpenSTA.dir/dcalc/DelayCalc.cc.o
+[  3%] Building CXX object src/utl/CMakeFiles/utl_lib.dir/src/ScopedTemporaryFile.cpp.o
+[  3%] Building CXX object src/sta/CMakeFiles/OpenSTA.dir/dcalc/DelayCalcBase.cc.o
+make[3]: *** [third-party/abc/CMakeFiles/libabc.dir/build.make:22016: third-party/abc/CMakeFiles/libabc.dir/depend] Terminated
+make[3]: *** [third-party/slang-elab/third_party/slang/source/CMakeFiles/slang_slang.dir/build.make:2270: third-party/slang-elab/third_party/slang/source/CMakeFiles/slang_slang.dir/depend] Terminated
+make[2]: *** [CMakeFiles/Makefile2:4276: third-party/abc/CMakeFiles/libabc.dir/all] Terminated
+make[1]: *** [CMakeFiles/Makefile2:4775: src/CMakeFiles/openroad.dir/rule] Terminated
+make[3]: *** [src/sta/CMakeFiles/OpenSTA.dir/build.make:295: src/sta/CMakeFiles/OpenSTA.dir/dcalc/DelayCalcBase.cc.o] Terminated
+make: *** [Makefile:335: openroad] Terminated
+make[3]: *** [src/utl/CMakeFiles/utl_lib.dir/build.make:107: src/utl/CMakeFiles/utl_lib.dir/src/ScopedTemporaryFile.cpp.o] Terminated

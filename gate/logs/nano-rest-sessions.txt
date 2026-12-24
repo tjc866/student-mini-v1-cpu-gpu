@@ -1,0 +1,39 @@
+跳过 0a7fb585（已完成）
+跳过 2cc31bf1（已完成）
+跳过 2f4bd781（已完成）
+--- 6355661e 22:20:16
+    rc=1
+    tokens: 67 73 58 30 68 8 4 
+--- 7de13d49 22:20:19
+跳过 0a7fb585（已完成）
+跳过 2cc31bf1（已完成）
+跳过 2f4bd781（已完成）
+--- 6355661e 22:21:12
+    rc=1
+    无 console.log（work=未知）
+          os.mkdir(self, mode)
+          ~~~~~~~~^^^^^^^^^^^^
+      FileExistsError: [Errno 17] File exists: '/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/build/student-mini/native-cpu/ef7905e90945a887da3772742005a793869a5096936d8f8d430f011ef64a69d2'
+--- 7de13d49 22:21:14
+    rc=1
+    无 console.log（work=未知）
+          os.mkdir(self, mode)
+          ~~~~~~~~^^^^^^^^^^^^
+      FileExistsError: [Errno 17] File exists: '/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/build/student-mini/native-cpu/8661a1ce5156706eae33c9e8212fb447fe9e9f36143fb4f87c6f0961f87ef952'
+--- 82311220 22:21:16
+跳过 0a7fb585
+跳过 2cc31bf1
+跳过 2f4bd781
+--- 6355661e 22:22:14
+    rc=0
+    tokens: 92 16 15 8 4 
+--- 7de13d49 22:39:46
+    rc=0
+    tokens: 67 69 84 97 90 56 71 51 82 8 4 
+--- 82311220 22:56:52
+    rc=0
+    tokens: 67 73 58 30 68 8 4 
+--- 8dff2c5c 23:14:25
+    rc=0
+    tokens: 23 52 109 4 
+--- b5590cc8 23:32:17

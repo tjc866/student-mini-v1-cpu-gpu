@@ -1,0 +1,8 @@
+=== 1) Verilator 构建 ===
+verilate rc=0
+=== 2) 跑 RTL ===
+rc=0
+1260 /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/unit-tb/rtl_dump.txt
+5 1 1 1 1 1 0 2274908837 0 0
+6 1 1 1 1 1 0 2274908837 0 1
+7 1 1 1 1 1 0 2274908837 2274908837 0

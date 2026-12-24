@@ -1,0 +1,44 @@
+
+[1m== 1/4 准备算子源码 ==[0m
+已去掉 MMIO 块
+包含文件:
+#include "numeric_luts.h"
+#include "operator_scalar.h"
+#include "student_mini_scalar.h"
+#include <limits.h>
+#include <stdint.h>
+#include <string.h>
+完成：/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/tests/regression/w8a8ops
+
+[1m== 2/4 configure（让新 app 进入构建树） ==[0m
+configure 完成
+
+[1m== 3/4 找官方输入 ==[0m
+输入: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/build/student-mini/input-v1/28ef8f5cc8087e29fcf934fb76c21faf6670f6c989c4832310739eda0522093a/inputs.bin
+
+[1m== 4/4 构建并跑（约 30-50 分钟） ==[0m
+                                                                                                                                       : ... note: In instance 'rtlsim_shim.vortex.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.execute.alu_unit.g_blocks[0].muldiv_unit'
+   39 |     wire is_w8a8_op = (execute_if.data.op_args.alu.imm20 == 16'h05A8);
+      |                                                          ^~
+                      /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/rtl/core/VX_alu_unit.sv:109:1: ... note: In file included from 'VX_alu_unit.sv'
+                      /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/rtl/core/VX_execute.sv:93:1: ... note: In file included from 'VX_execute.sv'
+                      /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/rtl/core/VX_core.sv:314:1: ... note: In file included from 'VX_core.sv'
+                      /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/rtl/VX_socket.sv:849:1: ... note: In file included from 'VX_socket.sv'
+                      /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/rtl/VX_cluster.sv:377:1: ... note: In file included from 'VX_cluster.sv'
+                      /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/rtl/Vortex.sv:330:1: ... note: In file included from 'Vortex.sv'
+                      /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/sim/rtlsim/rtlsim_shim.sv:80:1: ... note: In file included from 'rtlsim_shim.sv'
+                      ... For warning description see https://verilator.org/warn/WIDTHEXPAND?v=5.050
+                      ... Use "/* verilator lint_off WIDTHEXPAND */" and lint_on around source to disable this message.
+%Warning-WIDTHEXPAND: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/rtl/core/VX_decode.sv:229:39: Operator ASSIGN expects 20 bits on the Assign RHS, but Assign RHS's CONST '16'h5a8' generates 16 bits.
+                                                                                                                                    : ... note: In instance 'rtlsim_shim.vortex.g_clusters[0].cluster.g_sockets[0].socket.g_cores[0].core.decode'
+  229 |                     op_args.alu.imm20 = 16'h05A8;
+      |                                       ^
+                      /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/rtl/core/VX_core.sv:285:1: ... note: In file included from 'VX_core.sv'
+                      /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/rtl/VX_socket.sv:849:1: ... note: In file included from 'VX_socket.sv'
+                      /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/rtl/VX_cluster.sv:377:1: ... note: In file included from 'VX_cluster.sv'
+                      /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/hw/rtl/Vortex.sv:330:1: ... note: In file included from 'Vortex.sv'
+                      /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/sim/rtlsim/rtlsim_shim.sv:80:1: ... note: In file included from 'rtlsim_shim.sv'
+%Error: Exiting due to 2 error(s)
+make[1]: *** [Makefile:203: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/build/sw/runtime/rtlsim/../librtlsim.so] Error 1
+make: *** [Makefile:42: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/build/sw/runtime/rtlsim/../librtlsim.so] Error 2
+Error building driver: ./ci/../sw/runtime/rtlsim

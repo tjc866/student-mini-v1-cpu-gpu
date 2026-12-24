@@ -1,0 +1,4 @@
+=== 完整 abc 优化（后台）18:55:46 ===
+已启动（后台）
+696 bash -c timeout -k 10 3600 yosys /tmp/fullopt.ys > /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/logs/fullopt.log 2>&1; echo rc=$? >> /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/logs/fullopt.log
+698 timeout -k 10 3600 yosys /tmp/fullopt.ys

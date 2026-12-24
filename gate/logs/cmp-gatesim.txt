@@ -1,0 +1,12 @@
+wrap rc=0
+=== 编译 ===
+compile rc=0
+=== 轨迹（带 clk）===
+向量: [('0x183a8b5', 0), ('0x37800000', 1), ('0x47800000', 1), ('0x377fffff', 0), ('0x47800001', 0), ('0x0', 0), ('0x3f800000', 1), ('0xff800000', 0), ('0x7f800000', 0), ('0xb7800000', 0)]
+=== 回放 ===
+rc=0
+  cycles = 10
+  checked_cycles = 10
+  mismatched_cycles = 0
+  first_mismatch_cycle = -1
+  first_mismatch_bits = 

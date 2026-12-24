@@ -1,0 +1,11 @@
+=== 重建 + 跑 ===
+verilate rc=0
+dump 行数: 400
+=== 转轨迹 ===
+  轨迹 400 周期
+=== 回放 ===
+  cycles = 414
+  checked_cycles = 400
+  mismatched_cycles = 400
+  first_mismatch_cycle = 14
+  first_mismatch_bits = 0 4 5 8 9 10 11 12 13 34 

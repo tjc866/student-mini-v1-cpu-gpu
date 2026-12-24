@@ -1,0 +1,4 @@
+rc=0
+status=0 count=5 p1=1 p2=4 p3=26
+tokens: 92 16 15 8 4
+PERF: instrs=1315806, cycles=13681534, IPC=0.096

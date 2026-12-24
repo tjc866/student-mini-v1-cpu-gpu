@@ -1,0 +1,10 @@
+=== 确认 LTO 已关 ===
+CMAKE_INTERPROCEDURAL_OPTIMIZATION:UNINITIALIZED=OFF
+=== make -j4 openroad 23:09:04 ===
+rc=137 23:40:01
+未生成
+make[3]: *** [src/odb/src/3dblox/CMakeFiles/3dblox.dir/build.make:177: src/odb/src/3dblox/CMakeFiles/3dblox.dir/dbxWriter.cpp.o] Terminated
+make[3]: *** [src/odb/src/3dblox/CMakeFiles/3dblox.dir/build.make:191: src/odb/src/3dblox/CMakeFiles/3dblox.dir/verilogWriter.cpp.o] Terminated
+make[3]: *** [src/odb/src/3dblox/CMakeFiles/3dblox.dir/build.make:205: src/odb/src/3dblox/CMakeFiles/3dblox.dir/3dblox.cpp.o] Terminated
+make[2]: *** [CMakeFiles/Makefile2:5467: src/odb/src/3dblox/CMakeFiles/3dblox.dir/all] Terminated
+make[1]: *** [CMakeFiles/Makefile2:4775: src/CMakeFiles/openroad.dir/rule] Terminated

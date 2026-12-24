@@ -1,0 +1,1999 @@
+OpenROAD 90e29809c3d41f5ad289576e4c0c05b80c700bcd 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/merged.lef at line 791.
+
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/merged.lef at line 69777.
+
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/merged.lef, created 13 layers, 25 vias, 441 library cells
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/models/vortex_sp_32x1024_w4_grid.lef, created 1 library cells
+[WARNING STA-1171] /home/TJC/.volare/volare/sky130/versions/7519dfb04400f224f140749cda44ee7de6f5e095/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 23, default_fanout_load is 0.0.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr0[9] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr0[8] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr0[7] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr0[6] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr0[5] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr0[4] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr0[3] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr0[2] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr0[1] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr0[0] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr1[9] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr1[8] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr1[7] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr1[6] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr1[5] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr1[4] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr1[3] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr1[2] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr1[1] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr1[0] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[31] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[30] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[29] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[28] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[27] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[26] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[25] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[24] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[23] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[22] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[21] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[20] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[19] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[18] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[17] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[16] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[15] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[14] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[13] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[12] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[11] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[10] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[9] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[8] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[7] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[6] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[5] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[4] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[3] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[2] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[1] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[0] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[31] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[30] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[29] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[28] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[27] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[26] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[25] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[24] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[23] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[22] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[21] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[20] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[19] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[18] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[17] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[16] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[15] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[14] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[13] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[12] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[11] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[10] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[9] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[8] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[7] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[6] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[5] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[4] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[3] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[2] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[1] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[0] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin wmask0[3] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin wmask0[2] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin wmask0[1] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin wmask0[0] missing from LEF macro.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497127, instance \VexRiscv.IBusCachedPlugin_cache.banks_0.0.0.u_macro  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497127, instance \VexRiscv.IBusCachedPlugin_cache.banks_0.0.0.u_macro  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497127, instance \VexRiscv.IBusCachedPlugin_cache.banks_0.0.0.u_macro  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497127, instance \VexRiscv.IBusCachedPlugin_cache.banks_0.0.0.u_macro  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497127, instance \VexRiscv.IBusCachedPlugin_cache.banks_0.0.0.u_macro  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497138, instance \VexRiscv.IBusCachedPlugin_cache.ways_0_tags.0.0.u_macro  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497138, instance \VexRiscv.IBusCachedPlugin_cache.ways_0_tags.0.0.u_macro  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497138, instance \VexRiscv.IBusCachedPlugin_cache.ways_0_tags.0.0.u_macro  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497138, instance \VexRiscv.IBusCachedPlugin_cache.ways_0_tags.0.0.u_macro  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497138, instance \VexRiscv.IBusCachedPlugin_cache.ways_0_tags.0.0.u_macro  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497149, instance \VexRiscv.dataCache_1.ways_0_data_symbol0.0.0.u_macro  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497149, instance \VexRiscv.dataCache_1.ways_0_data_symbol0.0.0.u_macro  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497149, instance \VexRiscv.dataCache_1.ways_0_data_symbol0.0.0.u_macro  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497149, instance \VexRiscv.dataCache_1.ways_0_data_symbol0.0.0.u_macro  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497149, instance \VexRiscv.dataCache_1.ways_0_data_symbol0.0.0.u_macro  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497160, instance \VexRiscv.dataCache_1.ways_0_data_symbol1.0.0.u_macro  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497160, instance \VexRiscv.dataCache_1.ways_0_data_symbol1.0.0.u_macro  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497160, instance \VexRiscv.dataCache_1.ways_0_data_symbol1.0.0.u_macro  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497160, instance \VexRiscv.dataCache_1.ways_0_data_symbol1.0.0.u_macro  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497160, instance \VexRiscv.dataCache_1.ways_0_data_symbol1.0.0.u_macro  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497171, instance \VexRiscv.dataCache_1.ways_0_data_symbol2.0.0.u_macro  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497171, instance \VexRiscv.dataCache_1.ways_0_data_symbol2.0.0.u_macro  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497171, instance \VexRiscv.dataCache_1.ways_0_data_symbol2.0.0.u_macro  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497171, instance \VexRiscv.dataCache_1.ways_0_data_symbol2.0.0.u_macro  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497171, instance \VexRiscv.dataCache_1.ways_0_data_symbol2.0.0.u_macro  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497182, instance \VexRiscv.dataCache_1.ways_0_data_symbol3.0.0.u_macro  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497182, instance \VexRiscv.dataCache_1.ways_0_data_symbol3.0.0.u_macro  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497182, instance \VexRiscv.dataCache_1.ways_0_data_symbol3.0.0.u_macro  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497182, instance \VexRiscv.dataCache_1.ways_0_data_symbol3.0.0.u_macro  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497182, instance \VexRiscv.dataCache_1.ways_0_data_symbol3.0.0.u_macro  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497193, instance \VexRiscv.dataCache_1.ways_0_tags.0.0.u_macro  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497193, instance \VexRiscv.dataCache_1.ways_0_tags.0.0.u_macro  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497193, instance \VexRiscv.dataCache_1.ways_0_tags.0.0.u_macro  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497193, instance \VexRiscv.dataCache_1.ways_0_tags.0.0.u_macro  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497193, instance \VexRiscv.dataCache_1.ways_0_tags.0.0.u_macro  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497204, instance \data_mem_quad0.0.0.u_macro  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497204, instance \data_mem_quad0.0.0.u_macro  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497204, instance \data_mem_quad0.0.0.u_macro  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497204, instance \data_mem_quad0.0.0.u_macro  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497204, instance \data_mem_quad0.0.0.u_macro  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497215, instance \data_mem_quad0.0.1.u_macro  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497215, instance \data_mem_quad0.0.1.u_macro  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497215, instance \data_mem_quad0.0.1.u_macro  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497215, instance \data_mem_quad0.0.1.u_macro  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497215, instance \data_mem_quad0.0.1.u_macro  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497226, instance \data_mem_quad1.0.0.u_macro  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497226, instance \data_mem_quad1.0.0.u_macro  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497226, instance \data_mem_quad1.0.0.u_macro  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497226, instance \data_mem_quad1.0.0.u_macro  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497226, instance \data_mem_quad1.0.0.u_macro  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497237, instance \data_mem_quad1.0.1.u_macro  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497237, instance \data_mem_quad1.0.1.u_macro  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497237, instance \data_mem_quad1.0.1.u_macro  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497237, instance \data_mem_quad1.0.1.u_macro  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497237, instance \data_mem_quad1.0.1.u_macro  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497248, instance \data_mem_quad2.0.0.u_macro  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497248, instance \data_mem_quad2.0.0.u_macro  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497248, instance \data_mem_quad2.0.0.u_macro  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497248, instance \data_mem_quad2.0.0.u_macro  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497248, instance \data_mem_quad2.0.0.u_macro  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497259, instance \data_mem_quad2.0.1.u_macro  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497259, instance \data_mem_quad2.0.1.u_macro  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497259, instance \data_mem_quad2.0.1.u_macro  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497259, instance \data_mem_quad2.0.1.u_macro  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497259, instance \data_mem_quad2.0.1.u_macro  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497270, instance \data_mem_quad3.0.0.u_macro  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497270, instance \data_mem_quad3.0.0.u_macro  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497270, instance \data_mem_quad3.0.0.u_macro  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497270, instance \data_mem_quad3.0.0.u_macro  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497270, instance \data_mem_quad3.0.0.u_macro  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497281, instance \data_mem_quad3.0.1.u_macro  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497281, instance \data_mem_quad3.0.1.u_macro  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497281, instance \data_mem_quad3.0.1.u_macro  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497281, instance \data_mem_quad3.0.1.u_macro  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497281, instance \data_mem_quad3.0.1.u_macro  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497292, instance \sram.0.0.u_macro  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497292, instance \sram.0.0.u_macro  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497292, instance \sram.0.0.u_macro  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497292, instance \sram.0.0.u_macro  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497292, instance \sram.0.0.u_macro  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497303, instance \sram_1.0.0.u_macro  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497303, instance \sram_1.0.0.u_macro  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497303, instance \sram_1.0.0.u_macro  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497303, instance \sram_1.0.0.u_macro  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497303, instance \sram_1.0.0.u_macro  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497314, instance \tag_mem.0.0.u_macro  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497314, instance \tag_mem.0.0.u_macro  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497314, instance \tag_mem.0.0.u_macro  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497314, instance \tag_mem.0.0.u_macro  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_baseline_synth_clean.v line 497314, instance \tag_mem.0.0.u_macro  port wmask0 not found.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr0[0] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr0[1] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr0[2] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr0[3] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr0[4] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr0[5] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr0[6] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr0[7] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr0[8] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr0[9] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr1[0] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr1[1] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr1[2] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr1[3] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr1[4] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr1[5] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr1[6] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr1[7] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr1[8] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr1[9] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[0] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[1] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[2] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[3] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[4] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[5] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[6] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[7] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[8] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[9] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[10] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[11] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[12] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[13] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[14] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[15] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[16] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[17] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[18] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[19] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[20] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[21] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[22] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[23] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[24] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[25] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[26] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[27] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[28] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[29] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[30] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[31] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin wmask0[0] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin wmask0[1] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin wmask0[2] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin wmask0[3] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[0] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[1] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[2] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[3] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[4] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[5] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[6] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[7] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[8] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[9] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[10] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[11] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[12] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[13] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[14] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[15] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[16] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[17] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[18] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[19] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[20] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[21] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[22] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[23] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[24] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[25] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[26] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[27] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[28] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[29] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[30] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[31] missing from liberty cell.
+[WARNING IFP-0028] Core area lower left (20.000, 20.000) snapped to (20.240, 21.760).
+[INFO IFP-0001] Added 1675 rows of 11216 site unithd.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 5200.000 4600.000 ) um
+[INFO IFP-0101] Core BBox: ( 20.240 21.760 ) ( 5179.600 4577.760 ) um
+[INFO IFP-0102] Core area:                     23506044.160 um^2
+[INFO IFP-0103] Total instances area:          15188645.120 um^2
+[INFO IFP-0104] Effective utilization:                0.646
+[INFO IFP-0105] Number of instances:                  76391
+[WARNING MPL-0002] Could not align all pins of the macro VexRiscv.IBusCachedPlugin_cache.banks_0.0.0.u_macro to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro VexRiscv.IBusCachedPlugin_cache.banks_0.0.0.u_macro placed. Bounding box (107.540um, 422.840um), (862.100um, 1502.840um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro VexRiscv.IBusCachedPlugin_cache.ways_0_tags.0.0.u_macro to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro VexRiscv.IBusCachedPlugin_cache.ways_0_tags.0.0.u_macro placed. Bounding box (967.740um, 422.840um), (1722.300um, 1502.840um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro VexRiscv.dataCache_1.ways_0_data_symbol0.0.0.u_macro to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro VexRiscv.dataCache_1.ways_0_data_symbol0.0.0.u_macro placed. Bounding box (1827.940um, 422.840um), (2582.500um, 1502.840um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro VexRiscv.dataCache_1.ways_0_data_symbol1.0.0.u_macro to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro VexRiscv.dataCache_1.ways_0_data_symbol1.0.0.u_macro placed. Bounding box (2688.140um, 422.840um), (3442.700um, 1502.840um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro VexRiscv.dataCache_1.ways_0_data_symbol2.0.0.u_macro to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro VexRiscv.dataCache_1.ways_0_data_symbol2.0.0.u_macro placed. Bounding box (3548.340um, 422.840um), (4302.900um, 1502.840um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro VexRiscv.dataCache_1.ways_0_data_symbol3.0.0.u_macro to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro VexRiscv.dataCache_1.ways_0_data_symbol3.0.0.u_macro placed. Bounding box (4408.540um, 422.840um), (5163.100um, 1502.840um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro VexRiscv.dataCache_1.ways_0_tags.0.0.u_macro to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro VexRiscv.dataCache_1.ways_0_tags.0.0.u_macro placed. Bounding box (107.540um, 1814.800um), (862.100um, 2894.800um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro data_mem_quad0.0.0.u_macro to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro data_mem_quad0.0.0.u_macro placed. Bounding box (967.740um, 1814.800um), (1722.300um, 2894.800um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro data_mem_quad0.0.1.u_macro to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro data_mem_quad0.0.1.u_macro placed. Bounding box (1827.940um, 1814.800um), (2582.500um, 2894.800um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro data_mem_quad1.0.0.u_macro to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro data_mem_quad1.0.0.u_macro placed. Bounding box (2688.140um, 1814.800um), (3442.700um, 2894.800um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro data_mem_quad1.0.1.u_macro to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro data_mem_quad1.0.1.u_macro placed. Bounding box (3548.340um, 1814.800um), (4302.900um, 2894.800um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro data_mem_quad2.0.0.u_macro to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro data_mem_quad2.0.0.u_macro placed. Bounding box (4408.540um, 1814.800um), (5163.100um, 2894.800um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro data_mem_quad2.0.1.u_macro to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro data_mem_quad2.0.1.u_macro placed. Bounding box (107.540um, 3191.120um), (862.100um, 4271.120um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro data_mem_quad3.0.0.u_macro to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro data_mem_quad3.0.0.u_macro placed. Bounding box (967.740um, 3191.120um), (1722.300um, 4271.120um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro data_mem_quad3.0.1.u_macro to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro data_mem_quad3.0.1.u_macro placed. Bounding box (1827.940um, 3191.120um), (2582.500um, 4271.120um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro sram.0.0.u_macro to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro sram.0.0.u_macro placed. Bounding box (2688.140um, 3191.120um), (3442.700um, 4271.120um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro sram_1.0.0.u_macro to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro sram_1.0.0.u_macro placed. Bounding box (3548.340um, 3191.120um), (4302.900um, 4271.120um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro tag_mem.0.0.u_macro to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro tag_mem.0.0.u_macro placed. Bounding box (4408.540um, 3191.120um), (5163.100um, 4271.120um). Orientation R0
+Found 18 macro blocks.
+Using 2 tracks default min distance between IO pins.
+[INFO PPL-0001] Number of available slots 18056
+[INFO PPL-0002] Number of I/O             151
+[INFO PPL-0003] Number of I/O w/sink      150
+[INFO PPL-0004] Number of I/O w/o sink    1
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 357337.75 um.
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: ( 20.240 21.760 ) ( 5179.600 4577.760 ) um
+[INFO GPL-0016] Core area:                  23506044.160 um^2
+[INFO GPL-0036] Movable instances area:     519998.720 um^2
+[INFO GPL-0037] Total instances area:       15238224.666 um^2
+[INFO GPL-0035] Pin density area adjust:     99011.879 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:             76391
+[INFO GPL-0007] Movable instances:               76373
+[INFO GPL-0008] Fixed instances:                    18
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                  77396
+[INFO GPL-0011] Number of pins:                 273731
+[INFO GPL-0012] Die BBox:       (  0.000  0.000 ) ( 5200.000 4600.000 ) um
+[INFO GPL-0013] Placement BBox: ( 20.240 21.760 ) ( 5179.600 4577.760 ) um
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                23506044.160 um^2
+[INFO GPL-0017] Fixed instances area:       14718225.946 um^2
+[INFO GPL-0018] Movable instances area:     619010.599 um^2
+[INFO GPL-0019] Utilization:                     7.044 %
+[INFO GPL-0020] Standard cells area:        619010.599 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 0	Core center = 76373	Region center = 0
+[InitialPlace]  Iter: 1 conjugate gradient residual: 0.00863806 HPWL: 993785985
+[InitialPlace]  Iter: 2 conjugate gradient residual: 0.02630943 HPWL: 944352470
+[InitialPlace]  Iter: 3 conjugate gradient residual: 0.01056611 HPWL: 940625760
+[InitialPlace]  Iter: 4 conjugate gradient residual: 0.01940973 HPWL: 940813650
+[InitialPlace]  Iter: 5 conjugate gradient residual: 0.01082762 HPWL: 937259631
+[InitialPlace]  Iter: 6 conjugate gradient residual: 0.01323361 HPWL: 937620908
+[InitialPlace]  Iter: 7 conjugate gradient residual: 0.01315928 HPWL: 937430921
+[InitialPlace]  Iter: 8 conjugate gradient residual: 0.01215795 HPWL: 936972977
+[InitialPlace]  Iter: 9 conjugate gradient residual: 0.01174591 HPWL: 933892016
+[InitialPlace]  Iter: 10 conjugate gradient residual: 0.01158367 HPWL: 933666316
+[InitialPlace]  Iter: 11 conjugate gradient residual: 0.01230024 HPWL: 930478944
+[InitialPlace]  Iter: 12 conjugate gradient residual: 0.01444818 HPWL: 930528540
+[InitialPlace]  Iter: 13 conjugate gradient residual: 0.01087211 HPWL: 927336069
+[InitialPlace]  Iter: 14 conjugate gradient residual: 0.01591220 HPWL: 927553531
+[InitialPlace]  Iter: 15 conjugate gradient residual: 0.01240151 HPWL: 924635013
+[InitialPlace]  Iter: 16 conjugate gradient residual: 0.01768617 HPWL: 924664227
+[InitialPlace]  Iter: 17 conjugate gradient residual: 0.01050942 HPWL: 921659066
+[InitialPlace]  Iter: 18 conjugate gradient residual: 0.01344055 HPWL: 921815791
+[InitialPlace]  Iter: 19 conjugate gradient residual: 0.01095358 HPWL: 918615988
+[InitialPlace]  Iter: 20 conjugate gradient residual: 0.01466877 HPWL: 918901214
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.3000
+[INFO GPL-0024] Movable insts average area:      8.105 um^2
+[INFO GPL-0025] Ideal bin area:                 27.017 um^2
+[INFO GPL-0026] Ideal bin count:                870046
+[INFO GPL-0027] Total bin area:             23506044.160 um^2
+[INFO GPL-0028] Bin count (X, Y):         512 ,    512
+[INFO GPL-0029] Bin size (W * H):      10.077 *  8.898 um
+[INFO GPL-0030] Number of bins:                 262144
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9976 |  4.899827e+05 |   +0.00% |  2.74e-17 |      
+       10 |   0.9888 |  6.536510e+05 |  +33.40% |  4.37e-17 |      
+       20 |   0.9816 |  7.677688e+05 |  +17.46% |  7.04e-17 |      
+       30 |   0.9744 |  8.655026e+05 |  +12.73% |  1.13e-16 |      
+       40 |   0.9683 |  9.409849e+05 |   +8.72% |  1.83e-16 |      
+       50 |   0.9646 |  9.976600e+05 |   +6.02% |  2.96e-16 |      
+       60 |   0.9629 |  1.037028e+06 |   +3.95% |  4.80e-16 |      
+       70 |   0.9608 |  1.061946e+06 |   +2.40% |  7.80e-16 |      
+       80 |   0.9590 |  1.073551e+06 |   +1.09% |  1.27e-15 |      
+       90 |   0.9572 |  1.072690e+06 |   -0.08% |  2.07e-15 |      
+      100 |   0.9547 |  1.062350e+06 |   -0.96% |  3.37e-15 |      
+      110 |   0.9530 |  1.045656e+06 |   -1.57% |  5.49e-15 |      
+      120 |   0.9525 |  1.025600e+06 |   -1.92% |  8.93e-15 |      
+      130 |   0.9524 |  1.008647e+06 |   -1.65% |  1.46e-14 |      
+      140 |   0.9524 |  9.950201e+05 |   -1.35% |  2.37e-14 |      
+      150 |   0.9527 |  9.854440e+05 |   -0.96% |  3.86e-14 |      
+      160 |   0.9537 |  9.773678e+05 |   -0.82% |  6.29e-14 |      
+      170 |   0.9555 |  9.666298e+05 |   -1.10% |  1.02e-13 |      
+      180 |   0.9567 |  9.537631e+05 |   -1.33% |  1.67e-13 |      
+      190 |   0.9586 |  9.405564e+05 |   -1.38% |  2.72e-13 |      
+      200 |   0.9595 |  9.305393e+05 |   -1.07% |  4.43e-13 |      
+      210 |   0.9596 |  9.282313e+05 |   -0.25% |  7.21e-13 |      
+      220 |   0.9609 |  9.422928e+05 |   +1.51% |  1.17e-12 |      
+      230 |   0.9617 |  9.809042e+05 |   +4.10% |  1.90e-12 |      
+      240 |   0.9601 |  1.070290e+06 |   +9.11% |  3.07e-12 |      
+      250 |   0.9574 |  1.200711e+06 |  +12.19% |  4.94e-12 |      
+      260 |   0.9512 |  1.376535e+06 |  +14.64% |  7.89e-12 |      
+      270 |   0.9432 |  1.661650e+06 |  +20.71% |  1.25e-11 |      
+      280 |   0.9331 |  2.038768e+06 |  +22.70% |  1.95e-11 |      
+      290 |   0.9116 |  2.421437e+06 |  +18.77% |  3.05e-11 |      
+      300 |   0.8670 |  2.822200e+06 |  +16.55% |  4.75e-11 |      
+      310 |   0.8419 |  3.140048e+06 |  +11.26% |  7.48e-11 |      
+      320 |   0.8167 |  3.537344e+06 |  +12.65% |  1.17e-10 |      
+      330 |   0.7766 |  3.849732e+06 |   +8.83% |  1.83e-10 |      
+      340 |   0.7250 |  4.001346e+06 |   +3.94% |  2.93e-10 |      
+      350 |   0.6719 |  4.193801e+06 |   +4.81% |  4.68e-10 |      
+      360 |   0.6269 |  4.268471e+06 |   +1.78% |  7.55e-10 |      
+      370 |   0.5612 |  4.575486e+06 |   +7.19% |  1.19e-09 |      
+      380 |   0.5115 |  4.855002e+06 |   +6.11% |  1.88e-09 |      
+      390 |   0.4378 |  5.168042e+06 |   +6.45% |  2.96e-09 |      
+      400 |   0.3862 |  5.352575e+06 |   +3.57% |  4.73e-09 |      
+      410 |   0.3364 |  5.401862e+06 |   +0.92% |  7.47e-09 |      
+      420 |   0.3008 |  5.302719e+06 |   -1.84% |  1.10e-08 |      
+      430 |   0.2656 |  5.208010e+06 |   -1.79% |  1.62e-08 |      
+      440 |   0.2350 |  5.153786e+06 |   -1.04% |  2.39e-08 |      
+      450 |   0.2099 |  5.065578e+06 |   -1.71% |  3.52e-08 |      
+      460 |   0.1865 |  4.925102e+06 |   -2.77% |  5.18e-08 |      
+      470 |   0.1663 |  4.816392e+06 |   -2.21% |  7.63e-08 |      
+      480 |   0.1483 |  4.707001e+06 |   -2.27% |  1.12e-07 |      
+      490 |   0.1292 |  4.595547e+06 |   -2.37% |  1.66e-07 |      
+      500 |   0.1197 |  4.338022e+06 |   -5.60% |  2.44e-07 |      
+      510 |   0.1032 |  4.279262e+06 |   -1.35% |  3.59e-07 |      
+      513 |   0.0988 |  4.270864e+06 |          |  4.20e-07 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 513
+[INFO GPL-1002] Placed Cell Area            619010.5989
+[INFO GPL-1003] Available Free Area         8787818.2144
+[INFO GPL-1004] Minimum Feasible Density        0.0800 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.0783
+[INFO GPL-1008]     - For 80% usage of free space: 0.0880
+[INFO GPL-1009]     - For 50% usage of free space: 0.1409
+[INFO GPL-1014] Final placement area: 619010.60 (+0.00%)
+[INFO GPL-1018] Final HPWL (um): 4271267.80
+[INFO DPL-0006] Core area: 23506044.16 um^2
+[INFO DPL-0007] Movable instances area: 519998.72 um^2
+[INFO DPL-0008] Fixed instances area within core: 14668646.40 um^2
+[INFO DPL-0009] Utilization: 64.6%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (2 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 76373 cells
+[INFO DPL-0393]   height 398 row(s): 18 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |       5449 |      2019 |      3415
+        1 |         16 |         8 |         8
+        2 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 2.
+[INFO DPL-0500] Runtime: 3.18s
+Placement Analysis
+---------------------------------
+total displacement     181777.6 u
+average displacement        2.4 u
+max displacement          192.6 u
+original HPWL         4271267.8 u
+legalized HPWL        4328370.2 u
+delta HPWL                    1 %
+
+[WARNING CTS-0104] Clock wire resistance/capacitance values are zero.
+Use set_wire_rc to set them.
+[INFO CTS-0050] Root buffer is sky130_fd_sc_hd__buf_2.
+[INFO CTS-0051] Sink buffer is sky130_fd_sc_hd__buf_2.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    sky130_fd_sc_hd__buf_2
+[INFO CTS-0049] Characterization buffer is sky130_fd_sc_hd__buf_2.
+[INFO CTS-0007] Net "sys_clk" found for clock "core_clock".
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[INFO CTS-0011]  Clock net "sys_clk" for macros has 36 sinks.
+[INFO CTS-0011]  Clock net "sys_clk_regs" for registers has 6736 sinks.
+[INFO CTS-0008] TritonCTS found 2 clock nets.
+[INFO CTS-0097] Characterization used 1 buffer(s) types.
+[INFO CTS-0201] 18 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net sys_clk.
+[INFO CTS-0028]  Total number of sinks: 36.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0023]  Original sink region: [(139390, 423082), (4448335, 3191362)].
+[INFO CTS-0024]  Normalized sink region: [(10.2493, 31.109), (327.083, 234.659)].
+[INFO CTS-0025]     Width:  316.8342.
+[INFO CTS-0026]     Height: 203.5500.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 18
+    Sub-region size: 158.4171 X 203.5500
+[INFO CTS-0034]     Segment length (rounded): 80.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 9
+    Sub-region size: 158.4171 X 101.7750
+[INFO CTS-0034]     Segment length (rounded): 50.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 36.
+[INFO CTS-0201] 18 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net sys_clk_regs.
+[INFO CTS-0028]  Total number of sinks: 6736.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0023]  Original sink region: [(1250545, 31340), (3552385, 1772140)].
+[INFO CTS-0024]  Normalized sink region: [(91.9518, 2.30441), (261.205, 130.304)].
+[INFO CTS-0025]     Width:  169.2529.
+[INFO CTS-0026]     Height: 128.0000.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 3368
+    Sub-region size: 84.6265 X 128.0000
+[INFO CTS-0034]     Segment length (rounded): 42.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 1684
+    Sub-region size: 84.6265 X 64.0000
+[INFO CTS-0034]     Segment length (rounded): 32.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 842
+    Sub-region size: 42.3132 X 64.0000
+[INFO CTS-0034]     Segment length (rounded): 22.
+ Level 4
+    Direction: Vertical
+    Sinks per sub-region: 421
+    Sub-region size: 42.3132 X 32.0000
+[INFO CTS-0034]     Segment length (rounded): 16.
+ Level 5
+    Direction: Horizontal
+    Sinks per sub-region: 211
+    Sub-region size: 21.1566 X 32.0000
+[INFO CTS-0034]     Segment length (rounded): 10.
+ Level 6
+    Direction: Vertical
+    Sinks per sub-region: 106
+    Sub-region size: 21.1566 X 16.0000
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 7
+    Direction: Horizontal
+    Sinks per sub-region: 53
+    Sub-region size: 10.5783 X 16.0000
+[INFO CTS-0034]     Segment length (rounded): 6.
+ Level 8
+    Direction: Vertical
+    Sinks per sub-region: 27
+    Sub-region size: 10.5783 X 8.0000
+[INFO CTS-0034]     Segment length (rounded): 4.
+ Level 9
+    Direction: Horizontal
+    Sinks per sub-region: 14
+    Sub-region size: 5.2892 X 8.0000
+[INFO CTS-0034]     Segment length (rounded): 2.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 6736.
+[INFO CTS-0018]     Created 13 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 5.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 5.
+[INFO CTS-0015]     Created 13 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 8:2, 10:2..
+[INFO CTS-0017]     Max level of the clock tree: 2.
+[INFO CTS-0018]     Created 815 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 7.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 7.
+[INFO CTS-0015]     Created 815 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 3:1, 4:6, 5:11, 6:17, 7:34, 8:38, 9:39, 10:41, 11:27, 12:49, 13:31, 14:29, 15:33, 16:36, 17:21, 18:24, 19:16, 20:14, 21:7, 22:9, 23:5, 24:7, 25:4, 26:2, 27:3, 28:1, 30:2, 31:2, 33:2, 34:1..
+[INFO CTS-0017]     Max level of the clock tree: 9.
+[INFO CTS-0098] Clock net "sys_clk"
+[INFO CTS-0099]  Sinks 36
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 6809.32 um
+[INFO CTS-0102]  Path depth 5 - 5
+[INFO CTS-0207]  Dummy loads inserted 0
+[INFO CTS-0098] Clock net "sys_clk_regs"
+[INFO CTS-0099]  Sinks 6982
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 2224.66 um
+[INFO CTS-0102]  Path depth 7 - 7
+[INFO CTS-0207]  Dummy loads inserted 246
+[INFO CTS-0033] Balancing latency for clock core_clock
+[INFO CTS-0036]  inserted 11 delay buffers
+[INFO CTS-0037] Total number of delay buffers: 11
+[INFO CTS-0500] Runtime: 3.34s
+[INFO DPL-0006] Core area: 23506044.16 um^2
+[INFO DPL-0007] Movable instances area: 526539.99 um^2
+[INFO DPL-0008] Fixed instances area within core: 14668646.40 um^2
+[INFO DPL-0009] Utilization: 64.6%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (2 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 77459 cells
+[INFO DPL-0393]   height 398 row(s): 18 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |        533 |       135 |       398
+        1 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 1.
+[INFO DPL-0500] Runtime: 1.85s
+Placement Analysis
+---------------------------------
+total displacement       3433.7 u
+average displacement        0.0 u
+max displacement          262.8 u
+original HPWL         4536479.4 u
+legalized HPWL        4537051.4 u
+delta HPWL                    0 %
+
+[WARNING GRT-0281] Net _006279_ has a large fanout of 3843 terminals.
+[WARNING GRT-0281] Net _006307_ has a large fanout of 5151 terminals.
+[WARNING GRT-0281] Net _010853_ has a large fanout of 1122 terminals.
+[WARNING GRT-0281] Net _010854_ has a large fanout of 2121 terminals.
+[WARNING GRT-0281] Net build_soc_coursesimsoc_int_rst has a large fanout of 1450 terminals.
+[WARNING GRT-0281] Net builder_rhs_self0[4] has a large fanout of 5153 terminals.
+[WARNING GRT-0281] Net builder_rhs_self0[5] has a large fanout of 3833 terminals.
+[WARNING GRT-0281] Net builder_rhs_self0[6] has a large fanout of 2105 terminals.
+[WARNING GRT-0281] Net builder_rhs_self0[7] has a large fanout of 1138 terminals.
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: clknet_1_1_1_sys_clk
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: clknet_2_3_0_sys_clk
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: clknet_2_2_0_sys_clk
+[INFO RSZ-0046] Found 946 endpoints with hold violations.
+Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   | Endpoint
+--------------------------------------------------------------------------------------
+        0 |       0 |       0 |            0 |    +0.0% |  -4.502 | -3763.541 | _139644_/D
+    final |       3 |    1299 |            0 |    +0.1% |   0.003 |   0.000 | _139642_/D
+--------------------------------------------------------------------------------------
+[INFO RSZ-0132] Resized 3 instances.
+[INFO RSZ-0032] Inserted 1299 hold buffers.
+[INFO RSZ-0506] Runtime: 129.71s
+[INFO DPL-0006] Core area: 23506044.16 um^2
+[INFO DPL-0007] Movable instances area: 539595.01 um^2
+[INFO DPL-0008] Fixed instances area within core: 14668646.40 um^2
+[INFO DPL-0009] Utilization: 64.7%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (2 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 78758 cells
+[INFO DPL-0393]   height 398 row(s): 18 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |      11491 |       729 |      4822
+        1 |       9993 |       633 |      4200
+        2 |       6582 |       670 |      4140
+        3 |       4900 |       650 |      3713
+        4 |       4260 |       662 |      3422
+        5 |       3825 |       637 |      3064
+        6 |       3586 |       624 |      2796
+        7 |       3152 |       588 |      2549
+        8 |       2915 |       547 |      2335
+        9 |       2694 |       528 |      2118
+       10 |       2409 |       511 |      1874
+       20 |        924 |       242 |       682
+       30 |        465 |       149 |       316
+       40 |        243 |        81 |       162
+       50 |        180 |        54 |       126
+       60 |        140 |        36 |       104
+       70 |         20 |        10 |        10
+       80 |         12 |         4 |         8
+       90 |          4 |         2 |         2
+       93 |          4 |         2 |         2
+[WARNING DPL-0700] Negotiation phase 1: violations stuck at 4 for 3 consecutive iterations.
+Using old diamond search for 2 remaining illegal cells.
+diamond recovery: recovered 1/2 stuck cells.
+Negotiation phase 2: isolation point active, 1000 iterations.
+      400 |          0 |         0 |         0
+Negotiation phase 2 converged at iteration 0.
+[INFO DPL-0500] Runtime: 15.92s
+Placement Analysis
+---------------------------------
+total displacement      23576.2 u
+average displacement        0.3 u
+max displacement           79.5 u
+original HPWL         4553039.4 u
+legalized HPWL        4565054.1 u
+delta HPWL                    0 %
+
+[WARNING GRT-0281] Net _006279_ has a large fanout of 3843 terminals.
+[WARNING GRT-0281] Net _006307_ has a large fanout of 5151 terminals.
+[WARNING GRT-0281] Net _010853_ has a large fanout of 1122 terminals.
+[WARNING GRT-0281] Net _010854_ has a large fanout of 2121 terminals.
+[WARNING GRT-0281] Net build_soc_coursesimsoc_int_rst has a large fanout of 1450 terminals.
+[WARNING GRT-0281] Net builder_rhs_self0[4] has a large fanout of 5153 terminals.
+[WARNING GRT-0281] Net builder_rhs_self0[5] has a large fanout of 3833 terminals.
+[WARNING GRT-0281] Net builder_rhs_self0[6] has a large fanout of 2105 terminals.
+[WARNING GRT-0281] Net builder_rhs_self0[7] has a large fanout of 1138 terminals.
+[WARNING EST-0026] Missing route to pin _143231_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[0].
+[WARNING EST-0026] Missing route to pin _121055_/A1 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[0].
+[WARNING EST-0026] Missing route to pin _143241_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[10].
+[WARNING EST-0026] Missing route to pin _121095_/A1 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[10].
+[WARNING EST-0026] Missing route to pin _143242_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[11].
+[WARNING EST-0026] Missing route to pin _121099_/A1 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[11].
+[WARNING EST-0026] Missing route to pin _143243_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[12].
+[WARNING EST-0026] Missing route to pin _121103_/A1 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[12].
+[WARNING EST-0026] Missing route to pin _143245_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[14].
+[WARNING EST-0026] Missing route to pin _121111_/A1 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[14].
+[WARNING EST-0026] Missing route to pin _143246_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[15].
+[WARNING EST-0026] Missing route to pin _121115_/A1 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[15].
+[WARNING EST-0026] Missing route to pin _143248_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[17].
+[WARNING EST-0026] Missing route to pin _121123_/A1 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[17].
+[WARNING EST-0026] Missing route to pin _143249_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[18].
+[WARNING EST-0026] Missing route to pin _121127_/A1 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[18].
+[WARNING EST-0026] Missing route to pin _143250_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[19].
+[WARNING EST-0026] Missing route to pin _121131_/A1 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[19].
+[WARNING EST-0026] Missing route to pin _143232_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[1].
+[WARNING EST-0026] Missing route to pin _121059_/A1 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[1].
+[WARNING EST-0026] Missing route to pin _143251_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[20].
+[WARNING EST-0026] Missing route to pin _121135_/A1 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[20].
+[WARNING EST-0026] Missing route to pin _143252_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[21].
+[WARNING EST-0026] Missing route to pin _121139_/A1 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[21].
+[WARNING EST-0026] Missing route to pin _143253_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[22].
+[WARNING EST-0026] Missing route to pin _121143_/A1 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[22].
+[WARNING EST-0026] Missing route to pin _143254_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[23].
+[WARNING EST-0026] Missing route to pin _121147_/A1 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[23].
+[WARNING EST-0026] Missing route to pin _143255_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[24].
+[WARNING EST-0026] Missing route to pin _121151_/A1 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[24].
+[WARNING EST-0026] Missing route to pin _143256_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[25].
+[WARNING EST-0026] Missing route to pin _121155_/A1 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[25].
+[WARNING EST-0026] Missing route to pin _143257_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[26].
+[WARNING EST-0026] Missing route to pin _121159_/A1 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[26].
+[WARNING EST-0026] Missing route to pin _143258_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[27].
+[WARNING EST-0026] Missing route to pin _121163_/A1 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[27].
+[WARNING EST-0026] Missing route to pin _143259_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[28].
+[WARNING EST-0026] Missing route to pin _121167_/A1 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[28].
+[WARNING EST-0026] Missing route to pin _143260_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[29].
+[WARNING EST-0026] Missing route to pin _121171_/A1 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[29].
+[WARNING EST-0026] Missing route to pin _143233_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[2].
+[WARNING EST-0026] Missing route to pin _121063_/A1 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[2].
+[WARNING EST-0026] Missing route to pin _143261_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[30].
+[WARNING EST-0026] Missing route to pin _121175_/A1 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[30].
+[WARNING EST-0026] Missing route to pin _143262_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[31].
+[WARNING EST-0026] Missing route to pin _121179_/A1 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[31].
+[WARNING EST-0026] Missing route to pin _143234_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[3].
+[WARNING EST-0026] Missing route to pin _121067_/A1 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[3].
+[WARNING EST-0026] Missing route to pin _143235_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[4].
+[WARNING EST-0026] Missing route to pin _121071_/A1 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[4].
+[WARNING EST-0026] Missing route to pin _143236_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[5].
+[WARNING EST-0026] Missing route to pin _121075_/A1 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[5].
+[WARNING EST-0026] Missing route to pin _143237_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[6].
+[WARNING EST-0026] Missing route to pin _121079_/A1 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[6].
+[WARNING EST-0026] Missing route to pin _143238_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[7].
+[WARNING EST-0026] Missing route to pin _121083_/A1 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[7].
+[WARNING EST-0026] Missing route to pin _143239_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[8].
+[WARNING EST-0026] Missing route to pin _121087_/A1 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[8].
+[WARNING EST-0026] Missing route to pin _143240_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[9].
+[WARNING EST-0026] Missing route to pin _121091_/A1 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_badAddr[9].
+[WARNING EST-0026] Missing route to pin _143062_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_code[0].
+[WARNING EST-0026] Missing route to pin _121032_/A2 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_code[0].
+[WARNING EST-0026] Missing route to pin _143063_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_code[1].
+[WARNING EST-0026] Missing route to pin _121037_/A2 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_code[1].
+[WARNING EST-0026] Missing route to pin _143064_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_code[2].
+[WARNING EST-0026] Missing route to pin _121043_/B in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_code[2].
+[WARNING EST-0026] Missing route to pin _143065_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_code[3].
+[WARNING EST-0026] Missing route to pin _121049_/B in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionContext_code[3].
+[WARNING EST-0026] Missing route to pin _143903_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionValidsRegs_decode.
+[WARNING EST-0026] Missing route to pin _082103_/A1 in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionValidsRegs_decode.
+[WARNING EST-0026] Missing route to pin _142688_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionValidsRegs_execute.
+[WARNING EST-0026] Missing route to pin _071900_/A in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionValidsRegs_execute.
+[WARNING EST-0026] Missing route to pin _143502_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionValidsRegs_memory.
+[WARNING EST-0026] Missing route to pin _071901_/A in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionValidsRegs_memory.
+[WARNING EST-0026] Missing route to pin _140953_/Q in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionValidsRegs_writeBack.
+[WARNING EST-0026] Missing route to pin _071902_/A in net VexRiscv.CsrPlugin_exceptionPortCtrl_exceptionValidsRegs_writeBack.
+[WARNING EST-0026] Missing route to pin _141252_/Q in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121179_/S in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121175_/S in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121171_/S in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121167_/S in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121163_/S in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121159_/S in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121155_/S in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121151_/S in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121147_/S in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121143_/S in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121139_/S in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121135_/S in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121131_/S in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121127_/S in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121123_/S in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121119_/S in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121115_/S in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121111_/S in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121107_/S in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121103_/S in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121099_/S in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121095_/S in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121091_/S in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121087_/S in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121083_/S in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121079_/S in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121075_/S in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121071_/S in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121067_/S in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121063_/S in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121059_/S in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121055_/S in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121049_/A in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121043_/A in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _121027_/A in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _071905_/A in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _071904_/A in net VexRiscv.CsrPlugin_hadException.
+[WARNING EST-0026] Missing route to pin _143267_/Q in net VexRiscv.CsrPlugin_interrupt_code[3].
+[WARNING EST-0026] Missing route to pin _121048_/B in net VexRiscv.CsrPlugin_interrupt_code[3].
+[WARNING EST-0026] Missing route to pin _142687_/Q in net VexRiscv.CsrPlugin_interrupt_valid.
+[WARNING EST-0026] Missing route to pin _070328_/A in net VexRiscv.CsrPlugin_interrupt_valid.
+[WARNING EST-0026] Missing route to pin _143067_/Q in net VexRiscv.CsrPlugin_mcause_exceptionCode[0].
+[WARNING EST-0026] Missing route to pin _069778_/A in net VexRiscv.CsrPlugin_mcause_exceptionCode[0].
+[WARNING EST-0026] Missing route to pin _143068_/Q in net VexRiscv.CsrPlugin_mcause_exceptionCode[1].
+[WARNING EST-0026] Missing route to pin _069752_/A in net VexRiscv.CsrPlugin_mcause_exceptionCode[1].
+[WARNING EST-0026] Missing route to pin _143069_/Q in net VexRiscv.CsrPlugin_mcause_exceptionCode[2].
+[WARNING EST-0026] Missing route to pin _121042_/B in net VexRiscv.CsrPlugin_mcause_exceptionCode[2].
+[WARNING EST-0026] Missing route to pin _069730_/A2 in net VexRiscv.CsrPlugin_mcause_exceptionCode[2].
+[WARNING EST-0026] Missing route to pin _143066_/Q in net VexRiscv.CsrPlugin_mcause_interrupt.
+[WARNING EST-0026] Missing route to pin _121028_/A1 in net VexRiscv.CsrPlugin_mcause_interrupt.
+[WARNING EST-0026] Missing route to pin _069157_/B in net VexRiscv.CsrPlugin_mcause_interrupt.
+[WARNING EST-0026] Missing route to pin _143103_/Q in net VexRiscv.CsrPlugin_mcycle[0].
+[WARNING EST-0026] Missing route to pin _121844_/A in net VexRiscv.CsrPlugin_mcycle[0].
+[WARNING EST-0026] Missing route to pin _069781_/A in net VexRiscv.CsrPlugin_mcycle[0].
+[WARNING EST-0026] Missing route to pin _143113_/Q in net VexRiscv.CsrPlugin_mcycle[10].
+[WARNING EST-0026] Missing route to pin _121891_/B in net VexRiscv.CsrPlugin_mcycle[10].
+[WARNING EST-0026] Missing route to pin _069580_/A2 in net VexRiscv.CsrPlugin_mcycle[10].
+[WARNING EST-0026] Missing route to pin _069573_/A in net VexRiscv.CsrPlugin_mcycle[10].
+[WARNING EST-0026] Missing route to pin _143114_/Q in net VexRiscv.CsrPlugin_mcycle[11].
+[WARNING EST-0026] Missing route to pin _121892_/A in net VexRiscv.CsrPlugin_mcycle[11].
+[WARNING EST-0026] Missing route to pin _068999_/A in net VexRiscv.CsrPlugin_mcycle[11].
+[WARNING EST-0026] Missing route to pin _143115_/Q in net VexRiscv.CsrPlugin_mcycle[12].
+[WARNING EST-0026] Missing route to pin _121901_/B in net VexRiscv.CsrPlugin_mcycle[12].
+[WARNING EST-0026] Missing route to pin _069560_/A2 in net VexRiscv.CsrPlugin_mcycle[12].
+[WARNING EST-0026] Missing route to pin _069553_/A in net VexRiscv.CsrPlugin_mcycle[12].
+[WARNING EST-0026] Missing route to pin _143116_/Q in net VexRiscv.CsrPlugin_mcycle[13].
+[WARNING EST-0026] Missing route to pin _121902_/A in net VexRiscv.CsrPlugin_mcycle[13].
+[WARNING EST-0026] Missing route to pin _069540_/A2 in net VexRiscv.CsrPlugin_mcycle[13].
+[WARNING EST-0026] Missing route to pin _069533_/A in net VexRiscv.CsrPlugin_mcycle[13].
+[WARNING EST-0026] Missing route to pin _143117_/Q in net VexRiscv.CsrPlugin_mcycle[14].
+[WARNING EST-0026] Missing route to pin _121911_/B in net VexRiscv.CsrPlugin_mcycle[14].
+[WARNING EST-0026] Missing route to pin _121907_/A in net VexRiscv.CsrPlugin_mcycle[14].
+[WARNING EST-0026] Missing route to pin _121191_/B in net VexRiscv.CsrPlugin_mcycle[14].
+[WARNING EST-0026] Missing route to pin _069520_/A2 in net VexRiscv.CsrPlugin_mcycle[14].
+[WARNING EST-0026] Missing route to pin _069514_/B in net VexRiscv.CsrPlugin_mcycle[14].
+[WARNING EST-0026] Missing route to pin _143118_/Q in net VexRiscv.CsrPlugin_mcycle[15].
+[WARNING EST-0026] Missing route to pin _121912_/A in net VexRiscv.CsrPlugin_mcycle[15].
+[WARNING EST-0026] Missing route to pin _121191_/C in net VexRiscv.CsrPlugin_mcycle[15].
+[WARNING EST-0026] Missing route to pin _069499_/A2 in net VexRiscv.CsrPlugin_mcycle[15].
+[WARNING EST-0026] Missing route to pin _069493_/B in net VexRiscv.CsrPlugin_mcycle[15].
+[WARNING EST-0026] Missing route to pin _143119_/Q in net VexRiscv.CsrPlugin_mcycle[16].
+[WARNING EST-0026] Missing route to pin _121916_/A in net VexRiscv.CsrPlugin_mcycle[16].
+[WARNING EST-0026] Missing route to pin _069478_/A2 in net VexRiscv.CsrPlugin_mcycle[16].
+[WARNING EST-0026] Missing route to pin _069471_/A in net VexRiscv.CsrPlugin_mcycle[16].
+[WARNING EST-0026] Missing route to pin _143120_/Q in net VexRiscv.CsrPlugin_mcycle[17].
+[WARNING EST-0026] Missing route to pin _069457_/A2 in net VexRiscv.CsrPlugin_mcycle[17].
+[WARNING EST-0026] Missing route to pin _069450_/A in net VexRiscv.CsrPlugin_mcycle[17].
+[WARNING EST-0026] Missing route to pin _143121_/Q in net VexRiscv.CsrPlugin_mcycle[18].
+[WARNING EST-0026] Missing route to pin _121930_/B in net VexRiscv.CsrPlugin_mcycle[18].
+[WARNING EST-0026] Missing route to pin _121926_/A in net VexRiscv.CsrPlugin_mcycle[18].
+[WARNING EST-0026] Missing route to pin _121188_/B in net VexRiscv.CsrPlugin_mcycle[18].
+[WARNING EST-0026] Missing route to pin _069436_/A2 in net VexRiscv.CsrPlugin_mcycle[18].
+[WARNING EST-0026] Missing route to pin _069430_/B in net VexRiscv.CsrPlugin_mcycle[18].
+[WARNING EST-0026] Missing route to pin _143122_/Q in net VexRiscv.CsrPlugin_mcycle[19].
+[WARNING EST-0026] Missing route to pin _121931_/A in net VexRiscv.CsrPlugin_mcycle[19].
+[WARNING EST-0026] Missing route to pin _121188_/C in net VexRiscv.CsrPlugin_mcycle[19].
+[WARNING EST-0026] Missing route to pin _069415_/A2 in net VexRiscv.CsrPlugin_mcycle[19].
+[WARNING EST-0026] Missing route to pin _069409_/B in net VexRiscv.CsrPlugin_mcycle[19].
+[WARNING EST-0026] Missing route to pin _143104_/Q in net VexRiscv.CsrPlugin_mcycle[1].
+[WARNING EST-0026] Missing route to pin _121844_/B in net VexRiscv.CsrPlugin_mcycle[1].
+[WARNING EST-0026] Missing route to pin _069755_/A in net VexRiscv.CsrPlugin_mcycle[1].
+[WARNING EST-0026] Missing route to pin _143123_/Q in net VexRiscv.CsrPlugin_mcycle[20].
+[WARNING EST-0026] Missing route to pin _121945_/B in net VexRiscv.CsrPlugin_mcycle[20].
+[WARNING EST-0026] Missing route to pin _121940_/B in net VexRiscv.CsrPlugin_mcycle[20].
+[WARNING EST-0026] Missing route to pin _121186_/A in net VexRiscv.CsrPlugin_mcycle[20].
+[WARNING EST-0026] Missing route to pin _069394_/A2 in net VexRiscv.CsrPlugin_mcycle[20].
+[WARNING EST-0026] Missing route to pin _069387_/A in net VexRiscv.CsrPlugin_mcycle[20].
+[WARNING EST-0026] Missing route to pin _143124_/Q in net VexRiscv.CsrPlugin_mcycle[21].
+[WARNING EST-0026] Missing route to pin _121945_/C in net VexRiscv.CsrPlugin_mcycle[21].
+[WARNING EST-0026] Missing route to pin _121941_/A in net VexRiscv.CsrPlugin_mcycle[21].
+[WARNING EST-0026] Missing route to pin _121186_/B in net VexRiscv.CsrPlugin_mcycle[21].
+[WARNING EST-0026] Missing route to pin _069373_/A2 in net VexRiscv.CsrPlugin_mcycle[21].
+[WARNING EST-0026] Missing route to pin _069367_/B in net VexRiscv.CsrPlugin_mcycle[21].
+[WARNING EST-0026] Missing route to pin _143125_/Q in net VexRiscv.CsrPlugin_mcycle[22].
+[WARNING EST-0026] Missing route to pin _121946_/A in net VexRiscv.CsrPlugin_mcycle[22].
+[WARNING EST-0026] Missing route to pin _121186_/C in net VexRiscv.CsrPlugin_mcycle[22].
+[WARNING EST-0026] Missing route to pin _069352_/A2 in net VexRiscv.CsrPlugin_mcycle[22].
+[WARNING EST-0026] Missing route to pin _069345_/A in net VexRiscv.CsrPlugin_mcycle[22].
+[WARNING EST-0026] Missing route to pin _143126_/Q in net VexRiscv.CsrPlugin_mcycle[23].
+[WARNING EST-0026] Missing route to pin _121186_/D in net VexRiscv.CsrPlugin_mcycle[23].
+[WARNING EST-0026] Missing route to pin _069331_/A2 in net VexRiscv.CsrPlugin_mcycle[23].
+[WARNING EST-0026] Missing route to pin _069324_/A in net VexRiscv.CsrPlugin_mcycle[23].
+[WARNING EST-0026] Missing route to pin _143127_/Q in net VexRiscv.CsrPlugin_mcycle[24].
+[WARNING EST-0026] Missing route to pin _121966_/B in net VexRiscv.CsrPlugin_mcycle[24].
+[WARNING EST-0026] Missing route to pin _121956_/A in net VexRiscv.CsrPlugin_mcycle[24].
+[WARNING EST-0026] Missing route to pin _069310_/A2 in net VexRiscv.CsrPlugin_mcycle[24].
+[WARNING EST-0026] Missing route to pin _069303_/A in net VexRiscv.CsrPlugin_mcycle[24].
+[WARNING EST-0026] Missing route to pin _143128_/Q in net VexRiscv.CsrPlugin_mcycle[25].
+[WARNING EST-0026] Missing route to pin _121966_/C in net VexRiscv.CsrPlugin_mcycle[25].
+[WARNING EST-0026] Missing route to pin _069289_/A2 in net VexRiscv.CsrPlugin_mcycle[25].
+[WARNING EST-0026] Missing route to pin _069282_/A in net VexRiscv.CsrPlugin_mcycle[25].
+[WARNING EST-0026] Missing route to pin _143129_/Q in net VexRiscv.CsrPlugin_mcycle[26].
+[WARNING EST-0026] Missing route to pin _121967_/A in net VexRiscv.CsrPlugin_mcycle[26].
+[WARNING EST-0026] Missing route to pin _069261_/A in net VexRiscv.CsrPlugin_mcycle[26].
+[WARNING EST-0026] Missing route to pin _143130_/Q in net VexRiscv.CsrPlugin_mcycle[27].
+[WARNING EST-0026] Missing route to pin _069241_/A in net VexRiscv.CsrPlugin_mcycle[27].
+[WARNING EST-0026] Missing route to pin _143131_/Q in net VexRiscv.CsrPlugin_mcycle[28].
+[WARNING EST-0026] Missing route to pin _121977_/A in net VexRiscv.CsrPlugin_mcycle[28].
+[WARNING EST-0026] Missing route to pin _121183_/A in net VexRiscv.CsrPlugin_mcycle[28].
+[WARNING EST-0026] Missing route to pin _069221_/A in net VexRiscv.CsrPlugin_mcycle[28].
+[WARNING EST-0026] Missing route to pin _143132_/Q in net VexRiscv.CsrPlugin_mcycle[29].
+[WARNING EST-0026] Missing route to pin _121183_/B in net VexRiscv.CsrPlugin_mcycle[29].
+[WARNING EST-0026] Missing route to pin _069201_/A in net VexRiscv.CsrPlugin_mcycle[29].
+[WARNING EST-0026] Missing route to pin _143105_/Q in net VexRiscv.CsrPlugin_mcycle[2].
+[WARNING EST-0026] Missing route to pin _121852_/B in net VexRiscv.CsrPlugin_mcycle[2].
+[WARNING EST-0026] Missing route to pin _069736_/A2 in net VexRiscv.CsrPlugin_mcycle[2].
+[WARNING EST-0026] Missing route to pin _069728_/A in net VexRiscv.CsrPlugin_mcycle[2].
+[WARNING EST-0026] Missing route to pin _143133_/Q in net VexRiscv.CsrPlugin_mcycle[30].
+[WARNING EST-0026] Missing route to pin _121991_/B in net VexRiscv.CsrPlugin_mcycle[30].
+[WARNING EST-0026] Missing route to pin _069188_/A2 in net VexRiscv.CsrPlugin_mcycle[30].
+[WARNING EST-0026] Missing route to pin _069181_/A in net VexRiscv.CsrPlugin_mcycle[30].
+[WARNING EST-0026] Missing route to pin _143134_/Q in net VexRiscv.CsrPlugin_mcycle[31].
+[WARNING EST-0026] Missing route to pin _121992_/A in net VexRiscv.CsrPlugin_mcycle[31].
+[WARNING EST-0026] Missing route to pin _069159_/A in net VexRiscv.CsrPlugin_mcycle[31].
+[WARNING EST-0026] Missing route to pin _143135_/Q in net VexRiscv.CsrPlugin_mcycle[32].
+[WARNING EST-0026] Missing route to pin _121205_/A in net VexRiscv.CsrPlugin_mcycle[32].
+[WARNING EST-0026] Missing route to pin _069782_/A in net VexRiscv.CsrPlugin_mcycle[32].
+[WARNING EST-0026] Missing route to pin _143137_/Q in net VexRiscv.CsrPlugin_mcycle[34].
+[WARNING EST-0026] Missing route to pin _121219_/B in net VexRiscv.CsrPlugin_mcycle[34].
+[WARNING EST-0026] Missing route to pin _069736_/B2 in net VexRiscv.CsrPlugin_mcycle[34].
+[WARNING EST-0026] Missing route to pin _069729_/A in net VexRiscv.CsrPlugin_mcycle[34].
+[WARNING EST-0026] Missing route to pin _143138_/Q in net VexRiscv.CsrPlugin_mcycle[35].
+[WARNING EST-0026] Missing route to pin _121220_/A in net VexRiscv.CsrPlugin_mcycle[35].
+[WARNING EST-0026] Missing route to pin _069708_/A in net VexRiscv.CsrPlugin_mcycle[35].
+[WARNING EST-0026] Missing route to pin _143139_/Q in net VexRiscv.CsrPlugin_mcycle[36].
+[WARNING EST-0026] Missing route to pin _121231_/B in net VexRiscv.CsrPlugin_mcycle[36].
+[WARNING EST-0026] Missing route to pin _069683_/B2 in net VexRiscv.CsrPlugin_mcycle[36].
+[WARNING EST-0026] Missing route to pin _069677_/A in net VexRiscv.CsrPlugin_mcycle[36].
+[WARNING EST-0026] Missing route to pin _143140_/Q in net VexRiscv.CsrPlugin_mcycle[37].
+[WARNING EST-0026] Missing route to pin _121232_/A in net VexRiscv.CsrPlugin_mcycle[37].
+[WARNING EST-0026] Missing route to pin _069660_/B2 in net VexRiscv.CsrPlugin_mcycle[37].
+[WARNING EST-0026] Missing route to pin _069654_/A in net VexRiscv.CsrPlugin_mcycle[37].
+[WARNING EST-0026] Missing route to pin _143141_/Q in net VexRiscv.CsrPlugin_mcycle[38].
+[WARNING EST-0026] Missing route to pin _121247_/B in net VexRiscv.CsrPlugin_mcycle[38].
+[WARNING EST-0026] Missing route to pin _121238_/A in net VexRiscv.CsrPlugin_mcycle[38].
+[WARNING EST-0026] Missing route to pin _069640_/B2 in net VexRiscv.CsrPlugin_mcycle[38].
+[WARNING EST-0026] Missing route to pin _069634_/A in net VexRiscv.CsrPlugin_mcycle[38].
+[WARNING EST-0026] Missing route to pin _143142_/Q in net VexRiscv.CsrPlugin_mcycle[39].
+[WARNING EST-0026] Missing route to pin _121247_/C in net VexRiscv.CsrPlugin_mcycle[39].
+[WARNING EST-0026] Missing route to pin _068967_/A in net VexRiscv.CsrPlugin_mcycle[39].
+[WARNING EST-0026] Missing route to pin _143106_/Q in net VexRiscv.CsrPlugin_mcycle[3].
+[WARNING EST-0026] Missing route to pin _121853_/A in net VexRiscv.CsrPlugin_mcycle[3].
+[WARNING EST-0026] Missing route to pin _069707_/A in net VexRiscv.CsrPlugin_mcycle[3].
+[WARNING EST-0026] Missing route to pin _143143_/Q in net VexRiscv.CsrPlugin_mcycle[40].
+[WARNING EST-0026] Missing route to pin _121258_/B in net VexRiscv.CsrPlugin_mcycle[40].
+[WARNING EST-0026] Missing route to pin _121253_/B in net VexRiscv.CsrPlugin_mcycle[40].
+[WARNING EST-0026] Missing route to pin _069620_/B2 in net VexRiscv.CsrPlugin_mcycle[40].
+[WARNING EST-0026] Missing route to pin _069614_/A in net VexRiscv.CsrPlugin_mcycle[40].
+[WARNING EST-0026] Missing route to pin _143144_/Q in net VexRiscv.CsrPlugin_mcycle[41].
+[WARNING EST-0026] Missing route to pin _121258_/C in net VexRiscv.CsrPlugin_mcycle[41].
+[WARNING EST-0026] Missing route to pin _121254_/A in net VexRiscv.CsrPlugin_mcycle[41].
+[WARNING EST-0026] Missing route to pin _069600_/B2 in net VexRiscv.CsrPlugin_mcycle[41].
+[WARNING EST-0026] Missing route to pin _069594_/A in net VexRiscv.CsrPlugin_mcycle[41].
+[WARNING EST-0026] Missing route to pin _143145_/Q in net VexRiscv.CsrPlugin_mcycle[42].
+[WARNING EST-0026] Missing route to pin _121259_/A in net VexRiscv.CsrPlugin_mcycle[42].
+[WARNING EST-0026] Missing route to pin _069580_/B2 in net VexRiscv.CsrPlugin_mcycle[42].
+[WARNING EST-0026] Missing route to pin _069574_/A in net VexRiscv.CsrPlugin_mcycle[42].
+[WARNING EST-0026] Missing route to pin _143146_/Q in net VexRiscv.CsrPlugin_mcycle[43].
+[WARNING EST-0026] Missing route to pin _069000_/A in net VexRiscv.CsrPlugin_mcycle[43].
+[WARNING EST-0026] Missing route to pin _143147_/Q in net VexRiscv.CsrPlugin_mcycle[44].
+[WARNING EST-0026] Missing route to pin _121270_/A in net VexRiscv.CsrPlugin_mcycle[44].
+[WARNING EST-0026] Missing route to pin _069560_/B2 in net VexRiscv.CsrPlugin_mcycle[44].
+[WARNING EST-0026] Missing route to pin _069554_/A in net VexRiscv.CsrPlugin_mcycle[44].
+[WARNING EST-0026] Missing route to pin _143148_/Q in net VexRiscv.CsrPlugin_mcycle[45].
+[WARNING EST-0026] Missing route to pin _069540_/B2 in net VexRiscv.CsrPlugin_mcycle[45].
+[WARNING EST-0026] Missing route to pin _069534_/A in net VexRiscv.CsrPlugin_mcycle[45].
+[WARNING EST-0026] Missing route to pin _143149_/Q in net VexRiscv.CsrPlugin_mcycle[46].
+[WARNING EST-0026] Missing route to pin _121284_/B in net VexRiscv.CsrPlugin_mcycle[46].
+[WARNING EST-0026] Missing route to pin _069520_/B2 in net VexRiscv.CsrPlugin_mcycle[46].
+[WARNING EST-0026] Missing route to pin _069513_/A in net VexRiscv.CsrPlugin_mcycle[46].
+[WARNING EST-0026] Missing route to pin _143150_/Q in net VexRiscv.CsrPlugin_mcycle[47].
+[WARNING EST-0026] Missing route to pin _121285_/A in net VexRiscv.CsrPlugin_mcycle[47].
+[WARNING EST-0026] Missing route to pin _069499_/B2 in net VexRiscv.CsrPlugin_mcycle[47].
+[WARNING EST-0026] Missing route to pin _069492_/A in net VexRiscv.CsrPlugin_mcycle[47].
+[WARNING EST-0026] Missing route to pin _143151_/Q in net VexRiscv.CsrPlugin_mcycle[48].
+[WARNING EST-0026] Missing route to pin _121301_/B in net VexRiscv.CsrPlugin_mcycle[48].
+[WARNING EST-0026] Missing route to pin _121296_/B in net VexRiscv.CsrPlugin_mcycle[48].
+[WARNING EST-0026] Missing route to pin _069478_/B2 in net VexRiscv.CsrPlugin_mcycle[48].
+[WARNING EST-0026] Missing route to pin _069472_/A in net VexRiscv.CsrPlugin_mcycle[48].
+[WARNING EST-0026] Missing route to pin _143152_/Q in net VexRiscv.CsrPlugin_mcycle[49].
+[WARNING EST-0026] Missing route to pin _121301_/C in net VexRiscv.CsrPlugin_mcycle[49].
+[WARNING EST-0026] Missing route to pin _121297_/A in net VexRiscv.CsrPlugin_mcycle[49].
+[WARNING EST-0026] Missing route to pin _069457_/B2 in net VexRiscv.CsrPlugin_mcycle[49].
+[WARNING EST-0026] Missing route to pin _069451_/A in net VexRiscv.CsrPlugin_mcycle[49].
+[WARNING EST-0026] Missing route to pin _143107_/Q in net VexRiscv.CsrPlugin_mcycle[4].
+[WARNING EST-0026] Missing route to pin _121861_/B in net VexRiscv.CsrPlugin_mcycle[4].
+[WARNING EST-0026] Missing route to pin _121195_/A in net VexRiscv.CsrPlugin_mcycle[4].
+[WARNING EST-0026] Missing route to pin _069683_/A2 in net VexRiscv.CsrPlugin_mcycle[4].
+[WARNING EST-0026] Missing route to pin _069676_/A in net VexRiscv.CsrPlugin_mcycle[4].
+[WARNING EST-0026] Missing route to pin _143153_/Q in net VexRiscv.CsrPlugin_mcycle[50].
+[WARNING EST-0026] Missing route to pin _121302_/A in net VexRiscv.CsrPlugin_mcycle[50].
+[WARNING EST-0026] Missing route to pin _069436_/B2 in net VexRiscv.CsrPlugin_mcycle[50].
+[WARNING EST-0026] Missing route to pin _069429_/A in net VexRiscv.CsrPlugin_mcycle[50].
+[WARNING EST-0026] Missing route to pin _143155_/Q in net VexRiscv.CsrPlugin_mcycle[52].
+[WARNING EST-0026] Missing route to pin _121313_/A in net VexRiscv.CsrPlugin_mcycle[52].
+[WARNING EST-0026] Missing route to pin _069394_/B2 in net VexRiscv.CsrPlugin_mcycle[52].
+[WARNING EST-0026] Missing route to pin _069388_/A in net VexRiscv.CsrPlugin_mcycle[52].
+[WARNING EST-0026] Missing route to pin _143156_/Q in net VexRiscv.CsrPlugin_mcycle[53].
+[WARNING EST-0026] Missing route to pin _069373_/B2 in net VexRiscv.CsrPlugin_mcycle[53].
+[WARNING EST-0026] Missing route to pin _069366_/A in net VexRiscv.CsrPlugin_mcycle[53].
+[WARNING EST-0026] Missing route to pin _143157_/Q in net VexRiscv.CsrPlugin_mcycle[54].
+[WARNING EST-0026] Missing route to pin _121334_/B in net VexRiscv.CsrPlugin_mcycle[54].
+[WARNING EST-0026] Missing route to pin _121327_/B in net VexRiscv.CsrPlugin_mcycle[54].
+[WARNING EST-0026] Missing route to pin _069352_/B2 in net VexRiscv.CsrPlugin_mcycle[54].
+[WARNING EST-0026] Missing route to pin _069346_/A in net VexRiscv.CsrPlugin_mcycle[54].
+[WARNING EST-0026] Missing route to pin _143158_/Q in net VexRiscv.CsrPlugin_mcycle[55].
+[WARNING EST-0026] Missing route to pin _121334_/C in net VexRiscv.CsrPlugin_mcycle[55].
+[WARNING EST-0026] Missing route to pin _121328_/A in net VexRiscv.CsrPlugin_mcycle[55].
+[WARNING EST-0026] Missing route to pin _069331_/B2 in net VexRiscv.CsrPlugin_mcycle[55].
+[WARNING EST-0026] Missing route to pin _069325_/B in net VexRiscv.CsrPlugin_mcycle[55].
+[WARNING EST-0026] Missing route to pin _143159_/Q in net VexRiscv.CsrPlugin_mcycle[56].
+[WARNING EST-0026] Missing route to pin _121340_/B in net VexRiscv.CsrPlugin_mcycle[56].
+[WARNING EST-0026] Missing route to pin _069310_/B2 in net VexRiscv.CsrPlugin_mcycle[56].
+[WARNING EST-0026] Missing route to pin _069304_/A in net VexRiscv.CsrPlugin_mcycle[56].
+[WARNING EST-0026] Missing route to pin _143160_/Q in net VexRiscv.CsrPlugin_mcycle[57].
+[WARNING EST-0026] Missing route to pin _121341_/A in net VexRiscv.CsrPlugin_mcycle[57].
+[WARNING EST-0026] Missing route to pin _069289_/B2 in net VexRiscv.CsrPlugin_mcycle[57].
+[WARNING EST-0026] Missing route to pin _069283_/A in net VexRiscv.CsrPlugin_mcycle[57].
+[WARNING EST-0026] Missing route to pin _143161_/Q in net VexRiscv.CsrPlugin_mcycle[58].
+[WARNING EST-0026] Missing route to pin _121350_/B in net VexRiscv.CsrPlugin_mcycle[58].
+[WARNING EST-0026] Missing route to pin _069262_/A in net VexRiscv.CsrPlugin_mcycle[58].
+[WARNING EST-0026] Missing route to pin _143162_/Q in net VexRiscv.CsrPlugin_mcycle[59].
+[WARNING EST-0026] Missing route to pin _121351_/A in net VexRiscv.CsrPlugin_mcycle[59].
+[WARNING EST-0026] Missing route to pin _069242_/A in net VexRiscv.CsrPlugin_mcycle[59].
+[WARNING EST-0026] Missing route to pin _143108_/Q in net VexRiscv.CsrPlugin_mcycle[5].
+[WARNING EST-0026] Missing route to pin _121862_/A in net VexRiscv.CsrPlugin_mcycle[5].
+[WARNING EST-0026] Missing route to pin _121195_/B in net VexRiscv.CsrPlugin_mcycle[5].
+[WARNING EST-0026] Missing route to pin _069660_/A2 in net VexRiscv.CsrPlugin_mcycle[5].
+[WARNING EST-0026] Missing route to pin _069653_/A in net VexRiscv.CsrPlugin_mcycle[5].
+[WARNING EST-0026] Missing route to pin _143163_/Q in net VexRiscv.CsrPlugin_mcycle[60].
+[WARNING EST-0026] Missing route to pin _121357_/A in net VexRiscv.CsrPlugin_mcycle[60].
+[WARNING EST-0026] Missing route to pin _069222_/A in net VexRiscv.CsrPlugin_mcycle[60].
+[WARNING EST-0026] Missing route to pin _143165_/Q in net VexRiscv.CsrPlugin_mcycle[62].
+[WARNING EST-0026] Missing route to pin _121371_/B in net VexRiscv.CsrPlugin_mcycle[62].
+[WARNING EST-0026] Missing route to pin _069188_/B2 in net VexRiscv.CsrPlugin_mcycle[62].
+[WARNING EST-0026] Missing route to pin _069182_/A in net VexRiscv.CsrPlugin_mcycle[62].
+[WARNING EST-0026] Missing route to pin _143166_/Q in net VexRiscv.CsrPlugin_mcycle[63].
+[WARNING EST-0026] Missing route to pin _121372_/A in net VexRiscv.CsrPlugin_mcycle[63].
+[WARNING EST-0026] Missing route to pin _069160_/A in net VexRiscv.CsrPlugin_mcycle[63].
+[WARNING EST-0026] Missing route to pin _143109_/Q in net VexRiscv.CsrPlugin_mcycle[6].
+[WARNING EST-0026] Missing route to pin _121872_/B in net VexRiscv.CsrPlugin_mcycle[6].
+[WARNING EST-0026] Missing route to pin _069640_/A2 in net VexRiscv.CsrPlugin_mcycle[6].
+[WARNING EST-0026] Missing route to pin _069633_/A in net VexRiscv.CsrPlugin_mcycle[6].
+[WARNING EST-0026] Missing route to pin _143110_/Q in net VexRiscv.CsrPlugin_mcycle[7].
+[WARNING EST-0026] Missing route to pin _121873_/A in net VexRiscv.CsrPlugin_mcycle[7].
+[WARNING EST-0026] Missing route to pin _068966_/A in net VexRiscv.CsrPlugin_mcycle[7].
+[WARNING EST-0026] Missing route to pin _143111_/Q in net VexRiscv.CsrPlugin_mcycle[8].
+[WARNING EST-0026] Missing route to pin _121877_/A in net VexRiscv.CsrPlugin_mcycle[8].
+[WARNING EST-0026] Missing route to pin _069620_/A2 in net VexRiscv.CsrPlugin_mcycle[8].
+[WARNING EST-0026] Missing route to pin _069613_/A in net VexRiscv.CsrPlugin_mcycle[8].
+[WARNING EST-0026] Missing route to pin _143112_/Q in net VexRiscv.CsrPlugin_mcycle[9].
+[WARNING EST-0026] Missing route to pin _069600_/A2 in net VexRiscv.CsrPlugin_mcycle[9].
+[WARNING EST-0026] Missing route to pin _069593_/A in net VexRiscv.CsrPlugin_mcycle[9].
+[WARNING EST-0026] Missing route to pin _142843_/Q in net VexRiscv.CsrPlugin_mepc[0].
+[WARNING EST-0026] Missing route to pin _120837_/A1 in net VexRiscv.CsrPlugin_mepc[0].
+[WARNING EST-0026] Missing route to pin _120834_/C in net VexRiscv.CsrPlugin_mepc[0].
+[WARNING EST-0026] Missing route to pin _069777_/B2 in net VexRiscv.CsrPlugin_mepc[0].
+[WARNING EST-0026] Missing route to pin _142853_/Q in net VexRiscv.CsrPlugin_mepc[10].
+[WARNING EST-0026] Missing route to pin _120890_/A1 in net VexRiscv.CsrPlugin_mepc[10].
+[WARNING EST-0026] Missing route to pin _072005_/A1 in net VexRiscv.CsrPlugin_mepc[10].
+[WARNING EST-0026] Missing route to pin _069571_/B1 in net VexRiscv.CsrPlugin_mepc[10].
+[WARNING EST-0026] Missing route to pin _142854_/Q in net VexRiscv.CsrPlugin_mepc[11].
+[WARNING EST-0026] Missing route to pin _068996_/A in net VexRiscv.CsrPlugin_mepc[11].
+[WARNING EST-0026] Missing route to pin _142855_/Q in net VexRiscv.CsrPlugin_mepc[12].
+[WARNING EST-0026] Missing route to pin _120901_/A1 in net VexRiscv.CsrPlugin_mepc[12].
+[WARNING EST-0026] Missing route to pin _074756_/A1 in net VexRiscv.CsrPlugin_mepc[12].
+[WARNING EST-0026] Missing route to pin _069551_/B1 in net VexRiscv.CsrPlugin_mepc[12].
+[WARNING EST-0026] Missing route to pin _142856_/Q in net VexRiscv.CsrPlugin_mepc[13].
+[WARNING EST-0026] Missing route to pin _120906_/A1 in net VexRiscv.CsrPlugin_mepc[13].
+[WARNING EST-0026] Missing route to pin _074781_/A1 in net VexRiscv.CsrPlugin_mepc[13].
+[WARNING EST-0026] Missing route to pin _069531_/B1 in net VexRiscv.CsrPlugin_mepc[13].
+[WARNING EST-0026] Missing route to pin _142857_/Q in net VexRiscv.CsrPlugin_mepc[14].
+[WARNING EST-0026] Missing route to pin _120913_/A1 in net VexRiscv.CsrPlugin_mepc[14].
+[WARNING EST-0026] Missing route to pin _074812_/A1 in net VexRiscv.CsrPlugin_mepc[14].
+[WARNING EST-0026] Missing route to pin _069511_/B1 in net VexRiscv.CsrPlugin_mepc[14].
+[WARNING EST-0026] Missing route to pin _142858_/Q in net VexRiscv.CsrPlugin_mepc[15].
+[WARNING EST-0026] Missing route to pin _120920_/A1 in net VexRiscv.CsrPlugin_mepc[15].
+[WARNING EST-0026] Missing route to pin _074839_/A1 in net VexRiscv.CsrPlugin_mepc[15].
+[WARNING EST-0026] Missing route to pin _069490_/B1 in net VexRiscv.CsrPlugin_mepc[15].
+[WARNING EST-0026] Missing route to pin _142859_/Q in net VexRiscv.CsrPlugin_mepc[16].
+[WARNING EST-0026] Missing route to pin _120925_/A1 in net VexRiscv.CsrPlugin_mepc[16].
+[WARNING EST-0026] Missing route to pin _074875_/A1 in net VexRiscv.CsrPlugin_mepc[16].
+[WARNING EST-0026] Missing route to pin _069469_/B1 in net VexRiscv.CsrPlugin_mepc[16].
+[WARNING EST-0026] Missing route to pin _142860_/Q in net VexRiscv.CsrPlugin_mepc[17].
+[WARNING EST-0026] Missing route to pin _120932_/A1 in net VexRiscv.CsrPlugin_mepc[17].
+[WARNING EST-0026] Missing route to pin _074902_/A1 in net VexRiscv.CsrPlugin_mepc[17].
+[WARNING EST-0026] Missing route to pin _069448_/B1 in net VexRiscv.CsrPlugin_mepc[17].
+[WARNING EST-0026] Missing route to pin _142861_/Q in net VexRiscv.CsrPlugin_mepc[18].
+[WARNING EST-0026] Missing route to pin _120938_/A1 in net VexRiscv.CsrPlugin_mepc[18].
+[WARNING EST-0026] Missing route to pin _074933_/A1 in net VexRiscv.CsrPlugin_mepc[18].
+[WARNING EST-0026] Missing route to pin _069427_/B1 in net VexRiscv.CsrPlugin_mepc[18].
+[WARNING EST-0026] Missing route to pin _142862_/Q in net VexRiscv.CsrPlugin_mepc[19].
+[WARNING EST-0026] Missing route to pin _120944_/A1 in net VexRiscv.CsrPlugin_mepc[19].
+[WARNING EST-0026] Missing route to pin _074961_/A1 in net VexRiscv.CsrPlugin_mepc[19].
+[WARNING EST-0026] Missing route to pin _069406_/B1 in net VexRiscv.CsrPlugin_mepc[19].
+[WARNING EST-0026] Missing route to pin _142844_/Q in net VexRiscv.CsrPlugin_mepc[1].
+[WARNING EST-0026] Missing route to pin _120842_/A1 in net VexRiscv.CsrPlugin_mepc[1].
+[WARNING EST-0026] Missing route to pin _120839_/C in net VexRiscv.CsrPlugin_mepc[1].
+[WARNING EST-0026] Missing route to pin _069751_/B2 in net VexRiscv.CsrPlugin_mepc[1].
+[WARNING EST-0026] Missing route to pin _142863_/Q in net VexRiscv.CsrPlugin_mepc[20].
+[WARNING EST-0026] Missing route to pin _120951_/A1 in net VexRiscv.CsrPlugin_mepc[20].
+[WARNING EST-0026] Missing route to pin _074997_/A1 in net VexRiscv.CsrPlugin_mepc[20].
+[WARNING EST-0026] Missing route to pin _069385_/B1 in net VexRiscv.CsrPlugin_mepc[20].
+[WARNING EST-0026] Missing route to pin _142864_/Q in net VexRiscv.CsrPlugin_mepc[21].
+[WARNING EST-0026] Missing route to pin _120957_/A1 in net VexRiscv.CsrPlugin_mepc[21].
+[WARNING EST-0026] Missing route to pin _075023_/A1 in net VexRiscv.CsrPlugin_mepc[21].
+[WARNING EST-0026] Missing route to pin _069364_/B1 in net VexRiscv.CsrPlugin_mepc[21].
+[WARNING EST-0026] Missing route to pin _142865_/Q in net VexRiscv.CsrPlugin_mepc[22].
+[WARNING EST-0026] Missing route to pin _120963_/A1 in net VexRiscv.CsrPlugin_mepc[22].
+[WARNING EST-0026] Missing route to pin _075052_/A1 in net VexRiscv.CsrPlugin_mepc[22].
+[WARNING EST-0026] Missing route to pin _069343_/B1 in net VexRiscv.CsrPlugin_mepc[22].
+[WARNING EST-0026] Missing route to pin _142866_/Q in net VexRiscv.CsrPlugin_mepc[23].
+[WARNING EST-0026] Missing route to pin _120970_/A1 in net VexRiscv.CsrPlugin_mepc[23].
+[WARNING EST-0026] Missing route to pin _075078_/A1 in net VexRiscv.CsrPlugin_mepc[23].
+[WARNING EST-0026] Missing route to pin _069322_/B1 in net VexRiscv.CsrPlugin_mepc[23].
+[WARNING EST-0026] Missing route to pin _142867_/Q in net VexRiscv.CsrPlugin_mepc[24].
+[WARNING EST-0026] Missing route to pin _120977_/A1 in net VexRiscv.CsrPlugin_mepc[24].
+[WARNING EST-0026] Missing route to pin _075110_/A1 in net VexRiscv.CsrPlugin_mepc[24].
+[WARNING EST-0026] Missing route to pin _069301_/B1 in net VexRiscv.CsrPlugin_mepc[24].
+[WARNING EST-0026] Missing route to pin _142868_/Q in net VexRiscv.CsrPlugin_mepc[25].
+[WARNING EST-0026] Missing route to pin _120983_/A1 in net VexRiscv.CsrPlugin_mepc[25].
+[WARNING EST-0026] Missing route to pin _075134_/A1 in net VexRiscv.CsrPlugin_mepc[25].
+[WARNING EST-0026] Missing route to pin _069280_/B1 in net VexRiscv.CsrPlugin_mepc[25].
+[WARNING EST-0026] Missing route to pin _142869_/Q in net VexRiscv.CsrPlugin_mepc[26].
+[WARNING EST-0026] Missing route to pin _120989_/A1 in net VexRiscv.CsrPlugin_mepc[26].
+[WARNING EST-0026] Missing route to pin _075164_/A1 in net VexRiscv.CsrPlugin_mepc[26].
+[WARNING EST-0026] Missing route to pin _069260_/B1 in net VexRiscv.CsrPlugin_mepc[26].
+[WARNING EST-0026] Missing route to pin _142870_/Q in net VexRiscv.CsrPlugin_mepc[27].
+[WARNING EST-0026] Missing route to pin _120996_/A1 in net VexRiscv.CsrPlugin_mepc[27].
+[WARNING EST-0026] Missing route to pin _069238_/A in net VexRiscv.CsrPlugin_mepc[27].
+[WARNING EST-0026] Missing route to pin _142871_/Q in net VexRiscv.CsrPlugin_mepc[28].
+[WARNING EST-0026] Missing route to pin _121001_/A1 in net VexRiscv.CsrPlugin_mepc[28].
+[WARNING EST-0026] Missing route to pin _075216_/A1 in net VexRiscv.CsrPlugin_mepc[28].
+[WARNING EST-0026] Missing route to pin _069220_/B1 in net VexRiscv.CsrPlugin_mepc[28].
+[WARNING EST-0026] Missing route to pin _142872_/Q in net VexRiscv.CsrPlugin_mepc[29].
+[WARNING EST-0026] Missing route to pin _121008_/A1 in net VexRiscv.CsrPlugin_mepc[29].
+[WARNING EST-0026] Missing route to pin _069198_/A in net VexRiscv.CsrPlugin_mepc[29].
+[WARNING EST-0026] Missing route to pin _142845_/Q in net VexRiscv.CsrPlugin_mepc[2].
+[WARNING EST-0026] Missing route to pin _120845_/A1 in net VexRiscv.CsrPlugin_mepc[2].
+[WARNING EST-0026] Missing route to pin _072169_/A1 in net VexRiscv.CsrPlugin_mepc[2].
+[WARNING EST-0026] Missing route to pin _069726_/B1 in net VexRiscv.CsrPlugin_mepc[2].
+[WARNING EST-0026] Missing route to pin _142873_/Q in net VexRiscv.CsrPlugin_mepc[30].
+[WARNING EST-0026] Missing route to pin _121014_/A1 in net VexRiscv.CsrPlugin_mepc[30].
+[WARNING EST-0026] Missing route to pin _075267_/A1 in net VexRiscv.CsrPlugin_mepc[30].
+[WARNING EST-0026] Missing route to pin _069179_/B1 in net VexRiscv.CsrPlugin_mepc[30].
+[WARNING EST-0026] Missing route to pin _142874_/Q in net VexRiscv.CsrPlugin_mepc[31].
+[WARNING EST-0026] Missing route to pin _121021_/A1 in net VexRiscv.CsrPlugin_mepc[31].
+[WARNING EST-0026] Missing route to pin _075291_/A1 in net VexRiscv.CsrPlugin_mepc[31].
+[WARNING EST-0026] Missing route to pin _069154_/B1 in net VexRiscv.CsrPlugin_mepc[31].
+[WARNING EST-0026] Missing route to pin _142846_/Q in net VexRiscv.CsrPlugin_mepc[3].
+[WARNING EST-0026] Missing route to pin _120852_/A1 in net VexRiscv.CsrPlugin_mepc[3].
+[WARNING EST-0026] Missing route to pin _069700_/A in net VexRiscv.CsrPlugin_mepc[3].
+[WARNING EST-0026] Missing route to pin _142847_/Q in net VexRiscv.CsrPlugin_mepc[4].
+[WARNING EST-0026] Missing route to pin _120857_/A1 in net VexRiscv.CsrPlugin_mepc[4].
+[WARNING EST-0026] Missing route to pin _072128_/A1 in net VexRiscv.CsrPlugin_mepc[4].
+[WARNING EST-0026] Missing route to pin _069674_/B1 in net VexRiscv.CsrPlugin_mepc[4].
+[WARNING EST-0026] Missing route to pin _142848_/Q in net VexRiscv.CsrPlugin_mepc[5].
+[WARNING EST-0026] Missing route to pin _120863_/A1 in net VexRiscv.CsrPlugin_mepc[5].
+[WARNING EST-0026] Missing route to pin _072109_/A1 in net VexRiscv.CsrPlugin_mepc[5].
+[WARNING EST-0026] Missing route to pin _069651_/B1 in net VexRiscv.CsrPlugin_mepc[5].
+[WARNING EST-0026] Missing route to pin _142849_/Q in net VexRiscv.CsrPlugin_mepc[6].
+[WARNING EST-0026] Missing route to pin _120868_/A1 in net VexRiscv.CsrPlugin_mepc[6].
+[WARNING EST-0026] Missing route to pin _072087_/A1 in net VexRiscv.CsrPlugin_mepc[6].
+[WARNING EST-0026] Missing route to pin _069631_/B1 in net VexRiscv.CsrPlugin_mepc[6].
+[WARNING EST-0026] Missing route to pin _142851_/Q in net VexRiscv.CsrPlugin_mepc[8].
+[WARNING EST-0026] Missing route to pin _120879_/A1 in net VexRiscv.CsrPlugin_mepc[8].
+[WARNING EST-0026] Missing route to pin _072042_/A1 in net VexRiscv.CsrPlugin_mepc[8].
+[WARNING EST-0026] Missing route to pin _069611_/B1 in net VexRiscv.CsrPlugin_mepc[8].
+[WARNING EST-0026] Missing route to pin _142852_/Q in net VexRiscv.CsrPlugin_mepc[9].
+[WARNING EST-0026] Missing route to pin _120885_/A1 in net VexRiscv.CsrPlugin_mepc[9].
+[WARNING EST-0026] Missing route to pin _072025_/A1 in net VexRiscv.CsrPlugin_mepc[9].
+[WARNING EST-0026] Missing route to pin _069591_/B1 in net VexRiscv.CsrPlugin_mepc[9].
+[WARNING EST-0026] Missing route to pin _144045_/Q in net VexRiscv.CsrPlugin_mie_MEIE.
+[WARNING EST-0026] Missing route to pin _082569_/B in net VexRiscv.CsrPlugin_mie_MEIE.
+[WARNING EST-0026] Missing route to pin _068992_/A in net VexRiscv.CsrPlugin_mie_MEIE.
+[WARNING EST-0026] Missing route to pin _143501_/Q in net VexRiscv.CsrPlugin_mie_MSIE.
+[WARNING EST-0026] Missing route to pin _082338_/B in net VexRiscv.CsrPlugin_mie_MSIE.
+[WARNING EST-0026] Missing route to pin _082334_/A1 in net VexRiscv.CsrPlugin_mie_MSIE.
+[WARNING EST-0026] Missing route to pin _081999_/A1 in net VexRiscv.CsrPlugin_mie_MSIE.
+[WARNING EST-0026] Missing route to pin _069699_/A1 in net VexRiscv.CsrPlugin_mie_MSIE.
+[WARNING EST-0026] Missing route to pin _144046_/Q in net VexRiscv.CsrPlugin_mie_MTIE.
+[WARNING EST-0026] Missing route to pin _082572_/B in net VexRiscv.CsrPlugin_mie_MTIE.
+[WARNING EST-0026] Missing route to pin _068959_/A1 in net VexRiscv.CsrPlugin_mie_MTIE.
+[WARNING EST-0026] Missing route to pin _143167_/Q in net VexRiscv.CsrPlugin_minstret[0].
+[WARNING EST-0026] Missing route to pin _122001_/A in net VexRiscv.CsrPlugin_minstret[0].
+[WARNING EST-0026] Missing route to pin _069785_/A in net VexRiscv.CsrPlugin_minstret[0].
+[WARNING EST-0026] Missing route to pin _143178_/Q in net VexRiscv.CsrPlugin_minstret[11].
+[WARNING EST-0026] Missing route to pin _122079_/A in net VexRiscv.CsrPlugin_minstret[11].
+[WARNING EST-0026] Missing route to pin _069003_/A in net VexRiscv.CsrPlugin_minstret[11].
+[WARNING EST-0026] Missing route to pin _143179_/Q in net VexRiscv.CsrPlugin_minstret[12].
+[WARNING EST-0026] Missing route to pin _122103_/A in net VexRiscv.CsrPlugin_minstret[12].
+[WARNING EST-0026] Missing route to pin _122096_/B in net VexRiscv.CsrPlugin_minstret[12].
+[WARNING EST-0026] Missing route to pin _122089_/A in net VexRiscv.CsrPlugin_minstret[12].
+[WARNING EST-0026] Missing route to pin _069557_/A in net VexRiscv.CsrPlugin_minstret[12].
+[WARNING EST-0026] Missing route to pin _143180_/Q in net VexRiscv.CsrPlugin_minstret[13].
+[WARNING EST-0026] Missing route to pin _122103_/B in net VexRiscv.CsrPlugin_minstret[13].
+[WARNING EST-0026] Missing route to pin _069537_/A in net VexRiscv.CsrPlugin_minstret[13].
+[WARNING EST-0026] Missing route to pin _143181_/Q in net VexRiscv.CsrPlugin_minstret[14].
+[WARNING EST-0026] Missing route to pin _122111_/B in net VexRiscv.CsrPlugin_minstret[14].
+[WARNING EST-0026] Missing route to pin _122105_/A in net VexRiscv.CsrPlugin_minstret[14].
+[WARNING EST-0026] Missing route to pin _069517_/A in net VexRiscv.CsrPlugin_minstret[14].
+[WARNING EST-0026] Missing route to pin _143183_/Q in net VexRiscv.CsrPlugin_minstret[16].
+[WARNING EST-0026] Missing route to pin _122120_/A in net VexRiscv.CsrPlugin_minstret[16].
+[WARNING EST-0026] Missing route to pin _069475_/A in net VexRiscv.CsrPlugin_minstret[16].
+[WARNING EST-0026] Missing route to pin _143184_/Q in net VexRiscv.CsrPlugin_minstret[17].
+[WARNING EST-0026] Missing route to pin _122129_/A in net VexRiscv.CsrPlugin_minstret[17].
+[WARNING EST-0026] Missing route to pin _069454_/A in net VexRiscv.CsrPlugin_minstret[17].
+[WARNING EST-0026] Missing route to pin _143185_/Q in net VexRiscv.CsrPlugin_minstret[18].
+[WARNING EST-0026] Missing route to pin _122144_/B in net VexRiscv.CsrPlugin_minstret[18].
+[WARNING EST-0026] Missing route to pin _122136_/A in net VexRiscv.CsrPlugin_minstret[18].
+[WARNING EST-0026] Missing route to pin _069433_/A in net VexRiscv.CsrPlugin_minstret[18].
+[WARNING EST-0026] Missing route to pin _143186_/Q in net VexRiscv.CsrPlugin_minstret[19].
+[WARNING EST-0026] Missing route to pin _122145_/A in net VexRiscv.CsrPlugin_minstret[19].
+[WARNING EST-0026] Missing route to pin _122143_/B in net VexRiscv.CsrPlugin_minstret[19].
+[WARNING EST-0026] Missing route to pin _069412_/A in net VexRiscv.CsrPlugin_minstret[19].
+[WARNING EST-0026] Missing route to pin _143187_/Q in net VexRiscv.CsrPlugin_minstret[20].
+[WARNING EST-0026] Missing route to pin _122181_/A in net VexRiscv.CsrPlugin_minstret[20].
+[WARNING EST-0026] Missing route to pin _122167_/B in net VexRiscv.CsrPlugin_minstret[20].
+[WARNING EST-0026] Missing route to pin _122160_/B in net VexRiscv.CsrPlugin_minstret[20].
+[WARNING EST-0026] Missing route to pin _122153_/A in net VexRiscv.CsrPlugin_minstret[20].
+[WARNING EST-0026] Missing route to pin _069391_/A in net VexRiscv.CsrPlugin_minstret[20].
+[WARNING EST-0026] Missing route to pin _143188_/Q in net VexRiscv.CsrPlugin_minstret[21].
+[WARNING EST-0026] Missing route to pin _122181_/B in net VexRiscv.CsrPlugin_minstret[21].
+[WARNING EST-0026] Missing route to pin _122167_/C in net VexRiscv.CsrPlugin_minstret[21].
+[WARNING EST-0026] Missing route to pin _122161_/A in net VexRiscv.CsrPlugin_minstret[21].
+[WARNING EST-0026] Missing route to pin _122159_/B in net VexRiscv.CsrPlugin_minstret[21].
+[WARNING EST-0026] Missing route to pin _069370_/A in net VexRiscv.CsrPlugin_minstret[21].
+[WARNING EST-0026] Missing route to pin _143189_/Q in net VexRiscv.CsrPlugin_minstret[22].
+[WARNING EST-0026] Missing route to pin _122181_/C in net VexRiscv.CsrPlugin_minstret[22].
+[WARNING EST-0026] Missing route to pin _122168_/A in net VexRiscv.CsrPlugin_minstret[22].
+[WARNING EST-0026] Missing route to pin _122166_/B in net VexRiscv.CsrPlugin_minstret[22].
+[WARNING EST-0026] Missing route to pin _069349_/A in net VexRiscv.CsrPlugin_minstret[22].
+[WARNING EST-0026] Missing route to pin _143190_/Q in net VexRiscv.CsrPlugin_minstret[23].
+[WARNING EST-0026] Missing route to pin _122181_/D in net VexRiscv.CsrPlugin_minstret[23].
+[WARNING EST-0026] Missing route to pin _122177_/A1 in net VexRiscv.CsrPlugin_minstret[23].
+[WARNING EST-0026] Missing route to pin _122175_/B1 in net VexRiscv.CsrPlugin_minstret[23].
+[WARNING EST-0026] Missing route to pin _069328_/A in net VexRiscv.CsrPlugin_minstret[23].
+[WARNING EST-0026] Missing route to pin _143191_/Q in net VexRiscv.CsrPlugin_minstret[24].
+[WARNING EST-0026] Missing route to pin _122199_/B in net VexRiscv.CsrPlugin_minstret[24].
+[WARNING EST-0026] Missing route to pin _122184_/A in net VexRiscv.CsrPlugin_minstret[24].
+[WARNING EST-0026] Missing route to pin _069307_/A in net VexRiscv.CsrPlugin_minstret[24].
+[WARNING EST-0026] Missing route to pin _143192_/Q in net VexRiscv.CsrPlugin_minstret[25].
+[WARNING EST-0026] Missing route to pin _122199_/C in net VexRiscv.CsrPlugin_minstret[25].
+[WARNING EST-0026] Missing route to pin _122195_/A1 in net VexRiscv.CsrPlugin_minstret[25].
+[WARNING EST-0026] Missing route to pin _069286_/A in net VexRiscv.CsrPlugin_minstret[25].
+[WARNING EST-0026] Missing route to pin _143193_/Q in net VexRiscv.CsrPlugin_minstret[26].
+[WARNING EST-0026] Missing route to pin _122202_/A1 in net VexRiscv.CsrPlugin_minstret[26].
+[WARNING EST-0026] Missing route to pin _122200_/A in net VexRiscv.CsrPlugin_minstret[26].
+[WARNING EST-0026] Missing route to pin _069265_/A in net VexRiscv.CsrPlugin_minstret[26].
+[WARNING EST-0026] Missing route to pin _143194_/Q in net VexRiscv.CsrPlugin_minstret[27].
+[WARNING EST-0026] Missing route to pin _122210_/A1 in net VexRiscv.CsrPlugin_minstret[27].
+[WARNING EST-0026] Missing route to pin _122208_/B1 in net VexRiscv.CsrPlugin_minstret[27].
+[WARNING EST-0026] Missing route to pin _069245_/A in net VexRiscv.CsrPlugin_minstret[27].
+[WARNING EST-0026] Missing route to pin _143195_/Q in net VexRiscv.CsrPlugin_minstret[28].
+[WARNING EST-0026] Missing route to pin _122231_/A in net VexRiscv.CsrPlugin_minstret[28].
+[WARNING EST-0026] Missing route to pin _122223_/B in net VexRiscv.CsrPlugin_minstret[28].
+[WARNING EST-0026] Missing route to pin _122219_/A1 in net VexRiscv.CsrPlugin_minstret[28].
+[WARNING EST-0026] Missing route to pin _069225_/A in net VexRiscv.CsrPlugin_minstret[28].
+[WARNING EST-0026] Missing route to pin _143196_/Q in net VexRiscv.CsrPlugin_minstret[29].
+[WARNING EST-0026] Missing route to pin _122231_/B in net VexRiscv.CsrPlugin_minstret[29].
+[WARNING EST-0026] Missing route to pin _122227_/A1 in net VexRiscv.CsrPlugin_minstret[29].
+[WARNING EST-0026] Missing route to pin _122225_/B1 in net VexRiscv.CsrPlugin_minstret[29].
+[WARNING EST-0026] Missing route to pin _069205_/A in net VexRiscv.CsrPlugin_minstret[29].
+[WARNING EST-0026] Missing route to pin _143169_/Q in net VexRiscv.CsrPlugin_minstret[2].
+[WARNING EST-0026] Missing route to pin _122016_/B in net VexRiscv.CsrPlugin_minstret[2].
+[WARNING EST-0026] Missing route to pin _122009_/A in net VexRiscv.CsrPlugin_minstret[2].
+[WARNING EST-0026] Missing route to pin _069741_/A2 in net VexRiscv.CsrPlugin_minstret[2].
+[WARNING EST-0026] Missing route to pin _069733_/A in net VexRiscv.CsrPlugin_minstret[2].
+[WARNING EST-0026] Missing route to pin _143197_/Q in net VexRiscv.CsrPlugin_minstret[30].
+[WARNING EST-0026] Missing route to pin _122241_/A2 in net VexRiscv.CsrPlugin_minstret[30].
+[WARNING EST-0026] Missing route to pin _122236_/A1 in net VexRiscv.CsrPlugin_minstret[30].
+[WARNING EST-0026] Missing route to pin _122234_/B1 in net VexRiscv.CsrPlugin_minstret[30].
+[WARNING EST-0026] Missing route to pin _069185_/A in net VexRiscv.CsrPlugin_minstret[30].
+[WARNING EST-0026] Missing route to pin _143199_/Q in net VexRiscv.CsrPlugin_minstret[32].
+[WARNING EST-0026] Missing route to pin _122257_/B in net VexRiscv.CsrPlugin_minstret[32].
+[WARNING EST-0026] Missing route to pin _122252_/A1 in net VexRiscv.CsrPlugin_minstret[32].
+[WARNING EST-0026] Missing route to pin _122250_/A in net VexRiscv.CsrPlugin_minstret[32].
+[WARNING EST-0026] Missing route to pin _069786_/A in net VexRiscv.CsrPlugin_minstret[32].
+[WARNING EST-0026] Missing route to pin _143200_/Q in net VexRiscv.CsrPlugin_minstret[33].
+[WARNING EST-0026] Missing route to pin _122260_/A1 in net VexRiscv.CsrPlugin_minstret[33].
+[WARNING EST-0026] Missing route to pin _122258_/B1 in net VexRiscv.CsrPlugin_minstret[33].
+[WARNING EST-0026] Missing route to pin _069760_/A in net VexRiscv.CsrPlugin_minstret[33].
+[WARNING EST-0026] Missing route to pin _143201_/Q in net VexRiscv.CsrPlugin_minstret[34].
+[WARNING EST-0026] Missing route to pin _122273_/B in net VexRiscv.CsrPlugin_minstret[34].
+[WARNING EST-0026] Missing route to pin _122272_/B in net VexRiscv.CsrPlugin_minstret[34].
+[WARNING EST-0026] Missing route to pin _122268_/A1 in net VexRiscv.CsrPlugin_minstret[34].
+[WARNING EST-0026] Missing route to pin _069741_/B2 in net VexRiscv.CsrPlugin_minstret[34].
+[WARNING EST-0026] Missing route to pin _069734_/A in net VexRiscv.CsrPlugin_minstret[34].
+[WARNING EST-0026] Missing route to pin _143202_/Q in net VexRiscv.CsrPlugin_minstret[35].
+[WARNING EST-0026] Missing route to pin _122276_/A1 in net VexRiscv.CsrPlugin_minstret[35].
+[WARNING EST-0026] Missing route to pin _122274_/B in net VexRiscv.CsrPlugin_minstret[35].
+[WARNING EST-0026] Missing route to pin _069712_/A in net VexRiscv.CsrPlugin_minstret[35].
+[WARNING EST-0026] Missing route to pin _143203_/Q in net VexRiscv.CsrPlugin_minstret[36].
+[WARNING EST-0026] Missing route to pin _122291_/B in net VexRiscv.CsrPlugin_minstret[36].
+[WARNING EST-0026] Missing route to pin _122287_/A1 in net VexRiscv.CsrPlugin_minstret[36].
+[WARNING EST-0026] Missing route to pin _122285_/B in net VexRiscv.CsrPlugin_minstret[36].
+[WARNING EST-0026] Missing route to pin _069681_/A in net VexRiscv.CsrPlugin_minstret[36].
+[WARNING EST-0026] Missing route to pin _143204_/Q in net VexRiscv.CsrPlugin_minstret[37].
+[WARNING EST-0026] Missing route to pin _122294_/A1 in net VexRiscv.CsrPlugin_minstret[37].
+[WARNING EST-0026] Missing route to pin _122292_/B1 in net VexRiscv.CsrPlugin_minstret[37].
+[WARNING EST-0026] Missing route to pin _069658_/A in net VexRiscv.CsrPlugin_minstret[37].
+[WARNING EST-0026] Missing route to pin _143205_/Q in net VexRiscv.CsrPlugin_minstret[38].
+[WARNING EST-0026] Missing route to pin _122309_/B in net VexRiscv.CsrPlugin_minstret[38].
+[WARNING EST-0026] Missing route to pin _122305_/A1 in net VexRiscv.CsrPlugin_minstret[38].
+[WARNING EST-0026] Missing route to pin _122303_/B in net VexRiscv.CsrPlugin_minstret[38].
+[WARNING EST-0026] Missing route to pin _069638_/A in net VexRiscv.CsrPlugin_minstret[38].
+[WARNING EST-0026] Missing route to pin _143206_/Q in net VexRiscv.CsrPlugin_minstret[39].
+[WARNING EST-0026] Missing route to pin _122312_/A1 in net VexRiscv.CsrPlugin_minstret[39].
+[WARNING EST-0026] Missing route to pin _122310_/B1 in net VexRiscv.CsrPlugin_minstret[39].
+[WARNING EST-0026] Missing route to pin _068973_/A in net VexRiscv.CsrPlugin_minstret[39].
+[WARNING EST-0026] Missing route to pin _143207_/Q in net VexRiscv.CsrPlugin_minstret[40].
+[WARNING EST-0026] Missing route to pin _122326_/B in net VexRiscv.CsrPlugin_minstret[40].
+[WARNING EST-0026] Missing route to pin _122322_/A1 in net VexRiscv.CsrPlugin_minstret[40].
+[WARNING EST-0026] Missing route to pin _122320_/B in net VexRiscv.CsrPlugin_minstret[40].
+[WARNING EST-0026] Missing route to pin _069618_/A in net VexRiscv.CsrPlugin_minstret[40].
+[WARNING EST-0026] Missing route to pin _143208_/Q in net VexRiscv.CsrPlugin_minstret[41].
+[WARNING EST-0026] Missing route to pin _122329_/A1 in net VexRiscv.CsrPlugin_minstret[41].
+[WARNING EST-0026] Missing route to pin _122327_/B1 in net VexRiscv.CsrPlugin_minstret[41].
+[WARNING EST-0026] Missing route to pin _069598_/A in net VexRiscv.CsrPlugin_minstret[41].
+[WARNING EST-0026] Missing route to pin _143209_/Q in net VexRiscv.CsrPlugin_minstret[42].
+[WARNING EST-0026] Missing route to pin _122342_/B in net VexRiscv.CsrPlugin_minstret[42].
+[WARNING EST-0026] Missing route to pin _122338_/A1 in net VexRiscv.CsrPlugin_minstret[42].
+[WARNING EST-0026] Missing route to pin _122336_/B in net VexRiscv.CsrPlugin_minstret[42].
+[WARNING EST-0026] Missing route to pin _069578_/A in net VexRiscv.CsrPlugin_minstret[42].
+[WARNING EST-0026] Missing route to pin _143210_/Q in net VexRiscv.CsrPlugin_minstret[43].
+[WARNING EST-0026] Missing route to pin _122345_/A1 in net VexRiscv.CsrPlugin_minstret[43].
+[WARNING EST-0026] Missing route to pin _122343_/B1 in net VexRiscv.CsrPlugin_minstret[43].
+[WARNING EST-0026] Missing route to pin _069004_/A in net VexRiscv.CsrPlugin_minstret[43].
+[WARNING EST-0026] Missing route to pin _143211_/Q in net VexRiscv.CsrPlugin_minstret[44].
+[WARNING EST-0026] Missing route to pin _122367_/A in net VexRiscv.CsrPlugin_minstret[44].
+[WARNING EST-0026] Missing route to pin _122360_/B in net VexRiscv.CsrPlugin_minstret[44].
+[WARNING EST-0026] Missing route to pin _122356_/A1 in net VexRiscv.CsrPlugin_minstret[44].
+[WARNING EST-0026] Missing route to pin _122354_/B in net VexRiscv.CsrPlugin_minstret[44].
+[WARNING EST-0026] Missing route to pin _069558_/A in net VexRiscv.CsrPlugin_minstret[44].
+[WARNING EST-0026] Missing route to pin _143212_/Q in net VexRiscv.CsrPlugin_minstret[45].
+[WARNING EST-0026] Missing route to pin _122367_/B in net VexRiscv.CsrPlugin_minstret[45].
+[WARNING EST-0026] Missing route to pin _122363_/A1 in net VexRiscv.CsrPlugin_minstret[45].
+[WARNING EST-0026] Missing route to pin _122361_/B1 in net VexRiscv.CsrPlugin_minstret[45].
+[WARNING EST-0026] Missing route to pin _069538_/A in net VexRiscv.CsrPlugin_minstret[45].
+[WARNING EST-0026] Missing route to pin _143213_/Q in net VexRiscv.CsrPlugin_minstret[46].
+[WARNING EST-0026] Missing route to pin _122377_/A2 in net VexRiscv.CsrPlugin_minstret[46].
+[WARNING EST-0026] Missing route to pin _122372_/A1 in net VexRiscv.CsrPlugin_minstret[46].
+[WARNING EST-0026] Missing route to pin _122370_/B1 in net VexRiscv.CsrPlugin_minstret[46].
+[WARNING EST-0026] Missing route to pin _069518_/A in net VexRiscv.CsrPlugin_minstret[46].
+[WARNING EST-0026] Missing route to pin _143214_/Q in net VexRiscv.CsrPlugin_minstret[47].
+[WARNING EST-0026] Missing route to pin _122376_/B in net VexRiscv.CsrPlugin_minstret[47].
+[WARNING EST-0026] Missing route to pin _069497_/A in net VexRiscv.CsrPlugin_minstret[47].
+[WARNING EST-0026] Missing route to pin _143215_/Q in net VexRiscv.CsrPlugin_minstret[48].
+[WARNING EST-0026] Missing route to pin _122394_/A2 in net VexRiscv.CsrPlugin_minstret[48].
+[WARNING EST-0026] Missing route to pin _122387_/A in net VexRiscv.CsrPlugin_minstret[48].
+[WARNING EST-0026] Missing route to pin _069476_/A in net VexRiscv.CsrPlugin_minstret[48].
+[WARNING EST-0026] Missing route to pin _143216_/Q in net VexRiscv.CsrPlugin_minstret[49].
+[WARNING EST-0026] Missing route to pin _122393_/B in net VexRiscv.CsrPlugin_minstret[49].
+[WARNING EST-0026] Missing route to pin _069455_/A in net VexRiscv.CsrPlugin_minstret[49].
+[WARNING EST-0026] Missing route to pin _143171_/Q in net VexRiscv.CsrPlugin_minstret[4].
+[WARNING EST-0026] Missing route to pin _122032_/B in net VexRiscv.CsrPlugin_minstret[4].
+[WARNING EST-0026] Missing route to pin _122025_/A in net VexRiscv.CsrPlugin_minstret[4].
+[WARNING EST-0026] Missing route to pin _069680_/A in net VexRiscv.CsrPlugin_minstret[4].
+[WARNING EST-0026] Missing route to pin _143217_/Q in net VexRiscv.CsrPlugin_minstret[50].
+[WARNING EST-0026] Missing route to pin _122409_/B in net VexRiscv.CsrPlugin_minstret[50].
+[WARNING EST-0026] Missing route to pin _122402_/A in net VexRiscv.CsrPlugin_minstret[50].
+[WARNING EST-0026] Missing route to pin _069434_/A in net VexRiscv.CsrPlugin_minstret[50].
+[WARNING EST-0026] Missing route to pin _143218_/Q in net VexRiscv.CsrPlugin_minstret[51].
+[WARNING EST-0026] Missing route to pin _122412_/A1 in net VexRiscv.CsrPlugin_minstret[51].
+[WARNING EST-0026] Missing route to pin _122410_/B1 in net VexRiscv.CsrPlugin_minstret[51].
+[WARNING EST-0026] Missing route to pin _069413_/A in net VexRiscv.CsrPlugin_minstret[51].
+[WARNING EST-0026] Missing route to pin _143219_/Q in net VexRiscv.CsrPlugin_minstret[52].
+[WARNING EST-0026] Missing route to pin _122427_/B in net VexRiscv.CsrPlugin_minstret[52].
+[WARNING EST-0026] Missing route to pin _122420_/A in net VexRiscv.CsrPlugin_minstret[52].
+[WARNING EST-0026] Missing route to pin _069392_/A in net VexRiscv.CsrPlugin_minstret[52].
+[WARNING EST-0026] Missing route to pin _143220_/Q in net VexRiscv.CsrPlugin_minstret[53].
+[WARNING EST-0026] Missing route to pin _122430_/A1 in net VexRiscv.CsrPlugin_minstret[53].
+[WARNING EST-0026] Missing route to pin _122428_/B1 in net VexRiscv.CsrPlugin_minstret[53].
+[WARNING EST-0026] Missing route to pin _069371_/A in net VexRiscv.CsrPlugin_minstret[53].
+[WARNING EST-0026] Missing route to pin _143221_/Q in net VexRiscv.CsrPlugin_minstret[54].
+[WARNING EST-0026] Missing route to pin _122445_/A2 in net VexRiscv.CsrPlugin_minstret[54].
+[WARNING EST-0026] Missing route to pin _122440_/A1 in net VexRiscv.CsrPlugin_minstret[54].
+[WARNING EST-0026] Missing route to pin _122438_/B1 in net VexRiscv.CsrPlugin_minstret[54].
+[WARNING EST-0026] Missing route to pin _069350_/A in net VexRiscv.CsrPlugin_minstret[54].
+[WARNING EST-0026] Missing route to pin _143222_/Q in net VexRiscv.CsrPlugin_minstret[55].
+[WARNING EST-0026] Missing route to pin _122444_/B in net VexRiscv.CsrPlugin_minstret[55].
+[WARNING EST-0026] Missing route to pin _069329_/A in net VexRiscv.CsrPlugin_minstret[55].
+[WARNING EST-0026] Missing route to pin _143223_/Q in net VexRiscv.CsrPlugin_minstret[56].
+[WARNING EST-0026] Missing route to pin _122461_/B in net VexRiscv.CsrPlugin_minstret[56].
+[WARNING EST-0026] Missing route to pin _122453_/A in net VexRiscv.CsrPlugin_minstret[56].
+[WARNING EST-0026] Missing route to pin _069308_/A in net VexRiscv.CsrPlugin_minstret[56].
+[WARNING EST-0026] Missing route to pin _143224_/Q in net VexRiscv.CsrPlugin_minstret[57].
+[WARNING EST-0026] Missing route to pin _122464_/A1 in net VexRiscv.CsrPlugin_minstret[57].
+[WARNING EST-0026] Missing route to pin _122462_/B1 in net VexRiscv.CsrPlugin_minstret[57].
+[WARNING EST-0026] Missing route to pin _069287_/A in net VexRiscv.CsrPlugin_minstret[57].
+[WARNING EST-0026] Missing route to pin _143225_/Q in net VexRiscv.CsrPlugin_minstret[58].
+[WARNING EST-0026] Missing route to pin _122478_/A2 in net VexRiscv.CsrPlugin_minstret[58].
+[WARNING EST-0026] Missing route to pin _122476_/B in net VexRiscv.CsrPlugin_minstret[58].
+[WARNING EST-0026] Missing route to pin _122472_/A1 in net VexRiscv.CsrPlugin_minstret[58].
+[WARNING EST-0026] Missing route to pin _069266_/A in net VexRiscv.CsrPlugin_minstret[58].
+[WARNING EST-0026] Missing route to pin _143226_/Q in net VexRiscv.CsrPlugin_minstret[59].
+[WARNING EST-0026] Missing route to pin _122477_/A in net VexRiscv.CsrPlugin_minstret[59].
+[WARNING EST-0026] Missing route to pin _069246_/A in net VexRiscv.CsrPlugin_minstret[59].
+[WARNING EST-0026] Missing route to pin _143172_/Q in net VexRiscv.CsrPlugin_minstret[5].
+[WARNING EST-0026] Missing route to pin _069657_/A in net VexRiscv.CsrPlugin_minstret[5].
+[WARNING EST-0026] Missing route to pin _143227_/Q in net VexRiscv.CsrPlugin_minstret[60].
+[WARNING EST-0026] Missing route to pin _122495_/A2 in net VexRiscv.CsrPlugin_minstret[60].
+[WARNING EST-0026] Missing route to pin _122490_/A1 in net VexRiscv.CsrPlugin_minstret[60].
+[WARNING EST-0026] Missing route to pin _122488_/B in net VexRiscv.CsrPlugin_minstret[60].
+[WARNING EST-0026] Missing route to pin _069226_/A in net VexRiscv.CsrPlugin_minstret[60].
+[WARNING EST-0026] Missing route to pin _143228_/Q in net VexRiscv.CsrPlugin_minstret[61].
+[WARNING EST-0026] Missing route to pin _122494_/B in net VexRiscv.CsrPlugin_minstret[61].
+[WARNING EST-0026] Missing route to pin _069206_/A in net VexRiscv.CsrPlugin_minstret[61].
+[WARNING EST-0026] Missing route to pin _143229_/Q in net VexRiscv.CsrPlugin_minstret[62].
+[WARNING EST-0026] Missing route to pin _122510_/B in net VexRiscv.CsrPlugin_minstret[62].
+[WARNING EST-0026] Missing route to pin _122501_/C in net VexRiscv.CsrPlugin_minstret[62].
+[WARNING EST-0026] Missing route to pin _069186_/A in net VexRiscv.CsrPlugin_minstret[62].
+[WARNING EST-0026] Missing route to pin _143173_/Q in net VexRiscv.CsrPlugin_minstret[6].
+[WARNING EST-0026] Missing route to pin _122047_/B in net VexRiscv.CsrPlugin_minstret[6].
+[WARNING EST-0026] Missing route to pin _122039_/C in net VexRiscv.CsrPlugin_minstret[6].
+[WARNING EST-0026] Missing route to pin _069637_/A in net VexRiscv.CsrPlugin_minstret[6].
+[WARNING EST-0026] Missing route to pin _143174_/Q in net VexRiscv.CsrPlugin_minstret[7].
+[WARNING EST-0026] Missing route to pin _068972_/A in net VexRiscv.CsrPlugin_minstret[7].
+[WARNING EST-0026] Missing route to pin _143175_/Q in net VexRiscv.CsrPlugin_minstret[8].
+[WARNING EST-0026] Missing route to pin _122071_/B in net VexRiscv.CsrPlugin_minstret[8].
+[WARNING EST-0026] Missing route to pin _122056_/A in net VexRiscv.CsrPlugin_minstret[8].
+[WARNING EST-0026] Missing route to pin _069617_/A in net VexRiscv.CsrPlugin_minstret[8].
+[WARNING EST-0026] Missing route to pin _143176_/Q in net VexRiscv.CsrPlugin_minstret[9].
+[WARNING EST-0026] Missing route to pin _122071_/C in net VexRiscv.CsrPlugin_minstret[9].
+[WARNING EST-0026] Missing route to pin _122065_/A in net VexRiscv.CsrPlugin_minstret[9].
+[WARNING EST-0026] Missing route to pin _069597_/A in net VexRiscv.CsrPlugin_minstret[9].
+[WARNING EST-0026] Missing route to pin _143029_/Q in net VexRiscv.CsrPlugin_mip_MEIP.
+[WARNING EST-0026] Missing route to pin _068989_/A in net VexRiscv.CsrPlugin_mip_MEIP.
+[WARNING EST-0026] Missing route to pin _143028_/Q in net VexRiscv.CsrPlugin_mip_MSIP.
+[WARNING EST-0026] Missing route to pin _082334_/A2 in net VexRiscv.CsrPlugin_mip_MSIP.
+[WARNING EST-0026] Missing route to pin _081999_/A2 in net VexRiscv.CsrPlugin_mip_MSIP.
+[WARNING EST-0026] Missing route to pin _069698_/B2 in net VexRiscv.CsrPlugin_mip_MSIP.
+[WARNING EST-0026] Missing route to pin _143265_/Q in net VexRiscv.CsrPlugin_misa_base[1].
+[WARNING EST-0026] Missing route to pin _082245_/B in net VexRiscv.CsrPlugin_misa_base[1].
+[WARNING EST-0026] Missing route to pin _069153_/A in net VexRiscv.CsrPlugin_misa_base[1].
+[WARNING EST-0026] Missing route to pin _143308_/Q in net VexRiscv.CsrPlugin_misa_extensions[0].
+[WARNING EST-0026] Missing route to pin _082248_/B in net VexRiscv.CsrPlugin_misa_extensions[0].
+[WARNING EST-0026] Missing route to pin _069776_/A1 in net VexRiscv.CsrPlugin_misa_extensions[0].
+[WARNING EST-0026] Missing route to pin _143318_/Q in net VexRiscv.CsrPlugin_misa_extensions[10].
+[WARNING EST-0026] Missing route to pin _082277_/B in net VexRiscv.CsrPlugin_misa_extensions[10].
+[WARNING EST-0026] Missing route to pin _069569_/A in net VexRiscv.CsrPlugin_misa_extensions[10].
+[WARNING EST-0026] Missing route to pin _143319_/Q in net VexRiscv.CsrPlugin_misa_extensions[11].
+[WARNING EST-0026] Missing route to pin _082280_/B in net VexRiscv.CsrPlugin_misa_extensions[11].
+[WARNING EST-0026] Missing route to pin _068991_/A1 in net VexRiscv.CsrPlugin_misa_extensions[11].
+[WARNING EST-0026] Missing route to pin _143320_/Q in net VexRiscv.CsrPlugin_misa_extensions[12].
+[WARNING EST-0026] Missing route to pin _082283_/B in net VexRiscv.CsrPlugin_misa_extensions[12].
+[WARNING EST-0026] Missing route to pin _069549_/A1 in net VexRiscv.CsrPlugin_misa_extensions[12].
+[WARNING EST-0026] Missing route to pin _143321_/Q in net VexRiscv.CsrPlugin_misa_extensions[13].
+[WARNING EST-0026] Missing route to pin _082286_/B in net VexRiscv.CsrPlugin_misa_extensions[13].
+[WARNING EST-0026] Missing route to pin _069529_/A in net VexRiscv.CsrPlugin_misa_extensions[13].
+[WARNING EST-0026] Missing route to pin _143322_/Q in net VexRiscv.CsrPlugin_misa_extensions[14].
+[WARNING EST-0026] Missing route to pin _082289_/B in net VexRiscv.CsrPlugin_misa_extensions[14].
+[WARNING EST-0026] Missing route to pin _069509_/A in net VexRiscv.CsrPlugin_misa_extensions[14].
+[WARNING EST-0026] Missing route to pin _143323_/Q in net VexRiscv.CsrPlugin_misa_extensions[15].
+[WARNING EST-0026] Missing route to pin _082292_/B in net VexRiscv.CsrPlugin_misa_extensions[15].
+[WARNING EST-0026] Missing route to pin _069488_/A in net VexRiscv.CsrPlugin_misa_extensions[15].
+[WARNING EST-0026] Missing route to pin _143325_/Q in net VexRiscv.CsrPlugin_misa_extensions[17].
+[WARNING EST-0026] Missing route to pin _082298_/B in net VexRiscv.CsrPlugin_misa_extensions[17].
+[WARNING EST-0026] Missing route to pin _069446_/A in net VexRiscv.CsrPlugin_misa_extensions[17].
+[WARNING EST-0026] Missing route to pin _143327_/Q in net VexRiscv.CsrPlugin_misa_extensions[19].
+[WARNING EST-0026] Missing route to pin _082304_/B in net VexRiscv.CsrPlugin_misa_extensions[19].
+[WARNING EST-0026] Missing route to pin _069404_/A in net VexRiscv.CsrPlugin_misa_extensions[19].
+[WARNING EST-0026] Missing route to pin _143309_/Q in net VexRiscv.CsrPlugin_misa_extensions[1].
+[WARNING EST-0026] Missing route to pin _082251_/B in net VexRiscv.CsrPlugin_misa_extensions[1].
+[WARNING EST-0026] Missing route to pin _069750_/A1 in net VexRiscv.CsrPlugin_misa_extensions[1].
+[WARNING EST-0026] Missing route to pin _143328_/Q in net VexRiscv.CsrPlugin_misa_extensions[20].
+[WARNING EST-0026] Missing route to pin _082307_/B in net VexRiscv.CsrPlugin_misa_extensions[20].
+[WARNING EST-0026] Missing route to pin _069383_/A in net VexRiscv.CsrPlugin_misa_extensions[20].
+[WARNING EST-0026] Missing route to pin _143329_/Q in net VexRiscv.CsrPlugin_misa_extensions[21].
+[WARNING EST-0026] Missing route to pin _082310_/B in net VexRiscv.CsrPlugin_misa_extensions[21].
+[WARNING EST-0026] Missing route to pin _069362_/A in net VexRiscv.CsrPlugin_misa_extensions[21].
+[WARNING EST-0026] Missing route to pin _143330_/Q in net VexRiscv.CsrPlugin_misa_extensions[22].
+[WARNING EST-0026] Missing route to pin _082313_/B in net VexRiscv.CsrPlugin_misa_extensions[22].
+[WARNING EST-0026] Missing route to pin _069341_/A in net VexRiscv.CsrPlugin_misa_extensions[22].
+[WARNING EST-0026] Missing route to pin _143331_/Q in net VexRiscv.CsrPlugin_misa_extensions[23].
+[WARNING EST-0026] Missing route to pin _082316_/B in net VexRiscv.CsrPlugin_misa_extensions[23].
+[WARNING EST-0026] Missing route to pin _069320_/A in net VexRiscv.CsrPlugin_misa_extensions[23].
+[WARNING EST-0026] Missing route to pin _143332_/Q in net VexRiscv.CsrPlugin_misa_extensions[24].
+[WARNING EST-0026] Missing route to pin _082319_/B in net VexRiscv.CsrPlugin_misa_extensions[24].
+[WARNING EST-0026] Missing route to pin _069299_/A in net VexRiscv.CsrPlugin_misa_extensions[24].
+[WARNING EST-0026] Missing route to pin _143310_/Q in net VexRiscv.CsrPlugin_misa_extensions[2].
+[WARNING EST-0026] Missing route to pin _082254_/B in net VexRiscv.CsrPlugin_misa_extensions[2].
+[WARNING EST-0026] Missing route to pin _069732_/A1 in net VexRiscv.CsrPlugin_misa_extensions[2].
+[WARNING EST-0026] Missing route to pin _143311_/Q in net VexRiscv.CsrPlugin_misa_extensions[3].
+[WARNING EST-0026] Missing route to pin _082257_/B in net VexRiscv.CsrPlugin_misa_extensions[3].
+[WARNING EST-0026] Missing route to pin _069698_/A1 in net VexRiscv.CsrPlugin_misa_extensions[3].
+[WARNING EST-0026] Missing route to pin _143312_/Q in net VexRiscv.CsrPlugin_misa_extensions[4].
+[WARNING EST-0026] Missing route to pin _082260_/B in net VexRiscv.CsrPlugin_misa_extensions[4].
+[WARNING EST-0026] Missing route to pin _069672_/A1 in net VexRiscv.CsrPlugin_misa_extensions[4].
+[WARNING EST-0026] Missing route to pin _143315_/Q in net VexRiscv.CsrPlugin_misa_extensions[7].
+[WARNING EST-0026] Missing route to pin _082268_/B in net VexRiscv.CsrPlugin_misa_extensions[7].
+[WARNING EST-0026] Missing route to pin _068958_/A1 in net VexRiscv.CsrPlugin_misa_extensions[7].
+[WARNING EST-0026] Missing route to pin _143316_/Q in net VexRiscv.CsrPlugin_misa_extensions[8].
+[WARNING EST-0026] Missing route to pin _082271_/B in net VexRiscv.CsrPlugin_misa_extensions[8].
+[WARNING EST-0026] Missing route to pin _069609_/A in net VexRiscv.CsrPlugin_misa_extensions[8].
+[WARNING EST-0026] Missing route to pin _143030_/Q in net VexRiscv.CsrPlugin_mscratch[0].
+[WARNING EST-0026] Missing route to pin _069777_/A2 in net VexRiscv.CsrPlugin_mscratch[0].
+[WARNING EST-0026] Missing route to pin _143040_/Q in net VexRiscv.CsrPlugin_mscratch[10].
+[WARNING EST-0026] Missing route to pin _069571_/A2 in net VexRiscv.CsrPlugin_mscratch[10].
+[WARNING EST-0026] Missing route to pin _143041_/Q in net VexRiscv.CsrPlugin_mscratch[11].
+[WARNING EST-0026] Missing route to pin _068997_/B in net VexRiscv.CsrPlugin_mscratch[11].
+[WARNING EST-0026] Missing route to pin _143043_/Q in net VexRiscv.CsrPlugin_mscratch[13].
+[WARNING EST-0026] Missing route to pin _069531_/A2 in net VexRiscv.CsrPlugin_mscratch[13].
+[WARNING EST-0026] Missing route to pin _143044_/Q in net VexRiscv.CsrPlugin_mscratch[14].
+[WARNING EST-0026] Missing route to pin _069511_/A2 in net VexRiscv.CsrPlugin_mscratch[14].
+[WARNING EST-0026] Missing route to pin _143045_/Q in net VexRiscv.CsrPlugin_mscratch[15].
+[WARNING EST-0026] Missing route to pin _069490_/A2 in net VexRiscv.CsrPlugin_mscratch[15].
+[WARNING EST-0026] Missing route to pin _143047_/Q in net VexRiscv.CsrPlugin_mscratch[17].
+[WARNING EST-0026] Missing route to pin _069448_/A2 in net VexRiscv.CsrPlugin_mscratch[17].
+[WARNING EST-0026] Missing route to pin _143048_/Q in net VexRiscv.CsrPlugin_mscratch[18].
+[WARNING EST-0026] Missing route to pin _069427_/A2 in net VexRiscv.CsrPlugin_mscratch[18].
+[WARNING EST-0026] Missing route to pin _143049_/Q in net VexRiscv.CsrPlugin_mscratch[19].
+[WARNING EST-0026] Missing route to pin _069406_/A2 in net VexRiscv.CsrPlugin_mscratch[19].
+[WARNING EST-0026] Missing route to pin _143031_/Q in net VexRiscv.CsrPlugin_mscratch[1].
+[WARNING EST-0026] Missing route to pin _069751_/A2 in net VexRiscv.CsrPlugin_mscratch[1].
+[WARNING EST-0026] Missing route to pin _143050_/Q in net VexRiscv.CsrPlugin_mscratch[20].
+[WARNING EST-0026] Missing route to pin _069385_/A2 in net VexRiscv.CsrPlugin_mscratch[20].
+[WARNING EST-0026] Missing route to pin _143051_/Q in net VexRiscv.CsrPlugin_mscratch[21].
+[WARNING EST-0026] Missing route to pin _069364_/A2 in net VexRiscv.CsrPlugin_mscratch[21].
+[WARNING EST-0026] Missing route to pin _143052_/Q in net VexRiscv.CsrPlugin_mscratch[22].
+[WARNING EST-0026] Missing route to pin _069343_/A2 in net VexRiscv.CsrPlugin_mscratch[22].
+[WARNING EST-0026] Missing route to pin _143053_/Q in net VexRiscv.CsrPlugin_mscratch[23].
+[WARNING EST-0026] Missing route to pin _069322_/A2 in net VexRiscv.CsrPlugin_mscratch[23].
+[WARNING EST-0026] Missing route to pin _143057_/Q in net VexRiscv.CsrPlugin_mscratch[27].
+[WARNING EST-0026] Missing route to pin _069239_/B in net VexRiscv.CsrPlugin_mscratch[27].
+[WARNING EST-0026] Missing route to pin _143060_/Q in net VexRiscv.CsrPlugin_mscratch[30].
+[WARNING EST-0026] Missing route to pin _069179_/A2 in net VexRiscv.CsrPlugin_mscratch[30].
+[WARNING EST-0026] Missing route to pin _143033_/Q in net VexRiscv.CsrPlugin_mscratch[3].
+[WARNING EST-0026] Missing route to pin _069701_/B in net VexRiscv.CsrPlugin_mscratch[3].
+[WARNING EST-0026] Missing route to pin _143034_/Q in net VexRiscv.CsrPlugin_mscratch[4].
+[WARNING EST-0026] Missing route to pin _069674_/A2 in net VexRiscv.CsrPlugin_mscratch[4].
+[WARNING EST-0026] Missing route to pin _143035_/Q in net VexRiscv.CsrPlugin_mscratch[5].
+[WARNING EST-0026] Missing route to pin _069651_/A2 in net VexRiscv.CsrPlugin_mscratch[5].
+[WARNING EST-0026] Missing route to pin _143036_/Q in net VexRiscv.CsrPlugin_mscratch[6].
+[WARNING EST-0026] Missing route to pin _069631_/A2 in net VexRiscv.CsrPlugin_mscratch[6].
+[WARNING EST-0026] Missing route to pin _143037_/Q in net VexRiscv.CsrPlugin_mscratch[7].
+[WARNING EST-0026] Missing route to pin _068962_/B in net VexRiscv.CsrPlugin_mscratch[7].
+[WARNING EST-0026] Missing route to pin _143038_/Q in net VexRiscv.CsrPlugin_mscratch[8].
+[WARNING EST-0026] Missing route to pin _069611_/A2 in net VexRiscv.CsrPlugin_mscratch[8].
+[WARNING EST-0026] Missing route to pin _143039_/Q in net VexRiscv.CsrPlugin_mscratch[9].
+[WARNING EST-0026] Missing route to pin _069591_/A2 in net VexRiscv.CsrPlugin_mscratch[9].
+[WARNING EST-0026] Missing route to pin _143900_/Q in net VexRiscv.CsrPlugin_mstatus_MIE.
+[WARNING EST-0026] Missing route to pin _082417_/A1 in net VexRiscv.CsrPlugin_mstatus_MIE.
+[WARNING EST-0026] Missing route to pin _082415_/B in net VexRiscv.CsrPlugin_mstatus_MIE.
+[WARNING EST-0026] Missing route to pin _069695_/A in net VexRiscv.CsrPlugin_mstatus_MIE.
+[WARNING EST-0026] Missing route to pin _142562_/Q in net VexRiscv.CsrPlugin_mstatus_MPIE.
+[WARNING EST-0026] Missing route to pin _082414_/B in net VexRiscv.CsrPlugin_mstatus_MPIE.
+[WARNING EST-0026] Missing route to pin _081953_/B in net VexRiscv.CsrPlugin_mstatus_MPIE.
+[WARNING EST-0026] Missing route to pin _068958_/B2 in net VexRiscv.CsrPlugin_mstatus_MPIE.
+[WARNING EST-0026] Missing route to pin _143025_/Q in net VexRiscv.CsrPlugin_mstatus_MPP[0].
+[WARNING EST-0026] Missing route to pin _082227_/A in net VexRiscv.CsrPlugin_mstatus_MPP[0].
+[WARNING EST-0026] Missing route to pin _068991_/B2 in net VexRiscv.CsrPlugin_mstatus_MPP[0].
+[WARNING EST-0026] Missing route to pin _143026_/Q in net VexRiscv.CsrPlugin_mstatus_MPP[1].
+[WARNING EST-0026] Missing route to pin _082234_/A in net VexRiscv.CsrPlugin_mstatus_MPP[1].
+[WARNING EST-0026] Missing route to pin _069549_/B2 in net VexRiscv.CsrPlugin_mstatus_MPP[1].
+[WARNING EST-0026] Missing route to pin _143071_/Q in net VexRiscv.CsrPlugin_mtval[0].
+[WARNING EST-0026] Missing route to pin _121055_/A0 in net VexRiscv.CsrPlugin_mtval[0].
+[WARNING EST-0026] Missing route to pin _069779_/B in net VexRiscv.CsrPlugin_mtval[0].
+[WARNING EST-0026] Missing route to pin _143081_/Q in net VexRiscv.CsrPlugin_mtval[10].
+[WARNING EST-0026] Missing route to pin _121095_/A0 in net VexRiscv.CsrPlugin_mtval[10].
+[WARNING EST-0026] Missing route to pin _069576_/A2 in net VexRiscv.CsrPlugin_mtval[10].
+[WARNING EST-0026] Missing route to pin _143082_/Q in net VexRiscv.CsrPlugin_mtval[11].
+[WARNING EST-0026] Missing route to pin _121099_/A0 in net VexRiscv.CsrPlugin_mtval[11].
+[WARNING EST-0026] Missing route to pin _069002_/A2 in net VexRiscv.CsrPlugin_mtval[11].
+[WARNING EST-0026] Missing route to pin _143083_/Q in net VexRiscv.CsrPlugin_mtval[12].
+[WARNING EST-0026] Missing route to pin _121103_/A0 in net VexRiscv.CsrPlugin_mtval[12].
+[WARNING EST-0026] Missing route to pin _069556_/A2 in net VexRiscv.CsrPlugin_mtval[12].
+[WARNING EST-0026] Missing route to pin _143084_/Q in net VexRiscv.CsrPlugin_mtval[13].
+[WARNING EST-0026] Missing route to pin _121107_/A0 in net VexRiscv.CsrPlugin_mtval[13].
+[WARNING EST-0026] Missing route to pin _069536_/A2 in net VexRiscv.CsrPlugin_mtval[13].
+[WARNING EST-0026] Missing route to pin _143085_/Q in net VexRiscv.CsrPlugin_mtval[14].
+[WARNING EST-0026] Missing route to pin _121111_/A0 in net VexRiscv.CsrPlugin_mtval[14].
+[WARNING EST-0026] Missing route to pin _069516_/A2 in net VexRiscv.CsrPlugin_mtval[14].
+[WARNING EST-0026] Missing route to pin _143086_/Q in net VexRiscv.CsrPlugin_mtval[15].
+[WARNING EST-0026] Missing route to pin _121115_/A0 in net VexRiscv.CsrPlugin_mtval[15].
+[WARNING EST-0026] Missing route to pin _069495_/A2 in net VexRiscv.CsrPlugin_mtval[15].
+[WARNING EST-0026] Missing route to pin _143087_/Q in net VexRiscv.CsrPlugin_mtval[16].
+[WARNING EST-0026] Missing route to pin _121119_/A0 in net VexRiscv.CsrPlugin_mtval[16].
+[WARNING EST-0026] Missing route to pin _069474_/A2 in net VexRiscv.CsrPlugin_mtval[16].
+[WARNING EST-0026] Missing route to pin _143088_/Q in net VexRiscv.CsrPlugin_mtval[17].
+[WARNING EST-0026] Missing route to pin _121123_/A0 in net VexRiscv.CsrPlugin_mtval[17].
+[WARNING EST-0026] Missing route to pin _069453_/A2 in net VexRiscv.CsrPlugin_mtval[17].
+[WARNING EST-0026] Missing route to pin _143089_/Q in net VexRiscv.CsrPlugin_mtval[18].
+[WARNING EST-0026] Missing route to pin _121127_/A0 in net VexRiscv.CsrPlugin_mtval[18].
+[WARNING EST-0026] Missing route to pin _069432_/A2 in net VexRiscv.CsrPlugin_mtval[18].
+[WARNING EST-0026] Missing route to pin _143090_/Q in net VexRiscv.CsrPlugin_mtval[19].
+[WARNING EST-0026] Missing route to pin _121131_/A0 in net VexRiscv.CsrPlugin_mtval[19].
+[WARNING EST-0026] Missing route to pin _069411_/A2 in net VexRiscv.CsrPlugin_mtval[19].
+[WARNING EST-0026] Missing route to pin _143072_/Q in net VexRiscv.CsrPlugin_mtval[1].
+[WARNING EST-0026] Missing route to pin _121059_/A0 in net VexRiscv.CsrPlugin_mtval[1].
+[WARNING EST-0026] Missing route to pin _069753_/B in net VexRiscv.CsrPlugin_mtval[1].
+[WARNING EST-0026] Missing route to pin _143091_/Q in net VexRiscv.CsrPlugin_mtval[20].
+[WARNING EST-0026] Missing route to pin _121135_/A0 in net VexRiscv.CsrPlugin_mtval[20].
+[WARNING EST-0026] Missing route to pin _069390_/A2 in net VexRiscv.CsrPlugin_mtval[20].
+[WARNING EST-0026] Missing route to pin _143092_/Q in net VexRiscv.CsrPlugin_mtval[21].
+[WARNING EST-0026] Missing route to pin _121139_/A0 in net VexRiscv.CsrPlugin_mtval[21].
+[WARNING EST-0026] Missing route to pin _069369_/A2 in net VexRiscv.CsrPlugin_mtval[21].
+[WARNING EST-0026] Missing route to pin _143093_/Q in net VexRiscv.CsrPlugin_mtval[22].
+[WARNING EST-0026] Missing route to pin _121143_/A0 in net VexRiscv.CsrPlugin_mtval[22].
+[WARNING EST-0026] Missing route to pin _069348_/A2 in net VexRiscv.CsrPlugin_mtval[22].
+[WARNING EST-0026] Missing route to pin _143094_/Q in net VexRiscv.CsrPlugin_mtval[23].
+[WARNING EST-0026] Missing route to pin _121147_/A0 in net VexRiscv.CsrPlugin_mtval[23].
+[WARNING EST-0026] Missing route to pin _069327_/A2 in net VexRiscv.CsrPlugin_mtval[23].
+[WARNING EST-0026] Missing route to pin _143095_/Q in net VexRiscv.CsrPlugin_mtval[24].
+[WARNING EST-0026] Missing route to pin _121151_/A0 in net VexRiscv.CsrPlugin_mtval[24].
+[WARNING EST-0026] Missing route to pin _069306_/A2 in net VexRiscv.CsrPlugin_mtval[24].
+[WARNING EST-0026] Missing route to pin _143096_/Q in net VexRiscv.CsrPlugin_mtval[25].
+[WARNING EST-0026] Missing route to pin _121155_/A0 in net VexRiscv.CsrPlugin_mtval[25].
+[WARNING EST-0026] Missing route to pin _069285_/A2 in net VexRiscv.CsrPlugin_mtval[25].
+[WARNING EST-0026] Missing route to pin _143097_/Q in net VexRiscv.CsrPlugin_mtval[26].
+[WARNING EST-0026] Missing route to pin _121159_/A0 in net VexRiscv.CsrPlugin_mtval[26].
+[WARNING EST-0026] Missing route to pin _069264_/A2 in net VexRiscv.CsrPlugin_mtval[26].
+[WARNING EST-0026] Missing route to pin _143098_/Q in net VexRiscv.CsrPlugin_mtval[27].
+[WARNING EST-0026] Missing route to pin _121163_/A0 in net VexRiscv.CsrPlugin_mtval[27].
+[WARNING EST-0026] Missing route to pin _069243_/B in net VexRiscv.CsrPlugin_mtval[27].
+[WARNING EST-0026] Missing route to pin _143099_/Q in net VexRiscv.CsrPlugin_mtval[28].
+[WARNING EST-0026] Missing route to pin _121167_/A0 in net VexRiscv.CsrPlugin_mtval[28].
+[WARNING EST-0026] Missing route to pin _069224_/A2 in net VexRiscv.CsrPlugin_mtval[28].
+[WARNING EST-0026] Missing route to pin _143100_/Q in net VexRiscv.CsrPlugin_mtval[29].
+[WARNING EST-0026] Missing route to pin _121171_/A0 in net VexRiscv.CsrPlugin_mtval[29].
+[WARNING EST-0026] Missing route to pin _069203_/B in net VexRiscv.CsrPlugin_mtval[29].
+[WARNING EST-0026] Missing route to pin _143073_/Q in net VexRiscv.CsrPlugin_mtval[2].
+[WARNING EST-0026] Missing route to pin _121063_/A0 in net VexRiscv.CsrPlugin_mtval[2].
+[WARNING EST-0026] Missing route to pin _069730_/B2 in net VexRiscv.CsrPlugin_mtval[2].
+[WARNING EST-0026] Missing route to pin _143101_/Q in net VexRiscv.CsrPlugin_mtval[30].
+[WARNING EST-0026] Missing route to pin _121175_/A0 in net VexRiscv.CsrPlugin_mtval[30].
+[WARNING EST-0026] Missing route to pin _069184_/A2 in net VexRiscv.CsrPlugin_mtval[30].
+[WARNING EST-0026] Missing route to pin _143102_/Q in net VexRiscv.CsrPlugin_mtval[31].
+[WARNING EST-0026] Missing route to pin _121179_/A0 in net VexRiscv.CsrPlugin_mtval[31].
+[WARNING EST-0026] Missing route to pin _069156_/A in net VexRiscv.CsrPlugin_mtval[31].
+[WARNING EST-0026] Missing route to pin _143074_/Q in net VexRiscv.CsrPlugin_mtval[3].
+[WARNING EST-0026] Missing route to pin _121067_/A0 in net VexRiscv.CsrPlugin_mtval[3].
+[WARNING EST-0026] Missing route to pin _069705_/B in net VexRiscv.CsrPlugin_mtval[3].
+[WARNING EST-0026] Missing route to pin _143075_/Q in net VexRiscv.CsrPlugin_mtval[4].
+[WARNING EST-0026] Missing route to pin _121071_/A0 in net VexRiscv.CsrPlugin_mtval[4].
+[WARNING EST-0026] Missing route to pin _069679_/A2 in net VexRiscv.CsrPlugin_mtval[4].
+[WARNING EST-0026] Missing route to pin _143076_/Q in net VexRiscv.CsrPlugin_mtval[5].
+[WARNING EST-0026] Missing route to pin _121075_/A0 in net VexRiscv.CsrPlugin_mtval[5].
+[WARNING EST-0026] Missing route to pin _069656_/A2 in net VexRiscv.CsrPlugin_mtval[5].
+[WARNING EST-0026] Missing route to pin _143077_/Q in net VexRiscv.CsrPlugin_mtval[6].
+[WARNING EST-0026] Missing route to pin _121079_/A0 in net VexRiscv.CsrPlugin_mtval[6].
+[WARNING EST-0026] Missing route to pin _069636_/A2 in net VexRiscv.CsrPlugin_mtval[6].
+[WARNING EST-0026] Missing route to pin _143078_/Q in net VexRiscv.CsrPlugin_mtval[7].
+[WARNING EST-0026] Missing route to pin _121083_/A0 in net VexRiscv.CsrPlugin_mtval[7].
+[WARNING EST-0026] Missing route to pin _068969_/A2 in net VexRiscv.CsrPlugin_mtval[7].
+[WARNING EST-0026] Missing route to pin _143079_/Q in net VexRiscv.CsrPlugin_mtval[8].
+[WARNING EST-0026] Missing route to pin _121087_/A0 in net VexRiscv.CsrPlugin_mtval[8].
+[WARNING EST-0026] Missing route to pin _069616_/A2 in net VexRiscv.CsrPlugin_mtval[8].
+[WARNING EST-0026] Missing route to pin _143080_/Q in net VexRiscv.CsrPlugin_mtval[9].
+[WARNING EST-0026] Missing route to pin _121091_/A0 in net VexRiscv.CsrPlugin_mtval[9].
+[WARNING EST-0026] Missing route to pin _069596_/A2 in net VexRiscv.CsrPlugin_mtval[9].
+[WARNING EST-0026] Missing route to pin _142529_/Q in net VexRiscv.CsrPlugin_mtvec_base[0].
+[WARNING EST-0026] Missing route to pin _072166_/B in net VexRiscv.CsrPlugin_mtvec_base[0].
+[WARNING EST-0026] Missing route to pin _069725_/B in net VexRiscv.CsrPlugin_mtvec_base[0].
+[WARNING EST-0026] Missing route to pin _142540_/Q in net VexRiscv.CsrPlugin_mtvec_base[11].
+[WARNING EST-0026] Missing route to pin _074778_/B in net VexRiscv.CsrPlugin_mtvec_base[11].
+[WARNING EST-0026] Missing route to pin _069530_/B in net VexRiscv.CsrPlugin_mtvec_base[11].
+[WARNING EST-0026] Missing route to pin _142541_/Q in net VexRiscv.CsrPlugin_mtvec_base[12].
+[WARNING EST-0026] Missing route to pin _074809_/B in net VexRiscv.CsrPlugin_mtvec_base[12].
+[WARNING EST-0026] Missing route to pin _069510_/B in net VexRiscv.CsrPlugin_mtvec_base[12].
+[WARNING EST-0026] Missing route to pin _142542_/Q in net VexRiscv.CsrPlugin_mtvec_base[13].
+[WARNING EST-0026] Missing route to pin _074836_/B in net VexRiscv.CsrPlugin_mtvec_base[13].
+[WARNING EST-0026] Missing route to pin _069489_/B in net VexRiscv.CsrPlugin_mtvec_base[13].
+[WARNING EST-0026] Missing route to pin _142543_/Q in net VexRiscv.CsrPlugin_mtvec_base[14].
+[WARNING EST-0026] Missing route to pin _074872_/B in net VexRiscv.CsrPlugin_mtvec_base[14].
+[WARNING EST-0026] Missing route to pin _069468_/B in net VexRiscv.CsrPlugin_mtvec_base[14].
+[WARNING EST-0026] Missing route to pin _142544_/Q in net VexRiscv.CsrPlugin_mtvec_base[15].
+[WARNING EST-0026] Missing route to pin _074899_/B in net VexRiscv.CsrPlugin_mtvec_base[15].
+[WARNING EST-0026] Missing route to pin _069447_/B in net VexRiscv.CsrPlugin_mtvec_base[15].
+[WARNING EST-0026] Missing route to pin _142545_/Q in net VexRiscv.CsrPlugin_mtvec_base[16].
+[WARNING EST-0026] Missing route to pin _074930_/B in net VexRiscv.CsrPlugin_mtvec_base[16].
+[WARNING EST-0026] Missing route to pin _069426_/B in net VexRiscv.CsrPlugin_mtvec_base[16].
+[WARNING EST-0026] Missing route to pin _142546_/Q in net VexRiscv.CsrPlugin_mtvec_base[17].
+[WARNING EST-0026] Missing route to pin _074958_/B in net VexRiscv.CsrPlugin_mtvec_base[17].
+[WARNING EST-0026] Missing route to pin _069405_/B in net VexRiscv.CsrPlugin_mtvec_base[17].
+[WARNING EST-0026] Missing route to pin _142547_/Q in net VexRiscv.CsrPlugin_mtvec_base[18].
+[WARNING EST-0026] Missing route to pin _074994_/B in net VexRiscv.CsrPlugin_mtvec_base[18].
+[WARNING EST-0026] Missing route to pin _069384_/B in net VexRiscv.CsrPlugin_mtvec_base[18].
+[WARNING EST-0026] Missing route to pin _142548_/Q in net VexRiscv.CsrPlugin_mtvec_base[19].
+[WARNING EST-0026] Missing route to pin _075020_/B in net VexRiscv.CsrPlugin_mtvec_base[19].
+[WARNING EST-0026] Missing route to pin _069363_/B in net VexRiscv.CsrPlugin_mtvec_base[19].
+[WARNING EST-0026] Missing route to pin _142530_/Q in net VexRiscv.CsrPlugin_mtvec_base[1].
+[WARNING EST-0026] Missing route to pin _072147_/A2 in net VexRiscv.CsrPlugin_mtvec_base[1].
+[WARNING EST-0026] message limit (1000) reached. This message will no longer print.
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: clknet_1_1_1_sys_clk
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: clknet_2_3_0_sys_clk
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: clknet_2_2_0_sys_clk
+[INFO DRT-0149] Reading tech and libs.
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+
+Units:                1000
+Number of layers:     13
+Number of macros:     442
+Number of vias:       25
+Number of viarulegen: 25
+
+[INFO DRT-0150] Reading design.
+[WARNING DRT-0120] Large net VexRiscv.HazardSimplePlugin_writeBackBuffer_valid has 129 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net VexRiscv.IBusCachedPlugin_cache.reset has 132 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net VexRiscv.IBusCachedPlugin_fetchPc_pcRegPropagate has 125 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _004830_ has 129 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _004831_ has 129 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _004832_ has 129 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _005642_ has 436 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _005864_ has 112 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _006131_ has 106 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _006174_ has 244 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _006181_ has 205 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _006186_ has 207 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _006187_ has 357 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _006189_ has 386 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _006199_ has 183 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _006279_ has 3843 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _006283_ has 191 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _006307_ has 5151 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _006776_ has 126 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _008545_ has 131 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _008546_ has 258 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _010853_ has 1122 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _010854_ has 2121 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _010878_ has 103 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _012386_ has 129 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _013479_ has 187 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _013887_ has 188 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _013888_ has 187 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _014963_ has 359 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _014985_ has 321 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _014986_ has 574 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _015165_ has 134 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _015250_ has 114 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _015947_ has 182 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _018273_ has 117 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _018610_ has 144 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _018638_ has 119 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _018642_ has 122 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _018675_ has 145 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _018684_ has 119 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _018686_ has 145 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _018689_ has 114 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _018691_ has 119 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _019115_ has 103 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _019169_ has 106 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _019217_ has 111 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _019385_ has 136 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _019429_ has 128 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _019483_ has 132 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _019772_ has 126 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _019799_ has 101 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _046509_ has 642 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _046513_ has 258 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _046521_ has 193 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _046522_ has 193 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _046523_ has 385 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _048509_ has 642 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _048513_ has 258 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _048520_ has 193 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _048521_ has 193 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _048522_ has 385 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net build_soc_coursesimsoc_int_rst has 1450 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net build_soc_uncached_port_litedramnativeportconverter_rdata_fifo_consume[0] has 132 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net build_soc_uncached_port_litedramnativeportconverter_rdata_fifo_consume[1] has 131 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net build_soc_uncached_port_new_port_cmd_payload_addr[3] has 385 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net builder_grant has 112 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net builder_litedramcore_new_master_rdata_valid4 has 103 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net builder_rhs_self0[10] has 166 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net builder_rhs_self0[4] has 5153 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net builder_rhs_self0[5] has 3833 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net builder_rhs_self0[6] has 2105 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net builder_rhs_self0[7] has 1138 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net builder_rhs_self0[8] has 608 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net builder_rhs_self0[9] has 322 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net141 has 129 pins which may impact routing performance. Consider optimization.
+
+Design:                   sim
+Die area:                 ( 0 0 ) ( 5200000 4600000 )
+Number of track patterns: 12
+Number of DEF vias:       0
+Number of components:     78776
+Number of terminals:      151
+Number of snets:          0
+Number of nets:           79535
+
+[INFO DRT-0167] List of default vias:
+  Layer via
+    default via: M1M2_PR
+  Layer via2
+    default via: M2M3_PR
+  Layer via3
+    default via: M3M4_PR
+  Layer via4
+    default via: M4M5_PR
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+[INFO DRT-0164] Number of unique instances = 148.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0024]   Complete FR_MASTERSLICE.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete li1.
+[INFO DRT-0024]   Complete mcon.
+[INFO DRT-0024]   Complete met1.
+[INFO DRT-0024]   Complete via.
+[INFO DRT-0024]   Complete met2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete met3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete met4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete met5.
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] li1 shape region query size = 1625263.
+[INFO DRT-0033] mcon shape region query size = 919736.
+[INFO DRT-0033] met1 shape region query size = 237322.
+[INFO DRT-0033] via shape region query size = 0.
+[INFO DRT-0033] met2 shape region query size = 1824.
+[INFO DRT-0033] via2 shape region query size = 0.
+[INFO DRT-0033] met3 shape region query size = 19.
+[INFO DRT-0033] via3 shape region query size = 0.
+[INFO DRT-0033] met4 shape region query size = 378.
+[INFO DRT-0033] via4 shape region query size = 0.
+[INFO DRT-0033] met5 shape region query size = 0.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0076]   Complete 1000 pins.
+[INFO DRT-0078]   Complete 1280 pins.
+[INFO DRT-0079]   Complete 100 unique inst patterns.
+[INFO DRT-0081]   Complete 145 unique inst patterns.
+[INFO DRT-0082]   Complete 10000 groups.
+[INFO DRT-0082]   Complete 20000 groups.
+[INFO DRT-0082]   Complete 30000 groups.
+[INFO DRT-0082]   Complete 40000 groups.
+[INFO DRT-0082]   Complete 50000 groups.
+[INFO DRT-0084]   Complete 54512 groups.
+#scanned instances     = 78776
+#unique  instances     = 146
+#stdCellGenAp          = 4270
+#stdCellValidPlanarAp  = 8
+#stdCellValidViaAp     = 3506
+#stdCellPinNoAp        = 0
+#stdCellPinCnt         = 278032
+#instTermValidViaApCnt = 0
+#macroGenAp            = 23
+#macroValidPlanarAp    = 19
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:09:56, elapsed time = 00:09:56, memory = 2535.12 (MB), peak = 2556.28 (MB)
+[INFO DRT-0156] guideIn read 100000 guides.
+[INFO DRT-0156] guideIn read 200000 guides.
+[INFO DRT-0156] guideIn read 300000 guides.
+[INFO DRT-0156] guideIn read 400000 guides.
+[INFO DRT-0156] guideIn read 500000 guides.
+[INFO DRT-0156] guideIn read 600000 guides.
+[INFO DRT-0156] guideIn read 700000 guides.
+
+[INFO DRT-0157] Number of guides:     776497
+
+[INFO DRT-0169] Post process guides.
+[INFO DRT-0176] GCELLGRID X 0 DO 753 STEP 6900 ;
+[INFO DRT-0177] GCELLGRID Y 0 DO 666 STEP 6900 ;
+[INFO DRT-0026]   Complete 100000 origin guides.
+[INFO DRT-0026]   Complete 200000 origin guides.
+[INFO DRT-0026]   Complete 300000 origin guides.
+[INFO DRT-0026]   Complete 400000 origin guides.
+[INFO DRT-0026]   Complete 500000 origin guides.
+[INFO DRT-0026]   Complete 600000 origin guides.
+[INFO DRT-0026]   Complete 700000 origin guides.
+[INFO DRT-0028]   Complete FR_MASTERSLICE.
+[INFO DRT-0028]   Complete Fr_VIA.
+[INFO DRT-0028]   Complete li1.
+[INFO DRT-0028]   Complete mcon.
+[INFO DRT-0028]   Complete met1.
+[INFO DRT-0028]   Complete via.
+[INFO DRT-0028]   Complete met2.
+[INFO DRT-0028]   Complete via2.
+[INFO DRT-0028]   Complete met3.
+[INFO DRT-0028]   Complete via3.
+[INFO DRT-0028]   Complete met4.
+[INFO DRT-0028]   Complete via4.
+[INFO DRT-0028]   Complete met5.
+[INFO DRT-0178] Init guide query.
+[INFO DRT-0035]   Complete FR_MASTERSLICE (guide).
+[INFO DRT-0035]   Complete Fr_VIA (guide).
+[INFO DRT-0035]   Complete li1 (guide).
+[INFO DRT-0035]   Complete mcon (guide).
+[INFO DRT-0035]   Complete met1 (guide).
+[INFO DRT-0035]   Complete via (guide).
+[INFO DRT-0035]   Complete met2 (guide).
+[INFO DRT-0035]   Complete via2 (guide).
+[INFO DRT-0035]   Complete met3 (guide).
+[INFO DRT-0035]   Complete via3 (guide).
+[INFO DRT-0035]   Complete met4 (guide).
+[INFO DRT-0035]   Complete via4 (guide).
+[INFO DRT-0035]   Complete met5 (guide).
+[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.
+[INFO DRT-0036] FR_VIA guide region query size = 0.
+[INFO DRT-0036] li1 guide region query size = 232842.
+[INFO DRT-0036] mcon guide region query size = 0.
+[INFO DRT-0036] met1 guide region query size = 220354.
+[INFO DRT-0036] via guide region query size = 0.
+[INFO DRT-0036] met2 guide region query size = 125421.
+[INFO DRT-0036] via2 guide region query size = 0.
+[INFO DRT-0036] met3 guide region query size = 17768.
+[INFO DRT-0036] via3 guide region query size = 0.
+[INFO DRT-0036] met4 guide region query size = 8285.
+[INFO DRT-0036] via4 guide region query size = 0.
+[INFO DRT-0036] met5 guide region query size = 968.
+[INFO DRT-0179] Init gr pin query.
+[INFO DRT-0267] cpu time = 00:00:39, elapsed time = 00:00:39, memory = 2791.82 (MB), peak = 2790.85 (MB)
+[INFO DRT-0245] skipped writing guide updates to database.
+[INFO DRT-0181] Start track assignment.
+[INFO DRT-0184] Done with 366548 vertical wires in 16 frboxes and 239090 horizontal wires in 14 frboxes.
+[INFO DRT-0186] Done with 73503 vertical wires in 16 frboxes and 129508 horizontal wires in 14 frboxes.
+[INFO DRT-0182] Complete track assignment.
+[INFO DRT-0267] cpu time = 00:00:47, elapsed time = 00:00:47, memory = 3223.00 (MB), peak = 3222.15 (MB)
+[INFO DRT-0187] Start routing data preparation.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 3223.00 (MB), peak = 3222.15 (MB)
+[INFO DRT-0194] Start detail routing.
+[INFO DRT-0195] Start 0th optimization iteration.
+    Completing 10% with 8161 violations.
+    elapsed time = 00:02:37, memory = 3742.46 (MB).
+    Completing 20% with 149759 violations.
+    elapsed time = 00:48:52, memory = 4923.59 (MB).
+    Completing 30% with 150572 violations.
+    elapsed time = 00:49:24, memory = 4923.61 (MB).

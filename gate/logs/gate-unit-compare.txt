@@ -1,0 +1,15 @@
+=== 1) 转轨迹 ===
+gate/unit-tb/unit.trace: 1260 周期，1272 行
+L C clk_i 1
+L I rst_ni 1
+L I cyc_i 1
+L I stb_i 1
+I 行: 420  O 行: 841
+=== 2) gatesim 回放 ===
+rc=0
+  cycles = 1265
+  checked_cycles = 1260
+  mismatched_cycles = 0
+  first_mismatch_cycle = -1
+  first_mismatch_bits = 
+  races = 0

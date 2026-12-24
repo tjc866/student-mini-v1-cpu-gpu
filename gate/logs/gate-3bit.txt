@@ -1,0 +1,12 @@
+[delay2 基线] mismatched=64 bits=2 4 7
+[delay2 基线] mismatched=64 bits=2 4 7
+[delay2+alt-cek] mismatched=149 bits=7
+[delay2+alt-cek] mismatched=149 bits=7
+[delay2+reset1] mismatched=64 bits=2 4 7
+[delay2+reset1] mismatched=64 bits=2 4 7
+[delay2+reset0] mismatched=149 bits=2 4
+[delay2+reset0] mismatched=149 bits=2 4
+[delay2+alt-cek+reset1] mismatched=149 bits=7
+[delay2+alt-cek+reset1] mismatched=149 bits=7
+[delay2+alt-cek+reset0] mismatched=145 bits=3
+[delay2+alt-cek+reset0] mismatched=145 bits=3

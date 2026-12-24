@@ -1,0 +1,8 @@
+=== 内存 ===
+               total        used        free      shared  buff/cache   available
+Mem:               7           0           6           0           0           6
+=== 关闭 LTO 重新配置 22:55:57 ===
+cmake rc=0
+=== 只链接 openroad（-j1 降低内存峰值）===
+make rc=137 23:09:02
+仍未生成；日志见 gate/logs/openroad-nolto.log

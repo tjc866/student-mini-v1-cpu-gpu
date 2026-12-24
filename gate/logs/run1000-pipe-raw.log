@@ -1,0 +1,38 @@
+
+[1m== 1/4 设置绑定：delivery ==[0m
+绑定已设为: delivery
+
+[1m== 2/4 导出输入 ==[0m
+（该绑定已导出过，复用）
+输入: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/build/student-mini/input-v1/28ef8f5cc8087e29fcf934fb76c21faf6670f6c989c4832310739eda0522093a
+
+[1m== 3/4 构建并跑 1000 题（约 20 分钟） ==[0m
+{"work": "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/build/student-mini/cpu/ed900cca48e85129961100688c02b93419071180aa084a0043577f3548df6887", "status": "BUILDING", "count": 1000}
+{
+  "work": "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/build/student-mini/cpu/ed900cca48e85129961100688c02b93419071180aa084a0043577f3548df6887",
+  "status": "HOLD",
+  "formal_baseline": false,
+  "input_sha256": "ed900cca48e85129961100688c02b93419071180aa084a0043577f3548df6887",
+  "records_expected": 1000,
+  "cpu_affinity": [
+    0,
+    1
+  ],
+  "aggregate_8gib_cap_validated": false,
+  "resource_limits": {
+    "memory.max": "max",
+    "memory.swap.max": "max",
+    "cpu.max": "max 100000"
+  },
+  "target_run_complete": false,
+  "reason": "RuntimeError: build exited 1",
+  "elapsed_seconds": 825.522139212997,
+  "artifacts": {
+    "build.log": "e37cbcf7c7e762b0db74823b807e0468eb1d28fe617ac109bedeb44c3460de95",
+    "inputs.bin": "baafeaeb6b75e03a6df72a6841d043140154d74bfcbede6011eaf69948c83bf6",
+    "inputs.json": "cccf327d2a26cf97895be0bc5bc7e0f40a91c89434d5ce3a5c1a5c95e569a273",
+    "soc/software/bios/bios.bin": "5f79f79ca2057dc3cdc41d5e11fc7c0dbc8645bb6e74f6461134aad85e56b9ce",
+    "soc/gateware/sim.v": "9e5841f1a663f4576dbc345b321320f7cd8b3be0e6e78562483e8221a0eefde5",
+    "soc/csr.csv": "39dc6be75589ff882e2e649e27db1d6c2862afe392f4ae6a7536d6c99ecf5165"
+  }
+}

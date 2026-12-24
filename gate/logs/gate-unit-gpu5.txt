@@ -1,0 +1,15 @@
+=== 1) 重建并跑 ===
+verilate rc=0
+dump 行数: 405
+0 0 0 0 0 0 0 0 0
+1 0 0 0 0 0 0 0 0
+=== 2) 转轨迹 ===
+  轨迹: 405 周期 412 行
+=== 3) 回放 ===
+rc=1
+  cycles = 405
+  checked_cycles = 405
+  mismatched_cycles = 405
+  first_mismatch_cycle = 0
+  first_mismatch_bits = 6 7 14 
+  races = 0

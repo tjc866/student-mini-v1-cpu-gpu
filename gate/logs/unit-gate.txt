@@ -1,0 +1,18 @@
+=== 1) 综合 w8a8_mmio ===
+rc=0
+   Number of wires:              43164
+   Number of cells:              43330
+   Number of wires:              64918
+   Number of cells:              65084
+-rwxrwxrwx 1 TJC TJC 4.4M Dec 14 13:11 /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/unit/w8a8_mmio_gate.v
+=== 2) 顶层端口（供 gatesim 用）===
+  output ack_o;
+  input [29:0] adr_i;
+  input clk_i;
+  input cyc_i;
+  input [31:0] dat_i;
+  output [31:0] dat_o;
+  input rst_ni;
+  input sel_i;
+  input stb_i;
+  input we_i;

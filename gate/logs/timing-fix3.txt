@@ -1,0 +1,6 @@
+=== 重新综合 16:50:26 ===
+synth rc=1
+synth 失败
+No latch inferred for signal `\q22_requantize_int8.\numerator' from process `\q22_requantize_int8.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:0$22'.
+No latch inferred for signal `\q22_requantize_int8.\overflow' from process `\q22_requantize_int8.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:0$22'.
+No latch inferred for signal `\q22_requantize_iERROR: Latch inferred for signal `\q22_requantize_int8.\i' from always_comb process `\q22_requantize_int8.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:0$22'.

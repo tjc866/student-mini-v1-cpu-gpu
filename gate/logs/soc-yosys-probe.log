@@ -1,0 +1,610 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Executing script file `/tmp/soc_probe.ys' --
+
+1. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/build/vexriscv-profiles/VexRiscv_Full_4k.v
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/build/vexriscv-profiles/VexRiscv_Full_4k.v' to AST representation.
+Generating RTLIL representation for module `\VexRiscv'.
+Generating RTLIL representation for module `\DataCache'.
+Generating RTLIL representation for module `\InstructionCache'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/course_csr.sv
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/course_csr.sv' to AST representation.
+Generating RTLIL representation for module `\course_csr'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_wishbone_csr_bridge.sv
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_wishbone_csr_bridge.sv' to AST representation.
+Generating RTLIL representation for module `\litex_wishbone_csr_bridge'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_descriptor_engine.sv
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_descriptor_engine.sv' to AST representation.
+Generating RTLIL representation for module `\litex_descriptor_engine'.
+Successfully finished Verilog frontend.
+
+5. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_native_dma_bridge.sv
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/litex_native_dma_bridge.sv' to AST representation.
+Generating RTLIL representation for module `\litex_native_dma_bridge'.
+Successfully finished Verilog frontend.
+
+6. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/exercises/05-integration/05.01-ibex-accelerator/solution/rtl/accelerator_shell.sv
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/exercises/05-integration/05.01-ibex-accelerator/solution/rtl/accelerator_shell.sv' to AST representation.
+Generating RTLIL representation for module `\accelerator_shell'.
+Successfully finished Verilog frontend.
+
+7. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/student_mini_native_dma_bridge.sv
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/student_mini_native_dma_bridge.sv' to AST representation.
+Generating RTLIL representation for module `\student_mini_native_dma_bridge'.
+Successfully finished Verilog frontend.
+
+8. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv' to AST representation.
+Generating RTLIL representation for module `\w8a8_mmio'.
+Successfully finished Verilog frontend.
+
+9. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv' to AST representation.
+Generating RTLIL representation for module `\int32_scale_to_q5_11'.
+Successfully finished Verilog frontend.
+
+10. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_scale_check.sv
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_scale_check.sv' to AST representation.
+Generating RTLIL representation for module `\fp32_scale_check'.
+Successfully finished Verilog frontend.
+
+11. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv' to AST representation.
+Generating RTLIL representation for module `\q22_requantize_int8'.
+Successfully finished Verilog frontend.
+
+12. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv' to AST representation.
+Generating RTLIL representation for module `\int32_scale_to_q5_11_pipe'.
+Warning: Replacing memory \res_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:156
+Warning: Replacing memory \st_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:155
+Warning: Replacing memory \hb_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:155
+Warning: Replacing memory \sat_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:155
+Warning: Replacing memory \q16_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:155
+Warning: Replacing memory \p_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:154
+Warning: Replacing memory \rs_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:154
+Warning: Replacing memory \neg_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:154
+Warning: Replacing memory \shf_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:153
+Warning: Replacing memory \lo_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:153
+Warning: Replacing memory \t1_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:153
+Warning: Replacing memory \prod_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:152
+Warning: Replacing memory \s23_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:152
+Warning: Replacing memory \s01_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:152
+Warning: Replacing memory \pp3_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:151
+Warning: Replacing memory \pp2_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:151
+Warning: Replacing memory \pp1_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:151
+Warning: Replacing memory \pp0_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:151
+Warning: Replacing memory \z_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:150
+Warning: Replacing memory \sv_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:150
+Warning: Replacing memory \sh_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:150
+Warning: Replacing memory \sig_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:149
+Warning: Replacing memory \mag_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:149
+Warning: Replacing memory \sign_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:149
+Warning: Replacing memory \v_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:149
+Successfully finished Verilog frontend.
+
+13. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv' to AST representation.
+Generating RTLIL representation for module `\q22_requantize_int8_pipe'.
+Warning: Replacing memory \res with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:99
+Warning: Replacing memory \cmpv with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:99
+Warning: Replacing memory \quo with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:99
+Warning: Replacing memory \rem with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:99
+Warning: Replacing memory \sig with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:99
+Warning: Replacing memory \sgn with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:98
+Warning: Replacing memory \ovf with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:98
+Warning: Replacing memory \inv with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:98
+Warning: Replacing memory \v with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:98
+Successfully finished Verilog frontend.
+
+14. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/build/student-mini/cpu/f6e2969b5cc7a7fe2215be80c3ee6641dbad63a83e07df4543af81dbeff9ea84/soc/gateware/sim.v
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/build/student-mini/cpu/f6e2969b5cc7a7fe2215be80c3ee6641dbad63a83e07df4543af81dbeff9ea84/soc/gateware/sim.v' to AST representation.
+Generating RTLIL representation for module `\sim'.
+Successfully finished Verilog frontend.
+
+15. Executing HIERARCHY pass (managing design hierarchy).
+
+15.1. Analyzing design hierarchy..
+Top module:  \sim
+Used module:     \VexRiscv
+Used module:         \DataCache
+Used module:         \InstructionCache
+Used module:     \student_mini_native_dma_bridge
+Used module:         \litex_native_dma_bridge
+Used module:     \litex_descriptor_engine
+Used module:     \accelerator_shell
+Used module:         \course_csr
+Used module:     \litex_wishbone_csr_bridge
+Used module:     \w8a8_mmio
+Used module:         \q22_requantize_int8_pipe
+Used module:         \int32_scale_to_q5_11_pipe
+Used module:             \fp32_scale_check
+Parameter \NATIVE_ADDR_WIDTH = 28
+Parameter \DEBUG = 1'0
+Parameter \WRITE_FENCE = 1'1
+
+15.2. Executing AST frontend in derive mode using pre-parsed AST for module `\litex_native_dma_bridge'.
+Parameter \NATIVE_ADDR_WIDTH = 28
+Parameter \DEBUG = 1'0
+Parameter \WRITE_FENCE = 1'1
+Generating RTLIL representation for module `$paramod$af3e267c26589c67b039585d4d77bafd3fa13c75\litex_native_dma_bridge'.
+Parameter \NATIVE_ADDR_WIDTH = 5'11000
+Parameter \DEBUG = 1'0
+
+15.3. Executing AST frontend in derive mode using pre-parsed AST for module `\student_mini_native_dma_bridge'.
+Parameter \NATIVE_ADDR_WIDTH = 5'11000
+Parameter \DEBUG = 1'0
+Generating RTLIL representation for module `$paramod\student_mini_native_dma_bridge\NATIVE_ADDR_WIDTH=5'11000\DEBUG=1'0'.
+
+15.4. Analyzing design hierarchy..
+Top module:  \sim
+Used module:     \VexRiscv
+Used module:         \DataCache
+Used module:         \InstructionCache
+Used module:     $paramod\student_mini_native_dma_bridge\NATIVE_ADDR_WIDTH=5'11000\DEBUG=1'0
+Used module:         \litex_native_dma_bridge
+Used module:     \litex_descriptor_engine
+Used module:     \accelerator_shell
+Used module:         \course_csr
+Used module:     \litex_wishbone_csr_bridge
+Used module:     \w8a8_mmio
+Used module:         \q22_requantize_int8_pipe
+Used module:         \int32_scale_to_q5_11_pipe
+Used module:             \fp32_scale_check
+Parameter \NATIVE_ADDR_WIDTH = 24
+Parameter \DEBUG = 1'0
+Parameter \WRITE_FENCE = 1'1
+
+15.5. Executing AST frontend in derive mode using pre-parsed AST for module `\litex_native_dma_bridge'.
+Parameter \NATIVE_ADDR_WIDTH = 24
+Parameter \DEBUG = 1'0
+Parameter \WRITE_FENCE = 1'1
+Generating RTLIL representation for module `$paramod$a4210fa9409a60a97d482688c0fa3a260953de16\litex_native_dma_bridge'.
+
+15.6. Analyzing design hierarchy..
+Top module:  \sim
+Used module:     \VexRiscv
+Used module:         \DataCache
+Used module:         \InstructionCache
+Used module:     $paramod\student_mini_native_dma_bridge\NATIVE_ADDR_WIDTH=5'11000\DEBUG=1'0
+Used module:         $paramod$a4210fa9409a60a97d482688c0fa3a260953de16\litex_native_dma_bridge
+Used module:     \litex_descriptor_engine
+Used module:     \accelerator_shell
+Used module:         \course_csr
+Used module:     \litex_wishbone_csr_bridge
+Used module:     \w8a8_mmio
+Used module:         \q22_requantize_int8_pipe
+Used module:         \int32_scale_to_q5_11_pipe
+Used module:             \fp32_scale_check
+
+15.7. Analyzing design hierarchy..
+Top module:  \sim
+Used module:     \VexRiscv
+Used module:         \DataCache
+Used module:         \InstructionCache
+Used module:     $paramod\student_mini_native_dma_bridge\NATIVE_ADDR_WIDTH=5'11000\DEBUG=1'0
+Used module:         $paramod$a4210fa9409a60a97d482688c0fa3a260953de16\litex_native_dma_bridge
+Used module:     \litex_descriptor_engine
+Used module:     \accelerator_shell
+Used module:         \course_csr
+Used module:     \litex_wishbone_csr_bridge
+Used module:     \w8a8_mmio
+Used module:         \q22_requantize_int8_pipe
+Used module:         \int32_scale_to_q5_11_pipe
+Used module:             \fp32_scale_check
+Removing unused module `$paramod$af3e267c26589c67b039585d4d77bafd3fa13c75\litex_native_dma_bridge'.
+Removing unused module `\q22_requantize_int8'.
+Removing unused module `\int32_scale_to_q5_11'.
+Removing unused module `\student_mini_native_dma_bridge'.
+Removing unused module `\litex_native_dma_bridge'.
+Removed 5 unused modules.
+Module $paramod\student_mini_native_dma_bridge\NATIVE_ADDR_WIDTH=5'11000\DEBUG=1'0 directly or indirectly displays text -> setting "keep" attribute.
+Module $paramod$a4210fa9409a60a97d482688c0fa3a260953de16\litex_native_dma_bridge directly or indirectly displays text -> setting "keep" attribute.
+Module sim directly or indirectly displays text -> setting "keep" attribute.
+Module sim directly or indirectly contains formal properties -> setting "keep" attribute.
+Module litex_descriptor_engine directly or indirectly contains formal properties -> setting "keep" attribute.
+Warning: Resizing cell port sim.litex_wishbone_csr_bridge.wb_adr_i from 28 bits to 30 bits.
+Warning: Resizing cell port sim.w8a8_mmio.adr_i from 28 bits to 30 bits.
+
+16. Printing statistics.
+
+=== int32_scale_to_q5_11_pipe ===
+
+   Number of wires:                567
+   Number of wire bits:          13332
+   Number of public wires:         261
+   Number of public wire bits:    6022
+   Number of ports:                  7
+   Number of port bits:             84
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              9
+   Number of cells:                 43
+     $add                            5
+     $and                            3
+     $eq                             1
+     $ge                             2
+     $logic_and                      2
+     $logic_not                      3
+     $logic_or                       2
+     $mul                            4
+     $mux                            2
+     $neg                            1
+     $not                            1
+     $reduce_or                      2
+     $shiftx                         1
+     $shl                            6
+     $shr                            2
+     $sub                            5
+     fp32_scale_check                1
+
+=== $paramod\student_mini_native_dma_bridge\NATIVE_ADDR_WIDTH=5'11000\DEBUG=1'0 ===
+
+   Number of wires:                 48
+   Number of wire bits:            894
+   Number of public wires:          29
+   Number of public wire bits:     748
+   Number of ports:                 23
+   Number of port bits:            615
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              1
+   Number of cells:                 19
+     $logic_and                      7
+     $logic_not                      5
+     $logic_or                       3
+     $mux                            1
+     $ne                             2
+     $paramod$a4210fa9409a60a97d482688c0fa3a260953de16\litex_native_dma_bridge      1
+
+=== fp32_scale_check ===
+
+   Number of wires:                 10
+   Number of wire bits:             41
+   Number of public wires:           2
+   Number of public wire bits:      33
+   Number of ports:                  2
+   Number of port bits:             33
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              1
+   Number of cells:                  7
+     $ge                             1
+     $le                             1
+     $logic_and                      3
+     $logic_not                      1
+     $ne                             1
+
+=== $paramod$a4210fa9409a60a97d482688c0fa3a260953de16\litex_native_dma_bridge ===
+
+   Number of wires:                 54
+   Number of wire bits:           1255
+   Number of public wires:          29
+   Number of public wire bits:     924
+   Number of ports:                 23
+   Number of port bits:            615
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              1
+   Number of cells:                 19
+     $eq                            11
+     $logic_and                      1
+     $logic_not                      1
+     $logic_or                       4
+     $mux                            1
+     $print                          1
+
+=== w8a8_mmio ===
+
+   Number of wires:                 76
+   Number of wire bits:            909
+   Number of public wires:          34
+   Number of public wire bits:     436
+   Number of ports:                 10
+   Number of port bits:            101
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              5
+   Number of cells:                 29
+     $eq                             1
+     $le                             1
+     $logic_and                      7
+     $logic_not                      9
+     $logic_or                       1
+     $mux                            6
+     $ne                             1
+     $reduce_or                      1
+     int32_scale_to_q5_11_pipe       1
+     q22_requantize_int8_pipe        1
+
+=== sim ===
+
+   Number of wires:               5869
+   Number of wire bits:          96916
+   Number of public wires:        1815
+   Number of public wire bits:   20237
+   Number of ports:                  8
+   Number of port bits:             22
+   Number of memories:              32
+   Number of memory bits:       2147962720
+   Number of processes:           1237
+   Number of cells:               1741
+     $add                           54
+     $and                          685
+     $eq                           382
+     $meminit_v2                     6
+     $memrd                         44
+     $mul                            8
+     $ne                            30
+     $not                          212
+     $or                           268
+     $paramod\student_mini_native_dma_bridge\NATIVE_ADDR_WIDTH=5'11000\DEBUG=1'0      1
+     $sshl                           6
+     $sub                           40
+     VexRiscv                        1
+     accelerator_shell               1
+     litex_descriptor_engine         1
+     litex_wishbone_csr_bridge       1
+     w8a8_mmio                       1
+
+=== accelerator_shell ===
+
+   Number of wires:                 45
+   Number of wire bits:            459
+   Number of public wires:          31
+   Number of public wire bits:     339
+   Number of ports:                 19
+   Number of port bits:            191
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              1
+   Number of cells:                  8
+     $logic_and                      3
+     $logic_not                      2
+     $mux                            1
+     $or                             1
+     course_csr                      1
+
+=== q22_requantize_int8_pipe ===
+
+   Number of wires:                481
+   Number of wire bits:           5604
+   Number of public wires:         201
+   Number of public wire bits:    2033
+   Number of ports:                  7
+   Number of port bits:             92
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              5
+   Number of cells:                 82
+     $add                            2
+     $eq                             3
+     $ge                             9
+     $gt                             2
+     $logic_and                      1
+     $logic_not                      3
+     $logic_or                       7
+     $lt                             1
+     $mux                           10
+     $ne                             1
+     $not                            1
+     $or                             7
+     $shl                           24
+     $shr                            1
+     $sub                           10
+
+=== litex_descriptor_engine ===
+
+   Number of wires:                 99
+   Number of wire bits:           9024
+   Number of public wires:          34
+   Number of public wire bits:    1617
+   Number of ports:                 22
+   Number of port bits:            864
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              1
+   Number of cells:                 40
+     $add                            6
+     $and                            1
+     $check                          1
+     $eq                             9
+     $gt                             1
+     $logic_and                      2
+     $logic_not                      2
+     $logic_or                       4
+     $mul                            1
+     $ne                             7
+     $neg                            2
+     $not                            1
+     $or                             1
+     $shift                          2
+
+=== litex_wishbone_csr_bridge ===
+
+   Number of wires:                 35
+   Number of wire bits:            307
+   Number of public wires:          24
+   Number of public wire bits:     226
+   Number of ports:                 19
+   Number of port bits:            182
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              1
+   Number of cells:                  6
+     $eq                             3
+     $logic_and                      1
+     $logic_not                      1
+     $reduce_xor                     1
+
+=== course_csr ===
+
+   Number of wires:                 41
+   Number of wire bits:            437
+   Number of public wires:          22
+   Number of public wire bits:     291
+   Number of ports:                 19
+   Number of port bits:            194
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              1
+   Number of cells:                 13
+     $eq                             1
+     $logic_and                      9
+     $logic_not                      1
+     $not                            1
+     $or                             1
+
+=== InstructionCache ===
+
+   Number of wires:                198
+   Number of wire bits:           1538
+   Number of public wires:         103
+   Number of public wire bits:     865
+   Number of ports:                 40
+   Number of port bits:            383
+   Number of memories:               2
+   Number of memory bits:        35584
+   Number of processes:             11
+   Number of cells:                 42
+     $add                            2
+     $eq                             2
+     $logic_and                     10
+     $logic_not                     17
+     $logic_or                       7
+     $memrd                          2
+     $mux                            1
+     $ne                             1
+
+=== DataCache ===
+
+   Number of wires:                572
+   Number of wire bits:           2446
+   Number of public wires:         211
+   Number of public wire bits:    1030
+   Number of ports:                 60
+   Number of port bits:            348
+   Number of memories:               5
+   Number of memory bits:        35584
+   Number of processes:             39
+   Number of cells:                155
+     $add                            2
+     $and                            5
+     $eq                             6
+     $logic_and                     46
+     $logic_not                     58
+     $logic_or                      19
+     $memrd                          5
+     $mux                            1
+     $ne                             8
+     $not                            1
+     $or                             1
+     $sshl                           1
+     $sshr                           2
+
+=== VexRiscv ===
+
+   Number of wires:               2624
+   Number of wire bits:          25621
+   Number of public wires:        1276
+   Number of public wire bits:   13032
+   Number of ports:                 28
+   Number of port bits:            284
+   Number of memories:               1
+   Number of memory bits:         1024
+   Number of processes:            148
+   Number of cells:                766
+     $add                           20
+     $and                           85
+     $eq                           142
+     $logic_and                    134
+     $logic_not                    188
+     $logic_or                      57
+     $lt                             4
+     $memrd                          2
+     $mul                            4
+     $mux                           32
+     $ne                            52
+     $not                            7
+     $or                            25
+     $sshl                           3
+     $sshr                           3
+     $sub                            3
+     $xor                            3
+     DataCache                       1
+     InstructionCache                1
+
+=== design hierarchy ===
+
+   sim                               1
+     $paramod\student_mini_native_dma_bridge\NATIVE_ADDR_WIDTH=5'11000\DEBUG=1'0      1
+       $paramod$a4210fa9409a60a97d482688c0fa3a260953de16\litex_native_dma_bridge      1
+     VexRiscv                        1
+       DataCache                     1
+       InstructionCache              1
+     accelerator_shell               1
+       course_csr                    1
+     litex_descriptor_engine         1
+     litex_wishbone_csr_bridge       1
+     w8a8_mmio                       1
+       int32_scale_to_q5_11_pipe      1
+         fp32_scale_check            1
+       q22_requantize_int8_pipe      1
+
+   Number of wires:              10719
+   Number of wire bits:         158783
+   Number of public wires:        4072
+   Number of public wire bits:   47833
+   Number of ports:                287
+   Number of port bits:           4008
+   Number of memories:              40
+   Number of memory bits:       2148034912
+   Number of processes:           1461
+   Number of cells:               2957
+     $add                           91
+     $and                          779
+     $check                          1
+     $eq                           561
+     $ge                            12
+     $gt                             3
+     $le                             2
+     $logic_and                    226
+     $logic_not                    291
+     $logic_or                     104
+     $lt                             5
+     $meminit_v2                     6
+     $memrd                         53
+     $mul                           17
+     $mux                           55
+     $ne                           103
+     $neg                            3
+     $not                          224
+     $or                           304
+     $print                          1
+     $reduce_or                      3
+     $reduce_xor                     1
+     $shift                          2
+     $shiftx                         1
+     $shl                           30
+     $shr                            3
+     $sshl                          10
+     $sshr                           5
+     $sub                           58
+     $xor                            3
+
+Warnings: 36 unique messages, 36 total
+End of script. Logfile hash: f4ae2eaff2, CPU: user 0.69s system 0.13s, MEM: 125.47 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 96% 28x read_verilog (0 sec), 2% 1x hierarchy (0 sec), ...

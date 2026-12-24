@@ -1,0 +1,8 @@
+=== 合并 LEF ===
+  合并后 69776 行, 1.9M
+  SITE 定义数: 2
+  MACRO 定义数: 441
+=== P&R 15:55:28 ===
+rc=1 15:55:30
+[ERROR GPL-0326] ack_o toplevel port is not placed.
+Error: ok6.tcl, 10 GPL-0326

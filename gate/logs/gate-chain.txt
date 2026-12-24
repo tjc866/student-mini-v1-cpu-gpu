@@ -1,0 +1,23 @@
+=== 1) 重编 17:36:43
+build rc=0
+=== 2) 导出 20 秒 ===
+字段数= 行数=
+=== 3) 转轨迹 ===
+FileNotFoundError: [Errno 2] No such file or directory: 'sources/build/student-mini/cpu/dc2ccfbd694e98562aabb83a0c4323cd39ccef13b8c944ffea7f26862c3448fe/soc/gateware/ports.dump'
+I=0 O=0
+=== 4) 回放 ===
+build rc=0
+=== 2) 导出 20 秒 ===
+replay rc=0
+checked=0 mismatched=0
+单用例未通过，不启动 1000 题
+cycles=1 checked=0 mismatched=0 races=0 windows=1
+字段数=30 行数=533480
+=== 3) 转轨迹 ===
+gate/work/one.trace: 533480 行有效（丢弃 1 行），末周期 533479，输入 140 位 / 输出 180 位，轨迹共 1929 行
+I=3 O=1900
+=== 4) 回放 ===
+replay rc=1
+checked=533480 mismatched=52388
+单用例未通过，不启动 1000 题
+cycles=533480 checked=533480 mismatched=52388 races=0 windows=1

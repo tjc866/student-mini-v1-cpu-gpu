@@ -1,0 +1,770 @@
+OpenROAD 90e29809c3d41f5ad289576e4c0c05b80c700bcd 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/merged.lef at line 791.
+
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/merged.lef at line 69777.
+
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/merged.lef, created 13 layers, 25 vias, 441 library cells
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/models/vortex_sp_32x1024_w4_grid.lef, created 1 library cells
+[WARNING STA-1171] /home/TJC/.volare/volare/sky130/versions/7519dfb04400f224f140749cda44ee7de6f5e095/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 23, default_fanout_load is 0.0.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr0[9] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr0[8] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr0[7] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr0[6] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr0[5] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr0[4] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr0[3] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr0[2] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr0[1] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr0[0] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr1[9] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr1[8] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr1[7] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr1[6] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr1[5] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr1[4] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr1[3] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr1[2] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr1[1] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin addr1[0] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[31] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[30] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[29] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[28] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[27] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[26] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[25] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[24] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[23] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[22] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[21] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[20] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[19] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[18] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[17] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[16] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[15] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[14] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[13] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[12] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[11] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[10] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[9] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[8] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[7] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[6] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[5] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[4] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[3] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[2] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[1] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin din0[0] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[31] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[30] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[29] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[28] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[27] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[26] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[25] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[24] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[23] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[22] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[21] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[20] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[19] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[18] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[17] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[16] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[15] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[14] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[13] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[12] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[11] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[10] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[9] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[8] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[7] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[6] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[5] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[4] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[3] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[2] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[1] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin dout1[0] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin wmask0[3] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin wmask0[2] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin wmask0[1] missing from LEF macro.
+[WARNING ORD-2002] Liberty cell vortex_sp_32x1024_w4 pin wmask0[0] missing from LEF macro.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615717, instance \VexRiscv.IBusCachedPlugin_cache.banks_0.0.0.u_macro  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615717, instance \VexRiscv.IBusCachedPlugin_cache.banks_0.0.0.u_macro  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615717, instance \VexRiscv.IBusCachedPlugin_cache.banks_0.0.0.u_macro  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615717, instance \VexRiscv.IBusCachedPlugin_cache.banks_0.0.0.u_macro  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615717, instance \VexRiscv.IBusCachedPlugin_cache.banks_0.0.0.u_macro  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615728, instance \VexRiscv.IBusCachedPlugin_cache.ways_0_tags.0.0.u_macro  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615728, instance \VexRiscv.IBusCachedPlugin_cache.ways_0_tags.0.0.u_macro  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615728, instance \VexRiscv.IBusCachedPlugin_cache.ways_0_tags.0.0.u_macro  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615728, instance \VexRiscv.IBusCachedPlugin_cache.ways_0_tags.0.0.u_macro  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615728, instance \VexRiscv.IBusCachedPlugin_cache.ways_0_tags.0.0.u_macro  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615739, instance \VexRiscv.dataCache_1.ways_0_data_symbol0.0.0.u_macro  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615739, instance \VexRiscv.dataCache_1.ways_0_data_symbol0.0.0.u_macro  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615739, instance \VexRiscv.dataCache_1.ways_0_data_symbol0.0.0.u_macro  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615739, instance \VexRiscv.dataCache_1.ways_0_data_symbol0.0.0.u_macro  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615739, instance \VexRiscv.dataCache_1.ways_0_data_symbol0.0.0.u_macro  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615750, instance \VexRiscv.dataCache_1.ways_0_data_symbol1.0.0.u_macro  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615750, instance \VexRiscv.dataCache_1.ways_0_data_symbol1.0.0.u_macro  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615750, instance \VexRiscv.dataCache_1.ways_0_data_symbol1.0.0.u_macro  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615750, instance \VexRiscv.dataCache_1.ways_0_data_symbol1.0.0.u_macro  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615750, instance \VexRiscv.dataCache_1.ways_0_data_symbol1.0.0.u_macro  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615761, instance \VexRiscv.dataCache_1.ways_0_data_symbol2.0.0.u_macro  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615761, instance \VexRiscv.dataCache_1.ways_0_data_symbol2.0.0.u_macro  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615761, instance \VexRiscv.dataCache_1.ways_0_data_symbol2.0.0.u_macro  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615761, instance \VexRiscv.dataCache_1.ways_0_data_symbol2.0.0.u_macro  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615761, instance \VexRiscv.dataCache_1.ways_0_data_symbol2.0.0.u_macro  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615772, instance \VexRiscv.dataCache_1.ways_0_data_symbol3.0.0.u_macro  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615772, instance \VexRiscv.dataCache_1.ways_0_data_symbol3.0.0.u_macro  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615772, instance \VexRiscv.dataCache_1.ways_0_data_symbol3.0.0.u_macro  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615772, instance \VexRiscv.dataCache_1.ways_0_data_symbol3.0.0.u_macro  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615772, instance \VexRiscv.dataCache_1.ways_0_data_symbol3.0.0.u_macro  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615783, instance \VexRiscv.dataCache_1.ways_0_tags.0.0.u_macro  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615783, instance \VexRiscv.dataCache_1.ways_0_tags.0.0.u_macro  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615783, instance \VexRiscv.dataCache_1.ways_0_tags.0.0.u_macro  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615783, instance \VexRiscv.dataCache_1.ways_0_tags.0.0.u_macro  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615783, instance \VexRiscv.dataCache_1.ways_0_tags.0.0.u_macro  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615794, instance \data_mem_quad0.0.0.u_macro  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615794, instance \data_mem_quad0.0.0.u_macro  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615794, instance \data_mem_quad0.0.0.u_macro  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615794, instance \data_mem_quad0.0.0.u_macro  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615794, instance \data_mem_quad0.0.0.u_macro  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615805, instance \data_mem_quad1.0.0.u_macro  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615805, instance \data_mem_quad1.0.0.u_macro  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615805, instance \data_mem_quad1.0.0.u_macro  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615805, instance \data_mem_quad1.0.0.u_macro  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615805, instance \data_mem_quad1.0.0.u_macro  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615816, instance \data_mem_quad2.0.0.u_macro  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615816, instance \data_mem_quad2.0.0.u_macro  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615816, instance \data_mem_quad2.0.0.u_macro  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615816, instance \data_mem_quad2.0.0.u_macro  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615816, instance \data_mem_quad2.0.0.u_macro  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615827, instance \data_mem_quad3.0.0.u_macro  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615827, instance \data_mem_quad3.0.0.u_macro  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615827, instance \data_mem_quad3.0.0.u_macro  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615827, instance \data_mem_quad3.0.0.u_macro  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615827, instance \data_mem_quad3.0.0.u_macro  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615838, instance \sram.0.0.u_macro  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615838, instance \sram.0.0.u_macro  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615838, instance \sram.0.0.u_macro  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615838, instance \sram.0.0.u_macro  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615838, instance \sram.0.0.u_macro  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615849, instance \sram.0.1.u_macro  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615849, instance \sram.0.1.u_macro  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615849, instance \sram.0.1.u_macro  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615849, instance \sram.0.1.u_macro  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615849, instance \sram.0.1.u_macro  port wmask0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615860, instance \tag_mem.0.0.u_macro  port addr0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615860, instance \tag_mem.0.0.u_macro  port addr1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615860, instance \tag_mem.0.0.u_macro  port din0 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615860, instance \tag_mem.0.0.u_macro  port dout1 not found.
+[WARNING STA-0201] /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/soc_nano_synth_clean.v line 615860, instance \tag_mem.0.0.u_macro  port wmask0 not found.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr0[0] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr0[1] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr0[2] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr0[3] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr0[4] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr0[5] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr0[6] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr0[7] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr0[8] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr0[9] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr1[0] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr1[1] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr1[2] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr1[3] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr1[4] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr1[5] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr1[6] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr1[7] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr1[8] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin addr1[9] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[0] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[1] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[2] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[3] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[4] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[5] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[6] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[7] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[8] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[9] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[10] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[11] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[12] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[13] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[14] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[15] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[16] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[17] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[18] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[19] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[20] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[21] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[22] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[23] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[24] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[25] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[26] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[27] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[28] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[29] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[30] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin din0[31] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin wmask0[0] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin wmask0[1] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin wmask0[2] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin wmask0[3] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[0] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[1] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[2] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[3] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[4] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[5] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[6] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[7] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[8] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[9] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[10] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[11] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[12] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[13] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[14] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[15] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[16] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[17] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[18] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[19] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[20] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[21] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[22] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[23] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[24] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[25] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[26] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[27] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[28] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[29] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[30] missing from liberty cell.
+[WARNING ORD-2001] LEF macro vortex_sp_32x1024_w4 pin dout1[31] missing from liberty cell.
+[WARNING IFP-0028] Core area lower left (20.000, 20.000) snapped to (20.240, 21.760).
+[INFO IFP-0001] Added 1675 rows of 11216 site unithd.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 5200.000 4600.000 ) um
+[INFO IFP-0101] Core BBox: ( 20.240 21.760 ) ( 5179.600 4577.760 ) um
+[INFO IFP-0102] Core area:                     23506044.160 um^2
+[INFO IFP-0103] Total instances area:          12063446.166 um^2
+[INFO IFP-0104] Effective utilization:                0.513
+[INFO IFP-0105] Number of instances:                  95523
+[WARNING MPL-0002] Could not align all pins of the macro VexRiscv.IBusCachedPlugin_cache.banks_0.0.0.u_macro to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro VexRiscv.IBusCachedPlugin_cache.banks_0.0.0.u_macro placed. Bounding box (107.540um, 422.840um), (862.100um, 1502.840um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro VexRiscv.IBusCachedPlugin_cache.ways_0_tags.0.0.u_macro to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro VexRiscv.IBusCachedPlugin_cache.ways_0_tags.0.0.u_macro placed. Bounding box (967.740um, 422.840um), (1722.300um, 1502.840um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro VexRiscv.dataCache_1.ways_0_data_symbol0.0.0.u_macro to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro VexRiscv.dataCache_1.ways_0_data_symbol0.0.0.u_macro placed. Bounding box (1827.940um, 422.840um), (2582.500um, 1502.840um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro VexRiscv.dataCache_1.ways_0_data_symbol1.0.0.u_macro to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro VexRiscv.dataCache_1.ways_0_data_symbol1.0.0.u_macro placed. Bounding box (2688.140um, 422.840um), (3442.700um, 1502.840um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro VexRiscv.dataCache_1.ways_0_data_symbol2.0.0.u_macro to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro VexRiscv.dataCache_1.ways_0_data_symbol2.0.0.u_macro placed. Bounding box (3548.340um, 422.840um), (4302.900um, 1502.840um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro VexRiscv.dataCache_1.ways_0_data_symbol3.0.0.u_macro to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro VexRiscv.dataCache_1.ways_0_data_symbol3.0.0.u_macro placed. Bounding box (4408.540um, 422.840um), (5163.100um, 1502.840um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro VexRiscv.dataCache_1.ways_0_tags.0.0.u_macro to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro VexRiscv.dataCache_1.ways_0_tags.0.0.u_macro placed. Bounding box (107.540um, 1814.800um), (862.100um, 2894.800um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro data_mem_quad0.0.0.u_macro to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro data_mem_quad0.0.0.u_macro placed. Bounding box (967.740um, 1814.800um), (1722.300um, 2894.800um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro data_mem_quad1.0.0.u_macro to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro data_mem_quad1.0.0.u_macro placed. Bounding box (1827.940um, 1814.800um), (2582.500um, 2894.800um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro data_mem_quad2.0.0.u_macro to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro data_mem_quad2.0.0.u_macro placed. Bounding box (2688.140um, 1814.800um), (3442.700um, 2894.800um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro data_mem_quad3.0.0.u_macro to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro data_mem_quad3.0.0.u_macro placed. Bounding box (3548.340um, 1814.800um), (4302.900um, 2894.800um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro sram.0.0.u_macro to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro sram.0.0.u_macro placed. Bounding box (4408.540um, 1814.800um), (5163.100um, 2894.800um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro sram.0.1.u_macro to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro sram.0.1.u_macro placed. Bounding box (107.540um, 3191.120um), (862.100um, 4271.120um). Orientation R0
+[WARNING MPL-0002] Could not align all pins of the macro tag_mem.0.0.u_macro to the track-grid. 1 out of 90 pins were aligned.
+[INFO MPL-0035] Macro tag_mem.0.0.u_macro placed. Bounding box (967.740um, 3191.120um), (1722.300um, 4271.120um). Orientation R0
+Found 14 macro blocks.
+Using 2 tracks default min distance between IO pins.
+[INFO PPL-0001] Number of available slots 18056
+[INFO PPL-0002] Number of I/O             151
+[INFO PPL-0003] Number of I/O w/sink      151
+[INFO PPL-0004] Number of I/O w/o sink    0
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 359752.91 um.
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: ( 20.240 21.760 ) ( 5179.600 4577.760 ) um
+[INFO GPL-0016] Core area:                  23506044.160 um^2
+[INFO GPL-0036] Movable instances area:     654498.966 um^2
+[INFO GPL-0037] Total instances area:       12102008.035 um^2
+[INFO GPL-0035] Pin density area adjust:    114382.287 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:             95523
+[INFO GPL-0007] Movable instances:               95509
+[INFO GPL-0008] Fixed instances:                    14
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                  96432
+[INFO GPL-0011] Number of pins:                 336933
+[INFO GPL-0012] Die BBox:       (  0.000  0.000 ) ( 5200.000 4600.000 ) um
+[INFO GPL-0013] Placement BBox: ( 20.240 21.760 ) ( 5179.600 4577.760 ) um
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                23506044.160 um^2
+[INFO GPL-0017] Fixed instances area:       11447509.069 um^2
+[INFO GPL-0018] Movable instances area:     768881.254 um^2
+[INFO GPL-0019] Utilization:                     6.376 %
+[INFO GPL-0020] Standard cells area:        768881.254 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 0	Core center = 95509	Region center = 0
+[InitialPlace]  Iter: 1 conjugate gradient residual: 0.00760853 HPWL: 1095020820
+[InitialPlace]  Iter: 2 conjugate gradient residual: 0.01533419 HPWL: 1077448325
+[InitialPlace]  Iter: 3 conjugate gradient residual: 0.00814043 HPWL: 1077954728
+[InitialPlace]  Iter: 4 conjugate gradient residual: 0.01383462 HPWL: 1079969709
+[InitialPlace]  Iter: 5 conjugate gradient residual: 0.00868448 HPWL: 1078313896
+[InitialPlace]  Iter: 6 conjugate gradient residual: 0.01058351 HPWL: 1078667990
+[InitialPlace]  Iter: 7 conjugate gradient residual: 0.01167735 HPWL: 1077502437
+[InitialPlace]  Iter: 8 conjugate gradient residual: 0.00948859 HPWL: 1078455593
+[InitialPlace]  Iter: 9 conjugate gradient residual: 0.01181618 HPWL: 1076153135
+[InitialPlace]  Iter: 10 conjugate gradient residual: 0.00984421 HPWL: 1076742556
+[InitialPlace]  Iter: 11 conjugate gradient residual: 0.01062633 HPWL: 1074548583
+[InitialPlace]  Iter: 12 conjugate gradient residual: 0.01394452 HPWL: 1074877216
+[InitialPlace]  Iter: 13 conjugate gradient residual: 0.00834640 HPWL: 1072770857
+[InitialPlace]  Iter: 14 conjugate gradient residual: 0.01230798 HPWL: 1071900837
+[InitialPlace]  Iter: 15 conjugate gradient residual: 0.00998928 HPWL: 1070052211
+[InitialPlace]  Iter: 16 conjugate gradient residual: 0.01077468 HPWL: 1069420339
+[InitialPlace]  Iter: 17 conjugate gradient residual: 0.00925152 HPWL: 1067681407
+[InitialPlace]  Iter: 18 conjugate gradient residual: 0.01148396 HPWL: 1067391509
+[InitialPlace]  Iter: 19 conjugate gradient residual: 0.00874622 HPWL: 1065709359
+[InitialPlace]  Iter: 20 conjugate gradient residual: 0.01119245 HPWL: 1065294227
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.3000
+[INFO GPL-0024] Movable insts average area:      8.050 um^2
+[INFO GPL-0025] Ideal bin area:                 26.835 um^2
+[INFO GPL-0026] Ideal bin count:                875963
+[INFO GPL-0027] Total bin area:             23506044.160 um^2
+[INFO GPL-0028] Bin count (X, Y):         512 ,    512
+[INFO GPL-0029] Bin size (W * H):      10.077 *  8.898 um
+[INFO GPL-0030] Number of bins:                 262144
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9976 |  5.138968e+05 |   +0.00% |  2.40e-17 |      
+       10 |   0.9921 |  6.837688e+05 |  +33.06% |  3.83e-17 |      
+       20 |   0.9865 |  7.891622e+05 |  +15.41% |  6.17e-17 |      
+       30 |   0.9812 |  8.919656e+05 |  +13.03% |  9.93e-17 |      
+       40 |   0.9770 |  9.918800e+05 |  +11.20% |  1.60e-16 |      
+       50 |   0.9743 |  1.074134e+06 |   +8.29% |  2.58e-16 |      
+       60 |   0.9721 |  1.130884e+06 |   +5.28% |  4.18e-16 |      
+       70 |   0.9697 |  1.168500e+06 |   +3.33% |  6.79e-16 |      
+       80 |   0.9678 |  1.192172e+06 |   +2.03% |  1.10e-15 |      
+       90 |   0.9655 |  1.204669e+06 |   +1.05% |  1.79e-15 |      
+      100 |   0.9641 |  1.206518e+06 |   +0.15% |  2.92e-15 |      
+      110 |   0.9619 |  1.199225e+06 |   -0.60% |  4.76e-15 |      
+      120 |   0.9603 |  1.188207e+06 |   -0.92% |  7.75e-15 |      
+      130 |   0.9584 |  1.179984e+06 |   -0.69% |  1.26e-14 |      
+      140 |   0.9570 |  1.168840e+06 |   -0.94% |  2.06e-14 |      
+      150 |   0.9566 |  1.160197e+06 |   -0.74% |  3.35e-14 |      
+      160 |   0.9567 |  1.152540e+06 |   -0.66% |  5.45e-14 |      
+      170 |   0.9568 |  1.142701e+06 |   -0.85% |  8.89e-14 |      
+      180 |   0.9574 |  1.131292e+06 |   -1.00% |  1.45e-13 |      
+      190 |   0.9589 |  1.121499e+06 |   -0.87% |  2.36e-13 |      
+      200 |   0.9602 |  1.114138e+06 |   -0.66% |  3.84e-13 |      
+      210 |   0.9608 |  1.115945e+06 |   +0.16% |  6.25e-13 |      
+      220 |   0.9610 |  1.141149e+06 |   +2.26% |  1.02e-12 |      
+      230 |   0.9610 |  1.210891e+06 |   +6.11% |  1.64e-12 |      
+      240 |   0.9590 |  1.364595e+06 |  +12.69% |  2.64e-12 |      
+      250 |   0.9558 |  1.634078e+06 |  +19.75% |  4.18e-12 |      
+      260 |   0.9530 |  2.077051e+06 |  +27.11% |  6.52e-12 |      
+      270 |   0.9492 |  2.695745e+06 |  +29.79% |  9.97e-12 |      
+      280 |   0.9385 |  3.508694e+06 |  +30.16% |  1.49e-11 |      
+      290 |   0.9241 |  4.146096e+06 |  +18.17% |  2.26e-11 |      
+      300 |   0.9057 |  4.453476e+06 |   +7.41% |  3.57e-11 |      
+      310 |   0.8810 |  5.178313e+06 |  +16.28% |  5.41e-11 |      
+      320 |   0.8569 |  6.167557e+06 |  +19.10% |  7.89e-11 |      
+      330 |   0.8198 |  6.150645e+06 |   -0.27% |  1.28e-10 |      
+      340 |   0.7690 |  6.363199e+06 |   +3.46% |  2.04e-10 |      
+      350 |   0.7194 |  6.794053e+06 |   +6.77% |  3.17e-10 |      
+      360 |   0.6688 |  6.938443e+06 |   +2.13% |  5.03e-10 |      
+      370 |   0.6331 |  7.181402e+06 |   +3.50% |  7.99e-10 |      
+      380 |   0.5670 |  7.538385e+06 |   +4.97% |  1.25e-09 |      
+      390 |   0.5185 |  7.658336e+06 |   +1.59% |  2.00e-09 |      
+      400 |   0.4457 |  7.688765e+06 |   +0.40% |  3.22e-09 |      
+      410 |   0.3660 |  7.765333e+06 |   +1.00% |  5.14e-09 |      
+      420 |   0.3194 |  7.593068e+06 |   -2.22% |  7.88e-09 |      
+      430 |   0.2760 |  7.361552e+06 |   -3.05% |  1.16e-08 |      
+      440 |   0.2514 |  7.133464e+06 |   -3.10% |  1.71e-08 |      
+      450 |   0.2186 |  6.984012e+06 |   -2.10% |  2.51e-08 |      
+      460 |   0.1929 |  6.783738e+06 |   -2.87% |  3.70e-08 |      
+      470 |   0.1696 |  6.555865e+06 |   -3.36% |  5.45e-08 |      
+      480 |   0.1522 |  6.356243e+06 |   -3.04% |  8.04e-08 |      
+      490 |   0.1363 |  6.159106e+06 |   -3.10% |  1.18e-07 |      
+      500 |   0.1220 |  5.944402e+06 |   -3.49% |  1.74e-07 |      
+      510 |   0.1125 |  5.623147e+06 |   -5.40% |  2.57e-07 |      
+      520 |   0.0997 |  5.465241e+06 |   -2.81% |  3.78e-07 |      
+      520 |   0.0997 |  5.465241e+06 |          |  3.93e-07 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 520
+[INFO GPL-1002] Placed Cell Area            768881.2538
+[INFO GPL-1003] Available Free Area         12058535.0912
+[INFO GPL-1004] Minimum Feasible Density        0.0700 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.0708
+[INFO GPL-1008]     - For 80% usage of free space: 0.0797
+[INFO GPL-1009]     - For 50% usage of free space: 0.1275
+[INFO GPL-1014] Final placement area: 768881.25 (+0.00%)
+[INFO GPL-1018] Final HPWL (um): 5467034.34
+[INFO DPL-0006] Core area: 23506044.16 um^2
+[INFO DPL-0007] Movable instances area: 654498.97 um^2
+[INFO DPL-0008] Fixed instances area within core: 11408947.20 um^2
+[INFO DPL-0009] Utilization: 51.3%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (2 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 95509 cells
+[INFO DPL-0393]   height 398 row(s): 14 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |       5427 |      1817 |      3601
+        1 |          4 |         2 |         2
+        2 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 2.
+[INFO DPL-0500] Runtime: 3.00s
+Placement Analysis
+---------------------------------
+total displacement     226633.5 u
+average displacement        2.4 u
+max displacement          328.7 u
+original HPWL         5467034.3 u
+legalized HPWL        5523303.0 u
+delta HPWL                    1 %
+
+[WARNING CTS-0104] Clock wire resistance/capacitance values are zero.
+Use set_wire_rc to set them.
+[INFO CTS-0050] Root buffer is sky130_fd_sc_hd__buf_2.
+[INFO CTS-0051] Sink buffer is sky130_fd_sc_hd__buf_2.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    sky130_fd_sc_hd__buf_2
+[INFO CTS-0049] Characterization buffer is sky130_fd_sc_hd__buf_2.
+[INFO CTS-0007] Net "sys_clk" found for clock "core_clock".
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[WARNING CTS-0203] Insertion delay cannot be used because unit capacitance or unit resistance is zero.  Check layer RC settings.
+[INFO CTS-0011]  Clock net "sys_clk" for macros has 28 sinks.
+[INFO CTS-0011]  Clock net "sys_clk_regs" for registers has 8553 sinks.
+[INFO CTS-0008] TritonCTS found 2 clock nets.
+[INFO CTS-0097] Characterization used 1 buffer(s) types.
+[INFO CTS-0201] 14 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net sys_clk.
+[INFO CTS-0028]  Total number of sinks: 28.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0023]  Original sink region: [(139390, 423082), (4448335, 3191362)].
+[INFO CTS-0024]  Normalized sink region: [(10.2493, 31.109), (327.083, 234.659)].
+[INFO CTS-0025]     Width:  316.8342.
+[INFO CTS-0026]     Height: 203.5500.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 14
+    Sub-region size: 158.4171 X 203.5500
+[INFO CTS-0034]     Segment length (rounded): 80.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 28.
+[INFO CTS-0201] 14 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net sys_clk_regs.
+[INFO CTS-0028]  Total number of sinks: 8553.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0023]  Original sink region: [(838390, 44820), (4739645, 3333420)].
+[INFO CTS-0024]  Normalized sink region: [(61.6463, 3.29559), (348.503, 245.104)].
+[INFO CTS-0025]     Width:  286.8570.
+[INFO CTS-0026]     Height: 241.8088.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 4277
+    Sub-region size: 143.4285 X 241.8088
+[INFO CTS-0034]     Segment length (rounded): 72.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 2139
+    Sub-region size: 143.4285 X 120.9044
+[INFO CTS-0034]     Segment length (rounded): 60.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 1070
+    Sub-region size: 71.7142 X 120.9044
+[INFO CTS-0034]     Segment length (rounded): 36.
+ Level 4
+    Direction: Vertical
+    Sinks per sub-region: 535
+    Sub-region size: 71.7142 X 60.4522
+[INFO CTS-0034]     Segment length (rounded): 30.
+ Level 5
+    Direction: Horizontal
+    Sinks per sub-region: 268
+    Sub-region size: 35.8571 X 60.4522
+[INFO CTS-0034]     Segment length (rounded): 18.
+ Level 6
+    Direction: Vertical
+    Sinks per sub-region: 134
+    Sub-region size: 35.8571 X 30.2261
+[INFO CTS-0034]     Segment length (rounded): 16.
+ Level 7
+    Direction: Horizontal
+    Sinks per sub-region: 67
+    Sub-region size: 17.9286 X 30.2261
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 8
+    Direction: Vertical
+    Sinks per sub-region: 34
+    Sub-region size: 17.9286 X 15.1131
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 9
+    Direction: Horizontal
+    Sinks per sub-region: 17
+    Sub-region size: 8.9643 X 15.1131
+[INFO CTS-0034]     Segment length (rounded): 4.
+ Level 10
+    Direction: Vertical
+    Sinks per sub-region: 9
+    Sub-region size: 8.9643 X 7.5565
+[INFO CTS-0034]     Segment length (rounded): 4.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 8553.
+[INFO CTS-0018]     Created 5 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 3.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 3.
+[INFO CTS-0015]     Created 5 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 12:1, 16:1..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 1221 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 10.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 10.
+[INFO CTS-0015]     Created 1221 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 1:10, 2:62, 3:94, 4:127, 5:85, 6:93, 7:92, 8:53, 9:64, 10:63, 11:33, 12:46, 13:38, 14:27, 15:33, 16:18, 17:15, 18:16, 19:10, 20:8, 21:8, 22:9, 23:2, 24:4, 25:2, 26:2, 27:1, 29:3, 30:4, 31:1, 34:1..
+[INFO CTS-0017]     Max level of the clock tree: 10.
+[INFO CTS-0098] Clock net "sys_clk"
+[INFO CTS-0099]  Sinks 28
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 6048.07 um
+[INFO CTS-0102]  Path depth 3 - 3
+[INFO CTS-0207]  Dummy loads inserted 0
+[INFO CTS-0098] Clock net "sys_clk_regs"
+[INFO CTS-0099]  Sinks 9425
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 3563.97 um
+[INFO CTS-0102]  Path depth 10 - 10
+[INFO CTS-0207]  Dummy loads inserted 872
+[INFO CTS-0033] Balancing latency for clock core_clock
+[INFO CTS-0036]  inserted 13 delay buffers
+[INFO CTS-0037] Total number of delay buffers: 13
+[INFO CTS-0500] Runtime: 4.17s
+[INFO DPL-0006] Core area: 23506044.16 um^2
+[INFO DPL-0007] Movable instances area: 669084.20 um^2
+[INFO DPL-0008] Fixed instances area within core: 11408947.20 um^2
+[INFO DPL-0009] Utilization: 51.4%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (2 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 97621 cells
+[INFO DPL-0393]   height 398 row(s): 14 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |        896 |       198 |       572
+        1 |         64 |        14 |        50
+        2 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 2.
+[INFO DPL-0500] Runtime: 2.12s
+Placement Analysis
+---------------------------------
+total displacement       6788.3 u
+average displacement        0.1 u
+max displacement           15.1 u
+original HPWL         5976472.1 u
+legalized HPWL        5977506.5 u
+delta HPWL                    0 %
+
+[INFO GRT-0020] Min routing layer: met1
+[INFO GRT-0021] Max routing layer: met5
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100
+[INFO GRT-0003] Macros: 14
+[INFO GRT-0004] Blockages: 150918
+[INFO GRT-0019] Found 1241 clock nets.
+[WARNING GRT-0281] Net _010631_ has a large fanout of 4292 terminals.
+[WARNING GRT-0281] Net _012029_ has a large fanout of 1245 terminals.
+[WARNING GRT-0281] Net _012034_ has a large fanout of 2333 terminals.
+[WARNING GRT-0281] Net _012037_ has a large fanout of 5575 terminals.
+[WARNING GRT-0281] Net build_soc_coursesimsoc_int_rst has a large fanout of 3500 terminals.
+[WARNING GRT-0281] Net builder_rhs_self0[4] has a large fanout of 5570 terminals.
+[WARNING GRT-0281] Net builder_rhs_self0[5] has a large fanout of 4244 terminals.
+[WARNING GRT-0281] Net builder_rhs_self0[6] has a large fanout of 2363 terminals.
+[WARNING GRT-0281] Net builder_rhs_self0[7] has a large fanout of 1243 terminals.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 5575
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+li1        Vertical            0             0          0.00%
+met1       Horizontal    5298246       5298246          0.00%
+met2       Vertical      4044710       4044766          -0.00%
+met3       Horizontal    2743480       2743480          0.00%
+met4       Vertical      2019727       2019727          0.00%
+met5       Horizontal     545656        545656          0.00%
+---------------------------------------------------------------
+
+[INFO GRT-0101] Running extra iterations to remove congestion.
+[INFO GRT-0102] Start extra iteration 1/100
+[INFO GRT-0102] Start extra iteration 2/100
+[INFO GRT-0102] Start extra iteration 3/100
+[INFO GRT-0102] Start extra iteration 4/100
+[INFO GRT-0102] Start extra iteration 5/100
+[INFO GRT-0102] Start extra iteration 6/100
+[INFO GRT-0102] Start extra iteration 7/100
+[INFO GRT-0102] Start extra iteration 8/100
+[INFO GRT-0102] Start extra iteration 9/100
+[INFO GRT-0102] Start extra iteration 10/100
+[INFO GRT-0102] Start extra iteration 11/100
+[INFO GRT-0102] Start extra iteration 12/100
+[INFO GRT-0102] Start extra iteration 13/100
+[INFO GRT-0102] Start extra iteration 14/100
+[INFO GRT-0102] Start extra iteration 15/100
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: delaynet_5_core_clock
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: clknet_0_sys_clk_regs
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: clknet_1_1_0_sys_clk
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: clknet_1_1_0_sys_clk_regs
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: clknet_2_0_0_sys_clk_regs
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: delaynet_12_core_clock
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: clknet_3_0_0_sys_clk_regs
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: sys_clk_regs
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: clknet_3_4_0_sys_clk_regs
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: clknet_3_1_0_sys_clk_regs
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: delaynet_11_core_clock
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: clknet_2_0_1_sys_clk_regs
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: clknet_0_sys_clk
+[INFO GRT-0102] Start extra iteration 1/100
+[INFO GRT-0102] Start extra iteration 2/100
+[INFO GRT-0102] Start extra iteration 3/100
+[INFO GRT-0102] Start extra iteration 4/100
+[INFO GRT-0102] Start extra iteration 5/100
+[INFO GRT-0102] Start extra iteration 6/100
+[INFO GRT-0102] Start extra iteration 7/100
+[INFO GRT-0102] Start extra iteration 8/100
+[INFO GRT-0102] Start extra iteration 9/100
+[INFO GRT-0102] Start extra iteration 10/100
+[INFO GRT-0102] Start extra iteration 11/100
+[INFO GRT-0102] Start extra iteration 12/100
+[INFO GRT-0102] Start extra iteration 13/100
+[INFO GRT-0102] Start extra iteration 14/100
+[INFO GRT-0102] Start extra iteration 15/100
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: clknet_2_2_0_sys_clk_regs
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: clknet_1_0_0_sys_clk_regs
+[INFO GRT-0102] Start extra iteration 1/100
+[INFO GRT-0102] Start extra iteration 2/100
+[INFO GRT-0102] Start extra iteration 3/100
+[INFO GRT-0102] Start extra iteration 4/100
+[INFO GRT-0102] Start extra iteration 5/100
+[INFO GRT-0102] Start extra iteration 6/100
+[INFO GRT-0102] Start extra iteration 7/100
+[INFO GRT-0102] Start extra iteration 8/100
+[INFO GRT-0102] Start extra iteration 9/100
+[INFO GRT-0102] Start extra iteration 10/100
+[INFO GRT-0102] Start extra iteration 11/100
+[INFO GRT-0102] Start extra iteration 12/100
+[INFO GRT-0102] Start extra iteration 13/100
+[INFO GRT-0102] Start extra iteration 14/100
+[INFO GRT-0102] Start extra iteration 15/100
+[INFO GRT-0102] Start extra iteration 16/100
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: clknet_1_1_1_sys_clk_regs
+[INFO GRT-0102] Start extra iteration 1/100
+[INFO GRT-0102] Start extra iteration 2/100
+[INFO GRT-0102] Start extra iteration 3/100
+[INFO GRT-0102] Start extra iteration 4/100
+[INFO GRT-0102] Start extra iteration 5/100
+[INFO GRT-0102] Start extra iteration 6/100
+[INFO GRT-0102] Start extra iteration 7/100
+[INFO GRT-0102] Start extra iteration 8/100
+[INFO GRT-0102] Start extra iteration 9/100
+[INFO GRT-0102] Start extra iteration 10/100
+[INFO GRT-0102] Start extra iteration 11/100
+[INFO GRT-0102] Start extra iteration 12/100
+[INFO GRT-0102] Start extra iteration 13/100
+[INFO GRT-0102] Start extra iteration 14/100
+[INFO GRT-0102] Start extra iteration 15/100
+[INFO GRT-0102] Start extra iteration 16/100
+[INFO GRT-0102] Start extra iteration 17/100
+[INFO GRT-0102] Start extra iteration 18/100
+[INFO GRT-0102] Start extra iteration 19/100
+[INFO GRT-0102] Start extra iteration 20/100
+[INFO GRT-0102] Start extra iteration 21/100
+[INFO GRT-0102] Start extra iteration 22/100
+[INFO GRT-0102] Start extra iteration 23/100
+[INFO GRT-0102] Start extra iteration 24/100
+[INFO GRT-0102] Start extra iteration 25/100
+[INFO GRT-0102] Start extra iteration 26/100
+[INFO GRT-0102] Start extra iteration 27/100
+[INFO GRT-0102] Start extra iteration 28/100
+[INFO GRT-0102] Start extra iteration 29/100
+[INFO GRT-0102] Start extra iteration 30/100
+[INFO GRT-0102] Start extra iteration 31/100
+[INFO GRT-0102] Start extra iteration 32/100
+[INFO GRT-0102] Start extra iteration 33/100
+[INFO GRT-0102] Start extra iteration 34/100
+[INFO GRT-0102] Start extra iteration 35/100
+[ERROR GRT-0229] Vertical edge usage exceeds the maximum allowed. (374, 64) usage=65535 limit=2200
+Error: nano14.tcl, 42 GRT-0229

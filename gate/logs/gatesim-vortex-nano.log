@@ -1,0 +1,16 @@
+CKPT cursor=1000023 cycles=1000023 checked=1000023 mismatched=334472
+CKPT cursor=2003547 cycles=2003547 checked=2003547 mismatched=754517
+CKPT cursor=3003548 cycles=3003548 checked=3003548 mismatched=1005448
+CKPT cursor=4003579 cycles=4003579 checked=4003579 mismatched=1005476
+CKPT cursor=5003637 cycles=5003637 checked=5003637 mismatched=1020342
+CKPT cursor=6007086 cycles=6007086 checked=6007086 mismatched=1226495
+CKPT cursor=7007086 cycles=7007086 checked=7007086 mismatched=1252785
+CKPT cursor=8007125 cycles=8007125 checked=8007125 mismatched=1414564
+CKPT cursor=9007215 cycles=9007215 checked=9007215 mismatched=1538305
+CKPT cursor=10007280 cycles=10007280 checked=10007280 mismatched=1770305
+CKPT cursor=11007342 cycles=11007342 checked=11007342 mismatched=1889200
+CKPT cursor=12007362 cycles=12007362 checked=12007362 mismatched=1964415
+CKPT cursor=13008141 cycles=13008141 checked=13008141 mismatched=2341641
+CKPT cursor=14008162 cycles=14008162 checked=14008162 mismatched=2406278
+CKPT cursor=15008168 cycles=15008168 checked=15008168 mismatched=2579713
+cycles=15629554 checked=15629554 mismatched=2594437 races=0 windows=1

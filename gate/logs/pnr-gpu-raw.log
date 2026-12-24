@@ -1,0 +1,236 @@
+OpenROAD 90e29809c3d41f5ad289576e4c0c05b80c700bcd 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/merged.lef at line 791.
+
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/merged.lef at line 69777.
+
+[INFO ODB-0227] LEF file: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/merged.lef, created 13 layers, 25 vias, 441 library cells
+[WARNING STA-1171] /home/TJC/.volare/volare/sky130/versions/7519dfb04400f224f140749cda44ee7de6f5e095/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 23, default_fanout_load is 0.0.
+[WARNING STA-0441] set_input_delay relative to a clock defined on the same port/pin not allowed.
+[INFO IFP-0107] Defining die area using utilization: 35.00% and aspect ratio: 1.
+[WARNING IFP-0028] Core area lower left (2.000, 2.000) snapped to (2.300, 2.720).
+[INFO IFP-0001] Added 352 rows of 2086 site unithd.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 964.165 964.165 ) um
+[INFO IFP-0101] Core BBox: (  2.300  2.720 ) ( 961.860 960.160 ) um
+[INFO IFP-0102] Core area:                       918721.126 um^2
+[INFO IFP-0103] Total instances area:            322671.968 um^2
+[INFO IFP-0104] Effective utilization:                0.351
+[INFO IFP-0105] Number of instances:                  61983
+Found 0 macro blocks.
+Using 2 tracks default min distance between IO pins.
+[INFO PPL-0001] Number of available slots 3502
+[INFO PPL-0002] Number of I/O             136
+[INFO PPL-0003] Number of I/O w/sink      135
+[INFO PPL-0004] Number of I/O w/o sink    1
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 69272.95 um.
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: (  2.300  2.720 ) ( 961.860 960.160 ) um
+[INFO GPL-0016] Core area:                  918721.126 um^2
+[INFO GPL-0036] Movable instances area:     322671.968 um^2
+[INFO GPL-0037] Total instances area:       322671.968 um^2
+[INFO GPL-0035] Pin density area adjust:     26226.927 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:             61983
+[INFO GPL-0007] Movable instances:               61983
+[INFO GPL-0008] Fixed instances:                     0
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                  62085
+[INFO GPL-0011] Number of pins:                 219634
+[INFO GPL-0012] Die BBox:       (  0.000  0.000 ) ( 964.165 964.165 ) um
+[INFO GPL-0013] Placement BBox: (  2.300  2.720 ) ( 961.860 960.160 ) um
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                918721.126 um^2
+[INFO GPL-0017] Fixed instances area:            0.000 um^2
+[INFO GPL-0018] Movable instances area:     348898.895 um^2
+[INFO GPL-0019] Utilization:                    37.977 %
+[INFO GPL-0020] Standard cells area:        348898.895 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 0	Core center = 61983	Region center = 0
+[InitialPlace]  Iter: 1 conjugate gradient residual: 0.01121212 HPWL: 500047180
+[InitialPlace]  Iter: 2 conjugate gradient residual: 0.00771458 HPWL: 417112524
+[InitialPlace]  Iter: 3 conjugate gradient residual: 0.00735595 HPWL: 409411505
+[InitialPlace]  Iter: 4 conjugate gradient residual: 0.00302375 HPWL: 406584055
+[InitialPlace]  Iter: 5 conjugate gradient residual: 0.00070509 HPWL: 409307246
+[InitialPlace]  Iter: 6 conjugate gradient residual: 0.00060732 HPWL: 409442124
+[InitialPlace]  Iter: 7 conjugate gradient residual: 0.00062383 HPWL: 407980319
+[InitialPlace]  Iter: 8 conjugate gradient residual: 0.00060879 HPWL: 408013733
+[InitialPlace]  Iter: 9 conjugate gradient residual: 0.00058913 HPWL: 406830403
+[InitialPlace]  Iter: 10 conjugate gradient residual: 0.00054112 HPWL: 406654181
+[InitialPlace]  Iter: 11 conjugate gradient residual: 0.00062451 HPWL: 405348684
+[InitialPlace]  Iter: 12 conjugate gradient residual: 0.00066831 HPWL: 405245041
+[InitialPlace]  Iter: 13 conjugate gradient residual: 0.00083735 HPWL: 404496420
+[InitialPlace]  Iter: 14 conjugate gradient residual: 0.00060998 HPWL: 404626232
+[InitialPlace]  Iter: 15 conjugate gradient residual: 0.00064202 HPWL: 403282388
+[InitialPlace]  Iter: 16 conjugate gradient residual: 0.00053484 HPWL: 403191050
+[InitialPlace]  Iter: 17 conjugate gradient residual: 0.00086343 HPWL: 401854812
+[InitialPlace]  Iter: 18 conjugate gradient residual: 0.00054034 HPWL: 401823549
+[InitialPlace]  Iter: 19 conjugate gradient residual: 0.00063360 HPWL: 400398758
+[InitialPlace]  Iter: 20 conjugate gradient residual: 0.00056500 HPWL: 400269507
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.6000
+[INFO GPL-0024] Movable insts average area:      5.629 um^2
+[INFO GPL-0025] Ideal bin area:                  9.382 um^2
+[INFO GPL-0026] Ideal bin count:                 97928
+[INFO GPL-0027] Total bin area:             918721.126 um^2
+[INFO GPL-0028] Bin count (X, Y):         256 ,    256
+[INFO GPL-0029] Bin size (W * H):       3.748 *  3.740 um
+[INFO GPL-0030] Number of bins:                  65536
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9972 |  1.070943e+05 |   +0.00% |  4.62e-17 |      
+       10 |   0.9915 |  1.305723e+05 |  +21.92% |  7.50e-17 |      
+       20 |   0.9902 |  1.467081e+05 |  +12.36% |  1.22e-16 |      
+       30 |   0.9896 |  1.591800e+05 |   +8.50% |  1.98e-16 |      
+       40 |   0.9893 |  1.666073e+05 |   +4.67% |  3.23e-16 |      
+       50 |   0.9892 |  1.711346e+05 |   +2.72% |  5.26e-16 |      
+       60 |   0.9890 |  1.737669e+05 |   +1.54% |  8.56e-16 |      
+       70 |   0.9889 |  1.749611e+05 |   +0.69% |  1.39e-15 |      
+       80 |   0.9888 |  1.751380e+05 |   +0.10% |  2.27e-15 |      
+       90 |   0.9887 |  1.746849e+05 |   -0.26% |  3.70e-15 |      
+      100 |   0.9888 |  1.737483e+05 |   -0.54% |  6.03e-15 |      
+      110 |   0.9888 |  1.724383e+05 |   -0.75% |  9.81e-15 |      
+      120 |   0.9889 |  1.709012e+05 |   -0.89% |  1.60e-14 |      
+      130 |   0.9888 |  1.692789e+05 |   -0.95% |  2.60e-14 |      
+      140 |   0.9888 |  1.676975e+05 |   -0.93% |  4.24e-14 |      
+      150 |   0.9888 |  1.664382e+05 |   -0.75% |  6.91e-14 |      
+      160 |   0.9888 |  1.659423e+05 |   -0.30% |  1.13e-13 |      
+      170 |   0.9886 |  1.666482e+05 |   +0.43% |  1.83e-13 |      
+      180 |   0.9881 |  1.692802e+05 |   +1.58% |  2.99e-13 |      
+      190 |   0.9870 |  1.751435e+05 |   +3.46% |  4.86e-13 |      
+      200 |   0.9849 |  1.858655e+05 |   +6.12% |  7.91e-13 |      
+      210 |   0.9813 |  2.032165e+05 |   +9.34% |  1.29e-12 |      
+      220 |   0.9751 |  2.294785e+05 |  +12.92% |  2.09e-12 |      
+      230 |   0.9658 |  2.661231e+05 |  +15.97% |  3.39e-12 |      
+      240 |   0.9519 |  3.141527e+05 |  +18.05% |  5.49e-12 |      
+      250 |   0.9338 |  3.752239e+05 |  +19.44% |  8.89e-12 |      
+      260 |   0.9103 |  4.484279e+05 |  +19.51% |  1.44e-11 |      
+      270 |   0.8825 |  5.328842e+05 |  +18.83% |  2.32e-11 |      
+      280 |   0.8505 |  6.381367e+05 |  +19.75% |  3.73e-11 |      
+      290 |   0.8206 |  7.243432e+05 |  +13.51% |  6.02e-11 |      
+      300 |   0.7882 |  8.075951e+05 |  +11.49% |  9.72e-11 |      
+      310 |   0.7482 |  8.992704e+05 |  +11.35% |  1.57e-10 |      
+      320 |   0.7092 |  9.518746e+05 |   +5.85% |  2.54e-10 |      
+      330 |   0.6657 |  1.058110e+06 |  +11.16% |  4.09e-10 |      
+      340 |   0.6198 |  1.159885e+06 |   +9.62% |  6.58e-10 |      
+      350 |   0.5837 |  1.102267e+06 |   -4.97% |  1.07e-09 |      
+      360 |   0.5287 |  1.169452e+06 |   +6.10% |  1.73e-09 |      
+      370 |   0.4872 |  1.163633e+06 |   -0.50% |  2.82e-09 |      
+      380 |   0.4443 |  1.189471e+06 |   +2.22% |  4.57e-09 |      
+      390 |   0.4125 |  1.185307e+06 |   -0.35% |  7.43e-09 |      
+      400 |   0.3836 |  1.153155e+06 |   -2.71% |  1.21e-08 |      
+      410 |   0.3559 |  1.137769e+06 |   -1.33% |  1.97e-08 |      
+      420 |   0.3306 |  1.117364e+06 |   -1.79% |  3.05e-08 |      
+      430 |   0.3101 |  1.098146e+06 |   -1.72% |  4.50e-08 |      
+      440 |   0.2865 |  1.087851e+06 |   -0.94% |  6.63e-08 |      
+      450 |   0.2638 |  1.079186e+06 |   -0.80% |  9.76e-08 |      
+      460 |   0.2404 |  1.074317e+06 |   -0.45% |  1.44e-07 |      
+      470 |   0.2181 |  1.072262e+06 |   -0.19% |  2.12e-07 |      
+      480 |   0.1952 |  1.071874e+06 |   -0.04% |  3.12e-07 |      
+      490 |   0.1737 |  1.072678e+06 |   +0.08% |  4.60e-07 |      
+      500 |   0.1525 |  1.074132e+06 |   +0.14% |  6.77e-07 |      
+      510 |   0.1335 |  1.075525e+06 |   +0.13% |  9.97e-07 |      
+      520 |   0.1156 |  1.069554e+06 |   -0.56% |  1.47e-06 |      
+      530 |   0.1007 |  1.072350e+06 |   +0.26% |  2.16e-06 |      
+      531 |   0.0995 |  1.072865e+06 |          |  2.34e-06 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 531
+[INFO GPL-1002] Placed Cell Area            348898.8953
+[INFO GPL-1003] Available Free Area         918721.1264
+[INFO GPL-1004] Minimum Feasible Density        0.3800 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.4220
+[INFO GPL-1008]     - For 80% usage of free space: 0.4747
+[INFO GPL-1009]     - For 50% usage of free space: 0.7595
+[INFO GPL-1014] Final placement area: 348898.90 (+0.00%)
+[INFO GPL-1018] Final HPWL (um): 1074275.97
+[INFO DPL-0006] Core area: 918721.13 um^2
+[INFO DPL-0007] Movable instances area: 322671.97 um^2
+[INFO DPL-0008] Fixed instances area within core: 0.00 um^2
+[INFO DPL-0009] Utilization: 35.1%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 61983 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |       6297 |      2743 |      3554
+        1 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 1.
+[INFO DPL-0500] Runtime: 0.81s
+Placement Analysis
+---------------------------------
+total displacement     158079.7 u
+average displacement        2.5 u
+max displacement            8.7 u
+original HPWL         1074276.0 u
+legalized HPWL        1162721.8 u
+delta HPWL                    8 %
+
+[WARNING CTS-0104] Clock wire resistance/capacitance values are zero.
+Use set_wire_rc to set them.
+[INFO CTS-0050] Root buffer is sky130_fd_sc_hd__buf_2.
+[INFO CTS-0051] Sink buffer is sky130_fd_sc_hd__buf_2.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    sky130_fd_sc_hd__buf_2
+[INFO CTS-0049] Characterization buffer is sky130_fd_sc_hd__buf_2.
+[INFO CTS-0007] Net "clk_i" found for clock "clk".
+[INFO CTS-0010]  Clock net "clk_i" has 57 sinks.
+[INFO CTS-0008] TritonCTS found 1 clock nets.
+[INFO CTS-0097] Characterization used 1 buffer(s) types.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk_i.
+[INFO CTS-0028]  Total number of sinks: 57.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0023]  Original sink region: [(420705, 909900), (497525, 958860)].
+[INFO CTS-0024]  Normalized sink region: [(30.9342, 66.9044), (36.5827, 70.5044)].
+[INFO CTS-0025]     Width:  5.6485.
+[INFO CTS-0026]     Height: 3.6000.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 29
+    Sub-region size: 2.8243 X 3.6000
+[INFO CTS-0034]     Segment length (rounded): 1.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 15
+    Sub-region size: 2.8243 X 1.8000
+[INFO CTS-0034]     Segment length (rounded): 1.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 8
+    Sub-region size: 1.4121 X 1.8000
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 57.
+[INFO CTS-0018]     Created 9 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 9 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 5:2, 6:1, 7:2, 8:1, 9:1, 10:1..
+[INFO CTS-0017]     Max level of the clock tree: 3.
+[INFO CTS-0098] Clock net "clk_i"
+[INFO CTS-0099]  Sinks 64
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 149.70 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0207]  Dummy loads inserted 7
+[INFO CTS-0500] Runtime: 0.97s
+Design area 322781 um^2 35% utilization.
+GPU_PNR_DONE

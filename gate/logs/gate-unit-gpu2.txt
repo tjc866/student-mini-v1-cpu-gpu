@@ -1,0 +1,20 @@
+=== 1) 展平 GPU 网表 ===
+flatten rc=0
+-rwxrwxrwx 1 TJC TJC 9.5M Dec 14 17:07 /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/variants/w8a8_lane_flat.v
+  残留子模块实例: 0
+=== 2) 编译 gatesim 程序 ===
+compile rc=0
+total 4.9M
+-rwxrwxrwx 1 TJC TJC 1.9M Dec 14 17:07 program.txt
+-rwxrwxrwx 1 TJC TJC 3.1M Dec 14 17:07 saifmap.txt
+-rwxrwxrwx 1 TJC TJC 1.1K Dec 14 17:07 summary.json
+{"top": "w8a8_lane", "nets": 62384, "elements": 62204, "flops": 57, "macros": 0, "macro_instances": [], "instances_simulated": 61983, "physical_only_cells": {}, "max_level": 744, "undriven_nets": 5, "undriven_examples": ["g_reg.valid_q [2]", "g_reg.status_q[2] [0]", "_04_[1]", "g_reg.result_q[2]  [14:0]", "g_reg.status_q[2]"]}
+=== 3) 转轨迹 ===
+  轨迹: 400 周期 410 行
+=== 4) 回放 ===
+rc=4
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+    d=json.load(open('/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/unit-tb-gpu/out/gatesim.json'))
+                ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/unit-tb-gpu/out/gatesim.json'

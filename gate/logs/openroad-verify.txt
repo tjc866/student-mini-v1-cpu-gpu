@@ -1,0 +1,8 @@
+=== 1) 版本 ===
+90e29809c3d41f5ad289576e4c0c05b80c700bcd 
+=== 2) 冒烟测试：能否读网表 ===
+rc=0
+READ_OK
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+READ_OK

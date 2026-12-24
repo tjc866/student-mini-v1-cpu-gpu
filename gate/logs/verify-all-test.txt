@@ -1,0 +1,17 @@
+=== bash verify_all.sh 19:40:04 ===
+rc=1 19:42:17
+    "manifest mismatch: sources/software/student_mini_scalar.c"
+  ],
+  "problem_count": 6,
+  "course": "cpu-gpu",
+  "platforms": [
+    "cpu",
+    "gpu"
+  ],
+  "candidates": 24
+}
+FAIL: verify_release
+
+==============================================
+合计: PASS=5  FAIL=1
+有失败项

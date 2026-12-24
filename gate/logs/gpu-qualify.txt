@@ -1,0 +1,12 @@
+=== 生成 qualify 文件 ===
+1 0
+2 0
+3 0
+=== 回放（带 qualify）===
+rc=1
+  cycles = 405
+  checked_cycles = 400
+  mismatched_cycles = 100
+  first_mismatch_cycle = 8
+  first_mismatch_bits = 0 4 5 8 9 10 11 12 13 34 
+  races = 0

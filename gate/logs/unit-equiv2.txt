@@ -1,0 +1,3 @@
+=== 等价检查 13:24:33 ===
+rc=1 13:24:39
+ERROR: No SAT model available for async FF cell $procdff$303_gold ($adff).  Consider running `async2sync` or `clk2fflogic` first.

@@ -1,0 +1,10 @@
+=== 快速 STA（无布局无布线）20:59:20 ===
+rc=0 20:59:25
+STA_DONE
+--- slack ---
+           1.00   data arrival time
+          -1.00   data arrival time
+           9.23   slack (MET)
+         365.66   data arrival time
+        -365.66   data arrival time
+        -356.66   slack (VIOLATED)

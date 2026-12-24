@@ -1,0 +1,1923 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Executing script file `/tmp/q22.ys' --
+
+1. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv' to AST representation.
+Generating RTLIL representation for module `\q22_requantize_int8_pipe'.
+Warning: Replacing memory \res with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:99
+Warning: Replacing memory \cmpv with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:99
+Warning: Replacing memory \quo with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:99
+Warning: Replacing memory \rem with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:99
+Warning: Replacing memory \sig with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:99
+Warning: Replacing memory \sgn with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:98
+Warning: Replacing memory \ovf with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:98
+Warning: Replacing memory \inv with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:98
+Warning: Replacing memory \v with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:98
+Successfully finished Verilog frontend.
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \q22_requantize_int8_pipe
+
+2.2. Analyzing design hierarchy..
+Top module:  \q22_requantize_int8_pipe
+Removed 0 unused modules.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \q22_requantize_int8_pipe
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \q22_requantize_int8_pipe
+Removed 0 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39 in module q22_requantize_int8_pipe.
+Marked 1 switch rules as full_case in process $proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:0$27 in module q22_requantize_int8_pipe.
+Marked 2 switch rules as full_case in process $proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:0$16 in module q22_requantize_int8_pipe.
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 131 redundant assignments.
+Promoted 12 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \rst_ni in `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~3 debug messages>
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+     1/183: $0\res[18][7:0]
+     2/183: $0\quo[18][6:0]
+     3/183: $0\rem[18][30:0]
+     4/183: $0\sig[18][23:0]
+     5/183: $0\sgn[18][0:0]
+     6/183: $0\ovf[18][0:0]
+     7/183: $0\inv[18][0:0]
+     8/183: $0\v[18][0:0]
+     9/183: $1\k[31:0]
+    10/183: $0\quo[17][6:0]
+    11/183: $0\rem[17][30:0]
+    12/183: $0\sig[17][23:0]
+    13/183: $0\sgn[17][0:0]
+    14/183: $0\ovf[17][0:0]
+    15/183: $0\inv[17][0:0]
+    16/183: $0\v[17][0:0]
+    17/183: $0\cmpv[16][0:0]
+    18/183: $0\quo[16][6:0]
+    19/183: $0\rem[16][30:0]
+    20/183: $0\sig[16][23:0]
+    21/183: $0\sgn[16][0:0]
+    22/183: $0\ovf[16][0:0]
+    23/183: $0\inv[16][0:0]
+    24/183: $0\v[16][0:0]
+    25/183: $0\quo[15][6:0]
+    26/183: $0\rem[15][30:0]
+    27/183: $0\sig[15][23:0]
+    28/183: $0\sgn[15][0:0]
+    29/183: $0\ovf[15][0:0]
+    30/183: $0\inv[15][0:0]
+    31/183: $0\v[15][0:0]
+    32/183: $0\cmpv[14][0:0]
+    33/183: $0\quo[14][6:0]
+    34/183: $0\rem[14][30:0]
+    35/183: $0\sig[14][23:0]
+    36/183: $0\sgn[14][0:0]
+    37/183: $0\ovf[14][0:0]
+    38/183: $0\inv[14][0:0]
+    39/183: $0\v[14][0:0]
+    40/183: $0\quo[13][6:0]
+    41/183: $0\rem[13][30:0]
+    42/183: $0\sig[13][23:0]
+    43/183: $0\sgn[13][0:0]
+    44/183: $0\ovf[13][0:0]
+    45/183: $0\inv[13][0:0]
+    46/183: $0\v[13][0:0]
+    47/183: $0\cmpv[12][0:0]
+    48/183: $0\quo[12][6:0]
+    49/183: $0\rem[12][30:0]
+    50/183: $0\sig[12][23:0]
+    51/183: $0\sgn[12][0:0]
+    52/183: $0\ovf[12][0:0]
+    53/183: $0\inv[12][0:0]
+    54/183: $0\v[12][0:0]
+    55/183: $0\quo[11][6:0]
+    56/183: $0\rem[11][30:0]
+    57/183: $0\sig[11][23:0]
+    58/183: $0\sgn[11][0:0]
+    59/183: $0\ovf[11][0:0]
+    60/183: $0\inv[11][0:0]
+    61/183: $0\v[11][0:0]
+    62/183: $0\cmpv[10][0:0]
+    63/183: $0\quo[10][6:0]
+    64/183: $0\rem[10][30:0]
+    65/183: $0\sig[10][23:0]
+    66/183: $0\sgn[10][0:0]
+    67/183: $0\ovf[10][0:0]
+    68/183: $0\inv[10][0:0]
+    69/183: $0\v[10][0:0]
+    70/183: $0\quo[9][6:0]
+    71/183: $0\rem[9][30:0]
+    72/183: $0\sig[9][23:0]
+    73/183: $0\sgn[9][0:0]
+    74/183: $0\ovf[9][0:0]
+    75/183: $0\inv[9][0:0]
+    76/183: $0\v[9][0:0]
+    77/183: $0\cmpv[8][0:0]
+    78/183: $0\quo[8][6:0]
+    79/183: $0\rem[8][30:0]
+    80/183: $0\sig[8][23:0]
+    81/183: $0\sgn[8][0:0]
+    82/183: $0\ovf[8][0:0]
+    83/183: $0\inv[8][0:0]
+    84/183: $0\v[8][0:0]
+    85/183: $0\quo[7][6:0]
+    86/183: $0\rem[7][30:0]
+    87/183: $0\sig[7][23:0]
+    88/183: $0\sgn[7][0:0]
+    89/183: $0\ovf[7][0:0]
+    90/183: $0\inv[7][0:0]
+    91/183: $0\v[7][0:0]
+    92/183: $0\cmpv[6][0:0]
+    93/183: $0\quo[6][6:0]
+    94/183: $0\rem[6][30:0]
+    95/183: $0\sig[6][23:0]
+    96/183: $0\sgn[6][0:0]
+    97/183: $0\ovf[6][0:0]
+    98/183: $0\inv[6][0:0]
+    99/183: $0\v[6][0:0]
+   100/183: $0\quo[5][6:0]
+   101/183: $0\rem[5][30:0]
+   102/183: $0\sig[5][23:0]
+   103/183: $0\sgn[5][0:0]
+   104/183: $0\ovf[5][0:0]
+   105/183: $0\inv[5][0:0]
+   106/183: $0\v[5][0:0]
+   107/183: $0\cmpv[4][0:0]
+   108/183: $0\quo[4][6:0]
+   109/183: $0\rem[4][30:0]
+   110/183: $0\sig[4][23:0]
+   111/183: $0\sgn[4][0:0]
+   112/183: $0\ovf[4][0:0]
+   113/183: $0\inv[4][0:0]
+   114/183: $0\v[4][0:0]
+   115/183: $0\quo[3][6:0]
+   116/183: $0\rem[3][30:0]
+   117/183: $0\sig[3][23:0]
+   118/183: $0\sgn[3][0:0]
+   119/183: $0\ovf[3][0:0]
+   120/183: $0\inv[3][0:0]
+   121/183: $0\v[3][0:0]
+   122/183: $0\sign_q2[0:0]
+   123/183: $0\invalid_q2[0:0]
+   124/183: $0\sig_q2[23:0]
+   125/183: $0\num_q2[80:0]
+   126/183: $0\shift_q1[8:0]
+   127/183: $0\mag_q1[47:0]
+   128/183: $0\sign_q1[0:0]
+   129/183: $0\invalid_q1[0:0]
+   130/183: $0\sig_q1[23:0]
+   131/183: $0\scale_q[31:0]
+   132/183: $0\val_q[47:0]
+   133/183: $0\res[17][7:0]
+   134/183: $0\res[16][7:0]
+   135/183: $0\res[15][7:0]
+   136/183: $0\res[14][7:0]
+   137/183: $0\res[13][7:0]
+   138/183: $0\res[12][7:0]
+   139/183: $0\res[11][7:0]
+   140/183: $0\res[10][7:0]
+   141/183: $0\res[9][7:0]
+   142/183: $0\res[8][7:0]
+   143/183: $0\res[7][7:0]
+   144/183: $0\res[6][7:0]
+   145/183: $0\res[5][7:0]
+   146/183: $0\res[4][7:0]
+   147/183: $0\res[3][7:0]
+   148/183: $0\res[2][7:0]
+   149/183: $0\res[1][7:0]
+   150/183: $0\res[0][7:0]
+   151/183: $0\cmpv[18][0:0]
+   152/183: $0\cmpv[17][0:0]
+   153/183: $0\cmpv[15][0:0]
+   154/183: $0\cmpv[13][0:0]
+   155/183: $0\cmpv[11][0:0]
+   156/183: $0\cmpv[9][0:0]
+   157/183: $0\cmpv[7][0:0]
+   158/183: $0\cmpv[5][0:0]
+   159/183: $0\cmpv[3][0:0]
+   160/183: $0\cmpv[2][0:0]
+   161/183: $0\cmpv[1][0:0]
+   162/183: $0\cmpv[0][0:0]
+   163/183: $0\quo[2][6:0]
+   164/183: $0\quo[1][6:0]
+   165/183: $0\quo[0][6:0]
+   166/183: $0\rem[2][30:0]
+   167/183: $0\rem[1][30:0]
+   168/183: $0\rem[0][30:0]
+   169/183: $0\sig[2][23:0]
+   170/183: $0\sig[1][23:0]
+   171/183: $0\sig[0][23:0]
+   172/183: $0\sgn[2][0:0]
+   173/183: $0\sgn[1][0:0]
+   174/183: $0\sgn[0][0:0]
+   175/183: $0\ovf[2][0:0]
+   176/183: $0\ovf[1][0:0]
+   177/183: $0\ovf[0][0:0]
+   178/183: $0\inv[2][0:0]
+   179/183: $0\inv[1][0:0]
+   180/183: $0\inv[0][0:0]
+   181/183: $0\v[2][0:0]
+   182/183: $0\v[1][0:0]
+   183/183: $0\v[0][0:0]
+Creating decoders for process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:0$27'.
+     1/1: $1\sat_c[7:0]
+Creating decoders for process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:0$22'.
+Creating decoders for process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:0$16'.
+     1/2: $2\num_c[80:0]
+     2/2: $1\num_c[80:0]
+Creating decoders for process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:0$3'.
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\q22_requantize_int8_pipe.\rem2_c' from process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:0$27'.
+No latch inferred for signal `\q22_requantize_int8_pipe.\rb_c' from process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:0$27'.
+No latch inferred for signal `\q22_requantize_int8_pipe.\rounded_c' from process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:0$27'.
+No latch inferred for signal `\q22_requantize_int8_pipe.\sat_c' from process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:0$27'.
+No latch inferred for signal `\q22_requantize_int8_pipe.\overflow_c' from process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:0$22'.
+No latch inferred for signal `\q22_requantize_int8_pipe.\num_c' from process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:0$16'.
+No latch inferred for signal `\q22_requantize_int8_pipe.\sig_c' from process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:0$3'.
+No latch inferred for signal `\q22_requantize_int8_pipe.\invalid_c' from process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:0$3'.
+No latch inferred for signal `\q22_requantize_int8_pipe.\sign_c' from process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:0$3'.
+No latch inferred for signal `\q22_requantize_int8_pipe.\mag_c' from process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:0$3'.
+No latch inferred for signal `\q22_requantize_int8_pipe.\shift_c' from process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:0$3'.
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\q22_requantize_int8_pipe.\val_q' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$106' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\scale_q' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$111' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sig_q1' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$116' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\invalid_q1' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$121' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sign_q1' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$126' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\mag_q1' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$131' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\shift_q1' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$136' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\num_q2' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$141' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sig_q2' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$146' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\invalid_q2' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$151' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sign_q2' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$156' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\k' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$161' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\v[0]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$166' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\v[1]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$171' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\v[2]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$176' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\v[3]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$181' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\v[4]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$186' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\v[5]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$191' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\v[6]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$196' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\v[7]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$201' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\v[8]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$206' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\v[9]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$211' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\v[10]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$216' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\v[11]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$221' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\v[12]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$226' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\v[13]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$231' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\v[14]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$236' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\v[15]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$241' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\v[16]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$246' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\v[17]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$251' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\v[18]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$256' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\inv[0]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$261' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\inv[1]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$266' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\inv[2]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$271' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\inv[3]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$276' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\inv[4]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$281' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\inv[5]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$286' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\inv[6]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$291' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\inv[7]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$296' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\inv[8]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$301' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\inv[9]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$306' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\inv[10]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$311' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\inv[11]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$316' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\inv[12]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$321' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\inv[13]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$326' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\inv[14]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$331' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\inv[15]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$336' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\inv[16]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$341' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\inv[17]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$346' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\inv[18]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$351' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\ovf[0]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$356' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\ovf[1]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$361' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\ovf[2]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$366' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\ovf[3]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$371' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\ovf[4]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$376' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\ovf[5]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$381' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\ovf[6]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$386' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\ovf[7]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$391' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\ovf[8]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$396' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\ovf[9]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$401' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\ovf[10]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$406' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\ovf[11]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$411' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\ovf[12]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$416' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\ovf[13]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$421' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\ovf[14]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$426' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\ovf[15]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$431' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\ovf[16]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$436' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\ovf[17]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$441' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\ovf[18]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$446' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sgn[0]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$451' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sgn[1]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$456' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sgn[2]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$461' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sgn[3]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$466' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sgn[4]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$471' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sgn[5]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$476' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sgn[6]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$481' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sgn[7]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$486' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sgn[8]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$491' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sgn[9]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$496' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sgn[10]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$501' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sgn[11]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$506' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sgn[12]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$511' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sgn[13]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$516' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sgn[14]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$521' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sgn[15]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$526' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sgn[16]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$531' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sgn[17]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$536' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sgn[18]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$541' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sig[0]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$546' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sig[1]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$551' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sig[2]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$556' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sig[3]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$561' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sig[4]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$566' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sig[5]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$571' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sig[6]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$576' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sig[7]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$581' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sig[8]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$586' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sig[9]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$591' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sig[10]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$596' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sig[11]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$601' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sig[12]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$606' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sig[13]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$611' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sig[14]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$616' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sig[15]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$621' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sig[16]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$626' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sig[17]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$631' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\sig[18]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$636' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\rem[0]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$641' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\rem[1]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$646' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\rem[2]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$651' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\rem[3]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$656' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\rem[4]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$661' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\rem[5]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$666' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\rem[6]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$671' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\rem[7]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$676' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\rem[8]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$681' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\rem[9]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$686' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\rem[10]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$691' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\rem[11]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$696' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\rem[12]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$701' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\rem[13]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$706' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\rem[14]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$711' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\rem[15]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$716' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\rem[16]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$721' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\rem[17]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$726' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\rem[18]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$731' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\quo[0]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$736' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\quo[1]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$741' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\quo[2]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$746' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\quo[3]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$751' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\quo[4]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$756' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\quo[5]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$761' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\quo[6]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$766' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\quo[7]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$771' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\quo[8]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$776' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\quo[9]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$781' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\quo[10]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$786' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\quo[11]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$791' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\quo[12]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$796' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\quo[13]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$801' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\quo[14]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$806' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\quo[15]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$811' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\quo[16]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$816' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\quo[17]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$821' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\quo[18]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$826' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\cmpv[0]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$831' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\cmpv[1]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$836' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\cmpv[2]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$841' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\cmpv[3]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$846' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\cmpv[4]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$851' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\cmpv[5]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$856' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\cmpv[6]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$861' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\cmpv[7]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$866' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\cmpv[8]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$871' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\cmpv[9]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$876' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\cmpv[10]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$881' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\cmpv[11]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$886' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\cmpv[12]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$891' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\cmpv[13]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$896' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\cmpv[14]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$901' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\cmpv[15]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$906' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\cmpv[16]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$911' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\cmpv[17]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$916' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\cmpv[18]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$921' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\res[0]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$926' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\res[1]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$931' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\res[2]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$936' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\res[3]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$941' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\res[4]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$946' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\res[5]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$951' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\res[6]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$956' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\res[7]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$961' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\res[8]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$966' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\res[9]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$971' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\res[10]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$976' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\res[11]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$981' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\res[12]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$986' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\res[13]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$991' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\res[14]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$996' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\res[15]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$1001' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\res[16]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$1006' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\res[17]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$1011' with positive edge clock and positive level reset.
+Creating register for signal `\q22_requantize_int8_pipe.\res[18]' using process `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+  created $adff cell `$procdff$1016' with positive edge clock and positive level reset.
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:92$39'.
+Found and cleaned up 1 empty switch in `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:0$27'.
+Removing empty process `q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:0$27'.
+Removing empty process `q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:0$22'.
+Found and cleaned up 2 empty switches in `\q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:0$16'.
+Removing empty process `q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:0$16'.
+Removing empty process `q22_requantize_int8_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:0$3'.
+Cleaned up 3 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module q22_requantize_int8_pipe.
+<suppressed ~394 debug messages>
+
+3.3. Executing FLATTEN pass (flatten design).
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module q22_requantize_int8_pipe.
+
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \q22_requantize_int8_pipe..
+Removed 243 unused cells and 659 unused wires.
+<suppressed ~301 debug messages>
+
+3.6. Executing CHECK pass (checking for obvious problems).
+Checking module q22_requantize_int8_pipe...
+Found and reported 0 problems.
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module q22_requantize_int8_pipe.
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\q22_requantize_int8_pipe'.
+Removed a total of 0 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \q22_requantize_int8_pipe..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+      Replacing known input bits on port A of cell $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:34$14: \val_q -> { 1'0 \val_q [46:0] }
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $procmux$97.
+Removed 1 multiplexer ports.
+<suppressed ~10 debug messages>
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \q22_requantize_int8_pipe.
+Performed a total of 0 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\q22_requantize_int8_pipe'.
+Removed a total of 0 cells.
+
+3.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+Setting constant 0-bit at position 0 on $procdff$751 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 1 on $procdff$751 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 2 on $procdff$751 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 3 on $procdff$751 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 4 on $procdff$751 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 5 on $procdff$751 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 6 on $procdff$751 ($adff) from module q22_requantize_int8_pipe.
+
+3.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \q22_requantize_int8_pipe..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module q22_requantize_int8_pipe.
+
+3.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \q22_requantize_int8_pipe..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+3.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \q22_requantize_int8_pipe.
+Performed a total of 0 changes.
+
+3.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\q22_requantize_int8_pipe'.
+Removed a total of 0 cells.
+
+3.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+Setting constant 0-bit at position 0 on $procdff$756 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 1 on $procdff$756 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 2 on $procdff$756 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 3 on $procdff$756 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 4 on $procdff$756 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 5 on $procdff$756 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 6 on $procdff$756 ($adff) from module q22_requantize_int8_pipe.
+
+3.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \q22_requantize_int8_pipe..
+
+3.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module q22_requantize_int8_pipe.
+<suppressed ~1 debug messages>
+
+3.7.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \q22_requantize_int8_pipe..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+3.7.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \q22_requantize_int8_pipe.
+Performed a total of 0 changes.
+
+3.7.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\q22_requantize_int8_pipe'.
+Removed a total of 0 cells.
+
+3.7.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \q22_requantize_int8_pipe..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module q22_requantize_int8_pipe.
+
+3.7.23. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.24. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \q22_requantize_int8_pipe..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+3.7.25. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \q22_requantize_int8_pipe.
+Performed a total of 0 changes.
+
+3.7.26. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\q22_requantize_int8_pipe'.
+Removed a total of 0 cells.
+
+3.7.27. Executing OPT_DFF pass (perform DFF optimizations).
+Setting constant 0-bit at position 0 on $procdff$761 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 1 on $procdff$761 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 2 on $procdff$761 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 3 on $procdff$761 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 4 on $procdff$761 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 5 on $procdff$761 ($adff) from module q22_requantize_int8_pipe.
+
+3.7.28. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \q22_requantize_int8_pipe..
+
+3.7.29. Executing OPT_EXPR pass (perform const folding).
+Optimizing module q22_requantize_int8_pipe.
+
+3.7.30. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.31. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \q22_requantize_int8_pipe..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+3.7.32. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \q22_requantize_int8_pipe.
+Performed a total of 0 changes.
+
+3.7.33. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\q22_requantize_int8_pipe'.
+Removed a total of 0 cells.
+
+3.7.34. Executing OPT_DFF pass (perform DFF optimizations).
+Setting constant 0-bit at position 0 on $procdff$766 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 1 on $procdff$766 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 2 on $procdff$766 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 3 on $procdff$766 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 4 on $procdff$766 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 5 on $procdff$766 ($adff) from module q22_requantize_int8_pipe.
+
+3.7.35. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \q22_requantize_int8_pipe..
+
+3.7.36. Executing OPT_EXPR pass (perform const folding).
+Optimizing module q22_requantize_int8_pipe.
+
+3.7.37. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.38. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \q22_requantize_int8_pipe..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+3.7.39. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \q22_requantize_int8_pipe.
+Performed a total of 0 changes.
+
+3.7.40. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\q22_requantize_int8_pipe'.
+Removed a total of 0 cells.
+
+3.7.41. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.42. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \q22_requantize_int8_pipe..
+
+3.7.43. Executing OPT_EXPR pass (perform const folding).
+Optimizing module q22_requantize_int8_pipe.
+
+3.7.44. Finished OPT passes. (There is nothing left to do.)
+
+3.8. Executing FSM pass (extract and optimize FSM).
+
+3.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+3.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+3.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \q22_requantize_int8_pipe..
+
+3.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+3.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+3.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+3.9. Executing OPT pass (performing simple optimizations).
+
+3.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module q22_requantize_int8_pipe.
+
+3.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\q22_requantize_int8_pipe'.
+Removed a total of 0 cells.
+
+3.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \q22_requantize_int8_pipe..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+3.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \q22_requantize_int8_pipe.
+Performed a total of 0 changes.
+
+3.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\q22_requantize_int8_pipe'.
+Removed a total of 0 cells.
+
+3.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \q22_requantize_int8_pipe..
+
+3.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module q22_requantize_int8_pipe.
+
+3.9.9. Finished OPT passes. (There is nothing left to do.)
+
+3.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 2 bits (of 32) from port B of cell q22_requantize_int8_pipe.$lt$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:32$8 ($lt).
+Removed top 1 bits (of 32) from port B of cell q22_requantize_int8_pipe.$gt$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:32$10 ($gt).
+Removed top 1 bits (of 9) from port A of cell q22_requantize_int8_pipe.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:35$15 ($sub).
+Removed top 1 bits (of 9) from port B of cell q22_requantize_int8_pipe.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:35$15 ($sub).
+Removed top 33 bits (of 81) from port A of cell q22_requantize_int8_pipe.$shl$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:49$19 ($shl).
+Removed top 7 bits (of 8) from port A of cell q22_requantize_int8_pipe.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:50$20 ($sub).
+Removed top 33 bits (of 81) from port A of cell q22_requantize_int8_pipe.$shr$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:50$21 ($shr).
+Removed top 17 bits (of 48) from port B of cell q22_requantize_int8_pipe.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:63$25 ($ge).
+Removed top 8 bits (of 32) from port B of cell q22_requantize_int8_pipe.$gt$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:84$29 ($gt).
+Removed top 8 bits (of 32) from port B of cell q22_requantize_int8_pipe.$eq$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:85$30 ($eq).
+Removed top 1 bits (of 8) from port A of cell q22_requantize_int8_pipe.$add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:86$33 ($add).
+Removed top 7 bits (of 8) from port A of cell q22_requantize_int8_pipe.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:88$37 ($sub).
+Removed top 1 bits (of 31) from port B of cell q22_requantize_int8_pipe.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:134$42 ($ge).
+Removed top 1 bits (of 31) from port B of cell q22_requantize_int8_pipe.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$44 ($sub).
+Removed top 2 bits (of 31) from port B of cell q22_requantize_int8_pipe.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:134$49 ($ge).
+Removed top 2 bits (of 31) from port B of cell q22_requantize_int8_pipe.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$51 ($sub).
+Removed top 1 bits (of 7) from port B of cell q22_requantize_int8_pipe.$or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:142$54 ($or).
+Removed top 3 bits (of 31) from port B of cell q22_requantize_int8_pipe.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:134$56 ($ge).
+Removed top 3 bits (of 31) from port B of cell q22_requantize_int8_pipe.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$58 ($sub).
+Removed top 2 bits (of 7) from port B of cell q22_requantize_int8_pipe.$or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:142$61 ($or).
+Removed top 4 bits (of 31) from port B of cell q22_requantize_int8_pipe.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:134$63 ($ge).
+Removed top 4 bits (of 31) from port B of cell q22_requantize_int8_pipe.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$65 ($sub).
+Removed top 3 bits (of 7) from port B of cell q22_requantize_int8_pipe.$or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:142$68 ($or).
+Removed top 5 bits (of 31) from port B of cell q22_requantize_int8_pipe.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:134$70 ($ge).
+Removed top 5 bits (of 31) from port B of cell q22_requantize_int8_pipe.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$72 ($sub).
+Removed top 4 bits (of 7) from port B of cell q22_requantize_int8_pipe.$or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:142$75 ($or).
+Removed top 6 bits (of 31) from port B of cell q22_requantize_int8_pipe.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:134$77 ($ge).
+Removed top 6 bits (of 31) from port B of cell q22_requantize_int8_pipe.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$79 ($sub).
+Removed top 5 bits (of 7) from port B of cell q22_requantize_int8_pipe.$or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:142$82 ($or).
+Removed top 7 bits (of 31) from port B of cell q22_requantize_int8_pipe.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:134$84 ($ge).
+Removed top 7 bits (of 31) from port B of cell q22_requantize_int8_pipe.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$86 ($sub).
+Removed top 6 bits (of 7) from port B of cell q22_requantize_int8_pipe.$or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:142$89 ($or).
+Removed top 1 bits (of 24) from wire q22_requantize_int8_pipe.sig_c.
+
+3.11. Executing PEEPOPT pass (run peephole optimizers).
+
+3.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \q22_requantize_int8_pipe..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+3.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module q22_requantize_int8_pipe:
+  creating $macc model for $add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:34$13 ($add).
+  creating $macc model for $add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:86$33 ($add).
+  creating $macc model for $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$44 ($sub).
+  creating $macc model for $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$51 ($sub).
+  creating $macc model for $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$58 ($sub).
+  creating $macc model for $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$65 ($sub).
+  creating $macc model for $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$72 ($sub).
+  creating $macc model for $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$79 ($sub).
+  creating $macc model for $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$86 ($sub).
+  creating $macc model for $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:35$15 ($sub).
+  creating $macc model for $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:50$20 ($sub).
+  creating $macc model for $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:88$37 ($sub).
+  creating $alu model for $macc $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:88$37.
+  creating $alu model for $macc $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:50$20.
+  creating $alu model for $macc $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:35$15.
+  creating $alu model for $macc $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$86.
+  creating $alu model for $macc $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$79.
+  creating $alu model for $macc $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$72.
+  creating $alu model for $macc $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$65.
+  creating $alu model for $macc $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$58.
+  creating $alu model for $macc $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$51.
+  creating $alu model for $macc $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$44.
+  creating $alu model for $macc $add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:86$33.
+  creating $alu model for $macc $add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:34$13.
+  creating $alu model for $ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:134$42 ($ge): new $alu
+  creating $alu model for $ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:134$49 ($ge): new $alu
+  creating $alu model for $ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:134$56 ($ge): new $alu
+  creating $alu model for $ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:134$63 ($ge): new $alu
+  creating $alu model for $ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:134$70 ($ge): new $alu
+  creating $alu model for $ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:134$77 ($ge): new $alu
+  creating $alu model for $ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:134$84 ($ge): new $alu
+  creating $alu model for $ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:63$25 ($ge): new $alu
+  creating $alu model for $ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:87$34 ($ge): new $alu
+  creating $alu model for $gt$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:32$10 ($gt): new $alu
+  creating $alu model for $gt$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:84$29 ($gt): new $alu
+  creating $alu model for $lt$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:32$8 ($lt): new $alu
+  creating $alu model for $eq$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:85$30 ($eq): merged with $gt$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:84$29.
+  creating $alu cell for $lt$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:32$8: $auto$alumacc.cc:495:replace_alu$1032
+  creating $alu cell for $gt$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:84$29, $eq$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:85$30: $auto$alumacc.cc:495:replace_alu$1037
+  creating $alu cell for $gt$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:32$10: $auto$alumacc.cc:495:replace_alu$1048
+  creating $alu cell for $ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:87$34: $auto$alumacc.cc:495:replace_alu$1059
+  creating $alu cell for $ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:63$25: $auto$alumacc.cc:495:replace_alu$1072
+  creating $alu cell for $ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:134$84: $auto$alumacc.cc:495:replace_alu$1085
+  creating $alu cell for $ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:134$77: $auto$alumacc.cc:495:replace_alu$1098
+  creating $alu cell for $ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:134$70: $auto$alumacc.cc:495:replace_alu$1111
+  creating $alu cell for $ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:134$63: $auto$alumacc.cc:495:replace_alu$1124
+  creating $alu cell for $ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:134$56: $auto$alumacc.cc:495:replace_alu$1137
+  creating $alu cell for $ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:134$49: $auto$alumacc.cc:495:replace_alu$1150
+  creating $alu cell for $ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:134$42: $auto$alumacc.cc:495:replace_alu$1163
+  creating $alu cell for $add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:34$13: $auto$alumacc.cc:495:replace_alu$1176
+  creating $alu cell for $add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:86$33: $auto$alumacc.cc:495:replace_alu$1179
+  creating $alu cell for $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$44: $auto$alumacc.cc:495:replace_alu$1182
+  creating $alu cell for $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$51: $auto$alumacc.cc:495:replace_alu$1185
+  creating $alu cell for $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$58: $auto$alumacc.cc:495:replace_alu$1188
+  creating $alu cell for $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$65: $auto$alumacc.cc:495:replace_alu$1191
+  creating $alu cell for $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$72: $auto$alumacc.cc:495:replace_alu$1194
+  creating $alu cell for $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$79: $auto$alumacc.cc:495:replace_alu$1197
+  creating $alu cell for $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$86: $auto$alumacc.cc:495:replace_alu$1200
+  creating $alu cell for $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:35$15: $auto$alumacc.cc:495:replace_alu$1203
+  creating $alu cell for $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:50$20: $auto$alumacc.cc:495:replace_alu$1206
+  creating $alu cell for $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:88$37: $auto$alumacc.cc:495:replace_alu$1209
+  created 24 $alu and 0 $macc cells.
+
+3.14. Executing SHARE pass (SAT-based resource sharing).
+Found 2 cells in module q22_requantize_int8_pipe that may be considered for resource sharing.
+  Analyzing resource sharing options for $shr$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:50$21 ($shr):
+    Found 1 activation_patterns using ctrl signal { \shift_q1 [8] \invalid_q1 }.
+    No candidates found.
+  Analyzing resource sharing options for $shl$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:49$19 ($shl):
+    Found 1 activation_patterns using ctrl signal { \shift_q1 [8] \invalid_q1 }.
+    No candidates found.
+
+3.15. Executing OPT pass (performing simple optimizations).
+
+3.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module q22_requantize_int8_pipe.
+
+3.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\q22_requantize_int8_pipe'.
+Removed a total of 0 cells.
+
+3.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \q22_requantize_int8_pipe..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+3.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \q22_requantize_int8_pipe.
+Performed a total of 0 changes.
+
+3.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\q22_requantize_int8_pipe'.
+Removed a total of 0 cells.
+
+3.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \q22_requantize_int8_pipe..
+Removed 0 unused cells and 13 unused wires.
+<suppressed ~1 debug messages>
+
+3.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module q22_requantize_int8_pipe.
+
+3.15.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.15.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \q22_requantize_int8_pipe..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+3.15.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \q22_requantize_int8_pipe.
+Performed a total of 0 changes.
+
+3.15.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\q22_requantize_int8_pipe'.
+Removed a total of 0 cells.
+
+3.15.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \q22_requantize_int8_pipe..
+
+3.15.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module q22_requantize_int8_pipe.
+
+3.15.16. Finished OPT passes. (There is nothing left to do.)
+
+3.16. Executing MEMORY pass.
+
+3.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+3.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+3.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+3.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \q22_requantize_int8_pipe..
+
+3.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \q22_requantize_int8_pipe..
+
+3.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \q22_requantize_int8_pipe..
+
+3.18. Executing OPT pass (performing simple optimizations).
+
+3.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module q22_requantize_int8_pipe.
+<suppressed ~47 debug messages>
+
+3.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\q22_requantize_int8_pipe'.
+<suppressed ~69 debug messages>
+Removed a total of 23 cells.
+
+3.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \q22_requantize_int8_pipe..
+Removed 21 unused cells and 115 unused wires.
+<suppressed ~22 debug messages>
+
+3.18.5. Finished fast OPT passes.
+
+3.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+3.20. Executing OPT pass (performing simple optimizations).
+
+3.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module q22_requantize_int8_pipe.
+
+3.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\q22_requantize_int8_pipe'.
+Removed a total of 0 cells.
+
+3.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \q22_requantize_int8_pipe..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+3.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \q22_requantize_int8_pipe.
+    Consolidated identical input bits for $mux cell $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$45:
+      Old ports: A=\rem[4], B={ $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$44_Y [30:6] \rem[4] [5:0] }, Y=$0\rem[5][30:0]
+      New ports: A=\rem[4] [30:6], B=$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$44_Y [30:6], Y=$0\rem[5][30:0] [30:6]
+      New connections: $0\rem[5][30:0] [5:0] = \rem[4] [5:0]
+    Consolidated identical input bits for $mux cell $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$52:
+      Old ports: A=\rem[6], B={ $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$51_Y [30:5] \rem[6] [4:0] }, Y=$0\rem[7][30:0]
+      New ports: A=\rem[6] [30:5], B=$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$51_Y [30:5], Y=$0\rem[7][30:0] [30:5]
+      New connections: $0\rem[7][30:0] [4:0] = \rem[6] [4:0]
+    Consolidated identical input bits for $mux cell $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$59:
+      Old ports: A=\rem[8], B={ $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$58_Y [30:4] \rem[8] [3:0] }, Y=$0\rem[9][30:0]
+      New ports: A=\rem[8] [30:4], B=$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$58_Y [30:4], Y=$0\rem[9][30:0] [30:4]
+      New connections: $0\rem[9][30:0] [3:0] = \rem[8] [3:0]
+    Consolidated identical input bits for $mux cell $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$66:
+      Old ports: A=\rem[10], B={ $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$65_Y [30:3] \rem[10] [2:0] }, Y=$0\rem[11][30:0]
+      New ports: A=\rem[10] [30:3], B=$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$65_Y [30:3], Y=$0\rem[11][30:0] [30:3]
+      New connections: $0\rem[11][30:0] [2:0] = \rem[10] [2:0]
+    Consolidated identical input bits for $mux cell $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$73:
+      Old ports: A=\rem[12], B={ $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$72_Y [30:2] \rem[12] [1:0] }, Y=$0\rem[13][30:0]
+      New ports: A=\rem[12] [30:2], B=$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$72_Y [30:2], Y=$0\rem[13][30:0] [30:2]
+      New connections: $0\rem[13][30:0] [1:0] = \rem[12] [1:0]
+    Consolidated identical input bits for $mux cell $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$80:
+      Old ports: A=\rem[14], B={ $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$79_Y [30:1] \rem[14] [0] }, Y=$0\rem[15][30:0]
+      New ports: A=\rem[14] [30:1], B=$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:141$79_Y [30:1], Y=$0\rem[15][30:0] [30:1]
+      New connections: $0\rem[15][30:0] [0] = \rem[14] [0]
+    Consolidated identical input bits for $mux cell $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:87$36:
+      Old ports: A=8'01111111, B=8'10000000, Y=$ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:87$36_Y
+      New ports: A=2'01, B=2'10, Y={ $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:87$36_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:87$36_Y [0] }
+      New connections: $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:87$36_Y [6:1] = { $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:87$36_Y [0] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:87$36_Y [0] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:87$36_Y [0] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:87$36_Y [0] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:87$36_Y [0] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8_pipe.sv:87$36_Y [0] }
+  Optimizing cells in module \q22_requantize_int8_pipe.
+Performed a total of 7 changes.
+
+3.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\q22_requantize_int8_pipe'.
+Removed a total of 0 cells.
+
+3.20.6. Executing OPT_SHARE pass.
+
+3.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+Setting constant 0-bit at position 0 on $procdff$771 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 1 on $procdff$771 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 2 on $procdff$771 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 3 on $procdff$771 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 4 on $procdff$771 ($adff) from module q22_requantize_int8_pipe.
+
+3.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \q22_requantize_int8_pipe..
+
+3.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module q22_requantize_int8_pipe.
+
+3.20.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \q22_requantize_int8_pipe..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+3.20.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \q22_requantize_int8_pipe.
+Performed a total of 0 changes.
+
+3.20.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\q22_requantize_int8_pipe'.
+Removed a total of 0 cells.
+
+3.20.14. Executing OPT_SHARE pass.
+
+3.20.15. Executing OPT_DFF pass (perform DFF optimizations).
+Setting constant 0-bit at position 0 on $procdff$776 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 1 on $procdff$776 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 2 on $procdff$776 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 3 on $procdff$776 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 4 on $procdff$776 ($adff) from module q22_requantize_int8_pipe.
+
+3.20.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \q22_requantize_int8_pipe..
+
+3.20.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module q22_requantize_int8_pipe.
+<suppressed ~1 debug messages>
+
+3.20.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \q22_requantize_int8_pipe..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+3.20.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \q22_requantize_int8_pipe.
+Performed a total of 0 changes.
+
+3.20.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\q22_requantize_int8_pipe'.
+Removed a total of 0 cells.
+
+3.20.22. Executing OPT_SHARE pass.
+
+3.20.23. Executing OPT_DFF pass (perform DFF optimizations).
+Setting constant 0-bit at position 0 on $procdff$781 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 1 on $procdff$781 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 2 on $procdff$781 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 3 on $procdff$781 ($adff) from module q22_requantize_int8_pipe.
+
+3.20.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \q22_requantize_int8_pipe..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+3.20.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module q22_requantize_int8_pipe.
+
+3.20.26. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.27. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \q22_requantize_int8_pipe..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+3.20.28. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \q22_requantize_int8_pipe.
+Performed a total of 0 changes.
+
+3.20.29. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\q22_requantize_int8_pipe'.
+Removed a total of 0 cells.
+
+3.20.30. Executing OPT_SHARE pass.
+
+3.20.31. Executing OPT_DFF pass (perform DFF optimizations).
+Setting constant 0-bit at position 0 on $procdff$786 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 1 on $procdff$786 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 2 on $procdff$786 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 3 on $procdff$786 ($adff) from module q22_requantize_int8_pipe.
+
+3.20.32. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \q22_requantize_int8_pipe..
+
+3.20.33. Executing OPT_EXPR pass (perform const folding).
+Optimizing module q22_requantize_int8_pipe.
+<suppressed ~1 debug messages>
+
+3.20.34. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.35. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \q22_requantize_int8_pipe..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+3.20.36. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \q22_requantize_int8_pipe.
+Performed a total of 0 changes.
+
+3.20.37. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\q22_requantize_int8_pipe'.
+Removed a total of 0 cells.
+
+3.20.38. Executing OPT_SHARE pass.
+
+3.20.39. Executing OPT_DFF pass (perform DFF optimizations).
+Setting constant 0-bit at position 0 on $procdff$791 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 1 on $procdff$791 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 2 on $procdff$791 ($adff) from module q22_requantize_int8_pipe.
+
+3.20.40. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \q22_requantize_int8_pipe..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+3.20.41. Executing OPT_EXPR pass (perform const folding).
+Optimizing module q22_requantize_int8_pipe.
+
+3.20.42. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.43. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \q22_requantize_int8_pipe..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+3.20.44. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \q22_requantize_int8_pipe.
+Performed a total of 0 changes.
+
+3.20.45. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\q22_requantize_int8_pipe'.
+Removed a total of 0 cells.
+
+3.20.46. Executing OPT_SHARE pass.
+
+3.20.47. Executing OPT_DFF pass (perform DFF optimizations).
+Setting constant 0-bit at position 0 on $procdff$796 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 1 on $procdff$796 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 2 on $procdff$796 ($adff) from module q22_requantize_int8_pipe.
+
+3.20.48. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \q22_requantize_int8_pipe..
+
+3.20.49. Executing OPT_EXPR pass (perform const folding).
+Optimizing module q22_requantize_int8_pipe.
+<suppressed ~1 debug messages>
+
+3.20.50. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.51. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \q22_requantize_int8_pipe..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+3.20.52. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \q22_requantize_int8_pipe.
+Performed a total of 0 changes.
+
+3.20.53. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\q22_requantize_int8_pipe'.
+Removed a total of 0 cells.
+
+3.20.54. Executing OPT_SHARE pass.
+
+3.20.55. Executing OPT_DFF pass (perform DFF optimizations).
+Setting constant 0-bit at position 0 on $procdff$801 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 1 on $procdff$801 ($adff) from module q22_requantize_int8_pipe.
+
+3.20.56. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \q22_requantize_int8_pipe..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+3.20.57. Executing OPT_EXPR pass (perform const folding).
+Optimizing module q22_requantize_int8_pipe.
+
+3.20.58. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.59. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \q22_requantize_int8_pipe..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+3.20.60. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \q22_requantize_int8_pipe.
+Performed a total of 0 changes.
+
+3.20.61. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\q22_requantize_int8_pipe'.
+Removed a total of 0 cells.
+
+3.20.62. Executing OPT_SHARE pass.
+
+3.20.63. Executing OPT_DFF pass (perform DFF optimizations).
+Setting constant 0-bit at position 0 on $procdff$806 ($adff) from module q22_requantize_int8_pipe.
+Setting constant 0-bit at position 1 on $procdff$806 ($adff) from module q22_requantize_int8_pipe.
+
+3.20.64. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \q22_requantize_int8_pipe..
+
+3.20.65. Executing OPT_EXPR pass (perform const folding).
+Optimizing module q22_requantize_int8_pipe.
+<suppressed ~1 debug messages>
+
+3.20.66. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.67. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \q22_requantize_int8_pipe..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+3.20.68. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \q22_requantize_int8_pipe.
+Performed a total of 0 changes.
+
+3.20.69. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\q22_requantize_int8_pipe'.
+Removed a total of 0 cells.
+
+3.20.70. Executing OPT_SHARE pass.
+
+3.20.71. Executing OPT_DFF pass (perform DFF optimizations).
+Setting constant 0-bit at position 0 on $procdff$811 ($adff) from module q22_requantize_int8_pipe.
+
+3.20.72. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \q22_requantize_int8_pipe..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+3.20.73. Executing OPT_EXPR pass (perform const folding).
+Optimizing module q22_requantize_int8_pipe.
+
+3.20.74. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.75. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \q22_requantize_int8_pipe..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+3.20.76. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \q22_requantize_int8_pipe.
+Performed a total of 0 changes.
+
+3.20.77. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\q22_requantize_int8_pipe'.
+Removed a total of 0 cells.
+
+3.20.78. Executing OPT_SHARE pass.
+
+3.20.79. Executing OPT_DFF pass (perform DFF optimizations).
+Setting constant 0-bit at position 0 on $procdff$816 ($adff) from module q22_requantize_int8_pipe.
+
+3.20.80. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \q22_requantize_int8_pipe..
+
+3.20.81. Executing OPT_EXPR pass (perform const folding).
+Optimizing module q22_requantize_int8_pipe.
+<suppressed ~1 debug messages>
+
+3.20.82. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.83. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \q22_requantize_int8_pipe..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+3.20.84. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \q22_requantize_int8_pipe.
+Performed a total of 0 changes.
+
+3.20.85. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\q22_requantize_int8_pipe'.
+Removed a total of 0 cells.
+
+3.20.86. Executing OPT_SHARE pass.
+
+3.20.87. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.88. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \q22_requantize_int8_pipe..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+3.20.89. Executing OPT_EXPR pass (perform const folding).
+Optimizing module q22_requantize_int8_pipe.
+
+3.20.90. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.91. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \q22_requantize_int8_pipe..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+3.20.92. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \q22_requantize_int8_pipe.
+Performed a total of 0 changes.
+
+3.20.93. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\q22_requantize_int8_pipe'.
+Removed a total of 0 cells.
+
+3.20.94. Executing OPT_SHARE pass.
+
+3.20.95. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.96. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \q22_requantize_int8_pipe..
+
+3.20.97. Executing OPT_EXPR pass (perform const folding).
+Optimizing module q22_requantize_int8_pipe.
+
+3.20.98. Finished OPT passes. (There is nothing left to do.)
+
+3.21. Executing TECHMAP pass (map to technology primitives).
+
+3.21.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/usr/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+3.21.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $logic_or.
+Using extmapper simplemap for cells of type $eq.
+Using template $paramod$bf20f0d9d6970e76e8696adf2070a12d95a8945b\_90_alu for cells of type $alu.
+Using template $paramod$0a77e3c00010cb33e399decd813a7380c6e25cba\_90_alu for cells of type $alu.
+Using template $paramod$fc972a7a46956c1788f3cb5257b53c8f1df2d0cc\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $mux.
+Using template $paramod$c3cd1564c35d873179656addd6052d7ea8b6d991\_90_alu for cells of type $alu.
+Using template $paramod$constmap:d68d27f54d47c3bc520796b2504047d60f1b7d6e$paramod$07052191fa2d1b20f96e89434cbf8569fb5f0a5c\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Using template $paramod$constmap:d68d27f54d47c3bc520796b2504047d60f1b7d6e$paramod$6838e1f21d9746257d8b385710117cdda61cfd88\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shr.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using template $paramod$6cec72f304fe6ebbec50254c27380c88d9f328cc\_90_alu for cells of type $alu.
+Using template $paramod$cd54e322aa4265ca236096fe4bb634aaec4e39b4\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $logic_and.
+Using template $paramod$18758953033a248684fca091132383c69e9b5bef\_90_alu for cells of type $alu.
+Using template $paramod$e82d3fc1811c5751348a3964470632b35a435fc7\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $adff.
+Using template $paramod$92488dc2decde91587f7c38f3db02161aab5ccff\_90_alu for cells of type $alu.
+Using template $paramod$0d4f9fc89f3bde7332a3681f7f7140a39c876313\_90_alu for cells of type $alu.
+Using template $paramod$23633886f0e1ab63f414f1b99097a16104be16c7\_90_alu for cells of type $alu.
+Using template $paramod$dede20b204a41da7d7a700e5142941c5e1d9abb0\_90_alu for cells of type $alu.
+Using template $paramod$54e4c9cb9b91de47f77dda98b467227bad5bd3b6\_90_alu for cells of type $alu.
+Using template $paramod$c60348c84ea8ffa3a0572ccee27b0224a9c35e68\_90_alu for cells of type $alu.
+Using template $paramod$4ccbe221165818e15f326ddee3d1183c7924e12f\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $reduce_and.
+Using template $paramod$22b95c1bfeece9a7c6bf4fcd9399e4ee87091e97\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000001 for cells of type $lcu.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001000 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000100000 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000011111 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001001 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000011001 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000011000 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000110000 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000011010 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000011011 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000011100 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000011101 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000011110 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~7272 debug messages>
+
+3.22. Executing OPT pass (performing simple optimizations).
+
+3.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module q22_requantize_int8_pipe.
+<suppressed ~1317 debug messages>
+
+3.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\q22_requantize_int8_pipe'.
+<suppressed ~465 debug messages>
+Removed a total of 155 cells.
+
+3.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \q22_requantize_int8_pipe..
+Removed 689 unused cells and 1260 unused wires.
+<suppressed ~690 debug messages>
+
+3.22.5. Finished fast OPT passes.
+
+3.23. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `q22_requantize_int8_pipe'. Setting top module to q22_requantize_int8_pipe.
+
+3.23.1. Analyzing design hierarchy..
+Top module:  \q22_requantize_int8_pipe
+
+3.23.2. Analyzing design hierarchy..
+Top module:  \q22_requantize_int8_pipe
+Removed 0 unused modules.
+
+3.24. Printing statistics.
+
+=== q22_requantize_int8_pipe ===
+
+   Number of wires:               1562
+   Number of wire bits:           7535
+   Number of public wires:         144
+   Number of public wire bits:    1582
+   Number of ports:                  7
+   Number of port bits:             92
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               6090
+     $_AND_                       1614
+     $_DFF_PN0_                   1205
+     $_MUX_                       1343
+     $_NOT_                        605
+     $_OR_                         676
+     $_XOR_                        647
+
+3.25. Executing CHECK pass (checking for obvious problems).
+Checking module q22_requantize_int8_pipe...
+Found and reported 0 problems.
+
+4. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell sky130_fd_sc_hd__dfxtp_1 (noninv, pins=3, area=20.02) is a direct match for cell type $_DFF_P_.
+  cell sky130_fd_sc_hd__dfrtn_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_NN0_.
+  cell sky130_fd_sc_hd__dfrtp_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_PN0_.
+  cell sky130_fd_sc_hd__dfstp_2 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN1_.
+  cell sky130_fd_sc_hd__edfxtp_1 (noninv, pins=4, area=30.03) is a direct match for cell type $_DFFE_PP_.
+  cell sky130_fd_sc_hd__dfbbn_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_NNN_.
+  cell sky130_fd_sc_hd__dfbbp_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \sky130_fd_sc_hd__dfxtp_1 _DFF_P_ (.CLK( C), .D( D), .Q( Q));
+    \sky130_fd_sc_hd__dfrtn_1 _DFF_NN0_ (.CLK_N( C), .D( D), .Q( Q), .RESET_B( R));
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \sky130_fd_sc_hd__dfrtp_1 _DFF_PN0_ (.CLK( C), .D( D), .Q( Q), .RESET_B( R));
+    \sky130_fd_sc_hd__dfstp_2 _DFF_PN1_ (.CLK( C), .D( D), .Q( Q), .SET_B( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    \sky130_fd_sc_hd__edfxtp_1 _DFFE_PP_ (.CLK( C), .D( D), .DE( E), .Q( Q));
+    \sky130_fd_sc_hd__dfbbn_1 _DFFSR_NNN_ (.CLK_N( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \sky130_fd_sc_hd__dfbbp_1 _DFFSR_PNN_ (.CLK( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+4.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~24 debug messages>
+Mapping DFF cells in module `\q22_requantize_int8_pipe':
+  mapped 1205 $_DFF_PN0_ cells to \sky130_fd_sc_hd__dfrtp_1 cells.
+
+5. Executing ABC pass (technology mapping using ABC).
+
+5.1. Extracting gate netlist of module `\q22_requantize_int8_pipe' to `<abc-temp-dir>/input.blif'..
+Extracted 4885 gates and 5949 wires to a netlist network with 1063 inputs and 349 outputs.
+
+5.1.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /home/TJC/.volare/volare/sky130/versions/7519dfb04400f224f140749cda44ee7de6f5e095/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.06 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_6" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfsbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfsbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_4".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__diode_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_8".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__edfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__edfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_0".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_8".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_bleeder_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_12" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_3" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_6" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__lpflow_inputisolatch_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfsbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfsbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_4".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "/home/TJC/.volare/volare/sky130/versions/7519dfb04400f224f140749cda44ee7de6f5e095/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use).  Time =     0.09 sec
+ABC: Memory =   19.85 MB. Time =     0.09 sec
+ABC: Warning: Detected 9 multi-output gates (for example, "sky130_fd_sc_hd__fa_1").
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+5.1.2. Re-integrating ABC results.
+ABC RESULTS:   sky130_fd_sc_hd__a2111o_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a2111oi_0 cells:       10
+ABC RESULTS:   sky130_fd_sc_hd__a211oi_1 cells:       19
+ABC RESULTS:   sky130_fd_sc_hd__a21boi_0 cells:        9
+ABC RESULTS:   sky130_fd_sc_hd__a21o_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__a21oi_1 cells:      416
+ABC RESULTS:   sky130_fd_sc_hd__a221o_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__a221oi_1 cells:       14
+ABC RESULTS:   sky130_fd_sc_hd__a311oi_1 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__a31o_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a31oi_1 cells:       31
+ABC RESULTS:   sky130_fd_sc_hd__a41oi_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__and2_2 cells:       15
+ABC RESULTS:   sky130_fd_sc_hd__and3_2 cells:       10
+ABC RESULTS:   sky130_fd_sc_hd__clkinv_1 cells:      766
+ABC RESULTS:   sky130_fd_sc_hd__maj3_1 cells:       11
+ABC RESULTS:   sky130_fd_sc_hd__mux2i_1 cells:       10
+ABC RESULTS:   sky130_fd_sc_hd__nand2_1 cells:      926
+ABC RESULTS:   sky130_fd_sc_hd__nand3_1 cells:      208
+ABC RESULTS:   sky130_fd_sc_hd__nand3b_1 cells:       36
+ABC RESULTS:   sky130_fd_sc_hd__nand4_1 cells:       86
+ABC RESULTS:   sky130_fd_sc_hd__nor2_1 cells:      825
+ABC RESULTS:   sky130_fd_sc_hd__nor3_1 cells:      184
+ABC RESULTS:   sky130_fd_sc_hd__nor3b_1 cells:       29
+ABC RESULTS:   sky130_fd_sc_hd__nor4_1 cells:       74
+ABC RESULTS:   sky130_fd_sc_hd__nor4b_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o2111ai_1 cells:       18
+ABC RESULTS:   sky130_fd_sc_hd__o211ai_1 cells:       23
+ABC RESULTS:   sky130_fd_sc_hd__o21a_1 cells:       12
+ABC RESULTS:   sky130_fd_sc_hd__o21ai_0 cells:      732
+ABC RESULTS:   sky130_fd_sc_hd__o21bai_1 cells:       27
+ABC RESULTS:   sky130_fd_sc_hd__o221ai_1 cells:       28
+ABC RESULTS:   sky130_fd_sc_hd__o22ai_1 cells:        8
+ABC RESULTS:   sky130_fd_sc_hd__o2bb2ai_1 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__o311ai_0 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o31ai_1 cells:       11
+ABC RESULTS:   sky130_fd_sc_hd__o41ai_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__or2_2 cells:       39
+ABC RESULTS:   sky130_fd_sc_hd__or3b_2 cells:        6
+ABC RESULTS:   sky130_fd_sc_hd__or4_2 cells:        7
+ABC RESULTS:   sky130_fd_sc_hd__xnor2_1 cells:      184
+ABC RESULTS:   sky130_fd_sc_hd__xor2_1 cells:      234
+ABC RESULTS:        internal signals:     4537
+ABC RESULTS:           input signals:     1063
+ABC RESULTS:          output signals:      349
+Removing temp directory.
+
+6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \q22_requantize_int8_pipe..
+Removed 0 unused cells and 2818 unused wires.
+<suppressed ~3 debug messages>
+
+7. Executing Verilog backend.
+
+7.1. Executing BMUXMAP pass.
+
+7.2. Executing DEMUXMAP pass.
+Dumping module `\q22_requantize_int8_pipe'.
+
+Warnings: 9 unique messages, 9 total
+End of script. Logfile hash: ac6d2701e0, CPU: user 1.27s system 0.08s, MEM: 53.88 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 26% 1x abc (0 sec), 17% 43x opt_clean (0 sec), ...

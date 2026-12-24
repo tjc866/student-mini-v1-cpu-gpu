@@ -1,0 +1,10 @@
+=== 检查 ===
+  ✅ 网表 7.1M
+=== GPU P&R 16:54:16 ===
+rc=0 16:54:55
+GPU_PNR_DONE
+--- 面积 ---
+Design area 322781 um^2 35% utilization.
+--- WNS ---
+             9.5344   slack (MET)
+          -350.9008   slack (VIOLATED)

@@ -1,0 +1,14 @@
+=== 1) 综合流水线版 w8a8_lane 03:47:24 ===
+synth rc=0
+   Number of cells:              14093
+   Number of cells:              20563
+-rwxrwxrwx 1 TJC TJC 2.4M Dec 17 03:47 /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/variants/w8a8_lane_pipe.v
+=== 2) RTL dump（新延迟 19）03:47:30 ===
+verilate rc=0
+685 /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/unit-tb-gpu/rtl_dump_gpu_pipe.txt
+=== 3) 编译 gatesim 程序 03:47:40 ===
+compile rc=0
+{"top": "w8a8_lane", "nets": 25011, "elements": 22805, "flops": 2088, "macros": 0, "macro_instances": [], "instances_simulated": 20560, "physical_only_cells": {}, "max_level": 30, "undriven_nets": 14, "undriven_examples": ["u_rq.res[18]", "u_q511.res_q[8]", "u_rq.val_q [0]", "u_q511.sh_q[3] [8]", "u_q511.prod_q[3]", "u_q511.s01_q[2] [15:0]", "u_q511.shf_q[5] [15:0]", "u_q511.sh_q[3] [0]", "u_q511.pp0_q[1]  [7:0]", "u_q511.sh_q[3] [7:0]", "u_rq.scale_q  [22:0]", "u_rq.val_q [31]", "u_rq.scale_q [23]", "u_rq.val_q [47]"]}
+=== 4) 轨迹 + 回放 03:47:43 ===
+  轨迹 685 周期
+cycles=685 checked=685 mismatched=134 races=0 windows=1

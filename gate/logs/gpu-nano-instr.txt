@@ -1,0 +1,10 @@
+=== 加 -DCOURSE_W8A8_INSTR 到 nano Makefile ===
+已加
+=== 重编译 + 运行 20:03:33 ===
+rc=0 20:05:54
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/vortex/third_party/ramulator/src/base/exception.h:19:110:   required from ‘Ramulator::ConfigurationError::ConfigurationError(fmt::v9::format_string<T ...>, Args&& ...) [with Args = {std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&}; fmt::v9::format_string<T ...> = fmt::v9::basic_format_string<char, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&>]’
+   19 |   ConfigurationError(fmt::format_string<Args...> format_str, Args&&... args) : std::runtime_error(fmt::format(format_str, std::forward<Args>(args)...)){};
+   38 |         throw ConfigurationError("ParamGroup \"{}\" is not specified for implementation \"{}\".", group_name, _impl_name);
+status=0 count=7 p1=1 p2=6 p3=26
+PERF: instrs=1594001, cycles=16149049, IPC=0.099
+DONE

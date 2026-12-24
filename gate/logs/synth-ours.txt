@@ -1,0 +1,6 @@
+liberty: /home/TJC/.volare/volare/sky130/versions/7519dfb04400f224f140749cda44ee7de6f5e095/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+/usr/bin/yosys
+=== 综合开始 12:48:01 ===
+rc=1 12:48:02
+ERROR: Module `\VexRiscv' referenced in module `\sim' in cell `\VexRiscv' is not part of the design.
+未生成

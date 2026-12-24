@@ -1,0 +1,28 @@
+=== 1) 综合 w8a8_lane（现行 RTL）===
+synth rc=0
+   Number of cells:              48511
+   Number of cells:              57044
+网表 6.8M  $lut残留=0
+=== 2) 展平 + 编译 gatesim ===
+compile rc=0
+{
+  "top": "w8a8_lane",
+  "nets": 57406,
+  "elements": 57225,
+  "flops": 57,
+  "macros": 0,
+  "macro_instances": [],
+  "instances_simulated": 57041,
+  "physical_only_cells": {},
+  "max_level": 743,
+  "undriven_nets": 6,
+  "undriven_examples": [
+=== 3) 转轨迹 + 回放 ===
+  轨迹 405 周期
+replay rc=1
+  cycles = 405
+  checked_cycles = 405
+  mismatched_cycles = 405
+  first_mismatch_cycle = 0
+  first_mismatch_bits = 4 5 8 9 10 12 13 
+  races = 0

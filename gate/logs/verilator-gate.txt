@@ -1,0 +1,5 @@
+build rc=1
+%Error: /home/TJC/.volare/volare/sky130/versions/7519dfb04400f224f140749cda44ee7de6f5e095/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v:28492:42: Can't resolve module reference: 'sky130_fd_sc_hd__udp_dff$NSR_pp$PG$N'
+28492 |     sky130_fd_sc_hd__udp_dff$NSR_pp$PG$N dff0 (buf_Q , SET, RESET, CLK, D_delayed, notifier, VPWR, VGND);
+      |                                          ^~~~
+%Error: Exiting due to 1 error(s)

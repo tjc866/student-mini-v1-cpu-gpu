@@ -1,0 +1,32 @@
+=== 第 1 轮 12:54:42，源文件 2 个 ===
+  ERROR: Module `\student_mini_native_dma_bridge' referenced in module `\sim' in cell `\student_mini_native_dma_bridge' is not part of the design.
+  加入: sources/shared/rtl/student_mini_native_dma_bridge.sv
+=== 第 2 轮 12:54:44，源文件 3 个 ===
+  ERROR: Module `\litex_descriptor_engine' referenced in module `\sim' in cell `\litex_descriptor_engine' is not part of the design.
+  加入: sources/shared/rtl/litex_descriptor_engine.sv
+=== 第 3 轮 12:54:45，源文件 4 个 ===
+  ERROR: Module `\accelerator_shell' referenced in module `\sim' in cell `\accelerator_shell' is not part of the design.
+  加入: sources/exercises/05-integration/05.01-ibex-accelerator/solution/rtl/accelerator_shell.sv
+=== 第 4 轮 12:56:01，源文件 5 个 ===
+  ERROR: Module `\course_csr' referenced in module `\accelerator_shell' in cell `\u_csr' is not part of the design.
+  加入: sources/shared/rtl/course_csr.sv
+=== 第 5 轮 12:56:03，源文件 6 个 ===
+  ERROR: Module `\litex_wishbone_csr_bridge' referenced in module `\sim' in cell `\litex_wishbone_csr_bridge' is not part of the design.
+  加入: sources/shared/rtl/litex_wishbone_csr_bridge.sv
+=== 第 6 轮 12:56:05，源文件 7 个 ===
+  ERROR: Module `\w8a8_mmio' referenced in module `\sim' in cell `\w8a8_mmio' is not part of the design.
+  加入: sources/shared/rtl/w8a8_mmio.sv
+=== 第 7 轮 12:56:07，源文件 8 个 ===
+  ERROR: Module `\q22_requantize_int8' referenced in module `\w8a8_mmio' in cell `\u_rq' is not part of the design.
+  加入: sources/shared/rtl/q22_requantize_int8.sv
+=== 第 8 轮 12:56:09，源文件 9 个 ===
+  ERROR: Module `\int32_scale_to_q5_11' referenced in module `\w8a8_mmio' in cell `\u_q511' is not part of the design.
+  加入: sources/shared/rtl/int32_scale_to_q5_11.sv
+=== 第 9 轮 12:56:11，源文件 10 个 ===
+  ERROR: Module `\fp32_scale_check' referenced in module `\int32_scale_to_q5_11' in cell `\u_scale_check' is not part of the design.
+  加入: sources/shared/rtl/fp32_scale_check.sv
+=== 第 10 轮 12:56:13，源文件 11 个 ===
+  ERROR: Module `\litex_native_dma_bridge' referenced in module `$paramod\student_mini_native_dma_bridge\NATIVE_ADDR_WIDTH=5'11000\DEBUG=1'0' in cell `\u_native' is not part of the design.
+  加入: sources/shared/rtl/litex_native_dma_bridge.sv
+=== 第 11 轮 12:56:15，源文件 12 个 ===
+  

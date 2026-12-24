@@ -1,0 +1,1053 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Executing script file `/tmp/one.ys' --
+
+1. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv' to AST representation.
+Generating RTLIL representation for module `\int32_scale_to_q5_11_pipe'.
+Warning: Replacing memory \res_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:108
+Warning: Replacing memory \prod_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:108
+Warning: Replacing memory \pp3_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:107
+Warning: Replacing memory \pp2_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:107
+Warning: Replacing memory \pp1_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:107
+Warning: Replacing memory \pp0_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:107
+Warning: Replacing memory \z_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:106
+Warning: Replacing memory \sv_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:106
+Warning: Replacing memory \sh_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:106
+Warning: Replacing memory \sig_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:105
+Warning: Replacing memory \mag_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:105
+Warning: Replacing memory \sign_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:105
+Warning: Replacing memory \v_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:105
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_scale_check.sv
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_scale_check.sv' to AST representation.
+Generating RTLIL representation for module `\fp32_scale_check'.
+Successfully finished Verilog frontend.
+
+3. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1. Analyzing design hierarchy..
+Top module:  \int32_scale_to_q5_11_pipe
+Used module:     \fp32_scale_check
+
+3.2. Analyzing design hierarchy..
+Top module:  \int32_scale_to_q5_11_pipe
+Used module:     \fp32_scale_check
+Removed 0 unused modules.
+
+4. Executing SYNTH pass.
+
+4.1. Executing HIERARCHY pass (managing design hierarchy).
+
+4.1.1. Analyzing design hierarchy..
+Top module:  \int32_scale_to_q5_11_pipe
+Used module:     \fp32_scale_check
+
+4.1.2. Analyzing design hierarchy..
+Top module:  \int32_scale_to_q5_11_pipe
+Used module:     \fp32_scale_check
+Removed 0 unused modules.
+
+4.2. Executing PROC pass (convert processes to netlists).
+
+4.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40 in module int32_scale_to_q5_11_pipe.
+Marked 7 switch rules as full_case in process $proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:0$20 in module int32_scale_to_q5_11_pipe.
+Removed a total of 0 dead cases.
+
+4.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 35 redundant assignments.
+Promoted 20 assignments to connections.
+
+4.2.4. Executing PROC_INIT pass (extract init attributes).
+
+4.2.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \rst_ni in `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+
+4.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~7 debug messages>
+
+4.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\fp32_scale_check.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_scale_check.sv:0$42'.
+Creating decoders for process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+     1/53: $0\res_q[3][15:0]
+     2/53: $0\prod_q[3][55:0]
+     3/53: $0\z_q[3][0:0]
+     4/53: $0\sv_q[3][0:0]
+     5/53: $0\sh_q[3][8:0]
+     6/53: $0\sig_q[3][23:0]
+     7/53: $0\mag_q[3][31:0]
+     8/53: $0\sign_q[3][0:0]
+     9/53: $0\v_q[3][0:0]
+    10/53: $0\prod_q[2][55:0]
+    11/53: $0\z_q[2][0:0]
+    12/53: $0\sv_q[2][0:0]
+    13/53: $0\sh_q[2][8:0]
+    14/53: $0\sig_q[2][23:0]
+    15/53: $0\mag_q[2][31:0]
+    16/53: $0\sign_q[2][0:0]
+    17/53: $0\v_q[2][0:0]
+    18/53: $0\pp3_q[1][31:0]
+    19/53: $0\pp2_q[1][31:0]
+    20/53: $0\pp1_q[1][31:0]
+    21/53: $0\pp0_q[1][31:0]
+    22/53: $0\z_q[1][0:0]
+    23/53: $0\sv_q[1][0:0]
+    24/53: $0\sh_q[1][8:0]
+    25/53: $0\sig_q[1][23:0]
+    26/53: $0\mag_q[1][31:0]
+    27/53: $0\sign_q[1][0:0]
+    28/53: $0\v_q[1][0:0]
+    29/53: $0\z_q[0][0:0]
+    30/53: $0\sv_q[0][0:0]
+    31/53: $0\sh_q[0][8:0]
+    32/53: $0\sig_q[0][23:0]
+    33/53: $0\mag_q[0][31:0]
+    34/53: $0\sign_q[0][0:0]
+    35/53: $0\v_q[0][0:0]
+    36/53: $1\k[31:0]
+    37/53: $0\res_q[2][15:0]
+    38/53: $0\res_q[1][15:0]
+    39/53: $0\res_q[0][15:0]
+    40/53: $0\prod_q[1][55:0]
+    41/53: $0\prod_q[0][55:0]
+    42/53: $0\pp3_q[3][31:0]
+    43/53: $0\pp3_q[2][31:0]
+    44/53: $0\pp3_q[0][31:0]
+    45/53: $0\pp2_q[3][31:0]
+    46/53: $0\pp2_q[2][31:0]
+    47/53: $0\pp2_q[0][31:0]
+    48/53: $0\pp1_q[3][31:0]
+    49/53: $0\pp1_q[2][31:0]
+    50/53: $0\pp1_q[0][31:0]
+    51/53: $0\pp0_q[3][31:0]
+    52/53: $0\pp0_q[2][31:0]
+    53/53: $0\pp0_q[0][31:0]
+Creating decoders for process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:0$20'.
+     1/15: $4\q511_c[15:0]
+     2/15: $3\q511_c[15:0]
+     3/15: $2\q511_c[15:0]
+     4/15: $1\q511_c[15:0]
+     5/15: $3\roundmag_c[95:0]
+     6/15: $2\roundmag_c[95:0]
+     7/15: $2\rs[31:0]
+     8/15: $2\half_c[95:0]
+     9/15: $2\rem_c[95:0]
+    10/15: $2\quo_c[95:0]
+    11/15: $1\roundmag_c[95:0]
+    12/15: $1\rs[31:0]
+    13/15: $1\half_c[95:0]
+    14/15: $1\rem_c[95:0]
+    15/15: $1\quo_c[95:0]
+Creating decoders for process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:0$13'.
+Creating decoders for process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:0$8'.
+Creating decoders for process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:0$2'.
+
+4.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\fp32_scale_check.\valid_o' from process `\fp32_scale_check.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_scale_check.sv:0$42'.
+No latch inferred for signal `\int32_scale_to_q5_11_pipe.\q511_c' from process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:0$20'.
+No latch inferred for signal `\int32_scale_to_q5_11_pipe.\ext_c' from process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:0$20'.
+No latch inferred for signal `\int32_scale_to_q5_11_pipe.\quo_c' from process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:0$20'.
+No latch inferred for signal `\int32_scale_to_q5_11_pipe.\rem_c' from process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:0$20'.
+No latch inferred for signal `\int32_scale_to_q5_11_pipe.\half_c' from process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:0$20'.
+No latch inferred for signal `\int32_scale_to_q5_11_pipe.\roundmag_c' from process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:0$20'.
+No latch inferred for signal `\int32_scale_to_q5_11_pipe.\rs' from process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:0$20'.
+No latch inferred for signal `\int32_scale_to_q5_11_pipe.\prod_c' from process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:0$13'.
+No latch inferred for signal `\int32_scale_to_q5_11_pipe.\pp0_c' from process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:0$8'.
+No latch inferred for signal `\int32_scale_to_q5_11_pipe.\pp1_c' from process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:0$8'.
+No latch inferred for signal `\int32_scale_to_q5_11_pipe.\pp2_c' from process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:0$8'.
+No latch inferred for signal `\int32_scale_to_q5_11_pipe.\pp3_c' from process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:0$8'.
+No latch inferred for signal `\int32_scale_to_q5_11_pipe.\sign_s0' from process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:0$2'.
+No latch inferred for signal `\int32_scale_to_q5_11_pipe.\mag_s0' from process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:0$2'.
+No latch inferred for signal `\int32_scale_to_q5_11_pipe.\sig_s0' from process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:0$2'.
+No latch inferred for signal `\int32_scale_to_q5_11_pipe.\shift_s0' from process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:0$2'.
+No latch inferred for signal `\int32_scale_to_q5_11_pipe.\sv_s0' from process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:0$2'.
+No latch inferred for signal `\int32_scale_to_q5_11_pipe.\zero_s0' from process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:0$2'.
+
+4.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\int32_scale_to_q5_11_pipe.\k' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$135' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\v_q[0]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$140' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\v_q[1]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$145' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\v_q[2]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$150' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\v_q[3]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$155' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\sign_q[0]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$160' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\sign_q[1]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$165' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\sign_q[2]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$170' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\sign_q[3]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$175' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\mag_q[0]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$180' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\mag_q[1]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$185' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\mag_q[2]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$190' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\mag_q[3]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$195' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\sig_q[0]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$200' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\sig_q[1]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$205' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\sig_q[2]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$210' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\sig_q[3]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$215' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\sh_q[0]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$220' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\sh_q[1]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$225' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\sh_q[2]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$230' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\sh_q[3]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$235' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\sv_q[0]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$240' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\sv_q[1]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$245' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\sv_q[2]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$250' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\sv_q[3]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$255' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\z_q[0]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$260' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\z_q[1]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$265' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\z_q[2]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$270' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\z_q[3]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$275' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\pp0_q[0]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$280' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\pp0_q[1]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$285' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\pp0_q[2]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$290' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\pp0_q[3]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$295' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\pp1_q[0]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$300' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\pp1_q[1]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$305' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\pp1_q[2]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$310' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\pp1_q[3]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$315' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\pp2_q[0]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$320' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\pp2_q[1]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$325' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\pp2_q[2]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$330' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\pp2_q[3]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$335' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\pp3_q[0]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$340' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\pp3_q[1]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$345' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\pp3_q[2]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$350' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\pp3_q[3]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$355' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\prod_q[0]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$360' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\prod_q[1]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$365' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\prod_q[2]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$370' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\prod_q[3]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$375' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\res_q[0]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$380' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\res_q[1]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$385' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\res_q[2]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$390' with positive edge clock and positive level reset.
+Creating register for signal `\int32_scale_to_q5_11_pipe.\res_q[3]' using process `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+  created $adff cell `$procdff$395' with positive edge clock and positive level reset.
+
+4.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+4.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `fp32_scale_check.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_scale_check.sv:0$42'.
+Removing empty process `int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:102$40'.
+Found and cleaned up 7 empty switches in `\int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:0$20'.
+Removing empty process `int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:0$20'.
+Removing empty process `int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:0$13'.
+Removing empty process `int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:0$8'.
+Removing empty process `int32_scale_to_q5_11_pipe.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:0$2'.
+Cleaned up 7 empty switches.
+
+4.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fp32_scale_check.
+Optimizing module int32_scale_to_q5_11_pipe.
+<suppressed ~120 debug messages>
+
+4.3. Executing FLATTEN pass (flatten design).
+Deleting now unused module fp32_scale_check.
+<suppressed ~1 debug messages>
+
+4.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int32_scale_to_q5_11_pipe.
+
+4.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int32_scale_to_q5_11_pipe..
+Removed 96 unused cells and 282 unused wires.
+<suppressed ~129 debug messages>
+
+4.6. Executing CHECK pass (checking for obvious problems).
+Checking module int32_scale_to_q5_11_pipe...
+Found and reported 0 problems.
+
+4.7. Executing OPT pass (performing simple optimizations).
+
+4.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int32_scale_to_q5_11_pipe.
+
+4.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int32_scale_to_q5_11_pipe'.
+Removed a total of 0 cells.
+
+4.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \int32_scale_to_q5_11_pipe..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+      Replacing known input bits on port A of cell $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:30$5: \value_i -> { 1'0 \value_i [30:0] }
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $procmux$54.
+    dead port 2/2 on $mux $procmux$57.
+    dead port 2/2 on $mux $procmux$63.
+    dead port 2/2 on $mux $procmux$66.
+    dead port 2/2 on $mux $procmux$72.
+    dead port 2/2 on $mux $procmux$81.
+    dead port 1/2 on $mux $procmux$84.
+    dead port 1/2 on $mux $procmux$90.
+Removed 8 multiplexer ports.
+<suppressed ~3 debug messages>
+
+4.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \int32_scale_to_q5_11_pipe.
+Performed a total of 0 changes.
+
+4.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int32_scale_to_q5_11_pipe'.
+Removed a total of 0 cells.
+
+4.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int32_scale_to_q5_11_pipe..
+Removed 0 unused cells and 8 unused wires.
+<suppressed ~1 debug messages>
+
+4.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int32_scale_to_q5_11_pipe.
+
+4.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \int32_scale_to_q5_11_pipe..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~3 debug messages>
+
+4.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \int32_scale_to_q5_11_pipe.
+Performed a total of 0 changes.
+
+4.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int32_scale_to_q5_11_pipe'.
+Removed a total of 0 cells.
+
+4.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int32_scale_to_q5_11_pipe..
+
+4.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int32_scale_to_q5_11_pipe.
+
+4.7.16. Finished OPT passes. (There is nothing left to do.)
+
+4.8. Executing FSM pass (extract and optimize FSM).
+
+4.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+4.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+4.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+4.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int32_scale_to_q5_11_pipe..
+
+4.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+4.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+4.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+4.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+4.9. Executing OPT pass (performing simple optimizations).
+
+4.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int32_scale_to_q5_11_pipe.
+
+4.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int32_scale_to_q5_11_pipe'.
+Removed a total of 0 cells.
+
+4.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \int32_scale_to_q5_11_pipe..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~3 debug messages>
+
+4.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \int32_scale_to_q5_11_pipe.
+Performed a total of 0 changes.
+
+4.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int32_scale_to_q5_11_pipe'.
+Removed a total of 0 cells.
+
+4.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int32_scale_to_q5_11_pipe..
+
+4.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int32_scale_to_q5_11_pipe.
+
+4.9.9. Finished OPT passes. (There is nothing left to do.)
+
+4.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 9) from port A of cell int32_scale_to_q5_11_pipe.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:32$6 ($sub).
+Removed top 1 bits (of 9) from port B of cell int32_scale_to_q5_11_pipe.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:32$6 ($sub).
+Removed top 24 bits (of 56) from port A of cell int32_scale_to_q5_11_pipe.$add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:63$15 ($add).
+Removed top 16 bits (of 56) from port B of cell int32_scale_to_q5_11_pipe.$add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:63$15 ($add).
+Removed top 15 bits (of 56) from port Y of cell int32_scale_to_q5_11_pipe.$add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:63$15 ($add).
+Removed top 15 bits (of 56) from port A of cell int32_scale_to_q5_11_pipe.$add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:63$17 ($add).
+Removed top 8 bits (of 56) from port B of cell int32_scale_to_q5_11_pipe.$add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:63$17 ($add).
+Removed top 7 bits (of 56) from port Y of cell int32_scale_to_q5_11_pipe.$add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:63$17 ($add).
+Removed top 7 bits (of 56) from port A of cell int32_scale_to_q5_11_pipe.$add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:63$19 ($add).
+Removed top 40 bits (of 96) from port A of cell int32_scale_to_q5_11_pipe.$shl$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:81$24 ($shl).
+Removed top 23 bits (of 32) from port A of cell int32_scale_to_q5_11_pipe.$neg$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:83$25 ($neg).
+Removed top 40 bits (of 96) from port A of cell int32_scale_to_q5_11_pipe.$shr$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:84$26 ($shr).
+Removed top 40 bits (of 96) from port A of cell int32_scale_to_q5_11_pipe.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:85$28 ($sub).
+Removed top 30 bits (of 32) from port B of cell int32_scale_to_q5_11_pipe.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:86$29 ($sub).
+Removed top 95 bits (of 96) from port A of cell int32_scale_to_q5_11_pipe.$shl$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:86$30 ($shl).
+Removed top 80 bits (of 96) from port B of cell int32_scale_to_q5_11_pipe.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:93$37 ($ge).
+Removed top 81 bits (of 96) from port B of cell int32_scale_to_q5_11_pipe.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:96$39 ($ge).
+Removed top 2 bits (of 32) from port B of cell int32_scale_to_q5_11_pipe.$flatten\u_chk.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_scale_check.sv:13$46 ($ge).
+Removed top 1 bits (of 32) from port B of cell int32_scale_to_q5_11_pipe.$flatten\u_chk.$le$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_scale_check.sv:14$48 ($le).
+Removed top 15 bits (of 56) from wire int32_scale_to_q5_11_pipe.$add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:63$15_Y.
+Removed top 7 bits (of 56) from wire int32_scale_to_q5_11_pipe.$add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:63$17_Y.
+Removed top 1 bits (of 24) from wire int32_scale_to_q5_11_pipe.sig_s0.
+
+4.11. Executing PEEPOPT pass (run peephole optimizers).
+
+4.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int32_scale_to_q5_11_pipe..
+Removed 0 unused cells and 3 unused wires.
+<suppressed ~1 debug messages>
+
+4.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module int32_scale_to_q5_11_pipe:
+  creating $macc model for $add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:30$4 ($add).
+  creating $macc model for $add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:63$15 ($add).
+  creating $macc model for $add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:63$17 ($add).
+  creating $macc model for $add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:63$19 ($add).
+  creating $macc model for $add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:89$35 ($add).
+  creating $macc model for $mul$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:55$9 ($mul).
+  creating $macc model for $mul$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:56$10 ($mul).
+  creating $macc model for $mul$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:57$11 ($mul).
+  creating $macc model for $mul$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:58$12 ($mul).
+  creating $macc model for $neg$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:83$25 ($neg).
+  creating $macc model for $neg$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:94$38 ($neg).
+  creating $macc model for $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:32$6 ($sub).
+  creating $macc model for $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:85$28 ($sub).
+  creating $macc model for $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:86$29 ($sub).
+  merging $macc model for $add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:63$17 into $add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:63$19.
+  merging $macc model for $add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:63$15 into $add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:63$19.
+  creating $alu model for $macc $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:32$6.
+  creating $alu model for $macc $neg$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:94$38.
+  creating $alu model for $macc $add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:89$35.
+  creating $alu model for $macc $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:85$28.
+  creating $alu model for $macc $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:86$29.
+  creating $alu model for $macc $add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:30$4.
+  creating $macc cell for $mul$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:55$9: $auto$alumacc.cc:365:replace_macc$400
+  creating $macc cell for $mul$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:58$12: $auto$alumacc.cc:365:replace_macc$401
+  creating $macc cell for $add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:63$19: $auto$alumacc.cc:365:replace_macc$402
+  creating $macc cell for $neg$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:83$25: $auto$alumacc.cc:365:replace_macc$403
+  creating $macc cell for $mul$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:57$11: $auto$alumacc.cc:365:replace_macc$404
+  creating $macc cell for $mul$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:56$10: $auto$alumacc.cc:365:replace_macc$405
+  creating $alu model for $flatten\u_chk.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_scale_check.sv:13$46 ($ge): new $alu
+  creating $alu model for $flatten\u_chk.$le$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_scale_check.sv:14$48 ($le): new $alu
+  creating $alu model for $ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:93$37 ($ge): new $alu
+  creating $alu model for $ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:96$39 ($ge): new $alu
+  creating $alu model for $gt$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:88$31 ($gt): new $alu
+  creating $alu model for $eq$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:88$32 ($eq): merged with $gt$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:88$31.
+  creating $alu cell for $gt$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:88$31, $eq$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:88$32: $auto$alumacc.cc:495:replace_alu$411
+  creating $alu cell for $ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:96$39: $auto$alumacc.cc:495:replace_alu$422
+  creating $alu cell for $ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:93$37: $auto$alumacc.cc:495:replace_alu$435
+  creating $alu cell for $flatten\u_chk.$le$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_scale_check.sv:14$48: $auto$alumacc.cc:495:replace_alu$448
+  creating $alu cell for $flatten\u_chk.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_scale_check.sv:13$46: $auto$alumacc.cc:495:replace_alu$457
+  creating $alu cell for $add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:30$4: $auto$alumacc.cc:495:replace_alu$470
+  creating $alu cell for $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:86$29: $auto$alumacc.cc:495:replace_alu$473
+  creating $alu cell for $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:85$28: $auto$alumacc.cc:495:replace_alu$476
+  creating $alu cell for $add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:89$35: $auto$alumacc.cc:495:replace_alu$479
+  creating $alu cell for $neg$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:94$38: $auto$alumacc.cc:495:replace_alu$482
+  creating $alu cell for $sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:32$6: $auto$alumacc.cc:495:replace_alu$485
+  created 11 $alu and 6 $macc cells.
+
+4.14. Executing SHARE pass (SAT-based resource sharing).
+Found 4 cells in module int32_scale_to_q5_11_pipe that may be considered for resource sharing.
+  Analyzing resource sharing options for $shr$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:84$26 ($shr):
+    Found 3 activation_patterns using ctrl signal { $auto$rtlil.cc:2783:ReduceOr$434 $auto$rtlil.cc:2783:ReduceOr$447 $logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:78$22_Y \sv_q[2] \sh_q[2] [8] \sign_q[2] }.
+    No candidates found.
+  Analyzing resource sharing options for $shl$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:86$30 ($shl):
+    Found 3 activation_patterns using ctrl signal { $auto$rtlil.cc:2783:ReduceOr$434 $auto$rtlil.cc:2783:ReduceOr$447 $logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:78$22_Y \sv_q[2] \sh_q[2] [8] \sign_q[2] }.
+    No candidates found.
+  Analyzing resource sharing options for $shl$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:85$27 ($shl):
+    Found 3 activation_patterns using ctrl signal { $auto$rtlil.cc:2783:ReduceOr$434 $auto$rtlil.cc:2783:ReduceOr$447 $logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:78$22_Y \sv_q[2] \sh_q[2] [8] \sign_q[2] }.
+    No candidates found.
+  Analyzing resource sharing options for $shl$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:81$24 ($shl):
+    Found 3 activation_patterns using ctrl signal { $auto$rtlil.cc:2783:ReduceOr$434 $auto$rtlil.cc:2783:ReduceOr$447 $logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11_pipe.sv:78$22_Y \sv_q[2] \sh_q[2] [8] \sign_q[2] }.
+    No candidates found.
+
+4.15. Executing OPT pass (performing simple optimizations).
+
+4.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int32_scale_to_q5_11_pipe.
+
+4.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int32_scale_to_q5_11_pipe'.
+Removed a total of 0 cells.
+
+4.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \int32_scale_to_q5_11_pipe..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~3 debug messages>
+
+4.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \int32_scale_to_q5_11_pipe.
+Performed a total of 0 changes.
+
+4.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int32_scale_to_q5_11_pipe'.
+Removed a total of 0 cells.
+
+4.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int32_scale_to_q5_11_pipe..
+Removed 2 unused cells and 8 unused wires.
+<suppressed ~3 debug messages>
+
+4.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int32_scale_to_q5_11_pipe.
+
+4.15.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.15.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \int32_scale_to_q5_11_pipe..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~3 debug messages>
+
+4.15.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \int32_scale_to_q5_11_pipe.
+Performed a total of 0 changes.
+
+4.15.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int32_scale_to_q5_11_pipe'.
+Removed a total of 0 cells.
+
+4.15.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.15.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int32_scale_to_q5_11_pipe..
+
+4.15.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int32_scale_to_q5_11_pipe.
+
+4.15.16. Finished OPT passes. (There is nothing left to do.)
+
+4.16. Executing MEMORY pass.
+
+4.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+4.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+4.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+4.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+4.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+4.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int32_scale_to_q5_11_pipe..
+
+4.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+4.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+4.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int32_scale_to_q5_11_pipe..
+
+4.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+4.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int32_scale_to_q5_11_pipe..
+
+4.18. Executing OPT pass (performing simple optimizations).
+
+4.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int32_scale_to_q5_11_pipe.
+<suppressed ~3 debug messages>
+
+4.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int32_scale_to_q5_11_pipe'.
+<suppressed ~69 debug messages>
+Removed a total of 23 cells.
+
+4.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int32_scale_to_q5_11_pipe..
+Removed 0 unused cells and 61 unused wires.
+<suppressed ~1 debug messages>
+
+4.18.5. Finished fast OPT passes.
+
+4.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+4.20. Executing OPT pass (performing simple optimizations).
+
+4.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int32_scale_to_q5_11_pipe.
+
+4.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int32_scale_to_q5_11_pipe'.
+Removed a total of 0 cells.
+
+4.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \int32_scale_to_q5_11_pipe..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~3 debug messages>
+
+4.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \int32_scale_to_q5_11_pipe.
+Performed a total of 0 changes.
+
+4.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int32_scale_to_q5_11_pipe'.
+Removed a total of 0 cells.
+
+4.20.6. Executing OPT_SHARE pass.
+
+4.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int32_scale_to_q5_11_pipe..
+
+4.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int32_scale_to_q5_11_pipe.
+
+4.20.10. Finished OPT passes. (There is nothing left to do.)
+
+4.21. Executing TECHMAP pass (map to technology primitives).
+
+4.21.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/usr/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+4.21.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $not.
+Using template $paramod$050f15daba5036a0512adf25d3c6631f629623f7\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper maccmap for cells of type $macc_v2.
+  add \sig_q[0] * \mag_q[0] [31:24] (24x8 bits, unsigned)
+  add \sig_q[0] * \mag_q[0] [15:8] (24x8 bits, unsigned)
+  add \pp0_q[1] (32 bits, unsigned)
+  add { \pp3_q[1] 24'000000000000000000000000 } (56 bits, unsigned)
+  add { \pp2_q[1] 16'0000000000000000 } (48 bits, unsigned)
+  add { \pp1_q[1] 8'00000000 } (40 bits, unsigned)
+  sub \sh_q[2] (9 bits, signed)
+Using extmapper simplemap for cells of type $logic_or.
+Using template $paramod$constmap:e2d0d741b3134c23cc649c288d241c4830d938ca$paramod$aa93d9f97ae9cf98f5ce8defbc1784e082e8c4d2\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+  add \sig_q[0] * \mag_q[0] [23:16] (24x8 bits, unsigned)
+Using template $paramod$constmap:335548e62e520ab0d4c34e2d781018523e0d289c$paramod$897626c44125ce452a5dc3e281439ddf01ec5dc3\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shr.
+Using template $paramod$constmap:34cf00e0feaf4e95c6b2e6e153ecad585939c13d$paramod$5da6898266042afd96906a78b0a1b8bb91be4a4a\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Using template $paramod$d2e4b6f0c7f716f1ba629419c722269ccf19a775\_90_alu for cells of type $alu.
+Using template $paramod$95569a3888209cc4790ae876a20853da2f5cfa55\_90_alu for cells of type $alu.
+Using template $paramod$constmap:f0088fa2a6b3c58edc46e64463532b6dd47a9aa4$paramod$67d569f61a4f9beee32fbce17a7db7f4d7296ca9\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Using template $paramod$5cb1145f78f77bcf634d0ce80160c66a74aad805\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $logic_and.
+Using template $paramod$02488ff6fa51b28bbfa470bdd9b0e548b3357746\_90_alu for cells of type $alu.
+Using template $paramod$cd54e322aa4265ca236096fe4bb634aaec4e39b4\_90_alu for cells of type $alu.
+Using template $paramod$4ccbe221165818e15f326ddee3d1183c7924e12f\_90_alu for cells of type $alu.
+Using template $paramod$f400fca9e9492d618653ae68ed45052d32dde4ff\_90_alu for cells of type $alu.
+  add \sig_q[0] * \mag_q[0] [7:0] (24x8 bits, unsigned)
+Using extmapper simplemap for cells of type $or.
+Using template $paramod$d381c6727e32bb77510636a6afcdd24302bd25cb\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper simplemap for cells of type $adff.
+Using extmapper simplemap for cells of type $ne.
+Using template $paramod$6a42b6fefed750f8a1c58eab59479d960557103c\_90_alu for cells of type $alu.
+Using template $paramod$22b95c1bfeece9a7c6bf4fcd9399e4ee87091e97\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000100000 for cells of type $lcu.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000100000 for cells of type $fa.
+Using template $paramod$fbc7873bff55778c0b3173955b7e4bce1d9d6834\_90_alu for cells of type $alu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000111000 for cells of type $fa.
+Using template $paramod$7bd4281b5f3a80256512f7bfc730d1882f38423f\_90_alu for cells of type $alu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000001100000 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010000 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001001 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000001010001 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000111000 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~10581 debug messages>
+
+4.22. Executing OPT pass (performing simple optimizations).
+
+4.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int32_scale_to_q5_11_pipe.
+<suppressed ~4965 debug messages>
+
+4.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int32_scale_to_q5_11_pipe'.
+<suppressed ~1356 debug messages>
+Removed a total of 452 cells.
+
+4.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int32_scale_to_q5_11_pipe..
+Removed 1089 unused cells and 2293 unused wires.
+<suppressed ~1090 debug messages>
+
+4.22.5. Finished fast OPT passes.
+
+4.23. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `int32_scale_to_q5_11_pipe'. Setting top module to int32_scale_to_q5_11_pipe.
+
+4.23.1. Analyzing design hierarchy..
+Top module:  \int32_scale_to_q5_11_pipe
+
+4.23.2. Analyzing design hierarchy..
+Top module:  \int32_scale_to_q5_11_pipe
+Removed 0 unused modules.
+
+4.24. Printing statistics.
+
+=== int32_scale_to_q5_11_pipe ===
+
+   Number of wires:               1853
+   Number of wire bits:          14631
+   Number of public wires:          49
+   Number of public wire bits:     874
+   Number of ports:                  7
+   Number of port bits:             84
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              10237
+     $_AND_                       3800
+     $_DFF_PN0_                    296
+     $_MUX_                       2415
+     $_NOT_                        407
+     $_OR_                        1364
+     $_XOR_                       1954
+     $scopeinfo                      1
+
+4.25. Executing CHECK pass (checking for obvious problems).
+Checking module int32_scale_to_q5_11_pipe...
+Found and reported 0 problems.
+
+5. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell sky130_fd_sc_hd__dfxtp_1 (noninv, pins=3, area=20.02) is a direct match for cell type $_DFF_P_.
+  cell sky130_fd_sc_hd__dfrtn_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_NN0_.
+  cell sky130_fd_sc_hd__dfrtp_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_PN0_.
+  cell sky130_fd_sc_hd__dfstp_2 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN1_.
+  cell sky130_fd_sc_hd__edfxtp_1 (noninv, pins=4, area=30.03) is a direct match for cell type $_DFFE_PP_.
+  cell sky130_fd_sc_hd__dfbbn_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_NNN_.
+  cell sky130_fd_sc_hd__dfbbp_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \sky130_fd_sc_hd__dfxtp_1 _DFF_P_ (.CLK( C), .D( D), .Q( Q));
+    \sky130_fd_sc_hd__dfrtn_1 _DFF_NN0_ (.CLK_N( C), .D( D), .Q( Q), .RESET_B( R));
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \sky130_fd_sc_hd__dfrtp_1 _DFF_PN0_ (.CLK( C), .D( D), .Q( Q), .RESET_B( R));
+    \sky130_fd_sc_hd__dfstp_2 _DFF_PN1_ (.CLK( C), .D( D), .Q( Q), .SET_B( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    \sky130_fd_sc_hd__edfxtp_1 _DFFE_PP_ (.CLK( C), .D( D), .DE( E), .Q( Q));
+    \sky130_fd_sc_hd__dfbbn_1 _DFFSR_NNN_ (.CLK_N( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \sky130_fd_sc_hd__dfbbp_1 _DFFSR_PNN_ (.CLK( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+5.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~24 debug messages>
+Mapping DFF cells in module `\int32_scale_to_q5_11_pipe':
+  mapped 296 $_DFF_PN0_ cells to \sky130_fd_sc_hd__dfrtp_1 cells.
+
+6. Executing ABC pass (technology mapping using ABC).
+
+6.1. Extracting gate netlist of module `\int32_scale_to_q5_11_pipe' to `<abc-temp-dir>/input.blif'..
+Extracted 9940 gates and 10250 wires to a netlist network with 308 inputs and 234 outputs.
+
+6.1.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /home/TJC/.volare/volare/sky130/versions/7519dfb04400f224f140749cda44ee7de6f5e095/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.07 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_6" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfsbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfsbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_4".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__diode_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_8".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__edfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__edfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_0".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_8".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_bleeder_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_12" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_3" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_6" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__lpflow_inputisolatch_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfsbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfsbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_4".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "/home/TJC/.volare/volare/sky130/versions/7519dfb04400f224f140749cda44ee7de6f5e095/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use).  Time =     0.10 sec
+ABC: Memory =   19.85 MB. Time =     0.10 sec
+ABC: Warning: Detected 9 multi-output gates (for example, "sky130_fd_sc_hd__fa_1").
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+6.1.2. Re-integrating ABC results.
+ABC RESULTS:   sky130_fd_sc_hd__a2111o_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a2111oi_0 cells:        8
+ABC RESULTS:   sky130_fd_sc_hd__a211o_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a211oi_1 cells:       23
+ABC RESULTS:   sky130_fd_sc_hd__a21boi_0 cells:      109
+ABC RESULTS:   sky130_fd_sc_hd__a21o_2 cells:       16
+ABC RESULTS:   sky130_fd_sc_hd__a21oi_1 cells:      944
+ABC RESULTS:   sky130_fd_sc_hd__a221oi_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a22oi_1 cells:       21
+ABC RESULTS:   sky130_fd_sc_hd__a2bb2oi_1 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__a311oi_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__a31o_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a31oi_1 cells:       79
+ABC RESULTS:   sky130_fd_sc_hd__a41o_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a41oi_1 cells:       16
+ABC RESULTS:   sky130_fd_sc_hd__and2_2 cells:       42
+ABC RESULTS:   sky130_fd_sc_hd__and3_2 cells:       17
+ABC RESULTS:   sky130_fd_sc_hd__clkinv_1 cells:      834
+ABC RESULTS:   sky130_fd_sc_hd__lpflow_inputiso0p_1 cells:        9
+ABC RESULTS:   sky130_fd_sc_hd__maj3_1 cells:      208
+ABC RESULTS:   sky130_fd_sc_hd__mux2i_1 cells:       92
+ABC RESULTS:   sky130_fd_sc_hd__nand2_1 cells:     2042
+ABC RESULTS:   sky130_fd_sc_hd__nand3_1 cells:      354
+ABC RESULTS:   sky130_fd_sc_hd__nand3b_1 cells:       17
+ABC RESULTS:   sky130_fd_sc_hd__nand4_1 cells:      389
+ABC RESULTS:   sky130_fd_sc_hd__nor2_1 cells:     1430
+ABC RESULTS:   sky130_fd_sc_hd__nor3_1 cells:      201
+ABC RESULTS:   sky130_fd_sc_hd__nor3b_1 cells:        8
+ABC RESULTS:   sky130_fd_sc_hd__nor4_1 cells:       75
+ABC RESULTS:   sky130_fd_sc_hd__nor4b_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o2111a_1 cells:       10
+ABC RESULTS:   sky130_fd_sc_hd__o2111ai_1 cells:       80
+ABC RESULTS:   sky130_fd_sc_hd__o211a_1 cells:        9
+ABC RESULTS:   sky130_fd_sc_hd__o211ai_1 cells:       41
+ABC RESULTS:   sky130_fd_sc_hd__o21a_1 cells:       93
+ABC RESULTS:   sky130_fd_sc_hd__o21ai_0 cells:      771
+ABC RESULTS:   sky130_fd_sc_hd__o21bai_1 cells:       70
+ABC RESULTS:   sky130_fd_sc_hd__o221a_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o221ai_1 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__o22ai_1 cells:       21
+ABC RESULTS:   sky130_fd_sc_hd__o2bb2ai_1 cells:       56
+ABC RESULTS:   sky130_fd_sc_hd__o311a_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o311ai_0 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o31ai_1 cells:       34
+ABC RESULTS:   sky130_fd_sc_hd__o41ai_1 cells:        6
+ABC RESULTS:   sky130_fd_sc_hd__or2_2 cells:       27
+ABC RESULTS:   sky130_fd_sc_hd__or3_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__or4_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__xnor2_1 cells:      450
+ABC RESULTS:   sky130_fd_sc_hd__xnor3_4 cells:       51
+ABC RESULTS:   sky130_fd_sc_hd__xor2_1 cells:     1202
+ABC RESULTS:   sky130_fd_sc_hd__xor3_4 cells:       15
+ABC RESULTS:        internal signals:     9708
+ABC RESULTS:           input signals:      308
+ABC RESULTS:          output signals:      234
+Removing temp directory.
+
+7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int32_scale_to_q5_11_pipe..
+Removed 0 unused cells and 2347 unused wires.
+<suppressed ~2 debug messages>
+
+8. Executing Verilog backend.
+
+8.1. Executing BMUXMAP pass.
+
+8.2. Executing DEMUXMAP pass.
+Dumping module `\int32_scale_to_q5_11_pipe'.
+
+Warnings: 13 unique messages, 13 total
+End of script. Logfile hash: e0155ab76a, CPU: user 1.68s system 0.06s, MEM: 69.24 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 42% 1x abc (1 sec), 12% 21x opt_clean (0 sec), ...

@@ -1,0 +1,8 @@
+=== 检查 ===
+  ✅ 网表 6.9M
+  ✅ liberty
+gatesim.cpp
+=== 编译（用已有的 gatesim 工具）16:01:20 ===
+-rwxrwxrwx 1 TJC TJC 100552 Dec 12 15:57 /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/work/gatesim
+=== 需要 compile 工具 ===
+gatesim.cpp

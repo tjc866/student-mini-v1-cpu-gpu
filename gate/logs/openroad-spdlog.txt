@@ -1,0 +1,11 @@
+=== 1) 现状 ===
+	libspdlog.so.1.15 (libc6,x86-64) => /usr/lib/x86_64-linux-gnu/libspdlog.so.1.15
+	libspdlog.so (libc6,x86-64) => /usr/lib/x86_64-linux-gnu/libspdlog.so
+=== 2) 下载并编译 spdlog（自带 fmt 12）===
+spdlog 安装: 1422970 字节
+=== 3) 替换链接库并重新链接 ===
+link.txt: src/CMakeFiles/openroad.dir/link.txt
+/usr/lib/x86_64-linux-gnu/libspdlog.so.1.15.3
+=== 4) 重新链接 09:21:30 ===
+rc=137 09:29:50
+仍未生成

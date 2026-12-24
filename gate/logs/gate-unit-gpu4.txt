@@ -1,0 +1,16 @@
+=== 1) 重建 Verilator ===
+rc=0
+dump 行数: 400
+5 1 1 1 16153942640276639546 25405621 0 0 1
+6 1 0 1 16153942640276639546 25405621 0 0 1
+=== 2) 转轨迹（64 位 value）===
+  轨迹: 400 周期 410 行
+=== 3) 回放 ===
+rc=1
+cycles=405 checked=400 mismatched=400 races=0 windows=1
+  cycles = 405
+  checked_cycles = 400
+  mismatched_cycles = 400
+  first_mismatch_cycle = 5
+  first_mismatch_bits = 6 7 14 34 
+  races = 0

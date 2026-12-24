@@ -1,0 +1,21 @@
+[warn] Epoll ADD(1) on fd 0 failed. Old events were 0; read change was 1 (add); write change was 0 (none); close change was 0 (none): Operation not permitted
+[xgmii_ethernet] loaded (0x602b1d6bb060)
+[spdeeprom] loaded (addr = 0x0)
+[serial2tcp] loaded (0x602b1d6bb060)
+[serial2console] loaded (0x602b1d6bb060)
+[jtagremote] loaded (0x602b1d6bb060)
+[gmii_ethernet] loaded (0x602b1d6bb060)
+[ethernet] loaded (0x602b1d6bb060)
+[clocker] loaded
+[clocker] sys_clk: freq_hz=1000000, phase_deg=0
+
+[1m        __   _ __      _  __[0m
+[1m       / /  (_) /____ | |/_/[0m
+[1m      / /__/ / __/ -_)>  <[0m
+[1m     /____/_/\__/\__/_/|_|[0m
+[1m   Build your hardware, easily![0m
+
+ (c) Copyright 2012-2024 Enjoy-Digital
+ (c) Copyright 2007-2015 M-Labs
+
+

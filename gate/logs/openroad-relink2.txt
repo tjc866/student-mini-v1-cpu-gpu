@@ -1,0 +1,11 @@
+=== 当前 link.txt 里的 spdlog ===
+/usr/lib/x86_64-linux-gnu/libspdlog.so.1.15.3
+=== 替换为静态库 ===
+/home/TJC/tools/local/lib/libspdlog.a
+=== 重新链接 09:29:52 ===
+rc=2 09:51:34
+<artificial>:(.text.unlikely+0x29d): undefined reference to `spdlog::logger::err_handler_(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: <artificial>:(.text.unlikely+0x342): undefined reference to `spdlog::logger::err_handler_(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: <artificial>:(.text.unlikely+0x387): undefined reference to `spdlog::logger::err_handler_(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'
+<artificial>:(.text.unlikely+0x6f3): undefined reference to `spdlog::logger::err_handler_(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'
+仍未生成；日志 gate/logs/openroad-relink2-raw.log

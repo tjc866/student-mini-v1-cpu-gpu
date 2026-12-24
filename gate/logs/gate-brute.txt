@@ -1,0 +1,164 @@
+delay=0 inv=0 maskinv=0  mismatched=66
+  ↑ 新最优
+delay=0 inv=0 maskinv=0  mismatched=66
+  ↑ 新最优
+delay=0 inv=0 maskinv=1  mismatched=121
+delay=0 inv=0 maskinv=1  mismatched=121
+delay=0 inv=438 maskinv=0  mismatched=121
+delay=0 inv=438 maskinv=0  mismatched=121
+delay=0 inv=438 maskinv=1  mismatched=121
+delay=0 inv=438 maskinv=1  mismatched=121
+delay=0 inv=446 maskinv=0  mismatched=121
+delay=0 inv=446 maskinv=0  mismatched=121
+delay=0 inv=446 maskinv=1  mismatched=120
+delay=0 inv=446 maskinv=1  mismatched=120
+delay=0 inv=511 maskinv=0  mismatched=121
+delay=0 inv=511 maskinv=0  mismatched=121
+delay=0 inv=511 maskinv=1  mismatched=121
+delay=0 inv=511 maskinv=1  mismatched=121
+delay=1 inv=0 maskinv=0  mismatched=65
+  ↑ 新最优
+delay=1 inv=0 maskinv=0  mismatched=65
+  ↑ 新最优
+delay=1 inv=0 maskinv=1  mismatched=120
+delay=1 inv=0 maskinv=1  mismatched=120
+delay=1 inv=438 maskinv=0  mismatched=120
+delay=1 inv=438 maskinv=0  mismatched=120
+delay=1 inv=438 maskinv=1  mismatched=120
+delay=1 inv=438 maskinv=1  mismatched=120
+delay=1 inv=446 maskinv=0  mismatched=120
+delay=1 inv=446 maskinv=0  mismatched=120
+delay=1 inv=446 maskinv=1  mismatched=120
+delay=1 inv=446 maskinv=1  mismatched=120
+delay=1 inv=511 maskinv=0  mismatched=120
+delay=1 inv=511 maskinv=0  mismatched=120
+delay=1 inv=511 maskinv=1  mismatched=120
+delay=1 inv=511 maskinv=1  mismatched=120
+delay=2 inv=0 maskinv=0  mismatched=64
+  ↑ 新最优
+delay=2 inv=0 maskinv=0  mismatched=64
+  ↑ 新最优
+delay=2 inv=0 maskinv=1  mismatched=119
+delay=2 inv=0 maskinv=1  mismatched=119
+delay=2 inv=438 maskinv=0  mismatched=119
+delay=2 inv=438 maskinv=0  mismatched=119
+delay=2 inv=438 maskinv=1  mismatched=119
+delay=2 inv=438 maskinv=1  mismatched=99999
+delay=2 inv=446 maskinv=0  mismatched=119
+delay=2 inv=446 maskinv=0  mismatched=119
+delay=2 inv=446 maskinv=1  mismatched=119
+delay=2 inv=446 maskinv=1  mismatched=119
+delay=2 inv=511 maskinv=0  mismatched=119
+delay=2 inv=511 maskinv=0  mismatched=119
+delay=2 inv=511 maskinv=1  mismatched=119
+delay=2 inv=511 maskinv=1  mismatched=119
+delay=3 inv=0 maskinv=0  mismatched=63
+  ↑ 新最优
+delay=3 inv=0 maskinv=0  mismatched=63
+  ↑ 新最优
+delay=3 inv=0 maskinv=1  mismatched=118
+delay=3 inv=0 maskinv=1  mismatched=118
+delay=3 inv=438 maskinv=0  mismatched=118
+delay=3 inv=438 maskinv=0  mismatched=118
+delay=3 inv=438 maskinv=1  mismatched=118
+delay=3 inv=438 maskinv=1  mismatched=118
+delay=3 inv=446 maskinv=0  mismatched=118
+delay=3 inv=446 maskinv=0  mismatched=118
+delay=3 inv=446 maskinv=1  mismatched=118
+delay=3 inv=446 maskinv=1  mismatched=118
+delay=3 inv=511 maskinv=0  mismatched=118
+delay=3 inv=511 maskinv=0  mismatched=118
+delay=3 inv=511 maskinv=1  mismatched=118
+delay=3 inv=511 maskinv=1  mismatched=118
+delay=4 inv=0 maskinv=0  mismatched=62
+  ↑ 新最优
+delay=4 inv=0 maskinv=0  mismatched=62
+  ↑ 新最优
+delay=4 inv=0 maskinv=1  mismatched=117
+delay=4 inv=0 maskinv=1  mismatched=117
+delay=4 inv=438 maskinv=0  mismatched=117
+delay=4 inv=438 maskinv=0  mismatched=117
+delay=4 inv=438 maskinv=1  mismatched=117
+delay=4 inv=438 maskinv=1  mismatched=117
+delay=4 inv=446 maskinv=0  mismatched=117
+delay=4 inv=446 maskinv=0  mismatched=117
+delay=4 inv=446 maskinv=1  mismatched=117
+delay=4 inv=446 maskinv=1  mismatched=117
+delay=4 inv=511 maskinv=0  mismatched=117
+delay=4 inv=511 maskinv=0  mismatched=117
+delay=4 inv=511 maskinv=1  mismatched=117
+delay=4 inv=511 maskinv=1  mismatched=117
+delay=5 inv=0 maskinv=0  mismatched=61
+  ↑ 新最优
+delay=5 inv=0 maskinv=0  mismatched=61
+  ↑ 新最优
+delay=5 inv=0 maskinv=1  mismatched=116
+delay=5 inv=0 maskinv=1  mismatched=116
+delay=5 inv=438 maskinv=0  mismatched=116
+delay=5 inv=438 maskinv=0  mismatched=116
+delay=5 inv=438 maskinv=1  mismatched=116
+delay=5 inv=438 maskinv=1  mismatched=116
+delay=5 inv=446 maskinv=0  mismatched=116
+delay=5 inv=446 maskinv=0  mismatched=116
+delay=5 inv=446 maskinv=1  mismatched=116
+delay=5 inv=446 maskinv=1  mismatched=116
+delay=5 inv=511 maskinv=0  mismatched=116
+delay=5 inv=511 maskinv=0  mismatched=116
+delay=5 inv=511 maskinv=1  mismatched=116
+delay=5 inv=511 maskinv=1  mismatched=116
+delay=6 inv=0 maskinv=0  mismatched=60
+  ↑ 新最优
+delay=6 inv=0 maskinv=0  mismatched=60
+  ↑ 新最优
+delay=6 inv=0 maskinv=1  mismatched=115
+delay=6 inv=0 maskinv=1  mismatched=115
+delay=6 inv=438 maskinv=0  mismatched=115
+delay=6 inv=438 maskinv=0  mismatched=115
+delay=6 inv=438 maskinv=1  mismatched=115
+delay=6 inv=438 maskinv=1  mismatched=115
+delay=6 inv=446 maskinv=0  mismatched=115
+delay=6 inv=446 maskinv=0  mismatched=115
+delay=6 inv=446 maskinv=1  mismatched=115
+delay=6 inv=446 maskinv=1  mismatched=115
+delay=6 inv=511 maskinv=0  mismatched=115
+delay=6 inv=511 maskinv=0  mismatched=115
+delay=6 inv=511 maskinv=1  mismatched=115
+delay=6 inv=511 maskinv=1  mismatched=115
+delay=7 inv=0 maskinv=0  mismatched=59
+  ↑ 新最优
+delay=7 inv=0 maskinv=0  mismatched=59
+  ↑ 新最优
+delay=7 inv=0 maskinv=1  mismatched=114
+delay=7 inv=0 maskinv=1  mismatched=114
+delay=7 inv=438 maskinv=0  mismatched=114
+delay=7 inv=438 maskinv=0  mismatched=114
+delay=7 inv=438 maskinv=1  mismatched=114
+delay=7 inv=438 maskinv=1  mismatched=114
+delay=7 inv=446 maskinv=0  mismatched=114
+delay=7 inv=446 maskinv=0  mismatched=114
+delay=7 inv=446 maskinv=1  mismatched=114
+delay=7 inv=446 maskinv=1  mismatched=114
+delay=7 inv=511 maskinv=0  mismatched=114
+delay=7 inv=511 maskinv=0  mismatched=114
+delay=7 inv=511 maskinv=1  mismatched=114
+delay=7 inv=511 maskinv=1  mismatched=114
+delay=8 inv=0 maskinv=0  mismatched=58
+  ↑ 新最优
+delay=8 inv=0 maskinv=0  mismatched=58
+  ↑ 新最优
+delay=8 inv=0 maskinv=1  mismatched=113
+delay=8 inv=0 maskinv=1  mismatched=113
+delay=8 inv=438 maskinv=0  mismatched=113
+delay=8 inv=438 maskinv=0  mismatched=113
+delay=8 inv=438 maskinv=1  mismatched=113
+delay=8 inv=438 maskinv=1  mismatched=113
+delay=8 inv=446 maskinv=0  mismatched=113
+delay=8 inv=446 maskinv=0  mismatched=113
+delay=8 inv=446 maskinv=1  mismatched=113
+delay=8 inv=446 maskinv=1  mismatched=113
+delay=8 inv=511 maskinv=0  mismatched=113
+delay=8 inv=511 maskinv=0  mismatched=113
+delay=8 inv=511 maskinv=1  mismatched=113
+=== 最优: [--delay 8 --cmd-invert 0] 失配 58 ===
+delay=8 inv=511 maskinv=1  mismatched=113
+=== 最优: [--delay 8 --cmd-invert 0] 失配 58 ===

@@ -1,0 +1,4 @@
+yosys rc=0
+43
+{"top": "w8a8_mmio", "nets": 21203, "elements": 19064, "flops": 2051, "macros": 0, "macro_instances": [], "instances_simulated": 16888, "physical_only_cells": {}, "max_level": 28, "undriven_nets": 18, "undriven_examples": ["u_rq.res[18]", "u_rq.val_q [47]", "u_q511.sig_q[0] [23]", "u_rq.scale_q [22:0]", "u_rq.scale_q [23]", "u_rq.rem[17]", "u_rq.val_q [0]", "u_rq.val_q [31]", "u_q511.sh_q[3] [7:0]", "u_q511.pp2_q[1] [7:0]", "u_q511.pp0_q[1] [7:0]", "u_q511.sh_q[3] [0]", "u_q511.res_q[8]", "u_q511.shf_q[5] [15:0]", "u_q511.s01_q[2] [15:0]", "u_q511.prod_q[3]", "u_q511.sh_q[3] [8]", "r_now[30]"]}
+cycles=208609 checked=208604 mismatched=39850 races=0 windows=1

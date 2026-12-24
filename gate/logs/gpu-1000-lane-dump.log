@@ -1,0 +1,18 @@
+input file: inputs.bin (1936000 bytes, 1000 cases)
+open device connection
+CONFIGS: num_threads=4, num_warps=4, num_cores=1, num_clusters=1, socket_size=1, local_mem_base=0xffff0000, num_barriers=8
+allocate device memory
+upload inputs
+load kernel module
+launch kernel
+grid=16 block=1
+download results
+[VXDRV] Warning: CP has not retired a command in 10s.
+[VXDRV]   Q_SEQNUM=25 target=26 CP_CTRL=0x00000001 CP_STATUS=0x00000001 Q_ERROR=0x00000000
+[VXDRV]   RING_BASE=0x0000625b31e4da80 HEAD_ADDR=0x0000625b31e5db00 CMPL_ADDR=0x0000625b31e4a240
+[VXDRV]   RING_SIZE_LOG2=16 Q_CONTROL=0x00000001 Q_TAIL=0x0000000000000680
+[VXDRV]   The ring was accepted but nothing is executing. Set VORTEX_CP_POLL_TIMEOUT_S=<sec> to abort instead of spinning.
+write result-w1000-dump.txt
+cleanup
+PERF: instrs=12863324, cycles=31686899, IPC=0.406
+DONE 1000 cases

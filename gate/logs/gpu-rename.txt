@@ -1,0 +1,14 @@
+=== 1) 精确重命名 ===
+重命名 188 处
+残留 \g_reg 出现次数: 8
+=== 2) 编译 ===
+compile rc=0
+nets 57461 flops 57 undriven 4
+examples: ['g_reg.valid_q [2]', 'u_rq.shift  [31]', 'u_q511.shift  [31]', 'u_q511.extended [55:0]']
+=== 3) 回放 ===
+rc=1
+  cycles = 414
+  checked_cycles = 400
+  mismatched_cycles = 102
+  first_mismatch_cycle = 14
+  first_mismatch_bits = 0 

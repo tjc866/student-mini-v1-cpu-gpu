@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/scripts/student_mini_gatesim.py", line 615, in <module>
+    main()
+    ~~~~^^
+  File "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/scripts/student_mini_gatesim.py", line 611, in main
+    compile_program(args)
+    ~~~~~~~~~~~~~~~^^^^^^
+  File "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/scripts/student_mini_gatesim.py", line 520, in compile_program
+    place(nl, '', {}, tree)
+    ~~~~~^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/scripts/student_mini_gatesim.py", line 456, in place
+    raise ValueError(f'cell {cell_type} ({inst}) has no Liberty model')
+ValueError: cell int32_scale_to_q5_11 (u_q511) has no Liberty model

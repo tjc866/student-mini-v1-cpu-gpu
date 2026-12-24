@@ -1,0 +1,4 @@
+=== make -j2 openroad 开始 2026-12-13 23:41:27 ===
+make rc=2 2026-12-14 08:09:37
+未生成
+collect2: error: ld returned 1 exit status

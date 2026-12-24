@@ -775,7 +775,7 @@
   attribute \src "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:1986.15-1986.41"
   wire width 2 \builder_wishbone2csr_state
 
-  connect $techmap$add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:8434$3268.$auto$alumacc.cc:495:replace_alu$153511.X [63:1] \build_soc_uptime_cycles [63:1]
+  connect $techmap$add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/soc/sim_baseline_cut.v:8434$3284.$auto$alumacc.cc:495:replace_alu$152480.X [63:1] \build_soc_uptime_cycles [63:1]
   connect \build_soc_coursesimsoc_bus_errors_status \build_soc_coursesimsoc_bus_errors
   connect \build_soc_coursesimsoc_cpu_rst \build_soc_coursesimsoc_reset_storage [1]
   connect \build_soc_coursesimsoc_port_rdata_valid \builder_litedramcore_new_master_rdata_valid4

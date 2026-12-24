@@ -1,0 +1,5 @@
+=== 1) zstd 现状 ===
+-rw-r--r-- 1 root root 1013756 Dec  5 14:58 /usr/lib/x86_64-linux-gnu/libzstd.a
+lrwxrwxrwx 1 root root      16 Dec  5 14:58 /usr/lib/x86_64-linux-gnu/libzstd.so -> libzstd.so.1.5.7
+lrwxrwxrwx 1 root root      16 Dec  5 14:58 /usr/lib/x86_64-linux-gnu/libzstd.so.1 -> libzstd.so.1.5.7
+-rw-r--r-- 1 root root  796824 Dec  5 14:58 /usr/lib/x86_64-linux-gnu/libzstd.so.1.5.7

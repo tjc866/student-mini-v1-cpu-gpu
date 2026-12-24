@@ -1,0 +1,5 @@
+=== abc -fast -D 8000 19:34:55 ===
+rc=0 19:35:01
+   Number of cells:              12825
+   Number of cells:              17965
+-rwxrwxrwx 1 TJC TJC 2.1M Dec 15 19:35 /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/unit/w8a8_mmio_fastd.v

@@ -1,0 +1,9 @@
+=== repair_timing2 20:48:40 ===
+rc=0 20:49:26
+RT_DONE
+--- before ---
+           9.67   slack (MET)
+        -357.12   slack (VIOLATED)
+--- after ---
+           9.79   slack (MET)
+        -469.91   slack (VIOLATED)

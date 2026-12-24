@@ -1,0 +1,443 @@
+[  0%] Built target lodepng
+[  0%] Built target fmt
+[  0%] Built target stb_truetype
+[  0%] Built target cli_completer
+[  0%] Built target defzlib
+[  1%] Built target lef
+[  3%] Built target def
+[  3%] Built target lefzlib
+[  9%] Built target OpenSTA
+[  9%] Built target linenoise
+[ 14%] Built target slang_slang
+[ 15%] Generating messages.checked
+[ 15%] Built target openroad_messages
+[ 15%] Built target gui_RUNTIME_HEADER
+[ 15%] Built target Munkres
+[ 15%] Built target utl_py
+[ 17%] Built target utl_lib
+[ 17%] Generating messages.checked
+[ 17%] Built target ppl_messages
+[ 17%] Built target dst_lib
+[ 17%] Generating messages.checked
+[ 17%] Built target utl_messages
+[ 17%] Generating messages.checked
+[ 17%] Built target dst_messages
+[ 23%] Built target db
+[ 23%] Built target utl
+[ 23%] Built target dst
+[ 23%] Built target gdsout
+[ 23%] Built target defin
+[ 23%] Built target defout
+[ 25%] Built target lefin
+[ 25%] Built target lefout
+[ 25%] Built target cdl
+[ 70%] Built target libabc
+[ 70%] Built target gdsin
+[ 70%] Built target dbSta_lib
+[ 70%] Built target syn_ir
+[ 70%] Generating messages.checked
+[ 70%] Built target dbSta_messages
+[ 70%] Built target odb_swig_common
+[ 70%] Built target slang_frontend
+[ 70%] Built target 3dblox
+[ 70%] Generating messages.checked
+[ 70%] Built target syn_elab
+[ 70%] Built target odb_messages
+[ 71%] Built target dbSta
+[ 71%] Built target odb_py
+[ 71%] Built target odbtcl
+[ 71%] Built target gui_core
+[ 71%] Built target stt_lib
+[ 71%] Built target ant_lib
+[ 71%] Generating messages.checked
+[ 71%] Built target stt_messages
+[ 71%] Built target exa_lib
+[ 73%] Built target dpl_lib
+[ 73%] Built target tap
+[ 75%] Built target rcx_lib
+[ 75%] Generating messages.checked
+[ 75%] Built target ant_messages
+[ 75%] Built target dft_utils_scan_pin_lib
+[ 75%] Built target dft_utils_lib
+[ 75%] Built target dft_config_lib
+[ 75%] Built target dft_replace_lib
+[ 75%] Built target mpl_snapper
+[ 75%] Built target mpl_pusher
+[ 76%] Built target par_lib
+[ 79%] Built target drt_lib
+[ 79%] Built target ord
+[ 79%] Built target upf_lib
+[ 79%] Generating messages.checked
+[ 79%] Built target gui_messages
+[ 79%] Built target web
+[ 79%] Generating messages.checked
+[ 79%] Built target dpl_messages
+[ 79%] Generating messages.checked
+[ 79%] Built target exa_messages
+[ 79%] Generating messages.checked
+[ 79%] Built target CUGR
+[ 79%] Built target drt_messages
+[ 79%] Generating messages.checked
+[ 79%] Built target rcx_messages
+[ 79%] Built target rcx_py
+[ 79%] Built target upf
+[ 79%] Built target tap_py
+[ 79%] Built target dft_clock_domain_lib
+[ 79%] Built target par
+[ 79%] Built target par_py
+[ 81%] Built target web_py
+[ 81%] Built target ifp
+[ 81%] Built target mpl_lib
+[ 81%] Built target gui_autogen_timestamp_deps
+[ 82%] Built target rcx
+[ 82%] Built target est_lib
+[ 82%] Built target dft_base_scan_cell_lib
+[ 82%] Built target dft_clock_domain_hash_lib
+[ 84%] Built target dft_cells_lib
+[ 84%] Built target ord_py
+[ 84%] Built target gui_autogen
+[ 84%] Built target ifp_py
+[ 84%] Built target FastRoute4.1
+[ 84%] Built target dft_architect_lib
+[ 84%] Built target grt_lib
+[ 84%] Built target dft_stitch_lib
+[ 85%] Built target gui
+[ 85%] Generating messages.checked
+[ 85%] Built target dft_messages
+[ 87%] Built target mpl
+[  3%] Built target pad
+[  9%] Built target stt
+[ 17%] Built target dpl
+[ 25%] Built target dpl_py
+[ 26%] Built target exa
+[ 71%] Built target exa_py
+[ 81%] Built target fin
+[ 89%] Built target pdn
+[ 92%] Built target rsz_lib
+[ 93%] Built target ppl
+[ 93%] Built target drt
+[ 93%] Built target cut
+[ 95%] Built target grt_py
+[ 95%] Built target cts_lib
+[ 95%] Built target ant
+[ 95%] Built target drt_py
+[ 95%] Built target pdn_py
+[ 96%] Built target dft
+[ 96%] Built target psm
+[ 96%] Generating messages.checked
+[ 96%] Built target est_messages
+[ 96%] Generating messages.checked
+[ 96%] Built target rsz_messages
+[ 96%] Generating messages.checked
+[ 96%] Built target grt_messages
+[ 96%] Built target rsz_py
+[ 96%] Built target stt_py
+[ 96%] Built target syn_flow
+[ 96%] Built target fin_py
+[ 96%] Built target ppl_py
+[ 96%] Built target gpl_lib
+[ 96%] Built target rmp_lib
+[ 96%] Generating messages.checked
+[ 96%] Built target cts_messages
+[ 96%] Built target psm_py
+[ 96%] Built target dft_py
+[ 96%] Built target cgt
+[ 96%] Built target syn_lib
+[ 96%] Built target est
+[ 98%] Built target cgt_py
+[ 98%] Built target rmp
+[ 98%] Generating messages.checked
+[ 98%] Built target syn_messages
+[ 98%] Built target syn_py
+[ 98%] Built target cts
+[ 98%] Built target syn
+[ 98%] Built target grt
+[ 98%] Built target rsz
+[ 98%] Built target gpl_py
+[100%] Built target gpl
+[100%] Built target ram
+[100%] Built target rmp_py
+[100%] Built target ant_py
+[100%] Built target cts_py
+[100%] Linking CXX executable ../bin/openroad
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/base/abci/abcPart.c:1285:16: warning: type ‘struct StochSynData_t_’ violates the C++ One Definition Rule [-Wodr]
+ 1285 | typedef struct StochSynData_t_
+      |                ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/aig/gia/giaStoch.c:155:16: note: a different type is defined in another translation unit
+  155 | typedef struct StochSynData_t_
+      |                ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/base/abci/abcPart.c:1287:18: note: the first difference of corresponding definitions is field ‘pIn’
+ 1287 |     Abc_Ntk_t *  pIn;
+      |                  ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/aig/gia/giaStoch.c:157:18: note: a field of same name but different type is defined in another translation unit
+  157 |     Gia_Man_t *  pIn;
+      |                  ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/base/abci/abcPart.c:1285:16: note: type name ‘abc::Abc_Ntk_t_’ should match type name ‘abc::Gia_Man_t_’
+ 1285 | typedef struct StochSynData_t_
+      |                ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/base/abci/abcResub.c:36:8: warning: type ‘struct Abc_ManRes_t_’ violates the C++ One Definition Rule [-Wodr]
+   36 | struct Abc_ManRes_t_
+      |        ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/base/abci/abcOrchestration.c:48:8: note: a different type is defined in another translation unit
+   48 | struct Abc_ManRes_t_
+      |        ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/base/abci/abcResub.c:42:24: note: the first difference of corresponding definitions is field ‘Log2Probs’
+   42 |     int                Log2Probs;
+      |                        ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/base/abci/abcOrchestration.c:54:24: note: a field with different name is defined in another translation unit
+   54 |     Abc_Obj_t *        pRoot;      // the root of the cone
+      |                        ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/map/if/ifDec16.c:38:8: warning: type ‘struct If_Grp_t_’ violates the C++ One Definition Rule [-Wodr]
+   38 | struct If_Grp_t_
+      |        ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/map/if/ifDec66.c:37:8: note: a different type is defined in another translation unit
+   37 | struct If_Grp_t_
+      |        ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/map/if/ifDec16.c:42:16: note: the first difference of corresponding definitions is field ‘pVars’
+   42 |     char       pVars[CLU_VAR_MAX];
+      |                ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/map/if/ifDec66.c:41:16: note: a field of same name but different type is defined in another translation unit
+   41 |     char       pVars[CLU_VAR_MAX];
+      |                ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/map/if/ifDec16.c:38:8: note: array types have different bounds
+   38 | struct If_Grp_t_
+      |        ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/bmc/bmcMaj.c:426:8: warning: type ‘struct Exa_Man_t_’ violates the C++ One Definition Rule [-Wodr]
+  426 | struct Exa_Man_t_
+      |        ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/bmc/bmcMaj2.c:517:8: note: a different type is defined in another translation unit
+  517 | struct Exa_Man_t_
+      |        ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/bmc/bmcMaj.c:436:23: note: the first difference of corresponding definitions is field ‘VarMarks’
+  436 |     int               VarMarks[MAJ_NOBJS][2][MAJ_NOBJS]; // variable marks
+      |                       ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/bmc/bmcMaj2.c:527:23: note: a field of same name but different type is defined in another translation unit
+  527 |     int               VarMarks[MAJ_NOBJS][2][MAJ_NOBJS]; // variable marks
+      |                       ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/bmc/bmcMaj.c:426:8: note: array types have different bounds
+  426 | struct Exa_Man_t_
+      |        ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/bmc/bmcMaj.c:51:8: warning: type ‘struct Maj_Man_t_’ violates the C++ One Definition Rule [-Wodr]
+   51 | struct Maj_Man_t_
+      |        ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/bmc/bmcMaj2.c:36:8: note: a different type is defined in another translation unit
+   36 | struct Maj_Man_t_
+      |        ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/bmc/bmcMaj.c:60:23: note: the first difference of corresponding definitions is field ‘vInfo’
+   60 |     Vec_Wrd_t *       vInfo;     // Const0 + Const1 + nVars + nNodes + Maj(nVars)
+      |                       ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/bmc/bmcMaj2.c:45:23: note: a field with different name is defined in another translation unit
+   45 |     int               fUseRand;  // use random topology
+      |                       ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/bmc/bmcMaj.c:1154:8: warning: type ‘struct Exa3_Man_t_’ violates the C++ One Definition Rule [-Wodr]
+ 1154 | struct Exa3_Man_t_
+      |        ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/bmc/bmcMaj2.c:1051:8: note: a different type is defined in another translation unit
+ 1051 | struct Exa3_Man_t_
+      |        ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/bmc/bmcMaj.c:1166:23: note: the first difference of corresponding definitions is field ‘vUsed2’
+ 1166 |     Vec_Bit_t *       vUsed2;    // bit masks
+      |                       ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/bmc/bmcMaj2.c:1063:23: note: a field with different name is defined in another translation unit
+ 1063 |     int               VarMarks[MAJ_NOBJS][6][MAJ_NOBJS]; // variable marks
+      |                       ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/glucose/Glucose.cpp:913:8: warning: type ‘struct reduceDB_lt’ violates the C++ One Definition Rule [-Wodr]
+  913 | struct reduceDB_lt {
+      |        ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/glucose2/Glucose2.cpp:1073:8: note: a different type is defined in another translation unit
+ 1073 | struct reduceDB_lt {
+      |        ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/glucose/Glucose.cpp:914:22: note: the first difference of corresponding definitions is field ‘ca’
+  914 |     ClauseAllocator& ca;
+      |                      ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/glucose2/Glucose2.cpp:1074:22: note: a field of same name but different type is defined in another translation unit
+ 1074 |     ClauseAllocator& ca;
+      |                      ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/glucose/SolverTypes.h:217:7: note: type name ‘abc::Gluco::ClauseAllocator’ should match type name ‘abc::Gluco2::ClauseAllocator’
+  217 | class ClauseAllocator : public RegionAllocator<uint32_t>
+      |       ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/glucose2/SolverTypes.h:223:7: note: the incompatible type is defined here
+  223 | class ClauseAllocator : public RegionAllocator<uint32_t>
+      |       ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/satoko/clause.h:17:8: warning: type ‘struct clause’ violates the C++ One Definition Rule [-Wodr]
+   17 | struct clause {
+      |        ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/clause.h:22:8: note: a different type is defined in another translation unit
+   22 | struct clause {
+      |        ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/satoko/clause.h:18:14: note: the first difference of corresponding definitions is field ‘f_learnt’
+   18 |     unsigned f_learnt    : 1;
+      |              ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/clause.h:23:12: note: a field with different name is defined in another translation unit
+   23 |   unsigned glue : LD_MAX_GLUE;
+      |            ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/statistics.h:315:8: warning: type ‘struct statistics’ violates the C++ One Definition Rule [-Wodr]
+  315 | struct statistics
+      |        ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/cadical/cadical_kitten.c:114:8: note: a different type is defined in another translation unit
+  114 | struct statistics {
+      |        ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/statistics.h:321:3: note: the first difference of corresponding definitions is field ‘backbone_computations’
+  321 |   METRICS_COUNTERS_AND_STATISTICS
+      |   ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/cadical/cadical_kitten.c:115:12: note: a field with different name is defined in another translation unit
+  115 |   uint64_t learned;
+      |            ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/bmc/bmcBmcS.c:733:16: warning: type ‘struct Par_ThData_t_’ violates the C++ One Definition Rule [-Wodr]
+  733 | typedef struct Par_ThData_t_
+      |                ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/proof/cec/cecProve.c:96:16: note: a different type is defined in another translation unit
+   96 | typedef struct Par_ThData_t_
+      |                ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/bmc/bmcBmcS.c:735:23: note: the first difference of corresponding definitions is field ‘pSat’
+  735 |     bmc_sat_solver *  pSat;
+      |                       ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/proof/cec/cecProve.c:98:17: note: a field with different name is defined in another translation unit
+   98 |     Gia_Man_t * p;
+      |                 ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/map/cov/covInt.h:37:8: warning: type ‘struct Min_Man_t_’ violates the C++ One Definition Rule [-Wodr]
+   37 | struct Min_Man_t_
+      |        ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/aig/gia/giaPat2.c:35:8: note: a different type is defined in another translation unit
+   35 | struct Min_Man_t_
+      |        ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/map/cov/covInt.h:39:23: note: the first difference of corresponding definitions is field ‘nVars’
+   39 |     int               nVars;          // the number of vars
+      |                       ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/aig/gia/giaPat2.c:37:22: note: a field with different name is defined in another translation unit
+   37 |     int              nCis;
+      |                      ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/base/abci/abcPart.c:41:8: warning: type ‘struct Supp_Man_t_’ violates the C++ One Definition Rule [-Wodr]
+   41 | struct Supp_Man_t_
+      |        ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/aig/gia/giaSupps.c:35:8: note: a different type is defined in another translation unit
+   35 | struct Supp_Man_t_
+      |        ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/base/abci/abcPart.c:43:22: note: the first difference of corresponding definitions is field ‘nChunkSize’
+   43 |     int              nChunkSize;    // the size of one chunk of memory (~1 MB)
+      |                      ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/aig/gia/giaSupps.c:38:17: note: a field with different name is defined in another translation unit
+   38 |     int         nIters;     // optimization rounds
+      |                 ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/bdd/llb/llb3Image.c:47:8: warning: type ‘struct Llb_Mgr_t_’ violates the C++ One Definition Rule [-Wodr]
+   47 | struct Llb_Mgr_t_
+      |        ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/bdd/llb/llb4Image.c:47:8: note: a different type is defined in another translation unit
+   47 | struct Llb_Mgr_t_
+      |        ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/bdd/llb/llb3Image.c:49:19: note: the first difference of corresponding definitions is field ‘pAig’
+   49 |     Aig_Man_t *   pAig;      // AIG manager
+      |                   ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/bdd/llb/llb4Image.c:49:19: note: a field with different name is defined in another translation unit
+   49 |     DdManager *   dd;        // working BDD manager
+      |                   ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/src/odb/src/db/dbWireOpcode.h:84:8: warning: type ‘struct WirePoint’ violates the C++ One Definition Rule [-Wodr]
+   84 | struct WirePoint
+      |        ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/src/odb/src/db/tmg_conn.h:85:8: note: a different type is defined in another translation unit
+   85 | struct WirePoint
+      |        ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/src/odb/src/db/dbWireOpcode.h:86:7: note: the first difference of corresponding definitions is field ‘x’
+   86 |   int x = 0;
+      |       ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/src/odb/src/db/tmg_conn.h:89:13: note: a field of same name but different type is defined in another translation unit
+   89 |   const int x;  // nominal point
+      |             ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/src/odb/src/db/dbWireOpcode.h:84:8: note: type ‘int’ should match type ‘const int’
+   84 | struct WirePoint
+      |        ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/build/src/odb/src/lef/lef_parser.hpp:534:16: warning: type of ‘lefyylval’ does not match original declaration [-Wlto-type-mismatch]
+  534 | extern YYSTYPE lefyylval;
+      |                ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/build/src/odb/src/lef/lef_parser.cpp:3682:9: note: type name ‘YYSTYPE’ should match type name ‘LefParser::YYSTYPE’
+ 3682 | YYSTYPE yylval;
+      |         ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/build/src/odb/src/lef/lef_parser.cpp:3682:9: note: ‘lefyylval’ was previously declared here
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/build/src/odb/src/lef/lef_parser.cpp:3682:9: note: code may be misoptimized unless ‘-fno-strict-aliasing’ is used
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/weaken.h:12:6: warning: ‘kissat_weaken_clause’ violates the C++ One Definition Rule [-Wodr]
+   12 | void kissat_weaken_clause (struct kissat *, unsigned lit, struct clause *);
+      |      ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/weaken.c:38:6: note: type mismatch in parameter 3
+   38 | void kissat_weaken_clause (kissat *solver, unsigned lit, clause *c) {
+      |      ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/weaken.c:38:6: note: ‘kissat_weaken_clause’ was previously declared here
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/eliminate.h:19:6: warning: ‘kissat_eliminate_clause’ violates the C++ One Definition Rule [-Wodr]
+   19 | void kissat_eliminate_clause (struct kissat *, struct clause *, unsigned);
+      |      ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/eliminate.c:128:6: note: type mismatch in parameter 2
+  128 | void kissat_eliminate_clause (kissat *solver, clause *c, unsigned lit) {
+      |      ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/eliminate.c:128:6: note: ‘kissat_eliminate_clause’ was previously declared here
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/strengthen.h:12:16: warning: ‘kissat_on_the_fly_strengthen’ violates the C++ One Definition Rule [-Wodr]
+   12 | struct clause *kissat_on_the_fly_strengthen (struct kissat *,
+      |                ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/strengthen.c:144:9: note: return value type mismatch
+  144 | clause *kissat_on_the_fly_strengthen (kissat *solver, clause *c,
+      |         ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/strengthen.c:144:9: note: ‘kissat_on_the_fly_strengthen’ was previously declared here
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/strengthen.h:15:6: warning: ‘kissat_on_the_fly_subsume’ violates the C++ One Definition Rule [-Wodr]
+   15 | void kissat_on_the_fly_subsume (struct kissat *, struct clause *,
+      |      ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/strengthen.c:158:6: note: type mismatch in parameter 2
+  158 | void kissat_on_the_fly_subsume (kissat *solver, clause *c, clause *d) {
+      |      ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/strengthen.c:158:6: note: ‘kissat_on_the_fly_subsume’ was previously declared here
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/deduce.h:15:6: warning: ‘kissat_recompute_and_promote’ violates the C++ One Definition Rule [-Wodr]
+   15 | bool kissat_recompute_and_promote (struct kissat *, struct clause *);
+      |      ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/deduce.c:31:6: note: type mismatch in parameter 2
+   31 | bool kissat_recompute_and_promote (kissat *solver, clause *c) {
+      |      ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/deduce.c:31:6: note: ‘kissat_recompute_and_promote’ was previously declared here
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/proprobe.h:12:16: warning: ‘kissat_probing_propagate’ violates the C++ One Definition Rule [-Wodr]
+   12 | struct clause *kissat_probing_propagate (struct kissat *, struct clause *,
+      |                ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/proprobe.c:37:9: note: return value type mismatch
+   37 | clause *kissat_probing_propagate (kissat *solver, clause *ignore,
+      |         ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/proprobe.c:37:9: note: ‘kissat_probing_propagate’ was previously declared here
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/deduce.h:12:16: warning: ‘kissat_deduce_first_uip_clause’ violates the C++ One Definition Rule [-Wodr]
+   12 | struct clause *kissat_deduce_first_uip_clause (struct kissat *,
+      |                ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/deduce.c:72:9: note: return value type mismatch
+   72 | clause *kissat_deduce_first_uip_clause (kissat *solver, clause *conflict) {
+      |         ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/deduce.c:72:9: note: ‘kissat_deduce_first_uip_clause’ was previously declared here
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/analyze.h:12:5: warning: ‘kissat_analyze’ violates the C++ One Definition Rule [-Wodr]
+   12 | int kissat_analyze (struct kissat *, struct clause *);
+      |     ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/analyze.c:529:5: note: type mismatch in parameter 2
+  529 | int kissat_analyze (kissat *solver, clause *conflict) {
+      |     ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/analyze.c:529:5: note: ‘kissat_analyze’ was previously declared here
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/propsearch.h:10:16: warning: ‘kissat_search_propagate’ violates the C++ One Definition Rule [-Wodr]
+   10 | struct clause *kissat_search_propagate (struct kissat *);
+      |                ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/propsearch.c:46:9: note: return value type mismatch
+   46 | clause *kissat_search_propagate (kissat *solver) {
+      |         ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/propsearch.c:46:9: note: ‘kissat_search_propagate’ was previously declared here
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/assign.h:57:6: warning: ‘kissat_assign_reference’ violates the C++ One Definition Rule [-Wodr]
+   57 | void kissat_assign_reference (struct kissat *, unsigned lit, reference,
+      |      ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/assign.c:49:6: note: type mismatch in parameter 4
+   49 | void kissat_assign_reference (kissat *solver, unsigned lit, reference ref,
+      |      ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/sat/kissat/assign.c:49:6: note: ‘kissat_assign_reference’ was previously declared here
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/base/abci/abc.c:61388:17: warning: ‘Abc_BtorCat’ violates the C++ One Definition Rule [-Wodr]
+61388 |     extern void Abc_BtorCat( char * pFileName, int fVerbose );
+      |                 ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/misc/btor/catbtor.c:27:1: note: return value type mismatch
+   27 | Abc_BtorCat (char* input_name, int verbosity)
+      | ^
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/misc/btor/catbtor.c:27:1: note: type ‘int32_t’ should match type ‘void’
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/third-party/abc/src/misc/btor/catbtor.c:27:1: note: ‘Abc_BtorCat’ was previously declared here
+lto1: fatal error: streaming subprocess was killed by signal
+compilation terminated.
+lto-wrapper: fatal error: /usr/bin/g++ returned 1 exit status
+compilation terminated.
+/usr/bin/x86_64-linux-gnu-ld.bfd: error: lto-wrapper failed
+collect2: error: ld returned 1 exit status
+make[3]: *** [src/CMakeFiles/openroad.dir/build.make:486: bin/openroad] Error 1
+make[2]: *** [CMakeFiles/Makefile2:4768: src/CMakeFiles/openroad.dir/all] Error 2
+make[1]: *** [CMakeFiles/Makefile2:4775: src/CMakeFiles/openroad.dir/rule] Error 2

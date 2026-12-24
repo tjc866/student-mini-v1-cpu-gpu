@@ -20,4 +20,4 @@ rm Vtb_w8a8_mmio__ALL.verilator_deplist.tmp
 make: Leaving directory '/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/cpu/obj_dir_mmio'
 - V e r i l a t i o n   R e p o r t: Verilator 5.032 2025-01-01 rev (Debian 5.032-1)
 - Verilator: Built from 0.100 MB sources in 6 modules, into 0.116 MB in 8 C++ files needing 0.001 MB
-- Verilator: Walltime 7.517 s (elab=0.001, cvt=0.035, bld=7.278); cpu 0.024 s on 1 threads; alloced 9.020 MB
+- Verilator: Walltime 6.839 s (elab=0.001, cvt=0.039, bld=6.590); cpu 0.025 s on 1 threads; alloced 9.020 MB

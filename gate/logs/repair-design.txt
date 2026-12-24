@@ -1,0 +1,7 @@
+=== repair_design 试验 20:45:06 ===
+rc=1 20:45:48
+Error: repair.tcl, 18 STA-0562
+--- before ---
+           9.67   slack (MET)
+        -357.12   slack (VIOLATED)
+--- after ---

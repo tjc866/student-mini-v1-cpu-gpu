@@ -1,0 +1,92 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Executing script file `/tmp/synth3.ys' --
+
+1. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/build/vexriscv-profiles/VexRiscv_Full_4k.v
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/build/vexriscv-profiles/VexRiscv_Full_4k.v' to AST representation.
+Generating RTLIL representation for module `\VexRiscv'.
+Generating RTLIL representation for module `\DataCache'.
+Generating RTLIL representation for module `\InstructionCache'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/bf16_rne.sv
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/bf16_rne.sv' to AST representation.
+Generating RTLIL representation for module `\bf16_rne'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/burst_dma.sv
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/burst_dma.sv' to AST representation.
+Generating RTLIL representation for module `\burst_dma'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/course_csr.sv
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/course_csr.sv' to AST representation.
+Generating RTLIL representation for module `\course_csr'.
+Successfully finished Verilog frontend.
+
+5. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/cpu_local_sram_endpoint.sv
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/cpu_local_sram_endpoint.sv' to AST representation.
+Generating RTLIL representation for module `\cpu_local_sram_endpoint'.
+Successfully finished Verilog frontend.
+
+6. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/cpu_low_power_physical_top.sv
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/cpu_low_power_physical_top.sv' to AST representation.
+Generating RTLIL representation for module `\cpu_low_power_physical_top'.
+Successfully finished Verilog frontend.
+
+7. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/cpu_microarchitecture_physical_top.sv
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/cpu_microarchitecture_physical_top.sv' to AST representation.
+Generating RTLIL representation for module `\cpu_microarchitecture_physical_top'.
+Successfully finished Verilog frontend.
+
+8. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/cpu_vexriscv_physical_top.sv
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/cpu_vexriscv_physical_top.sv' to AST representation.
+Generating RTLIL representation for module `\cpu_vexriscv_physical_top'.
+Successfully finished Verilog frontend.
+
+9. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/cpu_wishbone_litedram_adapter.sv
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/cpu_wishbone_litedram_adapter.sv' to AST representation.
+Generating RTLIL representation for module `\cpu_wishbone_litedram_adapter'.
+Successfully finished Verilog frontend.
+
+10. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/dma_128_adapter.sv
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/dma_128_adapter.sv' to AST representation.
+Generating RTLIL representation for module `\dma_128_adapter'.
+Successfully finished Verilog frontend.
+
+11. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/dma_128_read_reuse_buffer.sv
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/dma_128_read_reuse_buffer.sv' to AST representation.
+Generating RTLIL representation for module `\dma_128_read_reuse_buffer'.
+Warning: Replacing memory \data_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/dma_128_read_reuse_buffer.sv:121
+Warning: Replacing memory \tag_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/dma_128_read_reuse_buffer.sv:120
+Warning: Replacing memory \valid_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/dma_128_read_reuse_buffer.sv:119
+Warning: Replacing memory \replace_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/dma_128_read_reuse_buffer.sv:117
+Successfully finished Verilog frontend.
+
+12. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/exp_neg_q15.sv
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/exp_neg_q15.sv' to AST representation.
+Generating RTLIL representation for module `\exp_neg_q15'.
+Successfully finished Verilog frontend.
+
+13. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/exp_neg_q15_sync.sv
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/exp_neg_q15_sync.sv' to AST representation.
+Generating RTLIL representation for module `\exp_neg_q15_sync'.
+Warning: Replacing memory \bank_value_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/exp_neg_q15_sync.sv:68
+Warning: Replacing memory \bank_value_w with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/exp_neg_q15_sync.sv:53
+Successfully finished Verilog frontend.
+
+14. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/exp_neg_q15_sync_banked.sv
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/exp_neg_q15_sync_banked.sv' to AST representation.
+Generating RTLIL representation for module `\exp_neg_q15_sync_banked'.
+Warning: Replacing memory \bank_value_q with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/exp_neg_q15_sync_banked.sv:67
+Warning: Replacing memory \bank_value_w with list of registers. See /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/exp_neg_q15_sync_banked.sv:48
+Successfully finished Verilog frontend.
+
+15. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/exp_neg_q15_sync_input_compat.sv
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/exp_neg_q15_sync_input_compat.sv:4: ERROR: Re-definition of module `\exp_neg_q15_sync'!

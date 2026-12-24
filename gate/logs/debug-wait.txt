@@ -1,0 +1,7 @@
+82:    if (!rst_ni) pl_cnt <= 4'd0;
+build rc=0
+vec 743 op=1 st=0 got=80000000 want=ffffff92
+vec 744 op=1 st=14 got=ffffff80 want=80000000
+vec 745 op=1 st=0 got=80000000 want=0000007f
+vec 750 op=1 st=0 got=80000000 want=ffffff80
+vectors=4741 checked=4741 mismatches=1180 cycles=170681

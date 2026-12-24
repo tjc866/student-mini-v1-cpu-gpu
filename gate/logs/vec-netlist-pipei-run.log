@@ -1,0 +1,11 @@
+=== 转 gatesim 轨迹 14:27:23 ===
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/vecmmio_pipe2.trace: 208604 周期，140708 行
+=== 编译网表程序 14:27:24 ===
+compile rc=0
+{"top": "w8a8_mmio", "nets": 21577, "elements": 19456, "flops": 2051, "macros": 0, "macro_instances": [], "instances_simulated": 17425, "physical_only_cells": {"sky130_fd_sc_hd__diode_2": 22}, "max_level": 28, "undriven_nets": 0, "undriven_examples": []}
+=== 回放比对 14:27:27 ===
+replay rc=0
+  cycles = 208609
+  checked_cycles = 208604
+  mismatched_cycles = 0
+  first_mismatch_cycle = -1

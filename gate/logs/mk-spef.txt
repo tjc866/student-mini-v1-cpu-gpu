@@ -1,0 +1,14 @@
+=== 生成 SPEF 15:39:55 ===
+=== 生成 SPEF 15:39:55 ===
+rc=0 15:40:39
+rc=0 15:40:39
+MK_SPEF_DONE
+MK_SPEF_DONE
+-rwxrwxrwx 1 TJC TJC 36M Dec 15 15:40 /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/unit_gr.spef
+-rwxrwxrwx 1 TJC TJC 36M Dec 15 15:40 /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/unit_gr.spef
+=== B1.2 分析 ===
+=== B1.2 分析 ===
+  File "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/.agent/b12_spef.py", line 15
+    spef = root / 'gate/pnr/unit_final.spef'\nif not spef.exists():\n    spef = root / 'gate/pnr/unit_gr.spef'
+                                             ^
+SyntaxError: unexpected character after line continuation character

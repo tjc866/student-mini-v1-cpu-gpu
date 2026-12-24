@@ -1,0 +1,9 @@
+=== 1) 先确认系统 1.15 有没有这个符号 ===
+00000000000352f0 T spdlog::logger::err_handler_(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+--- 自建 1.16 ---
+00000000000047b0 T spdlog::logger::err_handler_(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) const
+=== 2) 写补丁文件 ===
+/home/TJC/tools/local/include/spdlog/logger.h:50:18: note: ‘class spdlog::logger’ defined here
+   50 | class SPDLOG_API logger {
+      |                  ^~~~~~
+  ❌ 编译失败

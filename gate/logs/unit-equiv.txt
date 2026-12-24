@@ -1,0 +1,4 @@
+=== 准备：RTL 改名为 w8a8_mmio_rtl ===
+=== 运行等价检查 13:17:22 ===
+rc=1 13:20:51
+ERROR: Can't find gate module gate.

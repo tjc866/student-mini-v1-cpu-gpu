@@ -1,0 +1,1390 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Executing script file `/tmp/resynth4.ys' --
+
+1. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv' to AST representation.
+Generating RTLIL representation for module `\w8a8_mmio'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv' to AST representation.
+Generating RTLIL representation for module `\q22_requantize_int8'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv' to AST representation.
+Generating RTLIL representation for module `\int32_scale_to_q5_11'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_scale_check.sv
+Parsing SystemVerilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_scale_check.sv' to AST representation.
+Generating RTLIL representation for module `\fp32_scale_check'.
+Successfully finished Verilog frontend.
+
+5. Executing HIERARCHY pass (managing design hierarchy).
+
+5.1. Analyzing design hierarchy..
+Top module:  \w8a8_mmio
+Used module:     \q22_requantize_int8
+Used module:     \int32_scale_to_q5_11
+Used module:         \fp32_scale_check
+
+5.2. Analyzing design hierarchy..
+Top module:  \w8a8_mmio
+Used module:     \q22_requantize_int8
+Used module:     \int32_scale_to_q5_11
+Used module:         \fp32_scale_check
+Removed 0 unused modules.
+
+6. Executing SYNTH pass.
+
+6.1. Executing HIERARCHY pass (managing design hierarchy).
+
+6.1.1. Analyzing design hierarchy..
+Top module:  \w8a8_mmio
+Used module:     \q22_requantize_int8
+Used module:     \int32_scale_to_q5_11
+Used module:         \fp32_scale_check
+
+6.1.2. Analyzing design hierarchy..
+Top module:  \w8a8_mmio
+Used module:     \q22_requantize_int8
+Used module:     \int32_scale_to_q5_11
+Used module:         \fp32_scale_check
+Removed 0 unused modules.
+
+6.2. Executing PROC pass (convert processes to netlists).
+
+6.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+6.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 7 switch rules as full_case in process $proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:0$80 in module int32_scale_to_q5_11.
+Marked 12 switch rules as full_case in process $proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:0$23 in module q22_requantize_int8.
+Marked 1 switch rules as full_case in process $proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:0$20 in module w8a8_mmio.
+Marked 1 switch rules as full_case in process $proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:0$15 in module w8a8_mmio.
+Marked 2 switch rules as full_case in process $proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:90$9 in module w8a8_mmio.
+Marked 1 switch rules as full_case in process $proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:71$6 in module w8a8_mmio.
+Removed a total of 0 dead cases.
+
+6.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 1 redundant assignment.
+Promoted 29 assignments to connections.
+
+6.2.4. Executing PROC_INIT pass (extract init attributes).
+
+6.2.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \rst_ni in `\w8a8_mmio.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:90$9'.
+Found async reset \rst_ni in `\w8a8_mmio.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:71$6'.
+
+6.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~25 debug messages>
+
+6.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\fp32_scale_check.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_scale_check.sv:0$106'.
+Creating decoders for process `\int32_scale_to_q5_11.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:0$80'.
+     1/15: $4\q5_11_o[15:0]
+     2/15: $3\q5_11_o[15:0]
+     3/15: $2\q5_11_o[15:0]
+     4/15: $1\q5_11_o[15:0]
+     5/15: $3\rounded_magnitude[95:0]
+     6/15: $2\rounded_magnitude[95:0]
+     7/15: $2\right_shift[31:0]
+     8/15: $2\half[95:0]
+     9/15: $2\remainder[95:0]
+    10/15: $2\quotient[95:0]
+    11/15: $1\rounded_magnitude[95:0]
+    12/15: $1\right_shift[31:0]
+    13/15: $1\half[95:0]
+    14/15: $1\remainder[95:0]
+    15/15: $1\quotient[95:0]
+Creating decoders for process `\q22_requantize_int8.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:0$23'.
+     1/33: $1\q[6:0] [6]
+     2/33: $3\value_i8_o[7:0]
+     3/33: $2\value_i8_o[7:0]
+     4/33: $8\q[0:0]
+     5/33: $8\rem[30:0]
+     6/33: $7\q[1:1]
+     7/33: $7\rem[30:0]
+     8/33: $6\q[2:2]
+     9/33: $6\rem[30:0]
+    10/33: $5\q[3:3]
+    11/33: $5\rem[30:0]
+    12/33: $4\q[4:4]
+    13/33: $4\rem[30:0]
+    14/33: $3\q[5:5]
+    15/33: $3\rem[30:0]
+    16/33: $2\q[6:6]
+    17/33: $2\rem[30:0]
+    18/33: $2\numerator[80:0]
+    19/33: $1\value_i8_o[7:0]
+    20/33: $1\rounded[7:0]
+    21/33: $1\rem2[31:0]
+    22/33: $1$fordecl_block$21.i[31:0]$38
+    23/33: $4\value_i8_o[7:0]
+    24/33: $1\rem[30:0]
+    25/33: $1\d[30:0]
+    26/33: $1\q[6:0] [0]
+    27/33: $1\q[6:0] [1]
+    28/33: $1\q[6:0] [2]
+    29/33: $1\q[6:0] [3]
+    30/33: $1\q[6:0] [4]
+    31/33: $1\q[6:0] [5]
+    32/33: $1\overflow[0:0]
+    33/33: $1\numerator[80:0]
+Creating decoders for process `\w8a8_mmio.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:0$20'.
+     1/1: $1\dat_o[31:0]
+Creating decoders for process `\w8a8_mmio.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:0$15'.
+     1/1: $1\r_now[31:0]
+Creating decoders for process `\w8a8_mmio.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:90$9'.
+     1/6: $0\status_q[1:0]
+     2/6: $0\result_q[31:0]
+     3/6: $0\scale_q[31:0]
+     4/6: $0\hi_q[31:0]
+     5/6: $0\lo_q[31:0]
+     6/6: $0\op_q[31:0]
+Creating decoders for process `\w8a8_mmio.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:71$6'.
+     1/4: $0\ack_q[0:0]
+     2/4: $0\dat_q[31:0]
+     3/4: $0\adr_q[3:0]
+     4/4: $0\we_q[0:0]
+
+6.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\fp32_scale_check.\valid_o' from process `\fp32_scale_check.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_scale_check.sv:0$106'.
+No latch inferred for signal `\int32_scale_to_q5_11.\q5_11_o' from process `\int32_scale_to_q5_11.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:0$80'.
+No latch inferred for signal `\int32_scale_to_q5_11.\exponent' from process `\int32_scale_to_q5_11.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:0$80'.
+No latch inferred for signal `\int32_scale_to_q5_11.\significand' from process `\int32_scale_to_q5_11.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:0$80'.
+No latch inferred for signal `\int32_scale_to_q5_11.\magnitude' from process `\int32_scale_to_q5_11.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:0$80'.
+No latch inferred for signal `\int32_scale_to_q5_11.\shift' from process `\int32_scale_to_q5_11.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:0$80'.
+No latch inferred for signal `\int32_scale_to_q5_11.\product' from process `\int32_scale_to_q5_11.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:0$80'.
+No latch inferred for signal `\int32_scale_to_q5_11.\extended' from process `\int32_scale_to_q5_11.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:0$80'.
+No latch inferred for signal `\int32_scale_to_q5_11.\quotient' from process `\int32_scale_to_q5_11.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:0$80'.
+No latch inferred for signal `\int32_scale_to_q5_11.\remainder' from process `\int32_scale_to_q5_11.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:0$80'.
+No latch inferred for signal `\int32_scale_to_q5_11.\half' from process `\int32_scale_to_q5_11.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:0$80'.
+No latch inferred for signal `\int32_scale_to_q5_11.\rounded_magnitude' from process `\int32_scale_to_q5_11.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:0$80'.
+No latch inferred for signal `\int32_scale_to_q5_11.\right_shift' from process `\int32_scale_to_q5_11.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:0$80'.
+No latch inferred for signal `\q22_requantize_int8.\value_i8_o' from process `\q22_requantize_int8.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:0$23'.
+No latch inferred for signal `\q22_requantize_int8.\invalid_scale_o' from process `\q22_requantize_int8.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:0$23'.
+No latch inferred for signal `\q22_requantize_int8.\exponent' from process `\q22_requantize_int8.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:0$23'.
+No latch inferred for signal `\q22_requantize_int8.\significand' from process `\q22_requantize_int8.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:0$23'.
+No latch inferred for signal `\q22_requantize_int8.\magnitude' from process `\q22_requantize_int8.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:0$23'.
+No latch inferred for signal `\q22_requantize_int8.\numerator' from process `\q22_requantize_int8.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:0$23'.
+No latch inferred for signal `\q22_requantize_int8.\overflow' from process `\q22_requantize_int8.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:0$23'.
+No latch inferred for signal `\q22_requantize_int8.\rem' from process `\q22_requantize_int8.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:0$23'.
+No latch inferred for signal `\q22_requantize_int8.\q' from process `\q22_requantize_int8.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:0$23'.
+No latch inferred for signal `\q22_requantize_int8.\d' from process `\q22_requantize_int8.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:0$23'.
+No latch inferred for signal `\q22_requantize_int8.\rounded' from process `\q22_requantize_int8.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:0$23'.
+No latch inferred for signal `\q22_requantize_int8.\rem2' from process `\q22_requantize_int8.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:0$23'.
+No latch inferred for signal `\q22_requantize_int8.\shift' from process `\q22_requantize_int8.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:0$23'.
+No latch inferred for signal `\q22_requantize_int8.$fordecl_block$21.i' from process `\q22_requantize_int8.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:0$23'.
+No latch inferred for signal `\w8a8_mmio.\dat_o' from process `\w8a8_mmio.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:0$20'.
+No latch inferred for signal `\w8a8_mmio.\r_now' from process `\w8a8_mmio.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:0$15'.
+
+6.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\w8a8_mmio.\op_q' using process `\w8a8_mmio.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:90$9'.
+  created $adff cell `$procdff$415' with positive edge clock and positive level reset.
+Creating register for signal `\w8a8_mmio.\lo_q' using process `\w8a8_mmio.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:90$9'.
+  created $adff cell `$procdff$420' with positive edge clock and positive level reset.
+Creating register for signal `\w8a8_mmio.\hi_q' using process `\w8a8_mmio.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:90$9'.
+  created $adff cell `$procdff$425' with positive edge clock and positive level reset.
+Creating register for signal `\w8a8_mmio.\scale_q' using process `\w8a8_mmio.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:90$9'.
+  created $adff cell `$procdff$430' with positive edge clock and positive level reset.
+Creating register for signal `\w8a8_mmio.\result_q' using process `\w8a8_mmio.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:90$9'.
+  created $adff cell `$procdff$435' with positive edge clock and positive level reset.
+Creating register for signal `\w8a8_mmio.\status_q' using process `\w8a8_mmio.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:90$9'.
+  created $adff cell `$procdff$440' with positive edge clock and positive level reset.
+Creating register for signal `\w8a8_mmio.\ack_q' using process `\w8a8_mmio.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:71$6'.
+  created $adff cell `$procdff$445' with positive edge clock and positive level reset.
+Creating register for signal `\w8a8_mmio.\we_q' using process `\w8a8_mmio.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:71$6'.
+  created $adff cell `$procdff$450' with positive edge clock and positive level reset.
+Creating register for signal `\w8a8_mmio.\adr_q' using process `\w8a8_mmio.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:71$6'.
+  created $adff cell `$procdff$455' with positive edge clock and positive level reset.
+Creating register for signal `\w8a8_mmio.\dat_q' using process `\w8a8_mmio.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:71$6'.
+  created $adff cell `$procdff$460' with positive edge clock and positive level reset.
+
+6.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+6.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `fp32_scale_check.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_scale_check.sv:0$106'.
+Found and cleaned up 7 empty switches in `\int32_scale_to_q5_11.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:0$80'.
+Removing empty process `int32_scale_to_q5_11.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:0$80'.
+Found and cleaned up 12 empty switches in `\q22_requantize_int8.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:0$23'.
+Removing empty process `q22_requantize_int8.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:0$23'.
+Found and cleaned up 1 empty switch in `\w8a8_mmio.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:0$20'.
+Removing empty process `w8a8_mmio.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:0$20'.
+Found and cleaned up 1 empty switch in `\w8a8_mmio.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:0$15'.
+Removing empty process `w8a8_mmio.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:0$15'.
+Found and cleaned up 3 empty switches in `\w8a8_mmio.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:90$9'.
+Removing empty process `w8a8_mmio.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:90$9'.
+Found and cleaned up 1 empty switch in `\w8a8_mmio.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:71$6'.
+Removing empty process `w8a8_mmio.$proc$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:71$6'.
+Cleaned up 25 empty switches.
+
+6.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fp32_scale_check.
+Optimizing module int32_scale_to_q5_11.
+<suppressed ~5 debug messages>
+Optimizing module q22_requantize_int8.
+<suppressed ~47 debug messages>
+Optimizing module w8a8_mmio.
+<suppressed ~24 debug messages>
+
+6.3. Executing FLATTEN pass (flatten design).
+Deleting now unused module fp32_scale_check.
+Deleting now unused module int32_scale_to_q5_11.
+Deleting now unused module q22_requantize_int8.
+<suppressed ~3 debug messages>
+
+6.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module w8a8_mmio.
+
+6.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \w8a8_mmio..
+Removed 48 unused cells and 269 unused wires.
+<suppressed ~61 debug messages>
+
+6.6. Executing CHECK pass (checking for obvious problems).
+Checking module w8a8_mmio...
+Found and reported 0 problems.
+
+6.7. Executing OPT pass (performing simple optimizations).
+
+6.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module w8a8_mmio.
+
+6.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\w8a8_mmio'.
+<suppressed ~12 debug messages>
+Removed a total of 4 cells.
+
+6.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \w8a8_mmio..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+      Replacing known input bits on port A of cell $flatten\u_q511.$ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:33$83: \lo_q -> { 1'0 \lo_q [30:0] }
+      Replacing known input bits on port A of cell $flatten\u_rq.$ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:31$35: { \hi_q [15:0] \lo_q } -> { 1'0 \hi_q [14:0] \lo_q }
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $flatten\u_q511.$procmux$118.
+    dead port 2/2 on $mux $flatten\u_q511.$procmux$121.
+    dead port 2/2 on $mux $flatten\u_q511.$procmux$127.
+    dead port 2/2 on $mux $flatten\u_q511.$procmux$130.
+    dead port 2/2 on $mux $flatten\u_q511.$procmux$136.
+    dead port 2/2 on $mux $flatten\u_q511.$procmux$139.
+    dead port 1/2 on $mux $flatten\u_q511.$procmux$145.
+    dead port 1/2 on $mux $flatten\u_q511.$procmux$148.
+    dead port 1/2 on $mux $flatten\u_q511.$procmux$154.
+    dead port 1/2 on $mux $flatten\u_rq.$procmux$203.
+    dead port 1/2 on $mux $flatten\u_rq.$procmux$205.
+    dead port 1/2 on $mux $flatten\u_rq.$procmux$211.
+    dead port 1/2 on $mux $flatten\u_rq.$procmux$304.
+    dead port 2/2 on $mux $flatten\u_rq.$procmux$320.
+    dead port 1/2 on $mux $flatten\u_rq.$procmux$322.
+Removed 15 multiplexer ports.
+<suppressed ~27 debug messages>
+
+6.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \w8a8_mmio.
+Performed a total of 0 changes.
+
+6.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\w8a8_mmio'.
+Removed a total of 0 cells.
+
+6.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \w8a8_mmio..
+Removed 0 unused cells and 19 unused wires.
+<suppressed ~1 debug messages>
+
+6.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module w8a8_mmio.
+
+6.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \w8a8_mmio..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~27 debug messages>
+
+6.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \w8a8_mmio.
+Performed a total of 0 changes.
+
+6.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\w8a8_mmio'.
+Removed a total of 0 cells.
+
+6.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \w8a8_mmio..
+
+6.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module w8a8_mmio.
+
+6.7.16. Finished OPT passes. (There is nothing left to do.)
+
+6.8. Executing FSM pass (extract and optimize FSM).
+
+6.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+Not marking w8a8_mmio.status_q as FSM state register:
+    Users of register don't seem to benefit from recoding.
+
+6.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+6.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+6.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \w8a8_mmio..
+
+6.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+6.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+6.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+6.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+6.9. Executing OPT pass (performing simple optimizations).
+
+6.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module w8a8_mmio.
+
+6.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\w8a8_mmio'.
+Removed a total of 0 cells.
+
+6.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \w8a8_mmio..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~27 debug messages>
+
+6.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \w8a8_mmio.
+Performed a total of 0 changes.
+
+6.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\w8a8_mmio'.
+Removed a total of 0 cells.
+
+6.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$460 ($adff) from module w8a8_mmio (D = \dat_i, Q = \dat_q).
+Adding EN signal on $procdff$455 ($adff) from module w8a8_mmio (D = \adr_i [3:0], Q = \adr_q).
+Adding EN signal on $procdff$450 ($adff) from module w8a8_mmio (D = \we_i, Q = \we_q).
+Adding EN signal on $procdff$440 ($adff) from module w8a8_mmio (D = $procmux$366_Y, Q = \status_q).
+Adding EN signal on $procdff$430 ($adff) from module w8a8_mmio (D = \dat_q, Q = \scale_q).
+Adding EN signal on $procdff$425 ($adff) from module w8a8_mmio (D = \dat_q, Q = \hi_q).
+Adding EN signal on $procdff$420 ($adff) from module w8a8_mmio (D = \dat_q, Q = \lo_q).
+Adding EN signal on $procdff$415 ($adff) from module w8a8_mmio (D = \dat_q, Q = \op_q).
+
+6.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \w8a8_mmio..
+Removed 13 unused cells and 13 unused wires.
+<suppressed ~14 debug messages>
+
+6.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module w8a8_mmio.
+
+6.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \w8a8_mmio..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~20 debug messages>
+
+6.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \w8a8_mmio.
+Performed a total of 0 changes.
+
+6.9.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\w8a8_mmio'.
+Removed a total of 0 cells.
+
+6.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \w8a8_mmio..
+
+6.9.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module w8a8_mmio.
+
+6.9.16. Finished OPT passes. (There is nothing left to do.)
+
+6.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 2) from mux cell w8a8_mmio.$ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:111$14 ($mux).
+Removed top 1 bits (of 4) from port B of cell w8a8_mmio.$procmux$356_CMP0 ($eq).
+Removed top 1 bits (of 4) from port B of cell w8a8_mmio.$procmux$357_CMP0 ($eq).
+Removed top 2 bits (of 4) from port B of cell w8a8_mmio.$procmux$358_CMP0 ($eq).
+Removed top 2 bits (of 4) from port B of cell w8a8_mmio.$procmux$359_CMP0 ($eq).
+Removed top 3 bits (of 4) from port B of cell w8a8_mmio.$procmux$360_CMP0 ($eq).
+Removed top 1 bits (of 4) from port B of cell w8a8_mmio.$procmux$369_CMP0 ($eq).
+Removed top 2 bits (of 32) from port B of cell w8a8_mmio.$flatten\u_q511.\u_scale_check.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_scale_check.sv:13$110 ($ge).
+Removed top 1 bits (of 32) from port B of cell w8a8_mmio.$flatten\u_q511.\u_scale_check.$le$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_scale_check.sv:14$112 ($le).
+Removed top 81 bits (of 96) from port B of cell w8a8_mmio.$flatten\u_q511.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:65$105 ($ge).
+Removed top 80 bits (of 96) from port B of cell w8a8_mmio.$flatten\u_q511.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:62$103 ($ge).
+Removed top 95 bits (of 96) from port A of cell w8a8_mmio.$flatten\u_q511.$shl$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:54$96 ($shl).
+Removed top 30 bits (of 32) from port B of cell w8a8_mmio.$flatten\u_q511.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:54$95 ($sub).
+Removed top 40 bits (of 96) from port A of cell w8a8_mmio.$flatten\u_q511.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:53$94 ($sub).
+Removed top 40 bits (of 96) from port A of cell w8a8_mmio.$flatten\u_q511.$shr$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:52$92 ($shr).
+Removed top 40 bits (of 96) from port A of cell w8a8_mmio.$flatten\u_q511.$shl$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:49$90 ($shl).
+Removed top 31 bits (of 32) from port B of cell w8a8_mmio.$flatten\u_q511.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:48$89 ($ge).
+Removed top 23 bits (of 32) from port A of cell w8a8_mmio.$flatten\u_q511.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:37$85 ($sub).
+Removed top 23 bits (of 32) from port B of cell w8a8_mmio.$flatten\u_q511.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:37$85 ($sub).
+Converting cell w8a8_mmio.$flatten\u_q511.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:37$85 ($sub) from signed to unsigned.
+Removed top 22 bits (of 32) from port Y of cell w8a8_mmio.$flatten\u_q511.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:37$85 ($sub).
+Removed top 1 bits (of 9) from port A of cell w8a8_mmio.$flatten\u_q511.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:37$85 ($sub).
+Removed top 1 bits (of 9) from port B of cell w8a8_mmio.$flatten\u_q511.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:37$85 ($sub).
+Removed top 1 bits (of 10) from port Y of cell w8a8_mmio.$flatten\u_q511.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:37$85 ($sub).
+Removed top 1 bits (of 8) from port B of cell w8a8_mmio.$flatten\u_rq.$gt$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:66$75 ($gt).
+Removed top 1 bits (of 8) from port A of cell w8a8_mmio.$flatten\u_rq.$add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:61$73 ($add).
+Removed top 7 bits (of 8) from port B of cell w8a8_mmio.$flatten\u_rq.$add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:61$73 ($add).
+Removed top 8 bits (of 32) from port B of cell w8a8_mmio.$flatten\u_rq.$eq$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:63$70 ($eq).
+Removed top 8 bits (of 32) from port B of cell w8a8_mmio.$flatten\u_rq.$gt$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:62$69 ($gt).
+Removed top 7 bits (of 31) from port B of cell w8a8_mmio.$flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$67 ($sub).
+Removed top 7 bits (of 31) from port B of cell w8a8_mmio.$flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$66 ($ge).
+Removed top 6 bits (of 31) from port B of cell w8a8_mmio.$flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$64 ($sub).
+Removed top 6 bits (of 31) from port B of cell w8a8_mmio.$flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$63 ($ge).
+Removed top 5 bits (of 31) from port B of cell w8a8_mmio.$flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$61 ($sub).
+Removed top 5 bits (of 31) from port B of cell w8a8_mmio.$flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$60 ($ge).
+Removed top 4 bits (of 31) from port B of cell w8a8_mmio.$flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$58 ($sub).
+Removed top 4 bits (of 31) from port B of cell w8a8_mmio.$flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$57 ($ge).
+Removed top 3 bits (of 31) from port B of cell w8a8_mmio.$flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$55 ($sub).
+Removed top 3 bits (of 31) from port B of cell w8a8_mmio.$flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$54 ($ge).
+Removed top 2 bits (of 31) from port B of cell w8a8_mmio.$flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$52 ($sub).
+Removed top 2 bits (of 31) from port B of cell w8a8_mmio.$flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$51 ($ge).
+Removed top 1 bits (of 31) from port B of cell w8a8_mmio.$flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$49 ($sub).
+Removed top 1 bits (of 31) from port B of cell w8a8_mmio.$flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$48 ($ge).
+Removed top 17 bits (of 48) from port B of cell w8a8_mmio.$flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:47$45 ($ge).
+Removed top 33 bits (of 81) from port A of cell w8a8_mmio.$flatten\u_rq.$shr$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:43$42 ($shr).
+Removed top 33 bits (of 81) from port A of cell w8a8_mmio.$flatten\u_rq.$shl$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:42$40 ($shl).
+Removed top 31 bits (of 32) from port B of cell w8a8_mmio.$flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:42$39 ($ge).
+Removed top 24 bits (of 32) from port A of cell w8a8_mmio.$flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:39$36 ($sub).
+Removed top 24 bits (of 32) from port B of cell w8a8_mmio.$flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:39$36 ($sub).
+Removed top 23 bits (of 32) from port Y of cell w8a8_mmio.$flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:39$36 ($sub).
+Removed top 1 bits (of 32) from port B of cell w8a8_mmio.$flatten\u_rq.$gt$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:30$31 ($gt).
+Removed top 2 bits (of 32) from port B of cell w8a8_mmio.$flatten\u_rq.$lt$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:30$29 ($lt).
+Removed top 7 bits (of 8) from wire w8a8_mmio.$flatten\u_rq.$logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:62$72_Y.
+Removed top 1 bits (of 2) from wire w8a8_mmio.$ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:111$14_Y.
+
+6.11. Executing PEEPOPT pass (run peephole optimizers).
+
+6.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \w8a8_mmio..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~1 debug messages>
+
+6.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module w8a8_mmio:
+  creating $macc model for $flatten\u_q511.$add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:33$82 ($add).
+  creating $macc model for $flatten\u_q511.$add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:57$101 ($add).
+  creating $macc model for $flatten\u_q511.$mul$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:34$84 ($mul).
+  creating $macc model for $flatten\u_q511.$neg$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:51$91 ($neg).
+  creating $macc model for $flatten\u_q511.$neg$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:63$104 ($neg).
+  creating $macc model for $flatten\u_q511.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:37$85 ($sub).
+  creating $macc model for $flatten\u_q511.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:53$94 ($sub).
+  creating $macc model for $flatten\u_q511.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:54$95 ($sub).
+  creating $macc model for $flatten\u_rq.$add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:31$34 ($add).
+  creating $macc model for $flatten\u_rq.$add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:61$73 ($add).
+  creating $macc model for $flatten\u_rq.$neg$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:43$41 ($neg).
+  creating $macc model for $flatten\u_rq.$neg$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:70$79 ($neg).
+  creating $macc model for $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:39$36 ($sub).
+  creating $macc model for $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$49 ($sub).
+  creating $macc model for $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$52 ($sub).
+  creating $macc model for $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$55 ($sub).
+  creating $macc model for $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$58 ($sub).
+  creating $macc model for $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$61 ($sub).
+  creating $macc model for $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$64 ($sub).
+  creating $macc model for $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$67 ($sub).
+  creating $alu model for $macc $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$67.
+  creating $alu model for $macc $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$64.
+  creating $alu model for $macc $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$61.
+  creating $alu model for $macc $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$58.
+  creating $alu model for $macc $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$55.
+  creating $alu model for $macc $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$52.
+  creating $alu model for $macc $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$49.
+  creating $alu model for $macc $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:39$36.
+  creating $alu model for $macc $flatten\u_rq.$neg$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:70$79.
+  creating $alu model for $macc $flatten\u_rq.$neg$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:43$41.
+  creating $alu model for $macc $flatten\u_rq.$add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:61$73.
+  creating $alu model for $macc $flatten\u_rq.$add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:31$34.
+  creating $alu model for $macc $flatten\u_q511.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:54$95.
+  creating $alu model for $macc $flatten\u_q511.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:53$94.
+  creating $alu model for $macc $flatten\u_q511.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:37$85.
+  creating $alu model for $macc $flatten\u_q511.$neg$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:63$104.
+  creating $alu model for $macc $flatten\u_q511.$neg$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:51$91.
+  creating $alu model for $macc $flatten\u_q511.$add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:57$101.
+  creating $alu model for $macc $flatten\u_q511.$add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:33$82.
+  creating $macc cell for $flatten\u_q511.$mul$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:34$84: $auto$alumacc.cc:365:replace_macc$484
+  creating $alu model for $flatten\u_q511.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:48$89 ($ge): new $alu
+  creating $alu model for $flatten\u_q511.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:62$103 ($ge): new $alu
+  creating $alu model for $flatten\u_q511.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:65$105 ($ge): new $alu
+  creating $alu model for $flatten\u_q511.$gt$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:56$97 ($gt): new $alu
+  creating $alu model for $flatten\u_q511.\u_scale_check.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_scale_check.sv:13$110 ($ge): new $alu
+  creating $alu model for $flatten\u_q511.\u_scale_check.$le$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_scale_check.sv:14$112 ($le): new $alu
+  creating $alu model for $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:42$39 ($ge): new $alu
+  creating $alu model for $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:47$45 ($ge): new $alu
+  creating $alu model for $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$48 ($ge): merged with $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$49.
+  creating $alu model for $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$51 ($ge): merged with $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$52.
+  creating $alu model for $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$54 ($ge): merged with $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$55.
+  creating $alu model for $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$57 ($ge): merged with $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$58.
+  creating $alu model for $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$60 ($ge): merged with $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$61.
+  creating $alu model for $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$63 ($ge): merged with $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$64.
+  creating $alu model for $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$66 ($ge): merged with $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$67.
+  creating $alu model for $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:69$77 ($ge): new $alu
+  creating $alu model for $flatten\u_rq.$gt$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:30$31 ($gt): merged with $flatten\u_q511.\u_scale_check.$le$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_scale_check.sv:14$112.
+  creating $alu model for $flatten\u_rq.$gt$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:62$69 ($gt): new $alu
+  creating $alu model for $flatten\u_rq.$gt$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:66$75 ($gt): new $alu
+  creating $alu model for $flatten\u_rq.$lt$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:30$29 ($lt): merged with $flatten\u_q511.\u_scale_check.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_scale_check.sv:13$110.
+  creating $alu model for $flatten\u_q511.$eq$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:56$98 ($eq): merged with $flatten\u_q511.$gt$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:56$97.
+  creating $alu model for $flatten\u_rq.$eq$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:63$70 ($eq): merged with $flatten\u_rq.$gt$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:62$69.
+  creating $alu cell for $flatten\u_rq.$gt$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:66$75: $auto$alumacc.cc:495:replace_alu$496
+  creating $alu cell for $flatten\u_rq.$gt$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:62$69, $flatten\u_rq.$eq$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:63$70: $auto$alumacc.cc:495:replace_alu$507
+  creating $alu cell for $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:69$77: $auto$alumacc.cc:495:replace_alu$518
+  creating $alu cell for $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:47$45: $auto$alumacc.cc:495:replace_alu$531
+  creating $alu cell for $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:42$39: $auto$alumacc.cc:495:replace_alu$544
+  creating $alu cell for $flatten\u_q511.\u_scale_check.$le$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_scale_check.sv:14$112, $flatten\u_rq.$gt$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:30$31: $auto$alumacc.cc:495:replace_alu$559
+  creating $alu cell for $flatten\u_q511.\u_scale_check.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/fp32_scale_check.sv:13$110, $flatten\u_rq.$lt$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:30$29: $auto$alumacc.cc:495:replace_alu$572
+  creating $alu cell for $flatten\u_q511.$gt$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:56$97, $flatten\u_q511.$eq$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:56$98: $auto$alumacc.cc:495:replace_alu$585
+  creating $alu cell for $flatten\u_q511.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:65$105: $auto$alumacc.cc:495:replace_alu$596
+  creating $alu cell for $flatten\u_q511.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:62$103: $auto$alumacc.cc:495:replace_alu$609
+  creating $alu cell for $flatten\u_q511.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:48$89: $auto$alumacc.cc:495:replace_alu$622
+  creating $alu cell for $flatten\u_q511.$add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:33$82: $auto$alumacc.cc:495:replace_alu$637
+  creating $alu cell for $flatten\u_q511.$add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:57$101: $auto$alumacc.cc:495:replace_alu$640
+  creating $alu cell for $flatten\u_q511.$neg$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:51$91: $auto$alumacc.cc:495:replace_alu$643
+  creating $alu cell for $flatten\u_q511.$neg$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:63$104: $auto$alumacc.cc:495:replace_alu$646
+  creating $alu cell for $flatten\u_q511.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:37$85: $auto$alumacc.cc:495:replace_alu$649
+  creating $alu cell for $flatten\u_q511.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:53$94: $auto$alumacc.cc:495:replace_alu$652
+  creating $alu cell for $flatten\u_q511.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:54$95: $auto$alumacc.cc:495:replace_alu$655
+  creating $alu cell for $flatten\u_rq.$add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:31$34: $auto$alumacc.cc:495:replace_alu$658
+  creating $alu cell for $flatten\u_rq.$add$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:61$73: $auto$alumacc.cc:495:replace_alu$661
+  creating $alu cell for $flatten\u_rq.$neg$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:43$41: $auto$alumacc.cc:495:replace_alu$664
+  creating $alu cell for $flatten\u_rq.$neg$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:70$79: $auto$alumacc.cc:495:replace_alu$667
+  creating $alu cell for $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:39$36: $auto$alumacc.cc:495:replace_alu$670
+  creating $alu cell for $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$49, $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$48: $auto$alumacc.cc:495:replace_alu$673
+  creating $alu cell for $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$52, $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$51: $auto$alumacc.cc:495:replace_alu$686
+  creating $alu cell for $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$55, $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$54: $auto$alumacc.cc:495:replace_alu$699
+  creating $alu cell for $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$58, $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$57: $auto$alumacc.cc:495:replace_alu$712
+  creating $alu cell for $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$61, $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$60: $auto$alumacc.cc:495:replace_alu$725
+  creating $alu cell for $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$64, $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$63: $auto$alumacc.cc:495:replace_alu$738
+  creating $alu cell for $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$67, $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$66: $auto$alumacc.cc:495:replace_alu$751
+  created 30 $alu and 1 $macc cells.
+
+6.14. Executing SHARE pass (SAT-based resource sharing).
+Found 6 cells in module w8a8_mmio that may be considered for resource sharing.
+  Analyzing resource sharing options for $flatten\u_rq.$shr$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:43$42 ($shr):
+    Found 3 activation_patterns using ctrl signal { $auto$rtlil.cc:2783:ReduceOr$558 $flatten\u_rq.$logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:66$76_Y $flatten\u_rq.$logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:69$78_Y $procmux$357_CMP \hi_misfit \invalid_scale \hi_q [15] \op_q [0] }.
+    Found 1 candidates: $flatten\u_q511.$shr$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:52$92
+    Analyzing resource sharing with $flatten\u_q511.$shr$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:52$92 ($shr):
+      Found 3 activation_patterns using ctrl signal { $auto$rtlil.cc:2783:ReduceOr$608 $auto$rtlil.cc:2783:ReduceOr$621 $auto$rtlil.cc:2783:ReduceOr$636 $flatten\u_q511.$logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:46$88_Y $procmux$357_CMP \scale_valid \lo_q [31] \op_q [0] }.
+      Forbidden control signals for this pair of cells: { $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$48_Y $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$51_Y $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$54_Y $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$57_Y $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$60_Y $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$63_Y $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$66_Y $flatten\u_rq.$logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:66$76_Y $flatten\u_rq.$logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:69$78_Y $flatten\u_q511.$logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:56$100_Y $flatten\u_q511.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:62$103_Y $flatten\u_q511.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:65$105_Y }
+      Activation pattern for cell $flatten\u_rq.$shr$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:43$42: { $auto$rtlil.cc:2783:ReduceOr$558 $procmux$357_CMP \hi_misfit \invalid_scale \op_q [0] } = 5'01001
+      Activation pattern for cell $flatten\u_q511.$shr$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:52$92: { $auto$rtlil.cc:2783:ReduceOr$636 $flatten\u_q511.$logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:46$88_Y $procmux$357_CMP \scale_valid \op_q [0] } = 5'00110
+      Activation pattern for cell $flatten\u_q511.$shr$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:52$92: { $auto$rtlil.cc:2783:ReduceOr$621 $auto$rtlil.cc:2783:ReduceOr$636 $flatten\u_q511.$logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:46$88_Y $procmux$357_CMP \scale_valid \lo_q [31] \op_q [0] } = 7'0001110
+      Activation pattern for cell $flatten\u_q511.$shr$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:52$92: { $auto$rtlil.cc:2783:ReduceOr$608 $auto$rtlil.cc:2783:ReduceOr$636 $flatten\u_q511.$logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:46$88_Y $procmux$357_CMP \scale_valid \lo_q [31] \op_q [0] } = 7'0001100
+      Size of SAT problem: 68 cells, 14502 variables, 38581 clauses
+      According to the SAT solver this pair of cells can be shared.
+      Activation signal for $flatten\u_rq.$shr$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:43$42: $auto$share.cc:1005:make_cell_activation_logic$764
+      New cell: $auto$share.cc:669:make_supercell$771 ($shr)
+  Analyzing resource sharing options for $auto$share.cc:669:make_supercell$771 ($shr):
+    Found 4 activation_patterns using ctrl signal { $auto$rtlil.cc:2783:ReduceOr$558 $auto$rtlil.cc:2783:ReduceOr$608 $auto$rtlil.cc:2783:ReduceOr$621 $auto$rtlil.cc:2783:ReduceOr$636 $flatten\u_q511.$logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:46$88_Y $procmux$357_CMP \hi_misfit \invalid_scale \scale_valid \lo_q [31] \op_q [0] }.
+    No candidates found.
+  Analyzing resource sharing options for $flatten\u_rq.$shl$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:42$40 ($shl):
+    Found 3 activation_patterns using ctrl signal { $auto$rtlil.cc:2783:ReduceOr$558 $flatten\u_rq.$logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:66$76_Y $flatten\u_rq.$logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:69$78_Y $procmux$357_CMP \hi_misfit \invalid_scale \hi_q [15] \op_q [0] }.
+    Found 2 candidates: $flatten\u_q511.$shl$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:53$93 $flatten\u_q511.$shl$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:49$90
+    Analyzing resource sharing with $flatten\u_q511.$shl$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:53$93 ($shl):
+      Found 3 activation_patterns using ctrl signal { $auto$rtlil.cc:2783:ReduceOr$608 $auto$rtlil.cc:2783:ReduceOr$621 $auto$rtlil.cc:2783:ReduceOr$636 $flatten\u_q511.$logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:46$88_Y $procmux$357_CMP \scale_valid \lo_q [31] \op_q [0] }.
+      Forbidden control signals for this pair of cells: { $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$48_Y $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$51_Y $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$54_Y $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$57_Y $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$60_Y $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$63_Y $flatten\u_rq.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:53$66_Y $flatten\u_rq.$logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:66$76_Y $flatten\u_rq.$logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:69$78_Y $flatten\u_q511.$logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:56$100_Y $flatten\u_q511.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:62$103_Y $flatten\u_q511.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:65$105_Y }
+      Activation pattern for cell $flatten\u_rq.$shl$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:42$40: { $auto$rtlil.cc:2783:ReduceOr$558 $procmux$357_CMP \hi_misfit \invalid_scale \op_q [0] } = 5'11001
+      Activation pattern for cell $flatten\u_q511.$shl$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:53$93: { $auto$rtlil.cc:2783:ReduceOr$636 $flatten\u_q511.$logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:46$88_Y $procmux$357_CMP \scale_valid \op_q [0] } = 5'00110
+      Activation pattern for cell $flatten\u_q511.$shl$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:53$93: { $auto$rtlil.cc:2783:ReduceOr$621 $auto$rtlil.cc:2783:ReduceOr$636 $flatten\u_q511.$logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:46$88_Y $procmux$357_CMP \scale_valid \lo_q [31] \op_q [0] } = 7'0001110
+      Activation pattern for cell $flatten\u_q511.$shl$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:53$93: { $auto$rtlil.cc:2783:ReduceOr$608 $auto$rtlil.cc:2783:ReduceOr$636 $flatten\u_q511.$logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:46$88_Y $procmux$357_CMP \scale_valid \lo_q [31] \op_q [0] } = 7'0001100
+      Size of SAT problem: 68 cells, 14502 variables, 38581 clauses
+      According to the SAT solver this pair of cells can be shared.
+      Activation signal for $flatten\u_rq.$shl$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:42$40: $auto$share.cc:1005:make_cell_activation_logic$774
+      New cell: $auto$share.cc:669:make_supercell$781 ($shl)
+  Analyzing resource sharing options for $auto$share.cc:669:make_supercell$781 ($shl):
+    Found 4 activation_patterns using ctrl signal { $auto$rtlil.cc:2783:ReduceOr$558 $auto$rtlil.cc:2783:ReduceOr$608 $auto$rtlil.cc:2783:ReduceOr$621 $auto$rtlil.cc:2783:ReduceOr$636 $flatten\u_q511.$logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:46$88_Y $procmux$357_CMP \hi_misfit \invalid_scale \scale_valid \lo_q [31] \op_q [0] }.
+    Found 1 candidates: $flatten\u_q511.$shl$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:49$90
+    Analyzing resource sharing with $flatten\u_q511.$shl$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:49$90 ($shl):
+      Found 3 activation_patterns using ctrl signal { $auto$rtlil.cc:2783:ReduceOr$608 $auto$rtlil.cc:2783:ReduceOr$621 $auto$rtlil.cc:2783:ReduceOr$636 $flatten\u_q511.$logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:46$88_Y $procmux$357_CMP \scale_valid \lo_q [31] \op_q [0] }.
+      Forbidden control signals for this pair of cells: { $flatten\u_q511.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:62$103_Y $flatten\u_q511.$ge$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:65$105_Y }
+      Activation pattern for cell $auto$share.cc:669:make_supercell$781: { $auto$rtlil.cc:2783:ReduceOr$558 $procmux$357_CMP \hi_misfit \invalid_scale \op_q [0] } = 5'11001
+      Activation pattern for cell $auto$share.cc:669:make_supercell$781: { $auto$rtlil.cc:2783:ReduceOr$636 $flatten\u_q511.$logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:46$88_Y $procmux$357_CMP \scale_valid \op_q [0] } = 5'00110
+      Activation pattern for cell $auto$share.cc:669:make_supercell$781: { $auto$rtlil.cc:2783:ReduceOr$621 $auto$rtlil.cc:2783:ReduceOr$636 $flatten\u_q511.$logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:46$88_Y $procmux$357_CMP \scale_valid \lo_q [31] \op_q [0] } = 7'0001110
+      Activation pattern for cell $auto$share.cc:669:make_supercell$781: { $auto$rtlil.cc:2783:ReduceOr$608 $auto$rtlil.cc:2783:ReduceOr$636 $flatten\u_q511.$logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:46$88_Y $procmux$357_CMP \scale_valid \lo_q [31] \op_q [0] } = 7'0001100
+      Activation pattern for cell $flatten\u_q511.$shl$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:49$90: { $auto$rtlil.cc:2783:ReduceOr$608 $auto$rtlil.cc:2783:ReduceOr$636 $flatten\u_q511.$logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:46$88_Y $procmux$357_CMP \scale_valid \lo_q [31] \op_q [0] } = 7'0101100
+      Activation pattern for cell $flatten\u_q511.$shl$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:49$90: { $auto$rtlil.cc:2783:ReduceOr$621 $auto$rtlil.cc:2783:ReduceOr$636 $flatten\u_q511.$logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:46$88_Y $procmux$357_CMP \scale_valid \lo_q [31] \op_q [0] } = 7'0101110
+      Activation pattern for cell $flatten\u_q511.$shl$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:49$90: { $auto$rtlil.cc:2783:ReduceOr$636 $flatten\u_q511.$logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:46$88_Y $procmux$357_CMP \scale_valid \op_q [0] } = 5'10110
+      Size of SAT problem: 68 cells, 14523 variables, 38674 clauses
+      According to the SAT solver this pair of cells can be shared.
+      Activation signal for $flatten\u_q511.$shl$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:49$90: $auto$share.cc:1015:make_cell_activation_logic$788
+      New cell: $auto$share.cc:669:make_supercell$795 ($shl)
+      New topology contains loops! Rolling back..
+  Analyzing resource sharing options for $flatten\u_q511.$shl$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:49$90 ($shl):
+    Found 3 activation_patterns using ctrl signal { $auto$rtlil.cc:2783:ReduceOr$608 $auto$rtlil.cc:2783:ReduceOr$621 $auto$rtlil.cc:2783:ReduceOr$636 $flatten\u_q511.$logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:46$88_Y $procmux$357_CMP \scale_valid \lo_q [31] \op_q [0] }.
+    No candidates found.
+  Analyzing resource sharing options for $flatten\u_q511.$shl$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:54$96 ($shl):
+    Found 3 activation_patterns using ctrl signal { $auto$rtlil.cc:2783:ReduceOr$608 $auto$rtlil.cc:2783:ReduceOr$621 $auto$rtlil.cc:2783:ReduceOr$636 $flatten\u_q511.$logic_or$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:46$88_Y $procmux$357_CMP \scale_valid \lo_q [31] \op_q [0] }.
+    No candidates found.
+Removing 4 cells in module w8a8_mmio:
+  Removing cell $flatten\u_q511.$shl$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:53$93 ($shl).
+  Removing cell $flatten\u_rq.$shl$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:42$40 ($shl).
+  Removing cell $flatten\u_q511.$shr$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/int32_scale_to_q5_11.sv:52$92 ($shr).
+  Removing cell $flatten\u_rq.$shr$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:43$42 ($shr).
+
+6.15. Executing OPT pass (performing simple optimizations).
+
+6.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module w8a8_mmio.
+<suppressed ~6 debug messages>
+
+6.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\w8a8_mmio'.
+Removed a total of 0 cells.
+
+6.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \w8a8_mmio..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~24 debug messages>
+
+6.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \w8a8_mmio.
+Performed a total of 0 changes.
+
+6.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\w8a8_mmio'.
+Removed a total of 0 cells.
+
+6.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \w8a8_mmio..
+Removed 0 unused cells and 41 unused wires.
+<suppressed ~7 debug messages>
+
+6.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module w8a8_mmio.
+
+6.15.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.15.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \w8a8_mmio..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~24 debug messages>
+
+6.15.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \w8a8_mmio.
+Performed a total of 0 changes.
+
+6.15.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\w8a8_mmio'.
+Removed a total of 0 cells.
+
+6.15.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.15.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \w8a8_mmio..
+
+6.15.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module w8a8_mmio.
+
+6.15.16. Finished OPT passes. (There is nothing left to do.)
+
+6.16. Executing MEMORY pass.
+
+6.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+6.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+6.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+6.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+6.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+6.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \w8a8_mmio..
+
+6.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+6.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+6.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \w8a8_mmio..
+
+6.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+6.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \w8a8_mmio..
+
+6.18. Executing OPT pass (performing simple optimizations).
+
+6.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module w8a8_mmio.
+<suppressed ~40 debug messages>
+
+6.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\w8a8_mmio'.
+<suppressed ~87 debug messages>
+Removed a total of 29 cells.
+
+6.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \w8a8_mmio..
+Removed 0 unused cells and 120 unused wires.
+<suppressed ~1 debug messages>
+
+6.18.5. Finished fast OPT passes.
+
+6.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+6.20. Executing OPT pass (performing simple optimizations).
+
+6.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module w8a8_mmio.
+
+6.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\w8a8_mmio'.
+Removed a total of 0 cells.
+
+6.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \w8a8_mmio..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~17 debug messages>
+
+6.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \w8a8_mmio.
+    New input vector for $reduce_and cell $auto$alumacc.cc:75:get_eq$629: { $auto$alumacc.cc:511:replace_alu$623 [31] $auto$alumacc.cc:511:replace_alu$623 [7:0] }
+    New input vector for $reduce_and cell $auto$alumacc.cc:75:get_eq$551: { $auto$alumacc.cc:511:replace_alu$545 [31] $auto$alumacc.cc:511:replace_alu$545 [7:0] }
+    Consolidated identical input bits for $mux cell $flatten\u_rq.$procmux$233:
+      Old ports: A=$flatten\u_rq.$6\rem[30:0], B={ $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$64_Y [30:1] $flatten\u_rq.$6\rem[30:0] [0] }, Y=$flatten\u_rq.$7\rem[30:0]
+      New ports: A=$flatten\u_rq.$6\rem[30:0] [30:1], B=$flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$64_Y [30:1], Y=$flatten\u_rq.$7\rem[30:0] [30:1]
+      New connections: $flatten\u_rq.$7\rem[30:0] [0] = $flatten\u_rq.$6\rem[30:0] [0]
+    Consolidated identical input bits for $mux cell $flatten\u_rq.$procmux$245:
+      Old ports: A=$flatten\u_rq.$5\rem[30:0], B={ $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$61_Y [30:2] $flatten\u_rq.$5\rem[30:0] [1:0] }, Y=$flatten\u_rq.$6\rem[30:0]
+      New ports: A=$flatten\u_rq.$5\rem[30:0] [30:2], B=$flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$61_Y [30:2], Y=$flatten\u_rq.$6\rem[30:0] [30:2]
+      New connections: $flatten\u_rq.$6\rem[30:0] [1:0] = $flatten\u_rq.$5\rem[30:0] [1:0]
+    Consolidated identical input bits for $mux cell $flatten\u_rq.$procmux$257:
+      Old ports: A=$flatten\u_rq.$4\rem[30:0], B={ $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$58_Y [30:3] $flatten\u_rq.$4\rem[30:0] [2:0] }, Y=$flatten\u_rq.$5\rem[30:0]
+      New ports: A=$flatten\u_rq.$4\rem[30:0] [30:3], B=$flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$58_Y [30:3], Y=$flatten\u_rq.$5\rem[30:0] [30:3]
+      New connections: $flatten\u_rq.$5\rem[30:0] [2:0] = $flatten\u_rq.$4\rem[30:0] [2:0]
+    Consolidated identical input bits for $mux cell $flatten\u_rq.$procmux$269:
+      Old ports: A=$flatten\u_rq.$3\rem[30:0], B={ $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$55_Y [30:4] $flatten\u_rq.$3\rem[30:0] [3:0] }, Y=$flatten\u_rq.$4\rem[30:0]
+      New ports: A=$flatten\u_rq.$3\rem[30:0] [30:4], B=$flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$55_Y [30:4], Y=$flatten\u_rq.$4\rem[30:0] [30:4]
+      New connections: $flatten\u_rq.$4\rem[30:0] [3:0] = $flatten\u_rq.$3\rem[30:0] [3:0]
+    Consolidated identical input bits for $mux cell $flatten\u_rq.$procmux$281:
+      Old ports: A=$flatten\u_rq.$2\rem[30:0], B={ $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$52_Y [30:5] $flatten\u_rq.$2\rem[30:0] [4:0] }, Y=$flatten\u_rq.$3\rem[30:0]
+      New ports: A=$flatten\u_rq.$2\rem[30:0] [30:5], B=$flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$52_Y [30:5], Y=$flatten\u_rq.$3\rem[30:0] [30:5]
+      New connections: $flatten\u_rq.$3\rem[30:0] [4:0] = $flatten\u_rq.$2\rem[30:0] [4:0]
+    Consolidated identical input bits for $mux cell $flatten\u_rq.$procmux$293:
+      Old ports: A={ $flatten\u_rq.$2\numerator[80:0] [30:7] $auto$alumacc.cc:431:extract_cmp_alu$492 [6:0] }, B={ $flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$49_Y [30:6] $auto$alumacc.cc:431:extract_cmp_alu$492 [5:0] }, Y=$flatten\u_rq.$2\rem[30:0]
+      New ports: A={ $flatten\u_rq.$2\numerator[80:0] [30:7] $auto$alumacc.cc:431:extract_cmp_alu$492 [6] }, B=$flatten\u_rq.$sub$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/q22_requantize_int8.sv:54$49_Y [30:6], Y=$flatten\u_rq.$2\rem[30:0] [30:6]
+      New connections: $flatten\u_rq.$2\rem[30:0] [5:0] = $auto$alumacc.cc:431:extract_cmp_alu$492 [5:0]
+    Consolidated identical input bits for $mux cell $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:107$11:
+      Old ports: A=2'00, B=2'10, Y=$ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:107$11_Y
+      New ports: A=1'0, B=1'1, Y=$ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:107$11_Y [1]
+      New connections: $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:107$11_Y [0] = 1'0
+    Consolidated identical input bits for $mux cell $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:126$16:
+      Old ports: A={ \i8 [7] \i8 [7] \i8 [7] \i8 [7] \i8 [7] \i8 [7] \i8 [7] \i8 [7] \i8 [7] \i8 [7] \i8 [7] \i8 [7] \i8 [7] \i8 [7] \i8 [7] \i8 [7] \i8 [7] \i8 [7] \i8 [7] \i8 [7] \i8 [7] \i8 [7] \i8 [7] \i8 [7] \i8 }, B=32'10000000000000000000000000000001, Y=$ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:126$16_Y
+      New ports: A={ \i8 [7] \i8 }, B=9'100000001, Y={ $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:126$16_Y [31] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:126$16_Y [7:0] }
+      New connections: $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:126$16_Y [30:8] = { $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:126$16_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:126$16_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:126$16_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:126$16_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:126$16_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:126$16_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:126$16_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:126$16_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:126$16_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:126$16_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:126$16_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:126$16_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:126$16_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:126$16_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:126$16_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:126$16_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:126$16_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:126$16_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:126$16_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:126$16_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:126$16_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:126$16_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:126$16_Y [7] }
+    Consolidated identical input bits for $mux cell $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:128$19:
+      Old ports: A=32'10000000000000000000000000000000, B={ \q5_11 [15] \q5_11 [15] \q5_11 [15] \q5_11 [15] \q5_11 [15] \q5_11 [15] \q5_11 [15] \q5_11 [15] \q5_11 [15] \q5_11 [15] \q5_11 [15] \q5_11 [15] \q5_11 [15] \q5_11 [15] \q5_11 [15] \q5_11 [15] \q5_11 }, Y=$ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:128$19_Y
+      New ports: A=17'10000000000000000, B={ \q5_11 [15] \q5_11 }, Y={ $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:128$19_Y [31] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:128$19_Y [15:0] }
+      New connections: $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:128$19_Y [30:16] = { $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:128$19_Y [15] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:128$19_Y [15] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:128$19_Y [15] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:128$19_Y [15] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:128$19_Y [15] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:128$19_Y [15] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:128$19_Y [15] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:128$19_Y [15] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:128$19_Y [15] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:128$19_Y [15] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:128$19_Y [15] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:128$19_Y [15] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:128$19_Y [15] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:128$19_Y [15] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:128$19_Y [15] }
+  Optimizing cells in module \w8a8_mmio.
+    Consolidated identical input bits for $mux cell $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17:
+      Old ports: A=$ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:126$16_Y, B=32'10000000000000000000000000000000, Y=$ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y
+      New ports: A={ $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:126$16_Y [31] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:126$16_Y [7:0] }, B=9'100000000, Y={ $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [31] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7:0] }
+      New connections: $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [30:8] = { $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7] }
+  Optimizing cells in module \w8a8_mmio.
+    Consolidated identical input bits for $mux cell $procmux$363:
+      Old ports: A=$ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:128$19_Y, B=$ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y, Y=\r_now
+      New ports: A={ $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:128$19_Y [31] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:128$19_Y [15:0] }, B={ $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [31] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7] $ternary$/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/shared/rtl/w8a8_mmio.sv:125$17_Y [7:0] }, Y={ \r_now [31] \r_now [15:0] }
+      New connections: \r_now [30:16] = { \r_now [15] \r_now [15] \r_now [15] \r_now [15] \r_now [15] \r_now [15] \r_now [15] \r_now [15] \r_now [15] \r_now [15] \r_now [15] \r_now [15] \r_now [15] \r_now [15] \r_now [15] }
+  Optimizing cells in module \w8a8_mmio.
+Performed a total of 13 changes.
+
+6.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\w8a8_mmio'.
+<suppressed ~45 debug messages>
+Removed a total of 15 cells.
+
+6.20.6. Executing OPT_SHARE pass.
+
+6.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \w8a8_mmio..
+
+6.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module w8a8_mmio.
+<suppressed ~1 debug messages>
+
+6.20.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.20.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \w8a8_mmio..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~17 debug messages>
+
+6.20.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \w8a8_mmio.
+Performed a total of 0 changes.
+
+6.20.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\w8a8_mmio'.
+Removed a total of 0 cells.
+
+6.20.14. Executing OPT_SHARE pass.
+
+6.20.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.20.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \w8a8_mmio..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+6.20.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module w8a8_mmio.
+
+6.20.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.20.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \w8a8_mmio..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~17 debug messages>
+
+6.20.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \w8a8_mmio.
+Performed a total of 0 changes.
+
+6.20.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\w8a8_mmio'.
+Removed a total of 0 cells.
+
+6.20.22. Executing OPT_SHARE pass.
+
+6.20.23. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.20.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \w8a8_mmio..
+
+6.20.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module w8a8_mmio.
+
+6.20.26. Finished OPT passes. (There is nothing left to do.)
+
+6.21. Executing TECHMAP pass (map to technology primitives).
+
+6.21.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/usr/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+6.21.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $ne.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper maccmap for cells of type $macc_v2.
+  add \u_q511.magnitude * { 1'1 \scale_q [22:0] } (32x24 bits, unsigned)
+Using extmapper simplemap for cells of type $eq.
+Using template $paramod$c96def1cdcef2eee3c62e5dfb7ba2dd09c9f74dd\_90_pmux for cells of type $pmux.
+Using extmapper simplemap for cells of type $reduce_or.
+Using template $paramod$0a77e3c00010cb33e399decd813a7380c6e25cba\_90_alu for cells of type $alu.
+Using template $paramod$befd47b1c77b68561d11d0cb61a0fae29b79f34c\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper simplemap for cells of type $adffe.
+Using extmapper simplemap for cells of type $adff.
+Using template $paramod$constmap:34cf00e0feaf4e95c6b2e6e153ecad585939c13d$paramod$5da6898266042afd96906a78b0a1b8bb91be4a4a\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Using template $paramod$constmap:335548e62e520ab0d4c34e2d781018523e0d289c$paramod$897626c44125ce452a5dc3e281439ddf01ec5dc3\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shr.
+Using template $paramod$f400fca9e9492d618653ae68ed45052d32dde4ff\_90_alu for cells of type $alu.
+Using template $paramod$4ccbe221165818e15f326ddee3d1183c7924e12f\_90_alu for cells of type $alu.
+Using template $paramod$c6baa65225090ac0a120feab1b920965244aa496\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $logic_or.
+Using template $paramod$5cb1145f78f77bcf634d0ce80160c66a74aad805\_90_alu for cells of type $alu.
+Using template $paramod$050f15daba5036a0512adf25d3c6631f629623f7\_90_alu for cells of type $alu.
+Using template $paramod$constmap:f0088fa2a6b3c58edc46e64463532b6dd47a9aa4$paramod$67d569f61a4f9beee32fbce17a7db7f4d7296ca9\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Using template $paramod$92488dc2decde91587f7c38f3db02161aab5ccff\_90_alu for cells of type $alu.
+Using template $paramod$02488ff6fa51b28bbfa470bdd9b0e548b3357746\_90_alu for cells of type $alu.
+Using template $paramod$constmap:2d1390769c8c0b8eb5b3240082a6ffc0700c7685$paramod$8e443c978030f4255433287ff51b861e98f40ce9\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Using template $paramod$6a42b6fefed750f8a1c58eab59479d960557103c\_90_alu for cells of type $alu.
+Using template $paramod$95569a3888209cc4790ae876a20853da2f5cfa55\_90_alu for cells of type $alu.
+Using template $paramod$d2e4b6f0c7f716f1ba629419c722269ccf19a775\_90_alu for cells of type $alu.
+Using template $paramod$e82d3fc1811c5751348a3964470632b35a435fc7\_90_alu for cells of type $alu.
+Using template $paramod$bf20f0d9d6970e76e8696adf2070a12d95a8945b\_90_alu for cells of type $alu.
+Using template $paramod$fc972a7a46956c1788f3cb5257b53c8f1df2d0cc\_90_alu for cells of type $alu.
+Using template $paramod$6cec72f304fe6ebbec50254c27380c88d9f328cc\_90_alu for cells of type $alu.
+Using template $paramod$c60348c84ea8ffa3a0572ccee27b0224a9c35e68\_90_alu for cells of type $alu.
+Using template $paramod$54e4c9cb9b91de47f77dda98b467227bad5bd3b6\_90_alu for cells of type $alu.
+Using template $paramod$dede20b204a41da7d7a700e5142941c5e1d9abb0\_90_alu for cells of type $alu.
+Using template $paramod$23633886f0e1ab63f414f1b99097a16104be16c7\_90_alu for cells of type $alu.
+Using template $paramod$0d4f9fc89f3bde7332a3681f7f7140a39c876313\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using template $paramod$fd7bfb1a4f3a7c2ac1a35670d0fa64ccc7b91841\_90_alu for cells of type $alu.
+Using template $paramod$cd54e322aa4265ca236096fe4bb634aaec4e39b4\_90_alu for cells of type $alu.
+Using template $paramod$18758953033a248684fca091132383c69e9b5bef\_90_alu for cells of type $alu.
+Using template $paramod$22b95c1bfeece9a7c6bf4fcd9399e4ee87091e97\_90_alu for cells of type $alu.
+Using template $paramod$d381c6727e32bb77510636a6afcdd24302bd25cb\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $and.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000111000 for cells of type $fa.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000110111 for cells of type $fa.
+Using template $paramod$7bd4281b5f3a80256512f7bfc730d1882f38423f\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001000 for cells of type $lcu.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000001010001 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001001 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000100000 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000001100000 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000110000 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010000 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000011000 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000001 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000011111 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000011110 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000011101 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000011100 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000011011 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000011010 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000011001 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000111000 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~13578 debug messages>
+
+6.22. Executing OPT pass (performing simple optimizations).
+
+6.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module w8a8_mmio.
+<suppressed ~7869 debug messages>
+
+6.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\w8a8_mmio'.
+<suppressed ~3360 debug messages>
+Removed a total of 1120 cells.
+
+6.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \w8a8_mmio..
+Removed 1098 unused cells and 3194 unused wires.
+<suppressed ~1099 debug messages>
+
+6.22.5. Finished fast OPT passes.
+
+6.23. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `w8a8_mmio'. Setting top module to w8a8_mmio.
+
+6.23.1. Analyzing design hierarchy..
+Top module:  \w8a8_mmio
+
+6.23.2. Analyzing design hierarchy..
+Top module:  \w8a8_mmio
+Removed 0 unused modules.
+
+6.24. Printing statistics.
+
+=== w8a8_mmio ===
+
+   Number of wires:               2448
+   Number of wire bits:          19663
+   Number of public wires:          50
+   Number of public wire bits:    1038
+   Number of ports:                 10
+   Number of port bits:            101
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              12825
+     $_AND_                       4787
+     $_DFFE_PN0P_                  167
+     $_DFF_PN0_                      1
+     $_MUX_                       3031
+     $_NOT_                        508
+     $_OR_                        1916
+     $_XOR_                       2412
+     $scopeinfo                      3
+
+6.25. Executing CHECK pass (checking for obvious problems).
+Checking module w8a8_mmio...
+Found and reported 0 problems.
+
+7. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell sky130_fd_sc_hd__dfxtp_1 (noninv, pins=3, area=20.02) is a direct match for cell type $_DFF_P_.
+  cell sky130_fd_sc_hd__dfrtn_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_NN0_.
+  cell sky130_fd_sc_hd__dfrtp_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_PN0_.
+  cell sky130_fd_sc_hd__dfstp_2 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN1_.
+  cell sky130_fd_sc_hd__edfxtp_1 (noninv, pins=4, area=30.03) is a direct match for cell type $_DFFE_PP_.
+  cell sky130_fd_sc_hd__dfbbn_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_NNN_.
+  cell sky130_fd_sc_hd__dfbbp_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \sky130_fd_sc_hd__dfxtp_1 _DFF_P_ (.CLK( C), .D( D), .Q( Q));
+    \sky130_fd_sc_hd__dfrtn_1 _DFF_NN0_ (.CLK_N( C), .D( D), .Q( Q), .RESET_B( R));
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \sky130_fd_sc_hd__dfrtp_1 _DFF_PN0_ (.CLK( C), .D( D), .Q( Q), .RESET_B( R));
+    \sky130_fd_sc_hd__dfstp_2 _DFF_PN1_ (.CLK( C), .D( D), .Q( Q), .SET_B( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    \sky130_fd_sc_hd__edfxtp_1 _DFFE_PP_ (.CLK( C), .D( D), .DE( E), .Q( Q));
+    \sky130_fd_sc_hd__dfbbn_1 _DFFSR_NNN_ (.CLK_N( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \sky130_fd_sc_hd__dfbbp_1 _DFFSR_PNN_ (.CLK( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+7.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~24 debug messages>
+Mapping DFF cells in module `\w8a8_mmio':
+  mapped 168 $_DFF_PN0_ cells to \sky130_fd_sc_hd__dfrtp_1 cells.
+
+8. Executing ABC pass (technology mapping using ABC).
+
+8.1. Extracting gate netlist of module `\w8a8_mmio' to `<abc-temp-dir>/input.blif'..
+Extracted 12821 gates and 13031 wires to a netlist network with 208 inputs and 200 outputs.
+
+8.1.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /home/TJC/.volare/volare/sky130/versions/7519dfb04400f224f140749cda44ee7de6f5e095/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.07 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_6" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfsbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfsbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_4".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__diode_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_8".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__edfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__edfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_0".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_8".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_bleeder_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_12" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_3" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_6" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__lpflow_inputisolatch_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfsbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfsbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_4".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "/home/TJC/.volare/volare/sky130/versions/7519dfb04400f224f140749cda44ee7de6f5e095/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use).  Time =     0.10 sec
+ABC: Memory =   19.85 MB. Time =     0.10 sec
+ABC: Warning: Detected 9 multi-output gates (for example, "sky130_fd_sc_hd__fa_1").
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+8.1.2. Re-integrating ABC results.
+ABC RESULTS:   sky130_fd_sc_hd__a2111oi_0 cells:        7
+ABC RESULTS:   sky130_fd_sc_hd__a211o_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__a211oi_1 cells:       33
+ABC RESULTS:   sky130_fd_sc_hd__a21bo_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a21boi_0 cells:      126
+ABC RESULTS:   sky130_fd_sc_hd__a21o_2 cells:      124
+ABC RESULTS:   sky130_fd_sc_hd__a21oi_1 cells:     2278
+ABC RESULTS:   sky130_fd_sc_hd__a221oi_1 cells:       13
+ABC RESULTS:   sky130_fd_sc_hd__a22oi_1 cells:      157
+ABC RESULTS:   sky130_fd_sc_hd__a2bb2oi_1 cells:       10
+ABC RESULTS:   sky130_fd_sc_hd__a311oi_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a31o_2 cells:       13
+ABC RESULTS:   sky130_fd_sc_hd__a31oi_1 cells:       96
+ABC RESULTS:   sky130_fd_sc_hd__a32oi_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__a41o_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__a41oi_1 cells:       33
+ABC RESULTS:   sky130_fd_sc_hd__and2_2 cells:       88
+ABC RESULTS:   sky130_fd_sc_hd__and2b_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__and3_2 cells:      172
+ABC RESULTS:   sky130_fd_sc_hd__and3b_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__clkinv_1 cells:     1225
+ABC RESULTS:   sky130_fd_sc_hd__lpflow_inputiso0p_1 cells:       14
+ABC RESULTS:   sky130_fd_sc_hd__maj3_1 cells:      209
+ABC RESULTS:   sky130_fd_sc_hd__mux2i_1 cells:       69
+ABC RESULTS:   sky130_fd_sc_hd__nand2_1 cells:     4831
+ABC RESULTS:   sky130_fd_sc_hd__nand3_1 cells:     1663
+ABC RESULTS:   sky130_fd_sc_hd__nand3b_1 cells:       40
+ABC RESULTS:   sky130_fd_sc_hd__nand4_1 cells:      381
+ABC RESULTS:   sky130_fd_sc_hd__nor2_1 cells:     2081
+ABC RESULTS:   sky130_fd_sc_hd__nor3_1 cells:      290
+ABC RESULTS:   sky130_fd_sc_hd__nor3b_1 cells:       18
+ABC RESULTS:   sky130_fd_sc_hd__nor4_1 cells:      104
+ABC RESULTS:   sky130_fd_sc_hd__nor4b_1 cells:        9
+ABC RESULTS:   sky130_fd_sc_hd__o2111a_1 cells:        8
+ABC RESULTS:   sky130_fd_sc_hd__o2111ai_1 cells:       27
+ABC RESULTS:   sky130_fd_sc_hd__o211a_1 cells:      214
+ABC RESULTS:   sky130_fd_sc_hd__o211ai_1 cells:      254
+ABC RESULTS:   sky130_fd_sc_hd__o21a_1 cells:      125
+ABC RESULTS:   sky130_fd_sc_hd__o21ai_0 cells:     1746
+ABC RESULTS:   sky130_fd_sc_hd__o21ba_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o21bai_1 cells:      157
+ABC RESULTS:   sky130_fd_sc_hd__o221a_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o221ai_1 cells:       13
+ABC RESULTS:   sky130_fd_sc_hd__o22a_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__o22ai_1 cells:       49
+ABC RESULTS:   sky130_fd_sc_hd__o2bb2ai_1 cells:       80
+ABC RESULTS:   sky130_fd_sc_hd__o311a_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o311ai_0 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o31a_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o31ai_1 cells:       45
+ABC RESULTS:   sky130_fd_sc_hd__o41a_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o41ai_1 cells:       24
+ABC RESULTS:   sky130_fd_sc_hd__or2_2 cells:       84
+ABC RESULTS:   sky130_fd_sc_hd__or2b_2 cells:        6
+ABC RESULTS:   sky130_fd_sc_hd__or3_2 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__or3b_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__xnor2_1 cells:      211
+ABC RESULTS:   sky130_fd_sc_hd__xnor3_4 cells:       62
+ABC RESULTS:   sky130_fd_sc_hd__xor2_1 cells:      565
+ABC RESULTS:   sky130_fd_sc_hd__xor3_4 cells:        9
+ABC RESULTS:        internal signals:    12623
+ABC RESULTS:           input signals:      208
+ABC RESULTS:          output signals:      200
+Removing temp directory.
+
+9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \w8a8_mmio..
+Removed 0 unused cells and 2819 unused wires.
+<suppressed ~14 debug messages>
+
+10. Executing HILOMAP pass (mapping to constant drivers).
+
+11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \w8a8_mmio..
+Removed 42 unused cells and 44 unused wires.
+<suppressed ~45 debug messages>
+
+12. Printing statistics.
+
+=== w8a8_mmio ===
+
+   Number of wires:              17796
+   Number of wire bits:          18495
+   Number of public wires:          35
+   Number of public wire bits:     734
+   Number of ports:                 10
+   Number of port bits:            101
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              17965
+     $scopeinfo                      3
+     sky130_fd_sc_hd__a2111oi_0      7
+     sky130_fd_sc_hd__a211o_2        2
+     sky130_fd_sc_hd__a211oi_1      33
+     sky130_fd_sc_hd__a21bo_2        1
+     sky130_fd_sc_hd__a21boi_0     126
+     sky130_fd_sc_hd__a21o_2       124
+     sky130_fd_sc_hd__a21oi_1     2278
+     sky130_fd_sc_hd__a221oi_1      13
+     sky130_fd_sc_hd__a22oi_1      157
+     sky130_fd_sc_hd__a2bb2oi_1     10
+     sky130_fd_sc_hd__a311oi_1       1
+     sky130_fd_sc_hd__a31o_2        13
+     sky130_fd_sc_hd__a31oi_1       96
+     sky130_fd_sc_hd__a32oi_1        3
+     sky130_fd_sc_hd__a41o_2         3
+     sky130_fd_sc_hd__a41oi_1       33
+     sky130_fd_sc_hd__and2_2        88
+     sky130_fd_sc_hd__and2b_2        1
+     sky130_fd_sc_hd__and3_2       172
+     sky130_fd_sc_hd__and3b_2        3
+     sky130_fd_sc_hd__clkinv_1    1225
+     sky130_fd_sc_hd__dfrtp_1      168
+     sky130_fd_sc_hd__lpflow_inputiso0p_1     14
+     sky130_fd_sc_hd__maj3_1       209
+     sky130_fd_sc_hd__mux2i_1       69
+     sky130_fd_sc_hd__nand2_1     4831
+     sky130_fd_sc_hd__nand3_1     1663
+     sky130_fd_sc_hd__nand3b_1      40
+     sky130_fd_sc_hd__nand4_1      381
+     sky130_fd_sc_hd__nor2_1      2081
+     sky130_fd_sc_hd__nor3_1       290
+     sky130_fd_sc_hd__nor3b_1       18
+     sky130_fd_sc_hd__nor4_1       104
+     sky130_fd_sc_hd__nor4b_1        9
+     sky130_fd_sc_hd__o2111a_1       8
+     sky130_fd_sc_hd__o2111ai_1     27
+     sky130_fd_sc_hd__o211a_1      214
+     sky130_fd_sc_hd__o211ai_1     254
+     sky130_fd_sc_hd__o21a_1       125
+     sky130_fd_sc_hd__o21ai_0     1746
+     sky130_fd_sc_hd__o21ba_2        1
+     sky130_fd_sc_hd__o21bai_1     157
+     sky130_fd_sc_hd__o221a_2        1
+     sky130_fd_sc_hd__o221ai_1      13
+     sky130_fd_sc_hd__o22a_2         3
+     sky130_fd_sc_hd__o22ai_1       49
+     sky130_fd_sc_hd__o2bb2ai_1     80
+     sky130_fd_sc_hd__o311a_2        2
+     sky130_fd_sc_hd__o311ai_0       2
+     sky130_fd_sc_hd__o31a_2         2
+     sky130_fd_sc_hd__o31ai_1       45
+     sky130_fd_sc_hd__o41a_2         1
+     sky130_fd_sc_hd__o41ai_1       24
+     sky130_fd_sc_hd__or2_2         84
+     sky130_fd_sc_hd__or2b_2         6
+     sky130_fd_sc_hd__or3_2          4
+     sky130_fd_sc_hd__or3b_2         1
+     sky130_fd_sc_hd__xnor2_1      211
+     sky130_fd_sc_hd__xnor3_4       62
+     sky130_fd_sc_hd__xor2_1       565
+     sky130_fd_sc_hd__xor3_4         9
+
+13. Executing Verilog backend.
+
+13.1. Executing BMUXMAP pass.
+
+13.2. Executing DEMUXMAP pass.
+Dumping module `\w8a8_mmio'.
+
+End of script. Logfile hash: 6d66df0c32, CPU: user 2.61s system 0.16s, MEM: 93.17 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 41% 1x abc (1 sec), 15% 36x opt_clean (0 sec), ...

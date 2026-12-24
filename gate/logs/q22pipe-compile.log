@@ -1,0 +1,1 @@
+{"top": "q22_requantize_int8_pipe", "nets": 8812, "elements": 7508, "flops": 1205, "macros": 0, "macro_instances": [], "instances_simulated": 6236, "physical_only_cells": {}, "max_level": 18, "undriven_nets": 8, "undriven_examples": ["rem[10] [2:0]", "rem[12] [1:0]", "rem[14] [0]", "rem[4] [5:0]", "rem[6] [4:0]", "rem[8] [3:0]", "rem[17]", "res[18]"]}

@@ -1,0 +1,9 @@
+=== A) header-only + 系统 fmt 12 头文件 ===
+t.cpp:(.text._ZN3fmt3v126detail17do_format_decimalIcmEEPT_S4_T0_i[_ZN3fmt3v126detail17do_format_decimalIcmEEPT_S4_T0_i]+0x3f): undefined reference to `fmt::v12::assert_fail(char const*, int, char const*)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /tmp/ccqMqEUL.o:t.cpp:(.text._ZN3fmt3v126detail9allocatorIcE8allocateEm[_ZN3fmt3v126detail9allocatorIcE8allocateEm]+0x37): more undefined references to `fmt::v12::assert_fail(char const*, int, char const*)' follow
+/usr/bin/x86_64-linux-gnu-ld.bfd: /tmp/ccqMqEUL.o: in function `std::remove_cv<std::remove_reference<std::back_insert_iterator<fmt::v12::basic_memory_buffer<char, 250ul, fmt::v12::detail::allocator<char> > >&>::type>::type fmt::v12::vformat_to<std::back_insert_iterator<fmt::v12::basic_memory_buffer<char, 250ul, fmt::v12::detail::allocator<char> > >&, 0>(std::back_insert_iterator<fmt::v12::basic_memory_buffer<char, 250ul, fmt::v12::detail::allocator<char> > >&, fmt::v12::basic_string_view<char>, fmt::v12::basic_format_args<fmt::v12::context>)':
+t.cpp:(.text._ZN3fmt3v1210vformat_toIRSt20back_insert_iteratorINS0_19basic_memory_bufferIcLm250ENS0_6detail9allocatorIcEEEEELi0EEENSt9remove_cvINSt16remove_referenceIT_E4typeEE4typeEOSC_NS0_17basic_string_viewIcEENS0_17basic_format_argsINS0_7contextEEE[_ZN3fmt3v1210vformat_toIRSt20back_insert_iteratorINS0_19basic_memory_bufferIcLm250ENS0_6detail9allocatorIcEEEEELi0EEENSt9remove_cvINSt16remove_referenceIT_E4typeEE4typeEOSC_NS0_17basic_string_viewIcEENS0_17basic_format_argsINS0_7contextEEE]+0x5e): undefined reference to `fmt::v12::detail::vformat_to(fmt::v12::detail::buffer<char>&, fmt::v12::basic_string_view<char>, fmt::v12::basic_format_args<fmt::v12::context>, fmt::v12::locale_ref)'
+collect2: error: ld returned 1 exit status
+  ❌ 失败
+=== B) 外部库 + 自建 spdlog 1.16 ===
+  ✅ 外部库链接成功

@@ -1,0 +1,5 @@
+=== RTL dump (含 warmup) 04:25:37 ===
+verilate rc=0
+685 /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/unit-tb-gpu/rtl_dump_gpu_pipe.txt
+  轨迹 685 周期
+cycles=685 checked=685 mismatched=1 races=0 windows=1

@@ -1,0 +1,9 @@
+=== 1) 下载 spdlog 1.15.3 ===
+=== 2) 用 OpenROAD 的 fmt 12 编译（header-only spdlog 库）===
+库: 1783098 字节
+符号检查:
+  err_handler_ 出现次数: 6
+=== 3) 用 1.15 库重新链接 ===
+rc=1
+collect2: fatal error: ld terminated with signal 9 [Killed]
+未生成

@@ -1,0 +1,33 @@
+=== 杀掉卡住的 find ===
+=== zstd 确认（不扫描）===
+lrwxrwxrwx 1 root root 16 Dec  5 14:58 /usr/lib/x86_64-linux-gnu/libzstd.so -> libzstd.so.1.5.7
+=== 继续 make（带上系统库路径）22:07:28 ===
+=== zstd 确认（不扫描）===
+lrwxrwxrwx 1 root root 16 Dec  5 14:58 /usr/lib/x86_64-linux-gnu/libzstd.so -> libzstd.so.1.5.7
+=== 继续 make（带上系统库路径）22:07:28 ===
+make rc=2 22:12:01
+--- 错误 ---
+/usr/bin/x86_64-linux-gnu-ld.bfd: <artificial>:(.text+0x4a20): undefined reference to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)'
+<artificial>:(.text+0x7394): undefined reference to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /tmp/ccXEoDqB.ltrans5.ltrans.o:<artificial>:(.text+0x77e3): more undefined references to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)' follow
+collect2: error: ld returned 1 exit status
+make[2]: *** [src/utl/test/cpp/CMakeFiles/TestCFileUtils.dir/build.make:136: src/utl/test/cpp/TestCFileUtils] Error 1
+make[1]: *** [CMakeFiles/Makefile2:12905: src/utl/test/cpp/CMakeFiles/TestCFileUtils.dir/all] Error 2
+collect2: error: ld returned 1 exit status
+make[2]: *** [src/utl/test/cpp/CMakeFiles/TestCFileUtils.dir/build.make:136: src/utl/test/cpp/TestCFileUtils] Error 1
+make[1]: *** [CMakeFiles/Makefile2:12905: src/utl/test/cpp/CMakeFiles/TestCFileUtils.dir/all] Error 2
+make: *** [Makefile:146: all] Error 2
+仍未生成 openroad
+make rc=2 22:12:02
+--- 错误 ---
+<artificial>:(.text+0x7394): undefined reference to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /tmp/ccXEoDqB.ltrans5.ltrans.o:<artificial>:(.text+0x77e3): more undefined references to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)' follow
+collect2: error: ld returned 1 exit status
+make[2]: *** [src/utl/test/cpp/CMakeFiles/TestCFileUtils.dir/build.make:136: src/utl/test/cpp/TestCFileUtils] Error 1
+make[1]: *** [CMakeFiles/Makefile2:12905: src/utl/test/cpp/CMakeFiles/TestCFileUtils.dir/all] Error 2
+collect2: error: ld returned 1 exit status
+make[2]: *** [src/utl/test/cpp/CMakeFiles/TestCFileUtils.dir/build.make:136: src/utl/test/cpp/TestCFileUtils] Error 1
+make[1]: *** [CMakeFiles/Makefile2:12905: src/utl/test/cpp/CMakeFiles/TestCFileUtils.dir/all] Error 2
+make: *** [Makefile:146: all] Error 2
+make: *** [Makefile:146: all] Error 2
+仍未生成 openroad

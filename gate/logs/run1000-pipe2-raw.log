@@ -1,0 +1,41 @@
+
+[1m== 1/4 设置绑定：delivery ==[0m
+绑定已设为: delivery
+
+[1m== 2/4 导出输入 ==[0m
+（该绑定已导出过，复用）
+输入: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/build/student-mini/input-v1/28ef8f5cc8087e29fcf934fb76c21faf6670f6c989c4832310739eda0522093a
+
+[1m== 3/4 构建并跑 1000 题（约 20 分钟） ==[0m
+{"work": "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/build/student-mini/cpu/20689c35e9571787bccf7ea4a18838dab97276922c62e9bc4194e2a9f014aeb4", "status": "BUILDING", "count": 1000}
+{
+  "work": "/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/build/student-mini/cpu/20689c35e9571787bccf7ea4a18838dab97276922c62e9bc4194e2a9f014aeb4",
+  "status": "HOLD",
+  "formal_baseline": false,
+  "input_sha256": "20689c35e9571787bccf7ea4a18838dab97276922c62e9bc4194e2a9f014aeb4",
+  "records_expected": 1000,
+  "cpu_affinity": [
+    0,
+    1
+  ],
+  "aggregate_8gib_cap_validated": false,
+  "resource_limits": {
+    "memory.max": "max",
+    "memory.swap.max": "max",
+    "cpu.max": "max 100000"
+  },
+  "build_seconds": 897.5813970739982,
+  "target_run_complete": false,
+  "reason": "ValueError: source changed during CPU replay",
+  "elapsed_seconds": 1031.2821499259953,
+  "artifacts": {
+    "build.log": "999ce1ab0d1a6716630ade54d5dd7f20143a66a45f1994bd4d3ef2059055fa4a",
+    "console.log": "dd04e5cbcadcbddcbd39b5be1e581f636ac7132615ccdbfd414506c775f4a93b",
+    "inputs.bin": "baafeaeb6b75e03a6df72a6841d043140154d74bfcbede6011eaf69948c83bf6",
+    "inputs.json": "47ca2609d790c0b47d6ec88cfa99d8d777b64fb006d11d3c9b45307ee6bd7312",
+    "soc/software/bios/bios.bin": "1e80cfb3d04907c706c0cfc8439d27181b6c1d7b97cd46ab7f6ad9764a06cb70",
+    "soc/gateware/obj_dir/Vsim": "39a27683fc88bc6b1f1c6dcc7bd95761e8300809bb2aa835a5bcbaa104e5e3d9",
+    "soc/gateware/sim.v": "88f3c1dbe79b9e82f2f66ff5373ea8816b074b9a3e362f441bf949e9cdfb43ad",
+    "soc/csr.csv": "e99770b8d5ebfe801b4e560fb86aaf233ce60ae9f79940ade08280d5ce05cbde"
+  }
+}

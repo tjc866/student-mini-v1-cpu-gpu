@@ -1,0 +1,52 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Executing script file `/tmp/flat.ys' --
+
+1. Executing Verilog-2005 frontend: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/variants/w8a8_lane_mapped.v
+Parsing Verilog input from `/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/variants/w8a8_lane_mapped.v' to AST representation.
+Generating RTLIL representation for module `\fp32_scale_check'.
+Generating RTLIL representation for module `\int32_scale_to_q5_11'.
+Generating RTLIL representation for module `\q22_requantize_int8'.
+Generating RTLIL representation for module `\w8a8_lane'.
+Successfully finished Verilog frontend.
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \w8a8_lane
+Used module:     \q22_requantize_int8
+Used module:     \int32_scale_to_q5_11
+Used module:         \fp32_scale_check
+
+2.2. Analyzing design hierarchy..
+Top module:  \w8a8_lane
+Used module:     \q22_requantize_int8
+Used module:     \int32_scale_to_q5_11
+Used module:         \fp32_scale_check
+Removed 0 unused modules.
+
+3. Executing FLATTEN pass (flatten design).
+Deleting now unused module q22_requantize_int8.
+Deleting now unused module int32_scale_to_q5_11.
+Deleting now unused module fp32_scale_check.
+<suppressed ~3 debug messages>
+
+4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \w8a8_lane..
+
+5. Executing Verilog backend.
+
+5.1. Executing BMUXMAP pass.
+
+5.2. Executing DEMUXMAP pass.
+Dumping module `\w8a8_lane'.
+
+End of script. Logfile hash: fe4f967209, CPU: user 3.49s system 0.44s, MEM: 646.66 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 74% 2x read_verilog (2 sec), 9% 1x opt_clean (0 sec), ...

@@ -1,0 +1,13 @@
+=== 综合 21:10:12 ===
+synth rc=0
+   Number of cells:              14004
+   Number of cells:              18928
+=== 快速 STA 21:10:18 ===
+sta rc=0 21:10:21
+STA_DONE
+           1.00   data arrival time
+          -1.00   data arrival time
+           9.23   slack (MET)
+          37.45   data arrival time
+         -37.45   data arrival time
+         -28.45   slack (VIOLATED)

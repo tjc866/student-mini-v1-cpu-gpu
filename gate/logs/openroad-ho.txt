@@ -1,0 +1,1012 @@
+=== 配置：header-only spdlog + 关 LTO 10:14:16 ===
+CMake Warning at CMakeLists.txt:89 (message):
+  OpenROAD git describe failed, using sha1 instead
+
+
+-- OpenROAD version: 90e29809c3d41f5ad289576e4c0c05b80c700bcd
+-- System name: Linux
+-- Compiler: GNU 15.2.0
+-- Build type: RELEASE
+-- Install prefix: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/install/OpenROAD
+-- C++ Standard: 20
+-- C++ Standard Required: ON
+-- C++ Extensions: OFF
+-- LTO/IPO is enabled
+-- Performing Test C_COMPILER_SUPPORTS__-std=c++17
+-- Performing Test C_COMPILER_SUPPORTS__-std=c++17 - Failed
+-- Performing Test CXX_COMPILER_SUPPORTS__-std=c++17
+-- Performing Test CXX_COMPILER_SUPPORTS__-std=c++17 - Success
+-- slang version: 10.0.0+f04e815
+-- Build STATIC library as: svlang
+-- {fmt} version: 12.1.0
+-- Build type: RELEASE
+-- Using remote fmt library
+-- Found system boost 1.90.0 at /usr/include
+-- Got YOSYS_SLANG_REVISION: 82effc8d9541be69e1ed3ec44759a4449f5d9247
+-- Got SLANG_REVISION: f04e81565793c768b747a8fd058f3e7aeceee1b5
+-- TCL library: /usr/lib/x86_64-linux-gnu/libtcl.so
+-- TCL header: /usr/include/tcl/tcl.h
+-- Found SWIG: /usr/bin/swig (found suitable version "4.4.0", minimum required is "4.3")
+-- boost: 1.90.0
+-- absl: 20250512
+-- GTest: 1.17.0
+-- spdlog: 1.15.3
+CMake Warning at src/CMakeLists.txt:222 (message):
+  spdlog: SPDLOG_FMT_EXTERNAL=ON
+
+
+-- Could NOT find Doxygen (missing: DOXYGEN_EXECUTABLE) 
+-- STA version: 3.1.0
+-- STA git sha: 779d47250b65b121ad22c70eb42e242292f9babf
+-- System name: Linux
+-- Compiler: GNU 15.2.0
+-- Build type: RELEASE
+-- Build CXX_FLAGS: -O3 -DNDEBUG
+-- Install prefix: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/install/OpenROAD
+-- IPO/LTO: enabled for Release builds
+-- TCL library: /usr/lib/x86_64-linux-gnu/libtcl.so
+-- TCL header: /usr/include/tcl/tcl.h
+-- std::format: available
+-- CUDD library: /usr/local/lib/libcudd.a
+-- CUDD header: /usr/local/include/cudd.h
+-- Found SWIG: /usr/bin/swig (found suitable version "4.4.0", minimum required is "3.0")
+-- SWIG version: 4.4.0
+-- STA library: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/build/libOpenSTA.a
+-- STA executable: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/build/sta
+-- Found OR-Tools: /opt/or-tools/lib/cmake/ortools (version: 9.14.6206)
+-- TCL library: /usr/lib/x86_64-linux-gnu/libtcl.so
+-- TCL header: /usr/include/tcl/tcl.h
+-- GUI is enabled
+-- Could NOT find VTune (missing: VTune_LIBRARIES VTune_INCLUDE_DIRS) 
+-- TCL library: /usr/lib/x86_64-linux-gnu/libtcl.so
+-- TCL header: /usr/include/tcl/tcl.h
+-- Tcl Extended disabled
+-- Python3 enabled
+-- 
+-- =========================================================
+--  OpenROAD Configuration Summary 
+-- =========================================================
+--  C++ Standard   : 20
+--  Build Type     : RELEASE
+--  GUI Support    : ON
+--  Python Bindings: ON
+--  Tests Enabled  : ON
+-- =========================================================
+--  Configuration complete.
+-- 
+-- Configuring done (178.4s)
+CMake Warning at src/CMakeLists.txt:294 (add_executable):
+  Cannot generate a safe runtime search path for target openroad because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/odb/test/cpp/CMakeLists.txt:11 (add_executable):
+  Cannot generate a safe runtime search path for target OdbGTests because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/odb/test/cpp/CMakeLists.txt:12 (add_executable):
+  Cannot generate a safe runtime search path for target TestCallBacks because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/odb/test/cpp/CMakeLists.txt:14 (add_executable):
+  Cannot generate a safe runtime search path for target TestModule because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/odb/test/cpp/CMakeLists.txt:16 (add_executable):
+  Cannot generate a safe runtime search path for target TestGroup because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/odb/test/cpp/CMakeLists.txt:17 (add_executable):
+  Cannot generate a safe runtime search path for target TestDbSet because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/odb/test/cpp/CMakeLists.txt:18 (add_executable):
+  Cannot generate a safe runtime search path for target TestGCellGrid because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/odb/test/cpp/CMakeLists.txt:19 (add_executable):
+  Cannot generate a safe runtime search path for target TestGCellTileSize
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/odb/test/cpp/CMakeLists.txt:22 (add_executable):
+  Cannot generate a safe runtime search path for target TestGuide because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/odb/test/cpp/CMakeLists.txt:23 (add_executable):
+  Cannot generate a safe runtime search path for target TestNetTrack because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/odb/test/cpp/CMakeLists.txt:24 (add_executable):
+  Cannot generate a safe runtime search path for target TestMaster because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/odb/test/cpp/CMakeLists.txt:26 (add_executable):
+  Cannot generate a safe runtime search path for target TestChips because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/odb/test/cpp/CMakeLists.txt:27 (add_executable):
+  Cannot generate a safe runtime search path for target Test3DBloxParser
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/odb/test/cpp/CMakeLists.txt:28 (add_executable):
+  Cannot generate a safe runtime search path for target Test3DBloxChecker
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/odb/test/cpp/CMakeLists.txt:29 (add_executable):
+  Cannot generate a safe runtime search path for target
+  Test3DBloxVerilogWriter because files in some directories may conflict with
+  libraries in implicit directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/odb/test/cpp/CMakeLists.txt:30 (add_executable):
+  Cannot generate a safe runtime search path for target TestSwapMaster
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/odb/test/cpp/CMakeLists.txt:31 (add_executable):
+  Cannot generate a safe runtime search path for target
+  TestSwapMasterUnusedPort because files in some directories may conflict
+  with libraries in implicit directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/odb/test/cpp/CMakeLists.txt:32 (add_executable):
+  Cannot generate a safe runtime search path for target TestSwapMasterLeaf
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/odb/test/cpp/CMakeLists.txt:33 (add_executable):
+  Cannot generate a safe runtime search path for target TestWriteReadDbHier
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/odb/test/cpp/CMakeLists.txt:34 (add_executable):
+  Cannot generate a safe runtime search path for target TestObjectType
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/odb/test/cpp/CMakeLists.txt:35 (add_executable):
+  Cannot generate a safe runtime search path for target TestDbStream because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/odb/test/cpp/CMakeLists.txt:15 (add_executable):
+  Cannot generate a safe runtime search path for target TestLef58Properties
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/odb/test/cpp/CMakeLists.txt:20 (add_executable):
+  Cannot generate a safe runtime search path for target TestJournal because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/odb/test/cpp/CMakeLists.txt:21 (add_executable):
+  Cannot generate a safe runtime search path for target TestAccessPoint
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/odb/test/cpp/CMakeLists.txt:25 (add_executable):
+  Cannot generate a safe runtime search path for target TestGDSIn because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/odb/test/cpp/scan/CMakeLists.txt:21 (add_executable):
+  Cannot generate a safe runtime search path for target TestScanChain because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/odb/src/swig/python/CMakeLists.txt:31 (add_executable):
+  Cannot generate a safe runtime search path for target odb_py-bin because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/odb/src/swig/tcl/CMakeLists.txt:35 (add_executable):
+  Cannot generate a safe runtime search path for target odbtcl-bin because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/dbSta/test/cpp/CMakeLists.txt:3 (add_executable):
+  Cannot generate a safe runtime search path for target TestHconn because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/dbSta/test/cpp/CMakeLists.txt:28 (add_executable):
+  Cannot generate a safe runtime search path for target TestDbSta because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/dbSta/test/cpp/CMakeLists.txt:57 (add_executable):
+  Cannot generate a safe runtime search path for target TestReadVerilog
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/dbSta/test/cpp/CMakeLists.txt:86 (add_executable):
+  Cannot generate a safe runtime search path for target TestWriteVerilog
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/dbSta/test/cpp/CMakeLists.txt:115 (add_executable):
+  Cannot generate a safe runtime search path for target TestLambertW because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/rsz/test/cpp/CMakeLists.txt:3 (add_executable):
+  Cannot generate a safe runtime search path for target TestBufRem1 because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/rsz/test/cpp/CMakeLists.txt:31 (add_executable):
+  Cannot generate a safe runtime search path for target TestBufferRemoval2
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/rsz/test/cpp/CMakeLists.txt:61 (add_executable):
+  Cannot generate a safe runtime search path for target TestBufferRemoval3
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/rsz/test/cpp/CMakeLists.txt:90 (add_executable):
+  Cannot generate a safe runtime search path for target TestResizer because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/rsz/test/cpp/CMakeLists.txt:120 (add_executable):
+  Cannot generate a safe runtime search path for target TestInsertBuffer
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/rsz/test/cpp/CMakeLists.txt:147 (add_executable):
+  Cannot generate a safe runtime search path for target TestNestedJournal
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/rsz/test/cpp/CMakeLists.txt:177 (add_executable):
+  Cannot generate a safe runtime search path for target TestResizerMt because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/rsz/test/cpp/CMakeLists.txt:205 (add_executable):
+  Cannot generate a safe runtime search path for target
+  TestRepairHoldRollback because files in some directories may conflict with
+  libraries in implicit directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/gpl/test/CMakeLists.txt:140 (add_executable):
+  Cannot generate a safe runtime search path for target mbff_test because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/gpl/test/CMakeLists.txt:171 (add_executable):
+  Cannot generate a safe runtime search path for target placer_base_test
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/dpl/test/CMakeLists.txt:99 (add_executable):
+  Cannot generate a safe runtime search path for target dpl_test because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/rmp/test/cpp/CMakeLists.txt:3 (add_executable):
+  Cannot generate a safe runtime search path for target RmpGTests because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/cts/test/CMakeLists.txt:56 (add_executable):
+  Cannot generate a safe runtime search path for target cts_unittest because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/cut/test/cpp/CMakeLists.txt:3 (add_executable):
+  Cannot generate a safe runtime search path for target CutGTests because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/grt/test/cpp/CMakeLists.txt:4 (add_executable):
+  Cannot generate a safe runtime search path for target TestCongestionNets
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/rcx/src/CMakeLists.txt:103 (add_executable):
+  Cannot generate a safe runtime search path for target rcxUnitTest because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/drt/CMakeLists.txt:157 (add_executable):
+  Cannot generate a safe runtime search path for target gcTest because files
+  in some directories may conflict with libraries in implicit directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/drt/CMakeLists.txt:157 (add_executable):
+  Cannot generate a safe runtime search path for target taTest because files
+  in some directories may conflict with libraries in implicit directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/dst/test/cpp/CMakeLists.txt:12 (add_executable):
+  Cannot generate a safe runtime search path for target TestWorker because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/dst/test/cpp/CMakeLists.txt:13 (add_executable):
+  Cannot generate a safe runtime search path for target TestBalancer because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/dst/test/cpp/CMakeLists.txt:14 (add_executable):
+  Cannot generate a safe runtime search path for target TestDistributed
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/dft/test/cpp/CMakeLists.txt:15 (add_executable):
+  Cannot generate a safe runtime search path for target TestScanArchitect
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/dft/test/cpp/CMakeLists.txt:19 (add_executable):
+  Cannot generate a safe runtime search path for target
+  TestScanArchitectHeuristic because files in some directories may conflict
+  with libraries in implicit directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/mpl/test/cpp/CMakeLists.txt:15 (add_executable):
+  Cannot generate a safe runtime search path for target TestSnapper because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/mpl/test/cpp/CMakeLists.txt:19 (add_executable):
+  Cannot generate a safe runtime search path for target
+  TestBlockMacroChannels because files in some directories may conflict with
+  libraries in implicit directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/mpl/test/cpp/CMakeLists.txt:25 (add_executable):
+  Cannot generate a safe runtime search path for target TestPusher because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/est/test/CMakeLists.txt:21 (add_executable):
+  Cannot generate a safe runtime search path for target
+  TestEstimateParasitics because files in some directories may conflict with
+  libraries in implicit directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/syn/test/CMakeLists.txt:18 (add_executable):
+  Cannot generate a safe runtime search path for target ir_test because files
+  in some directories may conflict with libraries in implicit directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/syn/test/CMakeLists.txt:18 (add_executable):
+  Cannot generate a safe runtime search path for target graph_test because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/syn/test/CMakeLists.txt:18 (add_executable):
+  Cannot generate a safe runtime search path for target parse_test because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/syn/test/CMakeLists.txt:25 (add_executable):
+  Cannot generate a safe runtime search path for target opt_test because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/syn/test/CMakeLists.txt:25 (add_executable):
+  Cannot generate a safe runtime search path for target bitblast_test because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/syn/test/CMakeLists.txt:31 (add_executable):
+  Cannot generate a safe runtime search path for target liveness_test because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/syn/test/CMakeLists.txt:37 (add_executable):
+  Cannot generate a safe runtime search path for target npn_test because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/syn/test/CMakeLists.txt:43 (add_executable):
+  Cannot generate a safe runtime search path for target abc_test because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/syn/test/CMakeLists.txt:43 (add_executable):
+  Cannot generate a safe runtime search path for target sm_test because files
+  in some directories may conflict with libraries in implicit directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/syn/test/CMakeLists.txt:43 (add_executable):
+  Cannot generate a safe runtime search path for target cm_test because files
+  in some directories may conflict with libraries in implicit directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/syn/test/CMakeLists.txt:51 (add_executable):
+  Cannot generate a safe runtime search path for target acd_test because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/syn/test/CMakeLists.txt:56 (add_executable):
+  Cannot generate a safe runtime search path for target elab_test because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/web/test/cpp/CMakeLists.txt:50 (add_executable):
+  Cannot generate a safe runtime search path for target TestTileGenerator
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/web/test/cpp/CMakeLists.txt:50 (add_executable):
+  Cannot generate a safe runtime search path for target TestRequestHandler
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/web/test/cpp/CMakeLists.txt:50 (add_executable):
+  Cannot generate a safe runtime search path for target TestSaveReport
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/web/test/cpp/CMakeLists.txt:50 (add_executable):
+  Cannot generate a safe runtime search path for target TestDebugGraphics
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/web/test/cpp/CMakeLists.txt:50 (add_executable):
+  Cannot generate a safe runtime search path for target TestGlyphCache
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/web/test/cpp/CMakeLists.txt:50 (add_executable):
+  Cannot generate a safe runtime search path for target TestClockTreeReport
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/web/test/cpp/CMakeLists.txt:50 (add_executable):
+  Cannot generate a safe runtime search path for target TestSaveImage because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/web/test/cpp/CMakeLists.txt:50 (add_executable):
+  Cannot generate a safe runtime search path for target TestSnap because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/web/test/cpp/CMakeLists.txt:50 (add_executable):
+  Cannot generate a safe runtime search path for target TestTimingCone
+  because files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/web/test/cpp/CMakeLists.txt:50 (add_executable):
+  Cannot generate a safe runtime search path for target TestCharts because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/web/test/cpp/CMakeLists.txt:50 (add_executable):
+  Cannot generate a safe runtime search path for target TestLabels because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/web/test/cpp/CMakeLists.txt:50 (add_executable):
+  Cannot generate a safe runtime search path for target
+  TestSaveDisplayControls because files in some directories may conflict with
+  libraries in implicit directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+CMake Warning at src/web/test/cpp/CMakeLists.txt:50 (add_executable):
+  Cannot generate a safe runtime search path for target TestGif because files
+  in some directories may conflict with libraries in implicit directories:
+
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /opt/or-tools/lib
+
+  Some of these libraries may not be found correctly.
+
+
+-- Generating done (140.7s)
+-- Build files have been written to: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/third_party/src/openroad-flow-scripts/tools/OpenROAD/build
+cmake rc=0
+=== 全量重编 -j2 10:19:36 ===
+make rc=137 12:27:02
+未生成

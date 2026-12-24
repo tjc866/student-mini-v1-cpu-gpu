@@ -1,0 +1,5 @@
+=== 综合 21:19:56 ===
+synth rc=1
+=== 快速 STA 21:19:56 ===
+Error: sta_pipe2.tcl, 3 cannot read file /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/unit/w8a8_mmio_pipe2.v.
+--- 最慢单元 ---

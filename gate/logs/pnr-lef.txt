@@ -1,0 +1,21 @@
+=== 可用的 LEF 文件 ===
+total 1860
+drwxr-xr-x  2 TJC TJC    4096 Dec 10 19:57 .
+drwxr-xr-x 11 TJC TJC    4096 Dec 10 19:57 ..
+-rw-r--r--  1 TJC TJC 1895079 Dec 10 19:57 sky130_fd_sc_hd.lef
+sky130_fd_sc_hd.tlef
+=== 其他 sky130 LEF ===
+/home/TJC/.volare/volare/sky130/versions/7519dfb04400f224f140749cda44ee7de6f5e095/sky130A/libs.tech/openlane/custom_cells/lef/sky130_ef_io_core.lef
+/home/TJC/.volare/volare/sky130/versions/7519dfb04400f224f140749cda44ee7de6f5e095/sky130A/libs.tech/openlane/custom_cells/lef/sky130_fd_io_core.lef
+/home/TJC/.volare/volare/sky130/versions/7519dfb04400f224f140749cda44ee7de6f5e095/sky130A/libs.ref/sky130_fd_pr/lef/sky130_fd_pr.lef
+/home/TJC/.volare/volare/sky130/versions/7519dfb04400f224f140749cda44ee7de6f5e095/sky130A/libs.ref/sky130_fd_io/lef/sky130_fd_io.lef
+/home/TJC/.volare/volare/sky130/versions/7519dfb04400f224f140749cda44ee7de6f5e095/sky130A/libs.ref/sky130_fd_io/lef/sky130_ef_io.lef
+/home/TJC/.volare/volare/sky130/versions/7519dfb04400f224f140749cda44ee7de6f5e095/sky130A/libs.ref/sky130_sram_macros/lef/sky130_sram_2kbyte_1rw1r_32x512_8.lef
+/home/TJC/.volare/volare/sky130/versions/7519dfb04400f224f140749cda44ee7de6f5e095/sky130A/libs.ref/sky130_sram_macros/lef/sky130_sram_1kbyte_1rw1r_32x256_8.lef
+/home/TJC/.volare/volare/sky130/versions/7519dfb04400f224f140749cda44ee7de6f5e095/sky130A/libs.ref/sky130_sram_macros/lef/sram_1rw1r_32_256_8_sky130.lef
+/home/TJC/.volare/volare/sky130/versions/7519dfb04400f224f140749cda44ee7de6f5e095/sky130A/libs.ref/sky130_sram_macros/lef/sky130_sram_1kbyte_1rw1r_8x1024_8.lef
+/home/TJC/.volare/volare/sky130/versions/7519dfb04400f224f140749cda44ee7de6f5e095/sky130A/libs.ref/sky130_fd_sc_hvl/lef/sky130_fd_sc_hvl.lef
+--- 试: 只读 cell LEF（含 tech） ---
+  ✅ 成功
+--- 试: tlef 然后 cell lef ---
+[ERROR ORD-2013] instance _057630_ LEF master sky130_fd_sc_hd__clkinv_1 not found.

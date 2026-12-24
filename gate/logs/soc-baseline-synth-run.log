@@ -1,0 +1,2 @@
+.agent/soc_baseline_synth.sh: line 20:   684 Killed                     timeout -k 10 3600 yosys /tmp/soc_base.ys > "$LOG" 2>&1
+yosys rc=137

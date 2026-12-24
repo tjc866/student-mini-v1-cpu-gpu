@@ -1,0 +1,17 @@
+pl_cnt -> pl_sr shift register
+82:  logic [21:0] pl_sr;
+84:    if (!rst_ni) pl_sr <= '0;
+85:    else if (wr && adr_q[3:0] <= 4'h3) pl_sr <= {pl_sr[20:0], 1'b1};
+86:    else pl_sr <= {pl_sr[20:0], 1'b0};
+88:  wire pl_busy = |pl_sr;
+98:      ack_q <= req && (!is_res_read || !pl_busy);
+=== 1) Verilator 4741 向量 17:59:07 ===
+build rc=0
+vectors=4741 checked=4741 mismatches=0 cycles=208609
+=== 2) 轨迹 + 综合 17:59:18 ===
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/vecmmio_pipe2.trace: 208604 周期，140708 行
+synth rc=0
+   Number of cells:              14418
+   Number of cells:              16891
+=== 3) gatesim 比对 17:59:24 ===
+cycles=208609 checked=208604 mismatched=39850 races=0 windows=1

@@ -1,0 +1,15 @@
+=== 快速 STA（新网表 unit_final.v，无寄生）21:00:17 ===
+rc=0
+STA_DONE
+           1.00   data arrival time
+          -1.00   data arrival time
+           9.23   slack (MET)
+          40.54   data arrival time
+         -40.54   data arrival time
+         -31.54   slack (VIOLATED)
+--- 最慢 5 个单元 ---
+3.89 _27944_/Y (sky130_fd_sc_hd__a21oi_1)
+2.56 _27946_/Y (sky130_fd_sc_hd__clkinv_1)
+2.23 _18303_/Y (sky130_fd_sc_hd__nor2_1)
+2.19 _18304_/Y (sky130_fd_sc_hd__clkinv_1)
+1.61 _18073_/Y (sky130_fd_sc_hd__clkinv_1)

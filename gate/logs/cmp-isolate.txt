@@ -1,0 +1,26 @@
+=== 1) 单独综合 fp32_scale_check ===
+synth rc=0
+   Number of cells:                 42
+=== 2) 编译 gatesim ===
+compile rc=0
+{
+  "top": "fp32_scale_check",
+  "nets": 76,
+  "elements": 42,
+  "flops": 0,
+  "macros": 0,
+  "macro_instances": [],
+  "instances_simulated": 42,
+  "physical_only_cells": {},
+  "max_level": 5,
+  "undriven_nets": 0,
+  "undriven_examples": [],
+=== 3) 生成测试向量 ===
+测试向量: [('0x183a8b5', 0), ('0x37800000', 1), ('0x47800000', 1), ('0x377fffff', 0), ('0x47800001', 0), ('0x0', 0), ('0x3f800000', 1), ('0xff800000', 0), ('0x7f800000', 0), ('0xb7800000', 0)]
+=== 4) 回放 ===
+rc=134
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+    d=json.load(open('/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/cmp-test/out/gatesim.json'))
+                ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/cmp-test/out/gatesim.json'

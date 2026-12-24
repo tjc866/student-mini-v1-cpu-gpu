@@ -1,0 +1,13 @@
+=== 重新综合 16:52:37 ===
+synth rc=0
+   Number of cells:              12825
+   Number of cells:              17965
+=== 后台起 P&R 16:52:42 ===
+synth rc=0
+   Number of cells:              12825
+   Number of cells:              17965
+=== 后台起 P&R 16:52:43 ===
+PID: 12046
+12048
+PID: 12046
+12048

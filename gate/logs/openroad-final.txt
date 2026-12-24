@@ -1,0 +1,15 @@
+=== 1) 删除 -flto ===
+删除后含 -flto: 0
+spdlog: /home/TJC/tools/local/lib/libspdlog.a
+=== 2) 链接 09:51:36 ===
+rc=2 10:07:23
+<artificial>:(.text.unlikely+0x29d): undefined reference to `spdlog::logger::err_handler_(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: <artificial>:(.text.unlikely+0x342): undefined reference to `spdlog::logger::err_handler_(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: <artificial>:(.text.unlikely+0x387): undefined reference to `spdlog::logger::err_handler_(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'
+<artificial>:(.text.unlikely+0x6f3): undefined reference to `spdlog::logger::err_handler_(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: <artificial>:(.text.unlikely+0x75c): undefined reference to `spdlog::logger::err_handler_(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'
+仍未生成
+make[3]: *** [src/CMakeFiles/openroad.dir/build.make:486: bin/openroad] Error 1
+make[2]: *** [CMakeFiles/Makefile2:4768: src/CMakeFiles/openroad.dir/all] Error 2
+make[1]: *** [CMakeFiles/Makefile2:4775: src/CMakeFiles/openroad.dir/rule] Error 2
+make: *** [Makefile:335: openroad] Error 2

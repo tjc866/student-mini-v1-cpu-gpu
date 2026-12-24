@@ -1,0 +1,82 @@
+[  0%] Built target stb_truetype
+[  0%] Built target linenoise
+[  0%] Built target linenoise
+[  0%] Built target stb_truetype
+[  0%] Built target lodepng
+[  0%] Built target defzlib
+[  0%] Built target defzlib
+[  0%] Built target fmt
+[  0%] Built target fmt
+[  0%] Built target lefzlib
+[  1%] Built target lef
+[  1%] Built target lef
+[  1%] Built target cli_completer
+[  1%] Built target cli_completer
+[  2%] Built target def
+[  2%] Built target gui_RUNTIME_HEADER
+[  2%] Built target def
+[  2%] Built target gui_RUNTIME_HEADER
+[  2%] Built target Munkres
+[  2%] Built target Munkres
+[  2%] Built target utl_py
+[  2%] Built target utl_py
+[  2%] Built target sta_swig_swig_compilation
+[  2%] Built target sta_swig_swig_compilation
+[  2%] Linking CXX executable fft_test
+[  2%] Linking CXX executable fft_test
+[  2%] Built target fft_test
+[  2%] Built target fft_test
+[  4%] Built target utl_lib
+[  4%] Built target utl_lib
+[  4%] Generating messages.checked
+[  4%] Generating messages.checked
+[  4%] Built target ppl_messages
+[  4%] Built target ppl_messages
+[  4%] Built target dst_lib
+[  4%] Generating messages.checked
+[  4%] Generating messages.checked
+[  4%] Built target utl_messages
+[  4%] Generating messages.checked
+[  4%] Generating messages.checked
+[  4%] Built target dst_messages
+[  4%] Built target dst_messages
+[  4%] Building CXX object src/utl/test/cpp/CMakeFiles/TestCFileUtils.dir/TestCFileUtils.cpp.o
+[  4%] Building CXX object src/utl/test/cpp/CMakeFiles/TestCFileUtils.dir/TestCFileUtils.cpp.o
+[  4%] Linking CXX executable TestCFileUtils
+[  4%] Linking CXX executable TestCFileUtils
+/usr/bin/x86_64-linux-gnu-ld.bfd: /tmp/cc2EacGd.ltrans5.ltrans.o: in function `void spdlog::logger::log_<char const* const&, char const* const&, int&, int const&, char const* const&>(spdlog::source_loc, spdlog::level::level_enum, fmt::v12::basic_string_view<char>, char const* const&, char const* const&, int&, int const&, char const* const&) [clone .constprop.0]':
+<artificial>:(.text+0x39f7): undefined reference to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /tmp/cc2EacGd.ltrans5.ltrans.o: in function `void utl::Logger::error<unsigned long, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >(utl::ToolId, int, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, unsigned long const&, unsigned long const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) [clone .constprop.0]':
+<artificial>:(.text+0x3e1a): undefined reference to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /tmp/cc2EacGd.ltrans5.ltrans.o: in function `utl::GetContents[abi:cxx11](_IO_FILE*, utl::Logger*)':
+<artificial>:(.text+0x47f3): undefined reference to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: <artificial>:(.text+0x4a20): undefined reference to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /tmp/cc2EacGd.ltrans5.ltrans.o: in function `void utl::Logger::warn<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >(utl::ToolId, int, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) [clone .constprop.0]':
+<artificial>:(.text+0x7394): undefined reference to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /tmp/cc2EacGd.ltrans5.ltrans.o:<artificial>:(.text+0x77e3): more undefined references to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)' follow
+/usr/bin/x86_64-linux-gnu-ld.bfd: /tmp/ccXEoDqB.ltrans5.ltrans.o: in function `void spdlog::logger::log_<char const* const&, char const* const&, int&, int const&, char const* const&>(spdlog::source_loc, spdlog::level::level_enum, fmt::v12::basic_string_view<char>, char const* const&, char const* const&, int&, int const&, char const* const&) [clone .constprop.0]':
+<artificial>:(.text+0x39f7): undefined reference to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /tmp/ccXEoDqB.ltrans5.ltrans.o: in function `void utl::Logger::error<unsigned long, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >(utl::ToolId, int, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, unsigned long const&, unsigned long const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) [clone .constprop.0]':
+<artificial>:(.text+0x3e1a): undefined reference to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /tmp/ccXEoDqB.ltrans5.ltrans.o: in function `utl::GetContents[abi:cxx11](_IO_FILE*, utl::Logger*)':
+<artificial>:(.text+0x47f3): undefined reference to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: <artificial>:(.text+0x4a20): undefined reference to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /tmp/ccXEoDqB.ltrans5.ltrans.o: in function `void utl::Logger::warn<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >(utl::ToolId, int, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) [clone .constprop.0]':
+<artificial>:(.text+0x7394): undefined reference to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /tmp/ccXEoDqB.ltrans5.ltrans.o:<artificial>:(.text+0x77e3): more undefined references to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v12::basic_string_view<char>, spdlog::level::level_enum, fmt::v12::basic_string_view<char>)' follow
+collect2: error: ld returned 1 exit status
+make[2]: *** [src/utl/test/cpp/CMakeFiles/TestCFileUtils.dir/build.make:136: src/utl/test/cpp/TestCFileUtils] Error 1
+make[1]: *** [CMakeFiles/Makefile2:12905: src/utl/test/cpp/CMakeFiles/TestCFileUtils.dir/all] Error 2
+make[1]: *** Waiting for unfinished jobs....
+collect2: error: ld returned 1 exit status
+make[2]: *** [src/utl/test/cpp/CMakeFiles/TestCFileUtils.dir/build.make:136: src/utl/test/cpp/TestCFileUtils] Error 1
+make[1]: *** [CMakeFiles/Makefile2:12905: src/utl/test/cpp/CMakeFiles/TestCFileUtils.dir/all] Error 2
+make[1]: *** Waiting for unfinished jobs....
+[ 10%] Built target OpenSTA
+[ 10%] Built target OpenSTA
+[ 14%] Built target slang_slang
+[ 14%] Built target slang_slang
+[ 55%] Built target libabc
+make: *** [Makefile:146: all] Error 2
+[ 55%] Built target libabc
+make: *** [Makefile:146: all] Error 2

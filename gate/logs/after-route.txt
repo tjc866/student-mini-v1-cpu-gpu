@@ -1,0 +1,8 @@
+=== DRC ===
+=== 时序 ===
+=== 时序 ===
+=== SPEF ===
+=== SPEF ===
+NO SPEF yet: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/pnr/unit_final.spef
+=== DONE ===
+=== DONE ===

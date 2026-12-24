@@ -1,0 +1,17 @@
+=== 1) Verilator 4741 向量 17:54:42 ===
+build rc=0
+vectors=4741 checked=4741 mismatches=0 cycles=208609
+=== 2) 转轨迹 + 综合 17:54:53 ===
+/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/vecmmio_pipe2.trace: 208604 周期，140708 行
+synth rc=1
+=== 3) gatesim 比对 17:54:54 ===
+compile rc=0
+replay rc=1
+cycles=208609 checked=208604 mismatched=39850 races=0 windows=1
+=== 4) 快速 STA 17:55:01 ===
+           1.00   data arrival time
+          -1.00   data arrival time
+           9.23   slack (MET)
+           6.72   data arrival time
+          -6.72   data arrival time
+           3.18   slack (MET)

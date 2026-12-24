@@ -1,0 +1,20 @@
+=== 1) 确认端口宽度 ===
+  input clk_i;
+  input [1:0] in_op_i;
+  input [31:0] in_scale_i;
+  input in_valid_i;
+  input [63:0] in_value_i;
+  output [31:0] out_result_o;
+  output [1:0] out_status_o;
+  output out_valid_o;
+  input rst_ni;
+=== 2) 重新转轨迹（in_op_i = 2 位）===
+  轨迹: 400 周期 410 行
+=== 3) 回放 ===
+rc=4
+port in_value_i width 32 not in netlist
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+    d=json.load(open('/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/unit-tb-gpu/out/gatesim.json'))
+                ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/unit-tb-gpu/out/gatesim.json'

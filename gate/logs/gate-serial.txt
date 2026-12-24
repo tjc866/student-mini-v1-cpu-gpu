@@ -1,0 +1,4 @@
+[serial-only 全量] checked=110008 mismatched=49850 bits=5 7 9
+[serial-only 全量] checked=110008 mismatched=49850 bits=5 7 9
+[serial-only delay2] checked=110006 mismatched=49857 bits=5 7 9
+[serial-only delay2] checked=110006 mismatched=49857 bits=5 7 9

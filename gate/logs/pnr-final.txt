@@ -1,0 +1,13 @@
+=== 输入检查 ===
+  ✅ openroad
+  ✅ sky130_fd_sc_hd__tt_025C_1v80.lib
+  ✅ sky130_fd_sc_hd.lef
+  ✅ sky130_fd_sc_hd.tlef
+  ✅ w8a8_mmio_fast.v
+=== P&R 15:39:43 ===
+rc=1 15:39:45
+[WARNING ODB-0229] Error: library (sky130_fd_sc_hd) already exists
+[ERROR ORD-2013] instance _057630_ LEF master sky130_fd_sc_hd__clkinv_1 not found.
+Error: final.tcl, 5 ORD-2013
+=== 面积 ===
+=== 时序（前 15 行）===

@@ -1,0 +1,6 @@
+liberty: /home/TJC/.volare/volare/sky130/versions/7519dfb04400f224f140749cda44ee7de6f5e095/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+vexriscv: /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/sources/build/vexriscv-profiles/VexRiscv_Full_4k.v
+=== 综合 12:50:15 ===
+rc=1 12:50:16
+ERROR: Module `\student_mini_native_dma_bridge' referenced in module `\sim' in cell `\student_mini_native_dma_bridge' is not part of the design.
+未生成

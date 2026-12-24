@@ -1,0 +1,21 @@
+=== 1) 给 Nano 源码接上硬件换算 ===
+=== 2) BIOS 加编译开关 ===
+CFLAGS += -DCOURSE_W8A8_MMIO -ffp-contract=off -fno-fast-math -I$(UPSTREAM_BIOS_DIRECTORY) -I$(COURSE_NATIVE_IMAGE_DIR) -I$(COURSE_ROOT)/software/include
+=== 3) 跑优化版（用第一个镜像即可，与其他会话算力相同）===
+rc=0
+--- 优化版结果 ---
+STUDENT_NATIVE_CPU_BEGIN prompt_tokens=7 max_tokens=12
+STUDENT_NATIVE_CPU status=0 count=7 cycles=0:7069127 instructions=0:4136758 ibus_bytes=0:2057728 dbus_bytes=0:1083648 dma_bytes=0:0
+STUDENT_NATIVE_TOKEN step=0 token=67 elapsed_cycles=0:2675318 hidden=befd,3f09,c032,c04d,be97,3eb1,3dee,3fb3,3f22,bfb7,bfea,bf5c,4005,bfdf,c001,bf8c
+STUDENT_NATIVE_TOKEN step=1 token=73 elapsed_cycles=0:3351426 hidden=3f44,bf9a,4005,401c,3fec,bffc,400a,3f8a,4028,3d9a,3f27,4029,3f1a,bfb1,3dd0,3d90
+STUDENT_NATIVE_TOKEN step=2 token=58 elapsed_cycles=0:4051905 hidden=bfca,3fac,bf8d,bfa7,3ee0,bf82,bf0d,4041,c01e,c004,bf08,3fad,bfac,3ffb,bf24,c002
+STUDENT_NATIVE_TOKEN step=3 token=30 elapsed_cycles=0:4771753 hidden=3f88,c032,bf36,c020,3f97,3f8a,bfd8,3fe0,c006,3f92,bf29,3e9e,3f9f,be02,bf9d,c028
+STUDENT_NATIVE_TOKEN step=4 token=68 elapsed_cycles=0:5515451 hidden=3e40,bf1b,bfa1,bfd6,3eec,3fab,3da1,c025,beb9,c00e,bf8d,4068,bfb6,3f52,3ff1,bfca
+STUDENT_NATIVE_TOKEN step=5 token=8 elapsed_cycles=0:6281354 hidden=3f83,bff2,bdbe,bfee,3e95,c058,3fe8,c01e,3ef9,bfde,bec5,3fac,3f8b,c001,3e85,bf84
+STUDENT_NATIVE_TOKEN step=6 token=4 elapsed_cycles=0:7068896 hidden=3f07,3e40,3fb6,401d,bfca,3f1f,3ff7,c009,c00a,3f3a,bf86,3fd0,3f0c,bfec,3fdc,c017
+STUDENT_NATIVE_OPERATOR op=1 cycles=0:178265
+STUDENT_NATIVE_OPERATOR op=2 cycles=0:324159
+STUDENT_NATIVE_OPERATOR op=3 cycles=0:646617
+STUDENT_NATIVE_CPU_COMPLETE count=7 p1=1 p2=6 p3=26
+=== 4) 还原源码与 Makefile ===
+已还原

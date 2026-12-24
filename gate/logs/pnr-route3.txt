@@ -1,0 +1,9 @@
+=== 1) 重新综合（hilomap）===
+synth rc=0
+   Number of cells:              49062
+-rwxrwxrwx 1 TJC TJC 6.9M Dec 14 19:48 /mnt/d/Tjc/yangchengshi/student-mini-v1-cpu-gpu/gate/unit/w8a8_mmio_tie.v
+=== 2) P&R + 布线 ===
+rc=1 19:48:56
+[ERROR DRT-0073] No access point for clkload10/A (sky130_fd_sc_hd__clkinv_1).
+[ERROR DRT-0073] No access point for clkload12/A (sky130_fd_sc_hd__bufinv_16).
+Error: route3.tcl, 16 DRT-0073

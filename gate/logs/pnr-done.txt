@@ -1,0 +1,28 @@
+=== P&R 15:57:38 ===
+rc=0 15:58:07
+PNR_DONE
+--- 面积 ---
+Design area 306411 um^2 35% utilization.
+--- 时序（WNS/TNS）---
+Startpoint: rst_ni (input port clocked by clk)
+Endpoint: _115379_ (recovery check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (propagated)
+   1.0000    1.0000 ^ input external delay
+   0.0000    1.0000 ^ rst_ni (in)
+   0.0000    1.0000 ^ _115379_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+             1.0000   data arrival time
+
+  10.0000   10.0000   clock clk (rise edge)
+   0.3691   10.3691   clock network delay (propagated)
+   0.0000   10.3691   clock reconvergence pessimism
+            10.3691 ^ _115379_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.2689   10.6380   library recovery time
+            10.6380   data required time
+-------------------------------------------------------------
+            10.6380   data required time

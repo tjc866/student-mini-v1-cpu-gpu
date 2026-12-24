@@ -1,0 +1,4 @@
+=== 构建 21:08:32 ===
+build rc=0
+=== 跑 4741 向量 21:08:41 ===
+vectors=4741 checked=4741 mismatches=0 cycles=151717

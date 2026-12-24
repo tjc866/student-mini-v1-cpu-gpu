@@ -1,0 +1,14 @@
+=== 1) 清洗网表名 ===
+清洗完成: 7054928 → 7054652 字符
+残留反斜杠标识符: 0
+=== 2) 编译 gatesim ===
+compile rc=0
+nets 57909 flops 57 undriven 60
+undriven_examples: ['u_rq_shift[31]', 'u_q511_shift[31]', 'u_q511_extended[0]', 'u_q511_extended[1]', 'u_q511_extended[2]', 'u_q511_extended[3]', 'u_q511_extended[4]', 'u_q511_extended[5]', 'u_q511_extended[6]', 'u_q511_extended[7]', 'u_q511_extended[8]', 'u_q511_extended[9]', 'u_q511_extended[10]', 'u_q511_extended[11]', 'u_q511_extended[12]', 'u_q511_extended[13]', 'u_q511_extended[14]', 'u_q511_extended[15]', 'u_q511_extended[16]', 'u_q511_extended[17]']
+=== 3) 回放 ===
+rc=1
+  cycles = 414
+  checked_cycles = 400
+  mismatched_cycles = 400
+  first_mismatch_cycle = 14
+  first_mismatch_bits = 0 3 4 11 12 33 34 

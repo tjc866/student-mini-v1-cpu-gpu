@@ -1,0 +1,16 @@
+[--reset-cycles 64]  checked=201  mismatched=66
+[--reset-cycles 64]  checked=201  mismatched=66
+[--reset-active0]  checked=201  mismatched=201
+[--reset-active0]  checked=201  mismatched=201
+[--reset-cycles 64 --mask-invert]  checked=201  mismatched=201
+[--reset-cycles 64 --mask-invert]  checked=201  mismatched=201
+[--reset-cycles 64 --cmd csr]  checked=201  mismatched=201
+[--reset-cycles 64 --cmd csr]  checked=201  mismatched=201
+[--reset-cycles 64 --cmd csr --mask-invert]  checked=201  mismatched=201
+[--reset-cycles 64 --cmd csr --mask-invert]  checked=201  mismatched=201
+[--reset-active0 --mask-invert]  checked=201  mismatched=201
+=== 最佳: [--reset-cycles 64] 失配 66
+首失配位: 1 2 3 4 5 7 8 
+[--reset-active0 --mask-invert]  checked=201  mismatched=201
+=== 最佳: [--reset-cycles 64] 失配 66
+首失配位: 1 2 3 4 5 7 8 

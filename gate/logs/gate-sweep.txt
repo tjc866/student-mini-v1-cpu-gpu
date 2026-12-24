@@ -1,0 +1,13 @@
+=== 试: dump2trace.py --reset-cycles 0 17:42:01
+    checked=533480 mismatched=533480
+=== 试: dump2trace.py --reset-cycles 64 17:46:07
+    checked=533480 mismatched=533480
+=== 试: dump2trace.py --reset-cycles 64 17:46:08
+    checked=533480 mismatched=52388
+=== 试: dump2trace.py --reset-cycles 64 --invert-mask 17:49:55
+    checked=533480 mismatched=52388
+=== 试: dump2trace.py --reset-cycles 64 --invert-mask 17:49:56
+    checked=533480 mismatched=533480
+=== 最佳组合: [--reset-cycles 64] 失配 52388
+    checked=533480 mismatched=533480
+=== 最佳组合: [--reset-cycles 64] 失配 52388
